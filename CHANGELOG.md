@@ -44,3 +44,4 @@
 - A module is reported skipped once its gate is decided to its absent pole (for example `combat.presence = none` with
   `stealth.presence` also none): summaries show it skipped and `versus_answer`, `versus_set` and `versus_revise` list it
   in `skippedModules`. Before, the gate axis inside the module kept it active.
+- `versus_import` and demo restore reject an answer whose choice or selected keys are not among its question's options.
