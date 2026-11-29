@@ -5,6 +5,7 @@ import { mkdtempSync, rmSync, existsSync, readFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { TOOL_INPUTS } from '../../src/tools/inputs';
 
 const bundle = fileURLToPath(new URL('../../plugins/game-design-versus/server/index.js', import.meta.url));
 const home = mkdtempSync(join(tmpdir(), 'gdv-mcp-'));
@@ -59,6 +60,11 @@ describe('MCP over stdio (built bundle)', () => {
     const start = tools.find((t) => t.name === 'versus_start');
     expect(JSON.stringify(start?.inputSchema)).toContain('Games the user knows well');
     expect(tools.find((t) => t.name === 'versus_status')?.annotations?.readOnlyHint).toBe(true);
+  });
+
+  it('TOOL_INPUTS covers every registered tool', async () => {
+    const { tools } = await client.listTools();
+    expect(Object.keys(TOOL_INPUTS).sort()).toEqual(tools.map((t) => t.name).sort());
   });
 
   it('runs a short session end to end', async () => {
