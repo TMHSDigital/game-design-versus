@@ -261,8 +261,7 @@ describe('import of malformed files', () => {
     const v = valid();
     rejects({ ...v, events: [...v.events, { type: 'teleport', at: 'now' }] });
   });
-  // known bug: import accepts an answer whose choice is not one of its options
-  it.fails('rejects an answer whose key is not in its question', () => {
+  it('rejects an answer whose key is not in its question', () => {
     const v = valid();
     const ans = v.events.find((e: { type: string; question?: { multi: boolean } }) => e.type === 'answer' && !e.question?.multi);
     ans.question.options = ans.question.options.filter((o: { key: string }) => o.key !== 'd');

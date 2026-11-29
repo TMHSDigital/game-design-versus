@@ -77,6 +77,15 @@ export function parseSessionExport(k: Knowledge, raw: unknown): { events: Sessio
   if (events[0]?.type !== 'start' || events.slice(1).some((e) => e.type === 'start')) {
     throw new Error('not a game-design-versus session: the log must begin with its only start event');
   }
+  for (const [i, e] of events.entries()) {
+    if (e.type !== 'answer' && e.type !== 'custom_answer') continue;
+    const keys = e.question.options.map((o) => o.key);
+    if (['a', 'b', 'c', 'd'].includes(e.choice) && !keys.includes(e.choice as (typeof keys)[number])) {
+      throw new Error(`not a game-design-versus session: events.${i}: choice ${e.choice} is not an option of its question`);
+    }
+    const unknown = (e.type === 'answer' ? (e.selected ?? []) : []).filter((x) => !e.question.options.some((o) => o.key === x || o.pole === x || o.label === x));
+    if (unknown.length) throw new Error(`not a game-design-versus session: events.${i}: selected ${unknown.join(', ')} not among its options`);
+  }
   try {
     foldSession(k, events);
   } catch (e) {
