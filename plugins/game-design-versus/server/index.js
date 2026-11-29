@@ -76196,8 +76196,10 @@ function claritySummary(k2, state) {
   const modules = k2.modules.map((m) => {
     const all = [...state.axes.values()].filter((s) => s.axis.module === m.id);
     const live = all.filter((s) => s.applicable === true && s.status !== "na");
-    const closedBy = (s) => s.axis.kind === "gate" && s.status === "decided" && s.lean === "A";
-    const skipped = all.every((s) => s.applicable === false || s.status === "na" || s.axis.kind === "gate" && s.status === "decided") && (all.some(closedBy) || all.every((s) => s.applicable === false || s.status === "na"));
+    const out = (s) => s.applicable === false || s.status === "na";
+    const closed = (s) => (s.status === "decided" || out(s)) && (s.axis.sets?.length ?? 0) > 0 && (s.axis.sets ?? []).every((x) => state.flags[x.flag] === false);
+    const gates = all.filter((s) => s.axis.kind === "gate");
+    const skipped = all.every(out) || gates.length > 0 && gates.every(closed) && all.every((s) => s.axis.kind === "gate" || out(s));
     const pending = !skipped && live.length === 0;
     return {
       module: m.id,
@@ -76717,10 +76719,13 @@ function buildBrief(k2, state) {
   const setting = labelsOf("world.setting")[0];
   const article = (w) => /^[aeiou]/i.test(w) ? "an" : "a";
   const kind = forms.length ? forms.slice(0, 2).join(" and ").toLowerCase() : families.length ? `${families.slice(0, 2).join(" and ").toLowerCase()} game` : `${arch[0]?.label.toLowerCase() ?? "new"} game`;
+  const oneLine = (t) => t?.replace(/\s+/g, " ").trim() || void 0;
+  const title = oneLine(state.title);
+  const userPitch = oneLine(state.pitch);
   const elevator = [
-    `${state.title ?? "This game"} is ${article(kind)} ${kind}${setting ? ` in a ${setting.toLowerCase()} setting` : ""}.`,
+    `${title ?? "This game"} is ${article(kind)} ${kind}${setting ? ` in a ${setting.toLowerCase()} setting` : ""}.`,
     `Think ${headline}.`,
-    state.pitch ? `Original pitch: ${state.pitch.trim().replace(/[.!?]?$/, ".")}` : "",
+    userPitch ? `Original pitch: ${userPitch.replace(/[.!?]?$/, ".")}` : "",
     pillars.length ? `Its pillars: ${pillars.slice(0, 3).map((p) => p.title).join("; ")}.` : ""
   ].filter(Boolean).join(" ");
   const frameIds = ["frame.platform", "frame.input", "frame.players", "frame.session", "frame.length", "frame.monetization", "frame.team", "frame.timeline", "frame.engine", "frame.rating", "frame.dimension", "frame.realism"];
@@ -76795,7 +76800,7 @@ function buildBrief(k2, state) {
   if (scope.warning) risks.push({ severity: "warn", message: scope.warning });
   const openQuestions = counted.filter((s) => s.clarity < 0.6).sort((a, b) => b.axis.importance - a.axis.importance || a.clarity - b.clarity || a.axis.id.localeCompare(b.axis.id)).map((s) => ({ axis: s.axis.id, label: s.axis.label, importance: s.axis.importance, clarity: round(s.clarity), ...s.deferred ? { unsure: true } : {}, question: s.axis.questionTemplate.replace("{label}", s.axis.label).replace("{a}", s.axis.poles[0]?.label ?? "").replace("{b}", s.axis.poles[1]?.label ?? "").replace(" or {c}", "") }));
   return {
-    title: state.title ?? "Untitled game",
+    title: title ?? "Untitled game",
     pitch,
     elevator,
     frame,
