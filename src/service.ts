@@ -1,4 +1,4 @@
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, statSync } from 'node:fs';
 import { dirname, isAbsolute, resolve } from 'node:path';
 import type { Knowledge } from './engine/data';
 import { isBinary, type Axis } from './engine/ontology';
@@ -15,6 +15,14 @@ import { rankAffinity } from './engine/affinity';
 import { parseSessionExport } from './engine/transfer';
 
 const now = () => new Date().toISOString();
+
+/** Largest session file versus_import reads, as a path or an inline snapshot. */
+export const MAX_IMPORT_BYTES = 20 * 1024 * 1024;
+const TOO_BIG = 'session file is larger than 20 MB';
+
+function checkConfidence(c: number | undefined): void {
+  if (c !== undefined && !(Number.isFinite(c) && c >= 0 && c <= 1)) throw new Error('confidence must be a number from 0 to 1');
+}
 
 /** Custom axes only know poles A, B and blend. Text equal to poleA or poleB maps to A or B. */
 function customOptionPole(custom: CustomAxis, raw: string | undefined, index: number): string {
@@ -147,6 +155,10 @@ export function answer(k: Knowledge, sessionId: string, answers: AnswerInput[]) 
       errors.push(`${a.questionId}: choice ${a.choice} is not an option`);
       continue;
     }
+    if (a.lean !== undefined && !(Number.isFinite(a.lean) && a.lean >= 0 && a.lean <= 100)) {
+      errors.push(`${a.questionId}: lean must be a number from 0 to 100`);
+      continue;
+    }
     const axis = q.customAxis ? undefined : k.axisById.get(q.axis);
     const kind = q.axis === SYSTEMS_CHECKLIST ? 'a multi-select checklist' : axis && !isBinary(axis) ? axis.kind : undefined;
     if (kind && (a.choice === 'blend' || a.lean !== undefined)) {
@@ -260,6 +272,7 @@ export function setFact(
   sessionId: string,
   input: { axis: string; value: number | string | string[]; confidence: number; source?: string },
 ) {
+  checkConfidence(input.confidence);
   const a = k.axisById.get(input.axis);
   if (!a) throw new Error(`unknown axis ${input.axis}`);
   if (!evidenceFromValue(a, input.value, input.confidence)) {
@@ -279,6 +292,7 @@ export function setFact(
  * axis takes that position as if stated fresh; without one it is open again and versus_next can ask it.
  */
 export function revise(k: Knowledge, sessionId: string, input: { axis: string; value?: number | string | string[]; confidence?: number }) {
+  checkConfidence(input.confidence);
   const f = loadSession(sessionId);
   const before = foldSession(k, f.events);
   const a = k.axisById.get(input.axis);
@@ -370,11 +384,15 @@ export function importSession(k: Knowledge, input: { snapshot?: unknown; path?: 
   if (input.path !== undefined) {
     const p = isAbsolute(input.path) ? input.path : resolve(process.cwd(), input.path);
     try {
+      if (statSync(p).size > MAX_IMPORT_BYTES) throw new Error(TOO_BIG);
       raw = readFileSync(p, 'utf8');
     } catch (e) {
+      if ((e as Error).message === TOO_BIG) throw e;
       throw new Error(`cannot read ${p}: ${(e as Error).message}`, { cause: e });
     }
   }
+  const size = typeof raw === 'string' ? Buffer.byteLength(raw) : Buffer.byteLength(JSON.stringify(raw) ?? '');
+  if (size > MAX_IMPORT_BYTES) throw new Error(TOO_BIG);
   if (typeof raw === 'string') {
     try {
       raw = JSON.parse(raw) as unknown;
