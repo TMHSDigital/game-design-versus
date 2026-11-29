@@ -11,7 +11,8 @@ export function entropyClarity(p: number[]): number {
 /** Mean per-pole Bernoulli clarity, for multi and rank axes. */
 export function bernoulliClarity(ps: number[]): number {
   if (!ps.length) return 1;
-  return ps.reduce((s, p) => s + (1 - binaryEntropy(p) / Math.log(2)), 0) / ps.length;
+  // Clamped like entropyClarity: rounding can put H(p)/log 2 a hair above 1 near p = 0.5.
+  return ps.reduce((s, p) => s + Math.max(0, Math.min(1, 1 - binaryEntropy(p) / Math.log(2))), 0) / ps.length;
 }
 
 /**
