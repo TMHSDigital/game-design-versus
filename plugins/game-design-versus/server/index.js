@@ -76219,7 +76219,7 @@ function topArchetypes(k2, state, n = 5) {
 }
 
 // src/service.ts
-import { readFileSync as readFileSync2, writeFileSync as writeFileSync2, mkdirSync as mkdirSync2 } from "node:fs";
+import { readFileSync as readFileSync2, writeFileSync as writeFileSync2, mkdirSync as mkdirSync2, statSync } from "node:fs";
 import { dirname, isAbsolute, resolve } from "node:path";
 
 // src/engine/prng.ts
@@ -77061,6 +77061,11 @@ function parseSessionExport(k2, raw) {
 
 // src/service.ts
 var now = () => (/* @__PURE__ */ new Date()).toISOString();
+var MAX_IMPORT_BYTES = 20 * 1024 * 1024;
+var TOO_BIG = "session file is larger than 20 MB";
+function checkConfidence(c) {
+  if (c !== void 0 && !(Number.isFinite(c) && c >= 0 && c <= 1)) throw new Error("confidence must be a number from 0 to 1");
+}
 function customOptionPole(custom2, raw, index) {
   const pole = raw ?? ["A", "B", "blend"][index];
   if (pole === "A" || pole === "B" || pole === "blend") return pole;
@@ -77161,6 +77166,10 @@ function answer(k2, sessionId, answers) {
     }
     if (["a", "b", "c", "d"].includes(a.choice) && !q.options.some((o) => o.key === a.choice)) {
       errors.push(`${a.questionId}: choice ${a.choice} is not an option`);
+      continue;
+    }
+    if (a.lean !== void 0 && !(Number.isFinite(a.lean) && a.lean >= 0 && a.lean <= 100)) {
+      errors.push(`${a.questionId}: lean must be a number from 0 to 100`);
       continue;
     }
     const axis = q.customAxis ? void 0 : k2.axisById.get(q.axis);
@@ -77270,6 +77279,7 @@ function ask(k2, sessionId, input2) {
   return { questionId: q.questionId, question: renderQuestion(q, axis) };
 }
 function setFact(k2, sessionId, input2) {
+  checkConfidence(input2.confidence);
   const a = k2.axisById.get(input2.axis);
   if (!a) throw new Error(`unknown axis ${input2.axis}`);
   if (!evidenceFromValue(a, input2.value, input2.confidence)) {
@@ -77284,6 +77294,7 @@ function setFact(k2, sessionId, input2) {
   return { axis: a.id, status: st.status, position: positionText(st), clarity: round2(st.clarity), summary: summarize(k2, f, s) };
 }
 function revise(k2, sessionId, input2) {
+  checkConfidence(input2.confidence);
   const f = loadSession(sessionId);
   const before = foldSession(k2, f.events);
   const a = k2.axisById.get(input2.axis);
@@ -77365,11 +77376,15 @@ function importSession(k2, input2) {
   if (input2.path !== void 0) {
     const p = isAbsolute(input2.path) ? input2.path : resolve(process.cwd(), input2.path);
     try {
+      if (statSync(p).size > MAX_IMPORT_BYTES) throw new Error(TOO_BIG);
       raw = readFileSync2(p, "utf8");
     } catch (e) {
+      if (e.message === TOO_BIG) throw e;
       throw new Error(`cannot read ${p}: ${e.message}`, { cause: e });
     }
   }
+  const size = typeof raw === "string" ? Buffer.byteLength(raw) : Buffer.byteLength(JSON.stringify(raw) ?? "");
+  if (size > MAX_IMPORT_BYTES) throw new Error(TOO_BIG);
   if (typeof raw === "string") {
     try {
       raw = JSON.parse(raw);
