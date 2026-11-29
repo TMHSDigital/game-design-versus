@@ -75714,7 +75714,7 @@ function entropyClarity(p) {
 }
 function bernoulliClarity(ps) {
   if (!ps.length) return 1;
-  return ps.reduce((s, p) => s + (1 - binaryEntropy(p) / Math.log(2)), 0) / ps.length;
+  return ps.reduce((s, p) => s + Math.max(0, Math.min(1, 1 - binaryEntropy(p) / Math.log(2))), 0) / ps.length;
 }
 function axisClarity(a) {
   const raw = a.bernoulli ? bernoulliClarity(a.bernoulli) : entropyClarity(a.dist ?? []);

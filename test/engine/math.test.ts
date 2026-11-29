@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import {
   binMean, binPosterior, catPosterior, entropy, leanLik, leanOf, likForAnswer, normalize, smoothOneHot, multiPosterior,
 } from '../../src/engine/posterior';
-import { entropyClarity, axisClarity } from '../../src/engine/clarity';
+import { entropyClarity, axisClarity, bernoulliClarity } from '../../src/engine/clarity';
 import { archetypeConfidence, rankArchetypes, updateArchetypes, uniformArchetypes } from '../../src/engine/archetypes';
 import { eloUpdate, rankAffinity, type EloTable } from '../../src/engine/affinity';
 import { evaluateTensions } from '../../src/engine/tensions';
@@ -63,6 +63,14 @@ describe('clarity', () => {
   });
   it('normalizes categorical axes by log(#poles)', () => {
     expect(entropyClarity([1 / 3, 1 / 3, 1 / 3])).toBeCloseTo(0, 10);
+  });
+  it('keeps Bernoulli clarity inside [0, 1] near p = 0.5', () => {
+    // Rounding in binaryEntropy can push H(p)/log 2 a hair above 1 (the explorer saw -2.2e-16).
+    for (const p of [0.5000000048377128, 0.49999999546025403, 0.5, 0.49, 0.51]) {
+      const c = bernoulliClarity([p]);
+      expect(c).toBeGreaterThanOrEqual(0);
+      expect(c).toBeLessThanOrEqual(1);
+    }
   });
   it('applies the decided floor and flexible credit', () => {
     const p = [0.2, 0.2, 0.2, 0.2, 0.2];
