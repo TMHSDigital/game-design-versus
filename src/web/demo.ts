@@ -12,7 +12,7 @@ import {
 import { nextQuestions, type RenderedQuestion } from '../engine/selection';
 import { buildBrief, renderBriefMarkdown, settledDecisions, type Brief } from '../engine/brief';
 import { rankAffinity } from '../engine/affinity';
-import { buildSessionExport, type SessionExport } from '../engine/transfer';
+import { buildSessionExport, parseSessionExport, type SessionExport } from '../engine/transfer';
 
 export type DemoOption = { key: string; label: string; game?: string; year?: number; how?: string; pole: string; poleLabel: string };
 export type DemoQuestion = {
@@ -94,12 +94,19 @@ export class VersusDemo {
     }];
   }
 
-  /** Rebuilds a demo from a saved snapshot. Throws when the snapshot does not start with a start event. */
+  /**
+   * Rebuilds a demo from a saved snapshot. Throws "not a saved demo session" when the snapshot does not start with a
+   * start event, an event does not match the session schema, or the log does not replay. A bad counter resets to 0.
+   */
   static restore(k: Knowledge, snap: DemoSnapshot): VersusDemo {
     if (!Array.isArray(snap?.events) || snap.events[0]?.type !== 'start') throw new Error('not a saved demo session');
-    const d = new VersusDemo(k, {}, snap);
-    foldSession(k, d.events); // fail early on a corrupt log
-    return d;
+    const issued = Number.isInteger(snap.issued) && snap.issued >= 0 ? snap.issued : 0;
+    try {
+      parseSessionExport(k, { events: snap.events, issued });
+    } catch (e) {
+      throw new Error(`not a saved demo session: ${(e as Error).message}`, { cause: e });
+    }
+    return new VersusDemo(k, {}, { events: snap.events, issued });
   }
 
   /** The state to save for restore(). */
