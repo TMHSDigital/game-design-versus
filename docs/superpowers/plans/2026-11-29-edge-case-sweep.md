@@ -314,5 +314,5 @@ Done when no `it.fails` remains except those linked to filed issues, and
   runs a deep random sweep, and `GDV_EXPLORE_SEED=<n>` replays one seed.
 - [ ] **Step 4: README storage note.** Two processes writing the same session: the last write wins (writes are
   atomic renames).
-- [ ] **Step 5: Check** for em dashes with `grep -c $'—' README.md CHANGELOG.md` (expect 0 for both), run
+- [ ] **Step 5: Check** that README.md and CHANGELOG.md contain no em dash (U+2014), run
   `npm run check`, then commit with the subject "Document the soft stop, input limits and explorer".
