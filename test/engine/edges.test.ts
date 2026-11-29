@@ -98,6 +98,17 @@ describe('pitch and start', () => {
       noBadText(md);
     }
   });
+  it('a blank or multi-line title and a blank pitch keep the brief Markdown intact', () => {
+    for (const title of ['   ', '', 'Line one\nLine two']) {
+      const id = fresh({ title, pitch: '  \n ' });
+      play(id, 4, 'a');
+      const md = svc.brief(k, id, 'markdown').markdown;
+      expect(md.split('\n')[0]).toMatch(/^# \S/);
+      expect(md).not.toMatch(/^ {4}\S/m);
+      expect(md).not.toContain('Original pitch: .');
+      noBadText(md);
+    }
+  });
   it('knownGames outside the library start fine', () => {
     const id = fresh({ knownGames: ['A Game Nobody Has Heard Of'] });
     expect(svc.next(k, id, 4).questions.length).toBeGreaterThan(0);
@@ -182,6 +193,24 @@ describe('revise edges', () => {
     svc.setFact(k, id, { axis: 'stealth.presence', value: 'none', confidence: 0.9 });
     expect(svc.revise(k, id, { axis: 'combat.presence', value: 'none' }).skippedModules).toContain('combat');
     expect(svc.revise(k, id, { axis: 'combat.presence', value: 'core' }).unlockedModules).toContain('combat');
+  });
+  it('a gate decided to a present pole never skips its module', () => {
+    const naAll = (id: string, axes: string[]) => {
+      for (const axis of axes) {
+        const { questionId } = svc.ask(k, id, { axis, options: k.axisById.get(axis)!.poles.slice(0, 2).map((p) => ({ game: p.label, how: p.label, pole: p.id })) });
+        svc.answer(k, id, [{ questionId, choice: 'na' }]);
+      }
+    };
+    const cam = fresh();
+    svc.setFact(k, cam, { axis: 'ctl.embodiment', value: 'avatar', confidence: 0.9 });
+    naAll(cam, k.axes.filter((a) => a.module === 'camera_controls' && a.kind !== 'gate').map((a) => a.id));
+    expect(claritySummary(k, stateOf(cam)).modules.find((m) => m.module === 'camera_controls')?.status).not.toBe('skipped');
+    const fight = fresh();
+    svc.setFact(k, fight, { axis: 'combat.presence', value: 'none', confidence: 0.9 });
+    svc.setFact(k, fight, { axis: 'stealth.presence', value: 'core', confidence: 0.9 });
+    naAll(fight, ['stealth.model', 'stealth.failure']);
+    expect(claritySummary(k, stateOf(fight)).modules.find((m) => m.module === 'combat')?.status).not.toBe('skipped');
+    expect(svc.brief(k, fight, 'markdown').markdown).not.toContain('No combat module');
   });
   it('a module with one gate still open stays active', () => {
     const id = fresh();

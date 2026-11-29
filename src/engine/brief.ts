@@ -165,10 +165,14 @@ export function buildBrief(k: Knowledge, state: SessionState): Brief {
   const setting = labelsOf('world.setting')[0];
   const article = (w: string) => (/^[aeiou]/i.test(w) ? 'an' : 'a');
   const kind = forms.length ? forms.slice(0, 2).join(' and ').toLowerCase() : families.length ? `${families.slice(0, 2).join(' and ').toLowerCase()} game` : `${arch[0]?.label.toLowerCase() ?? 'new'} game`;
+  // Title and pitch are free text: collapse whitespace and newlines so they cannot break a heading or open a code block.
+  const oneLine = (t: string | undefined) => t?.replace(/\s+/g, ' ').trim() || undefined;
+  const title = oneLine(state.title);
+  const userPitch = oneLine(state.pitch);
   const elevator = [
-    `${state.title ?? 'This game'} is ${article(kind)} ${kind}${setting ? ` in a ${setting.toLowerCase()} setting` : ''}.`,
+    `${title ?? 'This game'} is ${article(kind)} ${kind}${setting ? ` in a ${setting.toLowerCase()} setting` : ''}.`,
     `Think ${headline}.`,
-    state.pitch ? `Original pitch: ${state.pitch.trim().replace(/[.!?]?$/, '.')}` : '',
+    userPitch ? `Original pitch: ${userPitch.replace(/[.!?]?$/, '.')}` : '',
     pillars.length ? `Its pillars: ${pillars.slice(0, 3).map((p) => p.title).join('; ')}.` : '',
   ].filter(Boolean).join(' ');
 
@@ -249,7 +253,7 @@ export function buildBrief(k: Knowledge, state: SessionState): Brief {
     .map((s) => ({ axis: s.axis.id, label: s.axis.label, importance: s.axis.importance, clarity: round(s.clarity), ...(s.deferred ? { unsure: true } : {}), question: s.axis.questionTemplate.replace('{label}', s.axis.label).replace('{a}', s.axis.poles[0]?.label ?? '').replace('{b}', s.axis.poles[1]?.label ?? '').replace(' or {c}', '') }));
 
   return {
-    title: state.title ?? 'Untitled game',
+    title: title ?? 'Untitled game',
     pitch,
     elevator,
     frame,
