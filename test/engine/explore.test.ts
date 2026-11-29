@@ -51,7 +51,7 @@ describe('session explorer', () => {
       if (failures.size >= 8) break;
     }
     if (failures.size) expect.fail([...failures.values()].join('\n\n'));
-  });
+  }, deep ? 6 * 60 * 60 * 1000 : undefined); // a deep sweep may run for hours; CI keeps the default timeout
 
   for (const [seed, why] of Object.entries(KNOWN)) {
     it.fails(`known failure, seed ${seed}: ${why}`, () => {
