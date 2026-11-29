@@ -76196,7 +76196,8 @@ function claritySummary(k2, state) {
   const modules = k2.modules.map((m) => {
     const all = [...state.axes.values()].filter((s) => s.axis.module === m.id);
     const live = all.filter((s) => s.applicable === true && s.status !== "na");
-    const skipped = all.every((s) => s.applicable === false || s.status === "na");
+    const closedBy = (s) => s.axis.kind === "gate" && s.status === "decided" && s.lean === "A";
+    const skipped = all.every((s) => s.applicable === false || s.status === "na" || s.axis.kind === "gate" && s.status === "decided") && (all.some(closedBy) || all.every((s) => s.applicable === false || s.status === "na"));
     const pending = !skipped && live.length === 0;
     return {
       module: m.id,

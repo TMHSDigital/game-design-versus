@@ -118,8 +118,7 @@ describe('extreme sessions', () => {
       noBadText(svc.brief(k, id, 'markdown').markdown);
     });
   }
-  // known bug: a gate axis set to none never marks its own module skipped
-  it.fails('every module gated off still asks only applicable axes and briefs', () => {
+  it('every module gated off still asks only applicable axes and briefs', () => {
     const id = fresh();
     for (const a of k.axes.filter((x) => x.id.endsWith('.presence'))) svc.setFact(k, id, { axis: a.id, value: 'none', confidence: 1 });
     const skipped = new Set(claritySummary(k, stateOf(id)).modules.filter((m) => m.status === 'skipped').map((m) => m.module));
@@ -177,11 +176,18 @@ describe('revise edges', () => {
     svc.undo(k, id, {});
     expect(project(k, stateOf(id))).toEqual(p0);
   });
-  // known bug: a gate axis set to none never marks its own module skipped
-  it.fails('a revise that gates off its own module reports it skipped', () => {
+  it('a revise that gates off its own module reports it skipped', () => {
     const id = fresh();
     svc.setFact(k, id, { axis: 'combat.presence', value: 'core', confidence: 0.9 });
+    svc.setFact(k, id, { axis: 'stealth.presence', value: 'none', confidence: 0.9 });
     expect(svc.revise(k, id, { axis: 'combat.presence', value: 'none' }).skippedModules).toContain('combat');
+    expect(svc.revise(k, id, { axis: 'combat.presence', value: 'core' }).unlockedModules).toContain('combat');
+  });
+  it('a module with one gate still open stays active', () => {
+    const id = fresh();
+    svc.setFact(k, id, { axis: 'combat.presence', value: 'none', confidence: 0.9 });
+    const combat = claritySummary(k, stateOf(id)).modules.find((m) => m.module === 'combat');
+    expect(combat?.status).not.toBe('skipped');
   });
   it('a reply survives a revise that removes its tension, but leaves the risks', () => {
     const id = fresh();

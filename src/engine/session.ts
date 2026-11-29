@@ -599,7 +599,12 @@ export function claritySummary(k: Knowledge, state: SessionState): ClaritySummar
   const modules = k.modules.map((m) => {
     const all = [...state.axes.values()].filter((s) => s.axis.module === m.id);
     const live = all.filter((s) => s.applicable === true && s.status !== 'na');
-    const skipped = all.every((s) => s.applicable === false || s.status === 'na');
+    // A gate lives inside the module it gates, so "no combat" decides the gate rather than ruling it out. The module is
+    // skipped once a gate is decided to its absent pole and every other axis is ruled out or another decided gate.
+    const closedBy = (s: AxisState) => s.axis.kind === 'gate' && s.status === 'decided' && s.lean === 'A';
+    const skipped =
+      all.every((s) => s.applicable === false || s.status === 'na' || (s.axis.kind === 'gate' && s.status === 'decided')) &&
+      (all.some(closedBy) || all.every((s) => s.applicable === false || s.status === 'na'));
     const pending = !skipped && live.length === 0;
     return {
       module: m.id,
