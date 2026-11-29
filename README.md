@@ -93,7 +93,7 @@ Inside the server:
 | Archetypes | A posterior over 48 archetypes (soulslike action RPG, colony sim, roguelike deckbuilder and more) updates from the same answers and supplies the prior for every axis not yet asked. |
 | Gating | Gate axes set flags such as `has_combat` or `is_multiplayer`. A module whose flag is false is skipped whole. Gating is three-valued, and gates are asked first. Presence gates ("is there crafting at all?") are asked up to four at a time as one "which of these are in your game?" checklist. |
 | Next question | Questions come in phases: core frame axes and gates, then core (importance 3) axes, then refinement. Within a phase: importance times expected information gain on the axis, plus 0.5 times the gain on the archetypes, plus gate and familiarity bonuses, minus repetition penalties. A per-session seed picks from the top 3, so sessions replay exactly (`GDV_DETERMINISTIC=1` forces the top pick). |
-| Stopping | Clarity per axis is 1 - H(p)/log(n). The brief is ready, and the server recommends stopping, when the core frame axes and gates are resolved, every core axis is at 0.6 clarity or more, and either overall clarity reaches 0.80 or two rounds (8 questions) went to refinement. Secondary axes still open become the brief's open questions; the user can keep going. From 48 questions the stop is recommended once frame and gates are resolved, with any open core axis listed first among the open questions; 60 is a hard cap. |
+| Stopping | Clarity per axis is 1 - H(p)/log(n). The brief is ready, and the server recommends stopping, when the core frame axes and gates are resolved, every core axis is at 0.6 clarity or more, and either overall clarity reaches 0.80 or two rounds (8 questions) went to refinement. Secondary axes still open become the brief's open questions; the user can keep going. From 48 questions the stop is recommended once frame and gates are resolved, with any open core axis listed first among the open questions. From 60 questions the stop is always recommended, but the user can keep refining. |
 | Comparable titles | Elo ratings over the games you picked (K 24, start 1500). |
 | Tensions | 35 rules (netcode risk for physics PvP, an MMO on a solo team, the patented Nemesis system and more) fire as answers arrive and come back with a probe question. |
 
@@ -248,7 +248,7 @@ confirm before adding any of them to `allowed-tools`.
 
 | Variable | Effect |
 | --- | --- |
-| `GDV_HOME` | Where sessions are stored. Default `%USERPROFILE%\.game-design-versus` (`~/.game-design-versus`). One JSON file per session under `sessions\`, written atomically, never inside the plugin folder (updates replace it). |
+| `GDV_HOME` | Where sessions are stored. Default `%USERPROFILE%\.game-design-versus` (`~/.game-design-versus`). One JSON file per session under `sessions\`, written atomically, never inside the plugin folder (updates replace it). If two clients write the same session at once, the last write wins. |
 | `GDV_DETERMINISTIC=1` | Always pick the top-scoring question instead of a seeded pick from the top 3. |
 | `GDV_ALLOW_UNVERIFIED=1` | Also serve comparisons marked unverified. |
 
@@ -279,7 +279,10 @@ npm run site        # build the website into _site/ and serve it on http://local
 ```
 
 The committed bundle `plugins/game-design-versus/server/index.js` must be rebuilt with `npm run build` after any
-change under `src/`; CI fails if it is stale. The website lives in `site/`, runs the engine through
+change under `src/`; CI fails if it is stale. `npm test` includes a seeded session explorer
+(`test/engine/explore.test.ts`) that plays random sessions through the service layer and checks its invariants after
+every step. `GDV_EXPLORE_RUNS=1000 npx vitest run test/engine/explore.test.ts` runs a deep sweep with fresh seeds, and
+`GDV_EXPLORE_SEED=<n>` replays one failing seed. The website lives in `site/`, runs the engine through
 `src/web/demo.ts`, and deploys to GitHub Pages on every push to `main`.
 
 Built with `@modelcontextprotocol/server` 2.4.0 (served with `serveStdio`, so 2025-era and 2026-07-28 clients both

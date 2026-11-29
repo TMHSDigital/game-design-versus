@@ -24,7 +24,7 @@
   question.
 - Brief-ready stop rule: the interview ends once frame, gates and core axes are settled. Summaries report
   `core.settled` of `core.total` and `coreReady`; with frame and gates settled the stop is recommended at
-  `softQuestions` (48), and 60 questions is the hard cap.
+  `softQuestions` (48), and from 60 questions the stop is always recommended (the user can keep refining).
 - `versus_brief` refuses to replace an existing file unless `overwrite: true` is passed.
 - `versus_reply` records the user's answer to a tension probe (`response`, optional `stance`: accepted, mitigated or
   will_change). The brief's Risks section shows the reply instead of the probe, the decision log keeps it, and
@@ -42,6 +42,15 @@
 - `npm run coverage` lists the unverified candidate ids under each thin bipolar axis; `docs/library-brief.md` explains
   that verifying one is the quickest way to help.
 - A module is reported skipped once its gate is decided to its absent pole (for example `combat.presence = none` with
-  `stealth.presence` also none): summaries show it skipped and `versus_answer`, `versus_set` and `versus_revise` list it
-  in `skippedModules`. Before, the gate axis inside the module kept it active.
+  `stealth.presence` also none): summaries show it skipped and `versus_answer` and `versus_revise` list it in
+  `skippedModules`. Before, the gate axis inside the module kept it active.
 - `versus_import` and demo restore reject an answer whose choice or selected keys are not among its question's options.
+- The service rejects a non-finite or out-of-range `confidence` (outside 0 to 1, on `versus_set` and `versus_revise`)
+  and `lean` (outside 0 to 100, on `versus_answer`) even without the MCP schemas, and `versus_import` refuses session
+  files over 20 MB.
+- The demo validates a saved session against the session schema when it restores it, so a damaged one fails at once
+  instead of breaking later in the interview.
+- Multi and rank axes no longer report a clarity a hair below 0 near an even split.
+- MCP tool input schemas live in `src/tools/inputs.ts` (`TOOL_INPUTS`). A seeded session explorer
+  (`test/engine/explore.ts`) and targeted edge-case tests (`test/engine/edges.test.ts`) cover undo, revise, reply,
+  import and store edge cases.
