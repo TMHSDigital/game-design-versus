@@ -33470,8 +33470,8 @@ var Server = class extends Protocol {
   }
   _loggingLevels = /* @__PURE__ */ new Map();
   LOG_LEVEL_SEVERITY = new Map(LoggingLevelSchema.options.map((level, index) => [level, index]));
-  isMessageIgnored = (level, sessionId) => {
-    const currentLevel = this._loggingLevels.get(sessionId);
+  isMessageIgnored = (level, sessionId2) => {
+    const currentLevel = this._loggingLevels.get(sessionId2);
     return currentLevel ? this.LOG_LEVEL_SEVERITY.get(level) < this.LOG_LEVEL_SEVERITY.get(currentLevel) : false;
   };
   /**
@@ -33946,8 +33946,8 @@ var Server = class extends Protocol {
   * Remains functional during the deprecation window (at least twelve months).
   * Migrate to stderr logging (STDIO servers) or OpenTelemetry.
   */
-  async sendLoggingMessage(params, sessionId) {
-    if (this._capabilities.logging && !this.isMessageIgnored(params.level, sessionId)) return this.notification({
+  async sendLoggingMessage(params, sessionId2) {
+    if (this._capabilities.logging && !this.isMessageIgnored(params.level, sessionId2)) return this.notification({
       method: "notifications/message",
       params
     });
@@ -34540,8 +34540,8 @@ var McpServer = class {
   * Remains functional during the deprecation window (at least twelve months).
   * Migrate to stderr logging (STDIO servers) or OpenTelemetry.
   */
-  async sendLoggingMessage(params, sessionId) {
-    return this.server.sendLoggingMessage(params, sessionId);
+  async sendLoggingMessage(params, sessionId2) {
+    return this.server.sendLoggingMessage(params, sessionId2);
   }
   /**
   * Sends a resource list changed event to the client, if connected.
@@ -75323,6 +75323,39 @@ function knowledge() {
   return cached2;
 }
 
+// src/service.ts
+import { readFileSync as readFileSync2, writeFileSync as writeFileSync2, mkdirSync as mkdirSync2, statSync } from "node:fs";
+import { dirname, isAbsolute, resolve } from "node:path";
+
+// src/engine/prng.ts
+function mulberry32(seed) {
+  let a = seed >>> 0;
+  return () => {
+    a = a + 1831565813 >>> 0;
+    let t = a;
+    t = Math.imul(t ^ t >>> 15, t | 1);
+    t ^= t + Math.imul(t ^ t >>> 7, t | 61);
+    return ((t ^ t >>> 14) >>> 0) / 4294967296;
+  };
+}
+function hashSeed(...parts) {
+  let h = 2166136261;
+  for (const p of parts) {
+    const s = `${p}|`;
+    for (let i = 0; i < s.length; i++) {
+      h ^= s.charCodeAt(i);
+      h = Math.imul(h, 16777619) >>> 0;
+    }
+  }
+  return h >>> 0;
+}
+function pickIndex(rand, n) {
+  return Math.min(n - 1, Math.floor(rand() * n));
+}
+function randomSeed() {
+  return Math.floor(Math.random() * 4294967295) >>> 0;
+}
+
 // src/engine/config.ts
 var ENGINE = {
   /** SPEC: likelihood of answering A for each bin [-2,-1,0,+1,+2]. B is the mirror. */
@@ -76218,39 +76251,6 @@ function topArchetypes(k2, state, n = 5) {
   return rankArchetypes(k2, state.archetypePost).slice(0, n);
 }
 
-// src/service.ts
-import { readFileSync as readFileSync2, writeFileSync as writeFileSync2, mkdirSync as mkdirSync2, statSync } from "node:fs";
-import { dirname, isAbsolute, resolve } from "node:path";
-
-// src/engine/prng.ts
-function mulberry32(seed) {
-  let a = seed >>> 0;
-  return () => {
-    a = a + 1831565813 >>> 0;
-    let t = a;
-    t = Math.imul(t ^ t >>> 15, t | 1);
-    t ^= t + Math.imul(t ^ t >>> 7, t | 61);
-    return ((t ^ t >>> 14) >>> 0) / 4294967296;
-  };
-}
-function hashSeed(...parts) {
-  let h = 2166136261;
-  for (const p of parts) {
-    const s = `${p}|`;
-    for (let i = 0; i < s.length; i++) {
-      h ^= s.charCodeAt(i);
-      h = Math.imul(h, 16777619) >>> 0;
-    }
-  }
-  return h >>> 0;
-}
-function pickIndex(rand, n) {
-  return Math.min(n - 1, Math.floor(rand() * n));
-}
-function randomSeed() {
-  return Math.floor(Math.random() * 4294967295) >>> 0;
-}
-
 // src/engine/selection.ts
 var KEYS = ["a", "b", "c", "d"];
 function covered(c) {
@@ -77138,8 +77138,8 @@ function sanitizeConstraints(k2, c) {
 function poleList(k2, axis) {
   return (k2.axisById.get(axis)?.poles ?? []).map((p) => p.id).join(", ");
 }
-function next(k2, sessionId, count = 1) {
-  const f = loadSession(sessionId);
+function next(k2, sessionId2, count = 1) {
+  const f = loadSession(sessionId2);
   const s = foldSession(k2, f.events);
   const qs = nextQuestions(k2, s, { count, issued: f.issued });
   f.issued += qs.length;
@@ -77152,8 +77152,8 @@ function stripRender(q) {
   const { questionId, axis, module, format, comparisonId, multi, page, pages, options, customAxis, improvised, phase } = q;
   return { questionId, axis, module, format, comparisonId, multi, page, pages, options, customAxis, improvised, phase };
 }
-function answer(k2, sessionId, answers) {
-  const f = loadSession(sessionId);
+function answer(k2, sessionId2, answers) {
+  const f = loadSession(sessionId2);
   const before = foldSession(k2, f.events);
   const beforeSum = claritySummary(k2, before);
   const errors = [];
@@ -77230,8 +77230,8 @@ function moduleChanges(before, after) {
     skipped: after.modules.filter((m) => m.status === "skipped" && was.get(m.module) !== "skipped").map((m) => m.module)
   };
 }
-function ask(k2, sessionId, input2) {
-  const f = loadSession(sessionId);
+function ask(k2, sessionId2, input2) {
+  const f = loadSession(sessionId2);
   if (!input2.axis && !input2.customAxis) throw new Error("pass axis or customAxis");
   if (input2.options.length < 2 || input2.options.length > 3) throw new Error("options must have 2 or 3 entries");
   const keys = ["a", "b", "c"];
@@ -77278,14 +77278,14 @@ function ask(k2, sessionId, input2) {
   saveSession(f);
   return { questionId: q.questionId, question: renderQuestion(q, axis) };
 }
-function setFact(k2, sessionId, input2) {
+function setFact(k2, sessionId2, input2) {
   checkConfidence(input2.confidence);
   const a = k2.axisById.get(input2.axis);
   if (!a) throw new Error(`unknown axis ${input2.axis}`);
   if (!evidenceFromValue(a, input2.value, input2.confidence)) {
     throw new Error(`value ${JSON.stringify(input2.value)} does not fit ${a.id} (${a.kind}; poles ${a.poles.map((p) => p.id).join(", ")}${isBinary(a) ? ", or a bin -2..2, or blend" : ""})`);
   }
-  const f = loadSession(sessionId);
+  const f = loadSession(sessionId2);
   f.events.push({ type: "set", at: now(), axis: a.id, value: input2.value, confidence: input2.confidence, source: input2.source ?? "user_statement" });
   const s = foldSession(k2, f.events);
   const st = s.axes.get(a.id);
@@ -77293,9 +77293,9 @@ function setFact(k2, sessionId, input2) {
   saveSession(f);
   return { axis: a.id, status: st.status, position: positionText(st), clarity: round2(st.clarity), summary: summarize(k2, f, s) };
 }
-function revise(k2, sessionId, input2) {
+function revise(k2, sessionId2, input2) {
   checkConfidence(input2.confidence);
-  const f = loadSession(sessionId);
+  const f = loadSession(sessionId2);
   const before = foldSession(k2, f.events);
   const a = k2.axisById.get(input2.axis);
   const isCustom = !a && before.custom.has(input2.axis);
@@ -77326,10 +77326,10 @@ function revise(k2, sessionId, input2) {
     summary: summarize(k2, f, after)
   };
 }
-function reply(k2, sessionId, input2) {
+function reply(k2, sessionId2, input2) {
   const response = input2.response.trim();
   if (!response) throw new Error("response must not be empty");
-  const f = loadSession(sessionId);
+  const f = loadSession(sessionId2);
   const before = foldSession(k2, f.events);
   if (!before.tensions.some((t) => t.id === input2.tensionId)) {
     const active = before.tensions.map((t) => t.id);
@@ -77339,14 +77339,14 @@ function reply(k2, sessionId, input2) {
   saveSession(f);
   return { tensionId: input2.tensionId, response, stance: input2.stance, summary: summarize(k2, f) };
 }
-function status(k2, sessionId) {
-  const f = loadSession(sessionId);
+function status(k2, sessionId2) {
+  const f = loadSession(sessionId2);
   const s = foldSession(k2, f.events);
   const sum = summarize(k2, f, s);
   return { ...sum, comparables: rankAffinity(s.elo).slice(0, 5).map((e) => ({ game: e.game, score: Math.round(e.score) })), flags: s.flags };
 }
-function undo(k2, sessionId, opts = {}) {
-  const f = loadSession(sessionId);
+function undo(k2, sessionId2, opts = {}) {
+  const f = loadSession(sessionId2);
   const eff = effectiveEvents(f.events);
   const undoable = eff.length - 1;
   if (undoable <= 0) throw new Error("nothing to undo");
@@ -77418,13 +77418,13 @@ function list(k2, input2 = {}) {
   });
   return { sessions, total: matches.length };
 }
-function archive(sessionId) {
-  const f = loadSession(sessionId);
+function archive(sessionId2) {
+  const f = loadSession(sessionId2);
   const s = f.events[0];
-  return { sessionId, title: s?.type === "start" ? s.title : void 0, archivedTo: archiveSession(sessionId) };
+  return { sessionId: sessionId2, title: s?.type === "start" ? s.title : void 0, archivedTo: archiveSession(sessionId2) };
 }
-function brief(k2, sessionId, format, outPath, overwrite = false) {
-  const f = loadSession(sessionId);
+function brief(k2, sessionId2, format, outPath, overwrite = false) {
+  const f = loadSession(sessionId2);
   const s = foldSession(k2, f.events);
   const b = buildBrief(k2, s);
   const md = renderBriefMarkdown(b);
@@ -77449,6 +77449,88 @@ function catalog(k2, input2) {
   const comparisons = k2.comparisons.filter((c) => (!input2.axis || c.axis === input2.axis) && (!input2.module || k2.axisById.get(c.axis)?.module === input2.module)).filter((c) => !g || c.options.some((o) => o.game.toLowerCase().includes(g))).filter((c) => !q || `${c.id} ${c.options.map((o) => `${o.game} ${o.how}`).join(" ")}`.toLowerCase().includes(q)).slice(0, limit).map((c) => ({ id: c.id, axis: c.axis, options: c.options, verification: c.verification.status }));
   return { axes: input2.game ? [] : axes.slice(0, limit), comparisons, totalComparisons: k2.comparisons.length };
 }
+
+// src/tools/inputs.ts
+var sessionId = external_exports.string().describe("Session id returned by versus_start");
+var TOOL_INPUTS = {
+  versus_start: external_exports.object({
+    title: external_exports.string().optional().describe("Working title of the game"),
+    pitch: external_exports.string().optional().describe("The user pitch in their own words"),
+    knownGames: external_exports.array(external_exports.string()).optional().describe("Games the user knows well; comparisons featuring them are preferred"),
+    seed: external_exports.number().int().optional().describe("PRNG seed for reproducible question order"),
+    constraints: external_exports.object({
+      platform: external_exports.array(external_exports.string()).optional().describe("frame.platform pole ids: pc, console, handheld, mobile, vr, web"),
+      team: external_exports.string().optional().describe("frame.team pole id: solo, small, medium, large"),
+      timeline: external_exports.string().optional().describe("frame.timeline pole id: jam, months, years, long")
+    }).optional()
+  }),
+  versus_next: external_exports.object({ sessionId, count: external_exports.number().int().min(1).max(4).optional().describe("How many questions, 1 to 4") }),
+  versus_answer: external_exports.object({
+    sessionId,
+    answers: external_exports.array(
+      external_exports.object({
+        questionId: external_exports.string(),
+        choice: external_exports.enum(CHOICES),
+        lean: external_exports.number().min(0).max(100).optional().describe("0 = strongly the first pole, 100 = strongly the second"),
+        note: external_exports.string().optional().describe("Free text, for example what the user typed under Other"),
+        selected: external_exports.array(external_exports.string()).optional().describe("For multiSelect questions: option keys (a-d), pole ids or labels")
+      })
+    ).min(1)
+  }),
+  versus_ask: external_exports.object({
+    sessionId,
+    axis: external_exports.string().optional().describe("Existing axis id, for example combat.sim"),
+    customAxis: external_exports.object({ id: external_exports.string().describe("custom.<slug>"), label: external_exports.string(), poleA: external_exports.string(), poleB: external_exports.string() }).optional(),
+    options: external_exports.array(external_exports.object({ game: external_exports.string(), how: external_exports.string().describe("How this game handles this axis, 160 characters or fewer"), pole: external_exports.string().optional().describe("A, B or blend. A custom axis also accepts its poleA or poleB text."), year: external_exports.number().int().optional() })).min(2).max(3)
+  }),
+  versus_set: external_exports.object({
+    sessionId,
+    axis: external_exports.string(),
+    value: external_exports.union([external_exports.number(), external_exports.string(), external_exports.array(external_exports.string())]),
+    confidence: external_exports.number().min(0).max(1).describe("How sure the user was, 0 to 1"),
+    source: external_exports.literal("user_statement").optional()
+  }),
+  versus_revise: external_exports.object({
+    sessionId,
+    axis: external_exports.string().describe("Axis id, for example combat.sim; a custom.<slug> axis can only be reopened"),
+    value: external_exports.union([external_exports.number(), external_exports.string(), external_exports.array(external_exports.string())]).optional().describe("The new position, as in versus_set; omit to reopen the axis"),
+    confidence: external_exports.number().min(0).max(1).optional().describe("How sure the user is of the new position, 0 to 1. Default 0.9")
+  }),
+  versus_reply: external_exports.object({
+    sessionId,
+    tensionId: external_exports.string().describe("Tension id, for example solo_team_mmo"),
+    response: external_exports.string().min(1).describe("The user reply in a sentence or two"),
+    stance: external_exports.enum(TENSION_STANCES).optional()
+  }),
+  versus_status: external_exports.object({ sessionId }),
+  versus_undo: external_exports.object({
+    sessionId,
+    round: external_exports.boolean().optional().describe("Undo all answers recorded by the last versus_answer call"),
+    steps: external_exports.number().int().min(1).max(10).optional().describe("Undo this many events, 1 to 10 (ignored when round is true)")
+  }),
+  versus_list: external_exports.object({
+    limit: external_exports.number().int().min(1).max(200).optional().describe("How many sessions to return, default 20"),
+    query: external_exports.string().optional().describe("Case-insensitive text to find in the title or session id")
+  }),
+  versus_delete: external_exports.object({ sessionId }),
+  versus_import: external_exports.object({
+    path: external_exports.string().optional().describe("Path to the exported .json file"),
+    snapshot: external_exports.union([external_exports.string(), external_exports.record(external_exports.string(), external_exports.unknown())]).optional().describe("The exported file contents, as an object or a JSON string")
+  }),
+  versus_brief: external_exports.object({
+    sessionId,
+    format: external_exports.enum(["markdown", "json"]).optional().describe("Default markdown"),
+    outPath: external_exports.string().optional().describe("Optional file path to write, for example docs/design/my-game-brief.md"),
+    overwrite: external_exports.boolean().optional().describe("Replace outPath if it already exists. Default false: the call fails instead.")
+  }),
+  versus_catalog: external_exports.object({
+    module: external_exports.string().optional(),
+    axis: external_exports.string().optional(),
+    game: external_exports.string().optional(),
+    query: external_exports.string().optional(),
+    limit: external_exports.number().int().min(1).max(200).optional()
+  })
+};
 
 // src/tools/index.ts
 var askOption = external_exports.looseObject({ label: external_exports.string(), description: external_exports.string(), preview: external_exports.string().optional() });
@@ -77502,23 +77584,12 @@ function summaryText(s) {
   ].join("\n");
 }
 function registerTools(server, k2) {
-  const sessionId = external_exports.string().describe("Session id returned by versus_start");
   server.registerTool(
     "versus_start",
     {
       title: "Start a design interview",
       description: "Start a new this-or-that game design session. Returns a session summary. Record facts from the pitch with versus_set, then loop versus_next and versus_answer.",
-      inputSchema: external_exports.object({
-        title: external_exports.string().optional().describe("Working title of the game"),
-        pitch: external_exports.string().optional().describe("The user pitch in their own words"),
-        knownGames: external_exports.array(external_exports.string()).optional().describe("Games the user knows well; comparisons featuring them are preferred"),
-        seed: external_exports.number().int().optional().describe("PRNG seed for reproducible question order"),
-        constraints: external_exports.object({
-          platform: external_exports.array(external_exports.string()).optional().describe("frame.platform pole ids: pc, console, handheld, mobile, vr, web"),
-          team: external_exports.string().optional().describe("frame.team pole id: solo, small, medium, large"),
-          timeline: external_exports.string().optional().describe("frame.timeline pole id: jam, months, years, long")
-        }).optional()
-      }),
+      inputSchema: TOOL_INPUTS.versus_start,
       outputSchema: Summary
     },
     guard((a) => {
@@ -77531,7 +77602,7 @@ function registerTools(server, k2) {
     {
       title: "Next questions",
       description: "Get up to 4 next questions, each from a different module. Render each askUserQuestion object verbatim with AskUserQuestion, then map the chosen label through answerMap and call versus_answer. moreOptions lists answers that did not fit the 4-option limit (for example Blend of both); they still map through answerMap when the user types them. Unanswered questions from the previous versus_next call expire; questions from versus_ask stay answerable.",
-      inputSchema: external_exports.object({ sessionId, count: external_exports.number().int().min(1).max(4).optional().describe("How many questions, 1 to 4") }),
+      inputSchema: TOOL_INPUTS.versus_next,
       outputSchema: external_exports.looseObject({ questions: external_exports.array(QuestionOut), summary: Summary }),
       annotations: { readOnlyHint: false }
     },
@@ -77547,18 +77618,7 @@ ${[...q.askUserQuestion.options, ...q.moreOptions ?? []].map((o) => `   - ${o.la
     {
       title: "Record answers",
       description: "Record answers to questions from versus_next or versus_ask. choice a/b/c/d picks an option; blend, neither (with note for Other text), no_pref, na (not in my game), unsure (the user does not know the games or cannot judge yet; the topic returns later in plain words) or skip. lean 0-100 refines a binary answer (0 = first pole). For multiSelect questions pass selected option keys.",
-      inputSchema: external_exports.object({
-        sessionId,
-        answers: external_exports.array(
-          external_exports.object({
-            questionId: external_exports.string(),
-            choice: external_exports.enum(CHOICES),
-            lean: external_exports.number().min(0).max(100).optional().describe("0 = strongly the first pole, 100 = strongly the second"),
-            note: external_exports.string().optional().describe("Free text, for example what the user typed under Other"),
-            selected: external_exports.array(external_exports.string()).optional().describe("For multiSelect questions: option keys (a-d), pole ids or labels")
-          })
-        ).min(1)
-      }),
+      inputSchema: TOOL_INPUTS.versus_answer,
       outputSchema: external_exports.looseObject({
         recorded: external_exports.number(),
         errors: external_exports.array(external_exports.string()),
@@ -77589,12 +77649,7 @@ ${[...q.askUserQuestion.options, ...q.moreOptions ?? []].map((o) => `   - ${o.la
     {
       title: "Improvise a comparison",
       description: "Register a comparison the agent improvised (marked unverified) on an existing axis or a new custom axis, and get a questionId to ask it. Use when the user explains a nuance the library does not cover.",
-      inputSchema: external_exports.object({
-        sessionId,
-        axis: external_exports.string().optional().describe("Existing axis id, for example combat.sim"),
-        customAxis: external_exports.object({ id: external_exports.string().describe("custom.<slug>"), label: external_exports.string(), poleA: external_exports.string(), poleB: external_exports.string() }).optional(),
-        options: external_exports.array(external_exports.object({ game: external_exports.string(), how: external_exports.string().describe("How this game handles this axis, 160 characters or fewer"), pole: external_exports.string().optional().describe("A, B or blend. A custom axis also accepts its poleA or poleB text."), year: external_exports.number().int().optional() })).min(2).max(3)
-      }),
+      inputSchema: TOOL_INPUTS.versus_ask,
       outputSchema: external_exports.looseObject({ questionId: external_exports.string(), question: QuestionOut })
     },
     guard((a) => {
@@ -77607,13 +77662,7 @@ ${[...q.askUserQuestion.options, ...q.moreOptions ?? []].map((o) => `   - ${o.la
     {
       title: "Record a stated fact",
       description: "Record something the user volunteered, without asking a question. value is a bin -2..2 (negative = first pole) or a pole id for binary axes, a pole id for categorical axes, or an array of pole ids for multi and rank axes.",
-      inputSchema: external_exports.object({
-        sessionId,
-        axis: external_exports.string(),
-        value: external_exports.union([external_exports.number(), external_exports.string(), external_exports.array(external_exports.string())]),
-        confidence: external_exports.number().min(0).max(1).describe("How sure the user was, 0 to 1"),
-        source: external_exports.literal("user_statement").optional()
-      }),
+      inputSchema: TOOL_INPUTS.versus_set,
       outputSchema: external_exports.looseObject({ axis: external_exports.string(), status: external_exports.string(), position: external_exports.string(), clarity: external_exports.number(), summary: Summary })
     },
     guard((a) => {
@@ -77626,12 +77675,7 @@ ${[...q.askUserQuestion.options, ...q.moreOptions ?? []].map((o) => `   - ${o.la
     {
       title: "Revise an earlier answer",
       description: "Change what the user said about one axis, however many rounds ago, without undoing later rounds. Every earlier answer, set and constraint on that axis is taken back (the decision log keeps them, marked revised). With value (same forms as versus_set) the axis takes that position; without value it is open again and versus_next can ask it. Reports modules the change unlocked or skipped. versus_undo takes a revise back.",
-      inputSchema: external_exports.object({
-        sessionId,
-        axis: external_exports.string().describe("Axis id, for example combat.sim; a custom.<slug> axis can only be reopened"),
-        value: external_exports.union([external_exports.number(), external_exports.string(), external_exports.array(external_exports.string())]).optional().describe("The new position, as in versus_set; omit to reopen the axis"),
-        confidence: external_exports.number().min(0).max(1).optional().describe("How sure the user is of the new position, 0 to 1. Default 0.9")
-      }),
+      inputSchema: TOOL_INPUTS.versus_revise,
       outputSchema: external_exports.looseObject({ axis: external_exports.string(), status: external_exports.string(), position: external_exports.string(), revised: external_exports.number(), unlockedModules: external_exports.array(external_exports.string()), skippedModules: external_exports.array(external_exports.string()), summary: Summary })
     },
     guard((a) => {
@@ -77647,12 +77691,7 @@ ${[...q.askUserQuestion.options, ...q.moreOptions ?? []].map((o) => `   - ${o.la
     {
       title: "Record a tension probe reply",
       description: "Record how the user answered the probe of an active tension (from versus_answer or the summary tensions). The brief shows the reply under that risk instead of the probe, and the tension is not raised again. stance: accepted (keep the risk), mitigated (keep it with a plan) or will_change (the design will change).",
-      inputSchema: external_exports.object({
-        sessionId,
-        tensionId: external_exports.string().describe("Tension id, for example solo_team_mmo"),
-        response: external_exports.string().min(1).describe("The user reply in a sentence or two"),
-        stance: external_exports.enum(TENSION_STANCES).optional()
-      }),
+      inputSchema: TOOL_INPUTS.versus_reply,
       outputSchema: external_exports.looseObject({ tensionId: external_exports.string(), response: external_exports.string(), stance: external_exports.string().optional(), summary: Summary })
     },
     guard((a) => {
@@ -77665,7 +77704,7 @@ ${[...q.askUserQuestion.options, ...q.moreOptions ?? []].map((o) => `   - ${o.la
     {
       title: "Session status",
       description: "Current clarity per module, settled decisions, tensions, top archetypes and comparable titles.",
-      inputSchema: external_exports.object({ sessionId }),
+      inputSchema: TOOL_INPUTS.versus_status,
       outputSchema: Summary,
       annotations: { readOnlyHint: true, idempotentHint: true }
     },
@@ -77679,11 +77718,7 @@ ${[...q.askUserQuestion.options, ...q.moreOptions ?? []].map((o) => `   - ${o.la
     {
       title: "Undo last event",
       description: 'Undo the last answer, set or skip. Pass round: true to undo every answer of the last versus_answer call (the usual meaning of "go back"), or steps to undo several events. Returns how many events were undone. Pending questions are cleared; call versus_next again.',
-      inputSchema: external_exports.object({
-        sessionId,
-        round: external_exports.boolean().optional().describe("Undo all answers recorded by the last versus_answer call"),
-        steps: external_exports.number().int().min(1).max(10).optional().describe("Undo this many events, 1 to 10 (ignored when round is true)")
-      }),
+      inputSchema: TOOL_INPUTS.versus_undo,
       outputSchema: Summary
     },
     guard((a) => {
@@ -77696,10 +77731,7 @@ ${[...q.askUserQuestion.options, ...q.moreOptions ?? []].map((o) => `   - ${o.la
     {
       title: "List sessions",
       description: "List saved design sessions, most recent first: the 20 most recent by default. query filters by title or session id. Archived sessions (versus_delete) are not listed.",
-      inputSchema: external_exports.object({
-        limit: external_exports.number().int().min(1).max(200).optional().describe("How many sessions to return, default 20"),
-        query: external_exports.string().optional().describe("Case-insensitive text to find in the title or session id")
-      }),
+      inputSchema: TOOL_INPUTS.versus_list,
       outputSchema: external_exports.looseObject({ sessions: external_exports.array(external_exports.looseObject({ sessionId: external_exports.string(), updatedAt: external_exports.string(), questionCount: external_exports.number(), overallClarity: external_exports.number() })), total: external_exports.number() }),
       annotations: { readOnlyHint: true, idempotentHint: true }
     },
@@ -77715,7 +77747,7 @@ ${[...q.askUserQuestion.options, ...q.moreOptions ?? []].map((o) => `   - ${o.la
     {
       title: "Archive a session",
       description: "Remove a finished or abandoned session from versus_list by moving its file to the archive folder next to the sessions folder. Nothing is erased: moving the file back restores it. Confirm with the user first.",
-      inputSchema: external_exports.object({ sessionId }),
+      inputSchema: TOOL_INPUTS.versus_delete,
       outputSchema: external_exports.looseObject({ sessionId: external_exports.string(), archivedTo: external_exports.string() }),
       annotations: { readOnlyHint: false, destructiveHint: true, idempotentHint: false }
     },
@@ -77729,10 +77761,7 @@ ${[...q.askUserQuestion.options, ...q.moreOptions ?? []].map((o) => `   - ${o.la
     {
       title: "Import a session",
       description: 'Continue a session exported from the browser demo ("Download session (.json)") or another machine. Pass the file path (relative paths resolve against the server working directory) or the file contents as snapshot. The log is validated and replayed before it is saved under a new session id; then continue with versus_next.',
-      inputSchema: external_exports.object({
-        path: external_exports.string().optional().describe("Path to the exported .json file"),
-        snapshot: external_exports.union([external_exports.string(), external_exports.record(external_exports.string(), external_exports.unknown())]).optional().describe("The exported file contents, as an object or a JSON string")
-      }),
+      inputSchema: TOOL_INPUTS.versus_import,
       outputSchema: Summary.extend({ importedFrom: external_exports.string(), warnings: external_exports.array(external_exports.string()) })
     },
     guard((a) => {
@@ -77745,12 +77774,7 @@ ${[...q.askUserQuestion.options, ...q.moreOptions ?? []].map((o) => `   - ${o.la
     {
       title: "Generate the GDD seed brief",
       description: "Generate the GDD seed brief as Markdown or JSON. With outPath, also write it to disk (relative paths resolve against the server working directory); an existing file is only replaced with overwrite: true.",
-      inputSchema: external_exports.object({
-        sessionId,
-        format: external_exports.enum(["markdown", "json"]).optional().describe("Default markdown"),
-        outPath: external_exports.string().optional().describe("Optional file path to write, for example docs/design/my-game-brief.md"),
-        overwrite: external_exports.boolean().optional().describe("Replace outPath if it already exists. Default false: the call fails instead.")
-      }),
+      inputSchema: TOOL_INPUTS.versus_brief,
       outputSchema: external_exports.looseObject({ brief: external_exports.looseObject({ title: external_exports.string(), pitch: external_exports.string() }), markdown: external_exports.string(), savedTo: external_exports.string().optional() }),
       annotations: { idempotentHint: true }
     },
@@ -77768,13 +77792,7 @@ Saved to ${r.savedTo}` : "");
     {
       title: "Browse the library",
       description: "Browse axes and the comparison library by module, axis, game or free-text query.",
-      inputSchema: external_exports.object({
-        module: external_exports.string().optional(),
-        axis: external_exports.string().optional(),
-        game: external_exports.string().optional(),
-        query: external_exports.string().optional(),
-        limit: external_exports.number().int().min(1).max(200).optional()
-      }),
+      inputSchema: TOOL_INPUTS.versus_catalog,
       outputSchema: external_exports.looseObject({ axes: external_exports.array(external_exports.looseObject({ id: external_exports.string() })), comparisons: external_exports.array(external_exports.looseObject({ id: external_exports.string() })), totalComparisons: external_exports.number() }),
       annotations: { readOnlyHint: true, idempotentHint: true }
     },
@@ -77880,10 +77898,10 @@ Pitch: ${pitch ?? "(ask the user for a one-line pitch first)"}` } }]
       description: "Resume an existing session by id.",
       argsSchema: external_exports.object({ sessionId: external_exports.string() })
     },
-    ({ sessionId }) => ({
+    ({ sessionId: sessionId2 }) => ({
       messages: [{ role: "user", content: { type: "text", text: `${PROTOCOL}
 
-Resume session ${sessionId}: call versus_status first, recap what is settled in one line, then continue the loop from step 2.` } }]
+Resume session ${sessionId2}: call versus_status first, recap what is settled in one line, then continue the loop from step 2.` } }]
     })
   );
   server.registerPrompt(
@@ -77893,8 +77911,8 @@ Resume session ${sessionId}: call versus_status first, recap what is settled in 
       description: "Generate and save the GDD seed brief for a session.",
       argsSchema: external_exports.object({ sessionId: external_exports.string() })
     },
-    ({ sessionId }) => ({
-      messages: [{ role: "user", content: { type: "text", text: `Call versus_brief for session ${sessionId} with format markdown. Show the pitch, pillars and open questions, then offer to save the full brief to docs/design/<slug>-brief.md with outPath.` } }]
+    ({ sessionId: sessionId2 }) => ({
+      messages: [{ role: "user", content: { type: "text", text: `Call versus_brief for session ${sessionId2} with format markdown. Show the pitch, pillars and open questions, then offer to save the full brief to docs/design/<slug>-brief.md with outPath.` } }]
     })
   );
 }
