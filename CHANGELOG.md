@@ -41,3 +41,6 @@
   returns. `versus_delete` archives a session to `GDV_HOME/archive/` instead of erasing it.
 - `npm run coverage` lists the unverified candidate ids under each thin bipolar axis; `docs/library-brief.md` explains
   that verifying one is the quickest way to help.
+- A module is reported skipped once its gate is decided to its absent pole (for example `combat.presence = none` with
+  `stealth.presence` also none): summaries show it skipped and `versus_answer`, `versus_set` and `versus_revise` list it
+  in `skippedModules`. Before, the gate axis inside the module kept it active.
