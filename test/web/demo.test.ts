@@ -137,6 +137,17 @@ describe('browser demo adapter', () => {
     expect(d.brief().markdown).toContain('Stances that shift with stamina');
   });
 
+  it('restore rejects a snapshot with a malformed event and tolerates a bad counter', () => {
+    const d = new VersusDemo(k, { title: 'Tampered', seed: 5 });
+    play(d, 3);
+    const snap = JSON.parse(JSON.stringify(d.snapshot()));
+    const bad = JSON.parse(JSON.stringify(snap));
+    const ans = bad.events.find((e: { type: string }) => e.type === 'answer');
+    delete ans.question;
+    expect(() => VersusDemo.restore(k, bad)).toThrow(/^not a saved demo session/);
+    expect(VersusDemo.restore(k, { ...snap, issued: -1 }).summary()).toEqual(d.summary());
+  });
+
   it('carries the sources of library comparisons and none for plain pole questions', () => {
     const d = new VersusDemo(k, { title: 'Sources', seed: 8 });
     let withCmp: ReturnType<VersusDemo['next']>[number] | undefined;
