@@ -40,7 +40,7 @@ writes the brief again for any saved session.
 <summary>Other clients: Cursor, Codex, VS Code, Claude Desktop</summary>
 
 Clone the repo and point the client at the single-file server `plugins/game-design-versus/server/index.js`. It needs
-Node 20 or newer and has no runtime dependencies. If you change the source, run `npm ci && npm run build`.
+Node 22 or newer and has no runtime dependencies. If you change the source, run `npm ci && npm run build`.
 
 **Cursor**: `.cursor/mcp.json` in a project, or `%USERPROFILE%\.cursor\mcp.json` for all projects:
 
@@ -257,7 +257,7 @@ confirm before adding any of them to `allowed-tools`.
 <details>
 <summary>Troubleshooting</summary>
 
-- **No tools in the client.** Check the path to `server/index.js` and that `node --version` is 20 or newer. Run
+- **No tools in the client.** Check the path to `server/index.js` and that `node --version` is 22 or newer. Run
   `npm run inspect` to see the server's stderr log.
 - **"session not found".** Sessions live in `GDV_HOME`; a client started with a different `GDV_HOME` will not see
   them. Use `versus_list`.
