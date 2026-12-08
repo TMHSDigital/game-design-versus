@@ -17,7 +17,7 @@
     "questionnaire"
   ],
   "engines": {
-    "node": ">=20"
+    "node": ">=22"
   },
   "bin": {
     "game-design-versus": "plugins/game-design-versus/server/index.js"
