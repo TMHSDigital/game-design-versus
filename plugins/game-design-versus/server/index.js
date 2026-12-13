@@ -87488,6 +87488,126 @@ function knowledge() {
 import { readFileSync as readFileSync2, writeFileSync as writeFileSync2, mkdirSync as mkdirSync2, statSync } from "node:fs";
 import { dirname, isAbsolute, resolve } from "node:path";
 
+// src/engine/pitch.ts
+var ALIASES = {
+  "genre.family": {
+    rpg: ["role-playing", "role playing", "jrpg", "crpg", "arpg"],
+    strategy: ["4x", "rts", "tactics", "wargame"],
+    simulation: ["sim", "simulator"],
+    platformer: ["platforming", "metroidvania"],
+    shooter: ["fps", "shoot em up", "shmup", "twin-stick"],
+    card: ["deckbuilder", "deck-builder", "deckbuilding", "ccg", "tcg"],
+    horror: ["scary"],
+    narrative: ["story-driven", "visual novel", "interactive fiction"],
+    idle: ["incremental", "clicker"],
+    party: ["party game"],
+    racing: ["racer", "kart"],
+    survival: ["survival"],
+    sandbox: ["sandbox"]
+  },
+  "genre.form": {
+    roguelike: ["roguelike"],
+    roguelite: ["roguelite", "rogue-lite"],
+    soulslike: ["soulslike", "souls-like"],
+    metroidvania: ["metroidvania"],
+    immersive_sim: ["immersive sim"],
+    open_world: ["open world", "open-world"],
+    extraction: ["extraction shooter", "extraction"],
+    battle_royale: ["battle royale"],
+    moba: ["moba"],
+    mmo: ["mmo", "mmorpg"],
+    x4: ["4x"],
+    grand_strategy: ["grand strategy"],
+    rts: ["rts", "real-time strategy"],
+    tactics: ["tactics", "turn-based tactics"],
+    colony_sim: ["colony sim", "colony"],
+    city_builder: ["city builder", "city-builder"],
+    tycoon: ["tycoon"],
+    deckbuilder: ["deckbuilder", "deck-builder", "deckbuilding"],
+    cozy: ["cozy", "cosy", "wholesome"],
+    visual_novel: ["visual novel"],
+    walking_sim: ["walking sim", "walking simulator"],
+    auto_battler: ["auto battler", "auto-battler", "autobattler"],
+    survivors_like: ["survivors-like", "survivorslike", "bullet heaven"],
+    tower_defense: ["tower defense", "tower defence"],
+    sandbox_builder: ["sandbox builder"]
+  },
+  "frame.platform": {
+    pc: ["pc", "steam", "windows", "desktop"],
+    console: ["console", "playstation", "ps5", "xbox", "switch"],
+    handheld: ["handheld", "switch", "steam deck"],
+    mobile: ["mobile", "ios", "android", "phone", "phones"],
+    vr: ["vr", "virtual reality", "quest"],
+    web: ["browser", "web game", "html5"]
+  },
+  "frame.players": {
+    solo: ["single-player", "singleplayer", "single player"],
+    local_coop: ["couch co-op", "local co-op", "split-screen co-op"],
+    local_versus: ["couch versus", "local multiplayer", "local pvp"],
+    online_coop: ["online co-op", "online coop"],
+    online_competitive: ["pvp", "competitive multiplayer", "esports", "ranked"],
+    mmo: ["mmo", "mmorpg", "massively multiplayer"]
+  },
+  "frame.dimension": { d2: ["2d", "pixel art", "side-scrolling", "side scrolling"], d3: ["3d"], d25: ["2.5d", "isometric"] }
+};
+var PRESENCE = {
+  "combat.presence": { core: ["combat", "fighting", "fights", "shooter", "battles", "hack and slash", "boss fights"], none: ["no combat", "non-violent", "nonviolent", "pacifist", "without combat"] },
+  "stealth.presence": { core: ["stealth", "sneak", "sneaking"], none: ["no stealth"] },
+  "move.vehicles": { core: ["vehicles", "driving", "cars", "racing"], none: ["no vehicles"] },
+  "prog.presence": { core: ["progression", "level up", "leveling", "skill tree", "rpg"], none: ["no progression"] },
+  "econ.presence": { core: ["economy", "trading", "merchant", "shops"], none: ["no economy"] },
+  "craft.presence": { core: ["crafting", "craft"], none: ["no crafting"] },
+  "build.presence": { core: ["base building", "base-building", "building", "city builder", "construction"], none: ["no building"] },
+  "surv.presence": { core: ["survival", "hunger", "thirst"], none: ["no survival"] },
+  "mgmt.presence": { core: ["management", "tycoon", "manage a", "run a", "colony"], none: ["no management"] },
+  "narr.presence": { core: ["story", "narrative", "story-driven", "dialogue"], none: ["no story", "storyless"] },
+  "collect.presence": { core: ["creature collector", "creature collecting", "monster collecting", "monster taming", "taming", "tame", "collect creatures", "catch monsters", "recruit"], none: [] },
+  "social.presence": { core: ["romance", "dating", "relationships", "friendship", "social sim", "social links"], none: [] },
+  "ugc.presence": { core: ["level editor", "level maker", "user-generated", "user generated", "ugc", "mod tools", "creation tools", "make and share", "build and share"], none: [] }
+};
+var escape2 = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+var has = (text, phrase) => new RegExp(`(^|[^a-z0-9])${escape2(phrase.toLowerCase())}($|[^a-z0-9])`).test(text);
+function pitchHints(k2, pitch, knownGames = []) {
+  const text = (pitch ?? "").toLowerCase();
+  const facts = [];
+  if (text.trim()) {
+    for (const [axisId, aliases] of Object.entries(ALIASES)) {
+      const a = k2.axisById.get(axisId);
+      if (!a) continue;
+      const hits = [];
+      const why = [];
+      for (const p of a.poles) {
+        const phrases = [...new Set([p.id.replace(/_/g, " "), p.label, ...aliases[p.id] ?? []].map((x) => x.toLowerCase()))];
+        const found = phrases.find((ph) => ph.length > 1 && has(text, ph));
+        if (found) {
+          hits.push(p.id);
+          why.push(`"${found}"`);
+        }
+      }
+      if (!hits.length) continue;
+      const single = a.kind === "categorical";
+      if (single && hits.length > 1) continue;
+      facts.push({ axis: axisId, value: single ? hits[0] : hits, because: `the pitch says ${why.join(", ")}`, confidence: 0.7 });
+    }
+    for (const [axisId, words] of Object.entries(PRESENCE)) {
+      const a = k2.axisById.get(axisId);
+      const [absent, present] = a?.poles ?? [];
+      if (!absent || !present) continue;
+      const no = words.none.find((w) => has(text, w));
+      const yes = no ? void 0 : words.core.find((w) => has(text, w));
+      if (no) facts.push({ axis: axisId, value: absent.id, because: `the pitch says "${no}"`, confidence: 0.8 });
+      else if (yes) facts.push({ axis: axisId, value: present.id, because: `the pitch says "${yes}"`, confidence: 0.7 });
+    }
+  }
+  const archetypes = [];
+  const named = [text, ...knownGames.map((g) => g.toLowerCase())];
+  for (const a of k2.archetypes) {
+    const game = a.exemplars.find((g) => named.some((t) => has(t, g.toLowerCase())));
+    if (game) archetypes.push({ archetype: a.id, label: a.label, because: `mentions ${game}` });
+  }
+  return { facts, archetypes: archetypes.slice(0, 5) };
+}
+
 // src/engine/prng.ts
 function mulberry32(seed) {
   let a = seed >>> 0;
@@ -89444,23 +89564,23 @@ function startSession(k2, input2) {
   };
   const f = { schemaVersion: 1, id, createdAt: start.at, updatedAt: start.at, events: [start], pending: {}, issued: 0 };
   saveSession(f);
-  return summarize(k2, f);
+  return { ...summarize(k2, f), pitchHints: pitchHints(k2, input2.pitch, input2.knownGames) };
 }
 function sanitizeConstraints(k2, c) {
   if (!c) return void 0;
-  const has = (axis, pole) => k2.axisById.get(axis)?.poles.some((p) => p.id === pole) ?? false;
+  const has2 = (axis, pole) => k2.axisById.get(axis)?.poles.some((p) => p.id === pole) ?? false;
   const out = {};
   if (c.platform?.length) {
-    const bad = c.platform.filter((p) => !has("frame.platform", p));
+    const bad = c.platform.filter((p) => !has2("frame.platform", p));
     if (bad.length) throw new Error(`unknown platform(s): ${bad.join(", ")}; use ${poleList(k2, "frame.platform")}`);
     out.platform = c.platform;
   }
   if (c.team) {
-    if (!has("frame.team", c.team)) throw new Error(`unknown team: ${c.team}; use ${poleList(k2, "frame.team")}`);
+    if (!has2("frame.team", c.team)) throw new Error(`unknown team: ${c.team}; use ${poleList(k2, "frame.team")}`);
     out.team = c.team;
   }
   if (c.timeline) {
-    if (!has("frame.timeline", c.timeline)) throw new Error(`unknown timeline: ${c.timeline}; use ${poleList(k2, "frame.timeline")}`);
+    if (!has2("frame.timeline", c.timeline)) throw new Error(`unknown timeline: ${c.timeline}; use ${poleList(k2, "frame.timeline")}`);
     out.timeline = c.timeline;
   }
   return out;
@@ -89918,13 +90038,20 @@ function registerTools(server, k2) {
     "versus_start",
     {
       title: "Start a design interview",
-      description: "Start a new this-or-that game design session. Returns a session summary. Record facts from the pitch with versus_set, then loop versus_next and versus_answer.",
+      description: "Start a new this-or-that game design session. Returns a session summary plus pitchHints: facts the pitch seems to state (axis, value, because) found by keyword matching, and archetypes whose exemplar games it names. Nothing is recorded: confirm each hint fits what the user meant, record it with versus_set, then loop versus_next and versus_answer.",
       inputSchema: TOOL_INPUTS.versus_start,
       outputSchema: Summary
     },
     guard((a) => {
       const s = startSession(k2, a);
-      return ok(summaryText(s), s);
+      const h = s.pitchHints;
+      const hints = [
+        ...h.facts.map((f) => `- versus_set ${f.axis} = ${JSON.stringify(f.value)} (confidence ${f.confidence}): ${f.because}`),
+        ...h.archetypes.map((x) => `- close to ${x.label}: ${x.because}`)
+      ];
+      return ok(hints.length ? `${summaryText(s)}
+Pitch hints (confirm before recording):
+${hints.join("\n")}` : summaryText(s), s);
     })
   );
   server.registerTool(
@@ -90199,14 +90326,14 @@ function registerResources(server, k2) {
 
 // src/prompts.ts
 var PROTOCOL = `You are the interviewer; the game-design-versus server is the referee.
-1. Call versus_start (title and pitch if known). Record anything the pitch already states with versus_set (genre.family, frame.platform, frame.players and so on), confidence 0.6 to 0.9.
+1. Call versus_start (title and pitch if known). It returns pitchHints from keyword matching: check each against what the user meant, then record what the pitch states with versus_set (genre.family, frame.platform, frame.players, presence gates such as combat.presence or collect.presence), confidence 0.6 to 0.9.
 2. Loop: call versus_next with count up to 4. Render each askUserQuestion object verbatim with the AskUserQuestion tool (previews only work on single-select). If AskUserQuestion is unavailable, show a numbered list of the options and moreOptions with their descriptions.
 3. Map each chosen label through answerMap to a choice. "Not sure / don't know these games" maps to unsure; the topic comes back later without games. Labels in moreOptions (such as Blend of both) also map when the user types them. If the user picks Other, send choice "neither" with their text as note, or call versus_set if their text clearly states a position.
 4. Call versus_answer with all answers from the round.
 5. Every 5 rounds, give a one-line recap: what is now settled and the core progress (core.settled of core.total). Multi-select questions, including the systems checklist, take choice "neither" with selected keys (empty if none apply).
 6. When versus_answer returns tensions, ask the probe question in your own words and record the reply with versus_reply (tensionId, response, stance accepted, mitigated or will_change). If the reply changes a position, also record it with versus_set.
 7. When the user explains a nuance the options miss, improvise a follow-up with versus_ask (an existing axis or a customAxis).
-8. Stop when stopRecommended is true (the brief is ready; offer to keep refining) or the user says so. Then call versus_brief and offer to save it to docs/design/<slug>-brief.md.`;
+8. Stop when stopRecommended is true (the brief is ready; offer to keep refining) or the user says so. Then call versus_brief, show the pitch, pillars, scope verdict and prototype plan, and offer to save it to docs/design/<slug>-brief.md.`;
 function registerPrompts(server) {
   server.registerPrompt(
     "versus",
@@ -90242,7 +90369,7 @@ Resume session ${sessionId2}: call versus_status first, recap what is settled in
       argsSchema: external_exports.object({ sessionId: external_exports.string() })
     },
     ({ sessionId: sessionId2 }) => ({
-      messages: [{ role: "user", content: { type: "text", text: `Call versus_brief for session ${sessionId2} with format markdown. Show the pitch, pillars and open questions, then offer to save the full brief to docs/design/<slug>-brief.md with outPath.` } }]
+      messages: [{ role: "user", content: { type: "text", text: `Call versus_brief for session ${sessionId2} with format markdown. Show the pitch, pillars, scope verdict and prototype plan, then offer to save the full brief to docs/design/<slug>-brief.md with outPath.` } }]
     })
   );
 }

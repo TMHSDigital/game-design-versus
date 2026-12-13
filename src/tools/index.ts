@@ -67,13 +67,18 @@ export function registerTools(server: McpServer, k: Knowledge): void {
     'versus_start',
     {
       title: 'Start a design interview',
-      description: 'Start a new this-or-that game design session. Returns a session summary. Record facts from the pitch with versus_set, then loop versus_next and versus_answer.',
+      description: 'Start a new this-or-that game design session. Returns a session summary plus pitchHints: facts the pitch seems to state (axis, value, because) found by keyword matching, and archetypes whose exemplar games it names. Nothing is recorded: confirm each hint fits what the user meant, record it with versus_set, then loop versus_next and versus_answer.',
       inputSchema: TOOL_INPUTS.versus_start,
       outputSchema: Summary,
     },
     guard((a) => {
       const s = svc.startSession(k, a);
-      return ok(summaryText(s), s);
+      const h = s.pitchHints;
+      const hints = [
+        ...h.facts.map((f) => `- versus_set ${f.axis} = ${JSON.stringify(f.value)} (confidence ${f.confidence}): ${f.because}`),
+        ...h.archetypes.map((x) => `- close to ${x.label}: ${x.because}`),
+      ];
+      return ok(hints.length ? `${summaryText(s)}\nPitch hints (confirm before recording):\n${hints.join('\n')}` : summaryText(s), s);
     }),
   );
 

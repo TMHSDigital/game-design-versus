@@ -213,7 +213,7 @@ Sourcing the thin axes is the most useful contribution. Read [docs/library-brief
 
 | Tool | Purpose |
 | --- | --- |
-| `versus_start { title?, pitch?, knownGames?, seed?, constraints?: { platform?, team?, timeline? } }` | New session; returns a summary |
+| `versus_start { title?, pitch?, knownGames?, seed?, constraints?: { platform?, team?, timeline? } }` | New session; returns a summary and `pitchHints`: facts the pitch seems to state, found by keyword matching against pole names, for the agent to confirm and record with `versus_set` (nothing is recorded automatically), plus archetypes whose exemplar games the pitch names |
 | `versus_next { sessionId, count?: 1-4 }` | Up to 4 questions from different modules, each with a ready `askUserQuestion` object and an `answerMap` |
 | `versus_answer { sessionId, answers: [{ questionId, choice, lean?, note?, selected? }] }` | Record answers; returns clarity deltas, unlocked and skipped modules, tensions and follow-up hints |
 | `versus_ask { sessionId, axis \| customAxis, options: [{ game, how }] }` | Register an improvised (unverified) comparison and get a questionId |

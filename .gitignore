@@ -5,3 +5,4 @@ coverage/
 .env
 .gdv-test-*/
 _site/
+.playwright-mcp/

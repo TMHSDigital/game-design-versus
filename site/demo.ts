@@ -147,7 +147,8 @@ export function mountDemo(root: HTMLElement, opts: { title?: string; pitch?: str
           <button type="button" class="btn primary" data-multi="go">Continue</button>
           <button type="button" class="btn" data-multi="none">None of these</button>
           <button type="button" class="btn ghost" data-choice="skip">Skip</button>
-        </div>`;
+        </div>
+        <p class="keys small" aria-hidden="true">Keys: 1 to ${q.options.length} toggle, Enter continue, S skip, Z undo</p>`;
     }
     const split = q.options.length === 2;
     const bins = q.bins
@@ -179,7 +180,8 @@ export function mountDemo(root: HTMLElement, opts: { title?: string; pitch?: str
         <label for="gdv-other-text">In your own words</label>
         <input id="gdv-other-text" maxlength="300" autocomplete="off" required>
         <button type="submit" class="btn primary">Record</button>
-      </form>`;
+      </form>
+      <p class="keys small" aria-hidden="true">Keys: 1 to ${q.options.length} pick, ${q.comparison ? 'U don\'t know, ' : ''}S skip, Z undo</p>`;
   };
 
   const render = () => {
@@ -247,6 +249,30 @@ export function mountDemo(root: HTMLElement, opts: { title?: string; pitch?: str
     }
     root.querySelector<HTMLElement>('.stage button, .stage input')?.focus({ preventScroll: true });
   };
+
+  // Keyboard play: 1 to 4 pick an option (or toggle a checkbox), Enter continues a checklist, U "don't know these games", S skip, Z undo. Only while
+  // the demo has focus or nothing else does, and never while typing in a field.
+  document.addEventListener('keydown', (e) => {
+    if (!root.isConnected || !current || e.ctrlKey || e.metaKey || e.altKey) return;
+    const t = e.target as HTMLElement | null;
+    if (t && (t.tagName === 'INPUT' && (t as HTMLInputElement).type !== 'checkbox' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
+    if (t && t !== document.body && !root.contains(t)) return;
+    if (!root.querySelector('.play')) return;
+    const key = e.key.toLowerCase();
+    const n = Number(key);
+    let act: HTMLElement | null = null;
+    if (n >= 1 && n <= 4) {
+      act = current.multi
+        ? root.querySelectorAll<HTMLInputElement>('fieldset.multi input[type=checkbox]')[n - 1] ?? null
+        : root.querySelector<HTMLElement>(`.versus [data-choice="${'abcd'[n - 1]}"]`);
+    } else if (key === 'enter' && current.multi) act = root.querySelector('[data-multi="go"]');
+    else if (key === 'u') act = root.querySelector('[data-choice="unsure"]');
+    else if (key === 's') act = root.querySelector('[data-choice="skip"]');
+    else if (key === 'z') act = root.querySelector('[data-act="undo"]:not([disabled])');
+    if (!act || (act as HTMLInputElement).disabled) return;
+    e.preventDefault();
+    act.click();
+  });
 
   ask();
 }

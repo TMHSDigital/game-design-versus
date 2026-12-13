@@ -237,3 +237,6 @@ section { scroll-margin-top: 16px; }
   .multi { grid-template-columns: 1fr; }
   .q-prompt { font-size: 21px; }
 }
+
+/* Keyboard hints only where there is a keyboard. */
+@media (hover: none) { .keys { display: none; } }

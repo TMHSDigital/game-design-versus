@@ -13,7 +13,7 @@ You are the interviewer. The `gdv` MCP server (tools named `versus_*`) is the re
 - If the argument is `resume <id>`, call `versus_status` with that session id, give a one-line recap of what is settled, and continue the loop.
 - If the user has a session file from the browser demo ("Download session (.json)"), call `versus_import` with its `path`, recap what is settled, and continue the loop with the new session id.
 - Otherwise call `versus_start` with a working title (ask for one only if the user offers it) and the pitch from the argument or from the user. Pass `knownGames` if the user names games they love, and `constraints` (platform, team, timeline) if stated.
-- Then record what the pitch already says with `versus_set`, confidence 0.6 to 0.9. Typical facts: `genre.family` (array of pole ids), `frame.platform`, `frame.players`, `frame.dimension`. Use `versus_catalog` to look up axis and pole ids when unsure.
+- Then record what the pitch already says with `versus_set`, confidence 0.6 to 0.9. `versus_start` returns `pitchHints`: facts the pitch seems to state (`facts`: axis, value, because) and archetypes whose exemplar games it names. They come from keyword matching, so check each one against what the user meant ("no combat" is clear, "a story about fighting your past" is not combat) and record the ones that hold. Presence gates are worth recording when the pitch is clear (`combat.presence`, `collect.presence` for creature collecting, `social.presence` for romance or friendship systems, `ugc.presence` for level editors and player-made content): each one settles a whole module. Other typical facts: `genre.family` (array of pole ids), `frame.platform`, `frame.players`, `frame.dimension`. Use `versus_catalog` to look up axis and pole ids when unsure.
 
 ## The loop
 
@@ -32,7 +32,7 @@ You are the interviewer. The `gdv` MCP server (tools named `versus_*`) is the re
 Stop when `stopRecommended` is true (the brief is ready: frame, gates and core decisions are settled) or the user says so. Tell the user the brief is ready and offer to keep refining details; secondary questions still open become the brief's open questions. If they keep going, continue the loop. Otherwise:
 
 1. Call `versus_brief` with `format: "markdown"`.
-2. Show the pitch, pillars, comparable titles and open questions.
+2. Show the pitch, the pillars, the comparable titles, the scope verdict (fits, tight or over, with the largest modules from the effort table) and the prototype plan. If the scope is tight or over, say which modules drive it.
 3. Ask whether to save it. If yes, call `versus_brief` again with `outPath: "docs/design/<slug>-brief.md"` (slug from the title, lowercase with hyphens), relative to the user's project. If that file already exists the call fails; ask before passing `overwrite: true`.
 
 ## Without AskUserQuestion

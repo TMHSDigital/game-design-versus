@@ -2,6 +2,7 @@ import { readFileSync, writeFileSync, mkdirSync, statSync } from 'node:fs';
 import { dirname, isAbsolute, resolve } from 'node:path';
 import type { Knowledge } from './engine/data';
 import { isBinary, type Axis } from './engine/ontology';
+import { pitchHints } from './engine/pitch';
 import { randomSeed } from './engine/prng';
 import { ENGINE } from './engine/config';
 import {
@@ -83,7 +84,7 @@ export function summarize(k: Knowledge, f: SessionFile, state?: SessionState): S
 export function startSession(
   k: Knowledge,
   input: { title?: string; pitch?: string; knownGames?: string[]; seed?: number; constraints?: Constraints },
-): SessionSummary {
+): SessionSummary & { pitchHints: ReturnType<typeof pitchHints> } {
   const id = newSessionId();
   const constraints = sanitizeConstraints(k, input.constraints);
   const start: SessionEvent = {
@@ -92,7 +93,7 @@ export function startSession(
   };
   const f: SessionFile = { schemaVersion: 1, id, createdAt: start.at, updatedAt: start.at, events: [start], pending: {}, issued: 0 };
   saveSession(f);
-  return summarize(k, f);
+  return { ...summarize(k, f), pitchHints: pitchHints(k, input.pitch, input.knownGames) };
 }
 
 function sanitizeConstraints(k: Knowledge, c?: Constraints): Constraints | undefined {

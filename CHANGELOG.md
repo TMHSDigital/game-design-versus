@@ -83,5 +83,12 @@
   with cost drivers) against what the team and timeline carry and gives a verdict (fits, tight or over). New sections:
   a prototype plan (greybox experiments for up to three open design questions plus a spike per unanswered risk) and
   next steps. Frame questions go to next steps rather than prototypes. The decision log is now section 14.
+- `versus_start` returns `pitchHints`: facts the pitch seems to state (genre, form, platform, players, dimension and
+  presence gates such as "no combat", "creature collector" or "level editor"), each with the phrase that matched, plus
+  archetypes whose exemplar games the pitch or known games name. Matching is whole-phrase keyword matching, so the
+  agent confirms each hint before recording it; nothing is recorded automatically. Skills, prompts and AGENTS.md use
+  them, and show the scope verdict and prototype plan when the brief is ready.
+- Demo: keyboard play (1 to 4 pick or toggle, Enter continues a checklist, U don't know, S skip, Z undo), with a key
+  hint that hides on touch screens.
 - The brief collapses whitespace and line breaks in the title and pitch, so a blank or multi-line title no longer breaks
   the Markdown heading; a blank pitch leaves out the "Original pitch" sentence.
