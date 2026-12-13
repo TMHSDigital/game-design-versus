@@ -36420,15 +36420,6 @@ var axes_default = {
           }
         },
         {
-          flag: "has_management",
-          when: {
-            axis: "genre.family",
-            in: [
-              "simulation"
-            ]
-          }
-        },
-        {
           flag: "has_crafting",
           when: {
             axis: "genre.family",
@@ -76300,7 +76291,7 @@ function eigMulti(inclusion, shown, acc = 0.9) {
     const pYes = q * acc + (1 - q) * (1 - acc);
     const postYes = q * acc / pYes;
     const postNo = q * (1 - acc) / (1 - pYes);
-    total += binaryEntropy(q) - (pYes * binaryEntropy(postYes) + (1 - pYes) * binaryEntropy(postNo));
+    total += Math.max(0, binaryEntropy(q) - (pYes * binaryEntropy(postYes) + (1 - pYes) * binaryEntropy(postNo)));
   }
   return total / shown.length;
 }
@@ -76436,7 +76427,9 @@ function candidates(k2, state) {
 function systemsChecklist(state, out) {
   const best = /* @__PURE__ */ new Map();
   for (const c of out) if (isPresenceGate(c.axis.axis)) best.set(c.axis.axis.id, Math.max(best.get(c.axis.axis.id) ?? -Infinity, c.score));
-  const gates = [...state.axes.values()].filter((s) => best.has(s.axis.id) && s.applicable !== false).sort((x, y) => (best.get(y.axis.id) ?? 0) - (best.get(x.axis.id) ?? 0) || x.axis.id.localeCompare(y.axis.id)).slice(0, 4);
+  const open2 = [...state.axes.values()].filter((s) => best.has(s.axis.id) && s.applicable !== false);
+  const sure = open2.filter((s) => s.applicable === true);
+  const gates = (sure.length >= 2 ? sure : open2).sort((x, y) => (best.get(y.axis.id) ?? 0) - (best.get(x.axis.id) ?? 0) || x.axis.id.localeCompare(y.axis.id)).slice(0, 4);
   if (gates.length < 2) return void 0;
   const options = gates.map((s, i) => ({
     key: KEYS[i],

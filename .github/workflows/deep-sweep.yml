@@ -1,0 +1,33 @@
+name: Deep sweep
+
+# Nightly: thousands of random explorer sessions and 20x the property-test cases. Failures print the seed or the
+# fast-check counterexample; replay one with GDV_EXPLORE_SEED=<n> or the seed fast-check reports.
+on:
+  schedule:
+    - cron: '17 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  sweep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Session explorer, 3000 random sessions
+        run: npx vitest run test/engine/explore.test.ts
+        env:
+          GDV_EXPLORE_RUNS: '3000'
+      - name: Property tests, 20x cases
+        run: npx vitest run test/engine/properties.test.ts
+        env:
+          GDV_PROPERTY_RUNS: '20'
+      - name: Convergence and simulation report
+        run: npm run simulate

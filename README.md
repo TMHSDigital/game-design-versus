@@ -98,7 +98,9 @@ Inside the server:
 | Tensions | 35 rules (netcode risk for physics PvP, an MMO on a solo team, the patented Nemesis system and more) fire as answers arrive and come back with a probe question. |
 
 In simulation (`npm run simulate`), 8 personas answering from a hidden profile all get a ready brief within 32
-questions, none is asked about a module that does not apply, and each persona's own archetype ranks first.
+questions, none is asked about a module that does not apply, and each persona's own archetype ranks first. The same
+holds for an ideal user of every one of the 48 archetypes (22 to 35 questions, own archetype first), which
+`test/engine/convergence.test.ts` enforces along with headroom for hybrid users.
 
 | Persona | Questions | Clarity | Top archetype |
 | --- | --- | --- | --- |
@@ -273,7 +275,7 @@ confirm before adding any of them to `allowed-tools`.
 npm ci
 npm run check       # typecheck, lint, validate:data, build, test, coverage
 npm run dev         # tsx watch
-npm run simulate    # persona simulation (8 personas, 40 hybrid users)
+npm run simulate    # persona simulation (8 personas, every archetype, 80 hybrid users)
 npm run inspect     # MCP Inspector against the built bundle (needs Node 22+)
 npm run site        # build the website into _site/ and serve it on http://localhost:4173
 ```
@@ -282,7 +284,9 @@ The committed bundle `plugins/game-design-versus/server/index.js` must be rebuil
 change under `src/`; CI fails if it is stale. `npm test` includes a seeded session explorer
 (`test/engine/explore.test.ts`) that plays random sessions through the service layer and checks its invariants after
 every step. `GDV_EXPLORE_RUNS=1000 npx vitest run test/engine/explore.test.ts` runs a deep sweep with fresh seeds, and
-`GDV_EXPLORE_SEED=<n>` replays one failing seed. The website lives in `site/`, runs the engine through
+`GDV_EXPLORE_SEED=<n>` replays one failing seed. Property tests (`test/engine/properties.test.ts`, fast-check) cover
+the posterior math, three-valued gating, random whole sessions and mutated session imports; `GDV_PROPERTY_RUNS=20`
+multiplies their cases. The `Deep sweep` workflow runs both at depth every night. The website lives in `site/`, runs the engine through
 `src/web/demo.ts`, and deploys to GitHub Pages on every push to `main`.
 
 Built with `@modelcontextprotocol/server` 2.4.0 (served with `serveStdio`, so 2025-era and 2026-07-28 clients both

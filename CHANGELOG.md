@@ -54,5 +54,14 @@
 - MCP tool input schemas live in `src/tools/inputs.ts` (`TOOL_INPUTS`). A seeded session explorer
   (`test/engine/explore.ts`) and targeted edge-case tests (`test/engine/edges.test.ts`) cover undo, revise, reply,
   import and store edge cases.
+- Engine hardening: property tests with fast-check (posterior math, EIG and clarity bounds, Kleene gating laws,
+  random whole sessions with undo, export round trips and 400 mutated session imports), a convergence test that runs
+  an ideal user for every archetype and bounds hybrid users (median 46 questions, core settled for 85% by question
+  42), a performance budget for one interview step, and a nightly `Deep sweep` workflow.
+- Fixed: the genre family "simulation" no longer implies a management layer, so milsims, flight sims and sim racers
+  are not asked management questions.
+- The systems checklist fills with gates whose module surely applies first; a gate whose module may not apply
+  (vehicles before the user said whether there is an avatar) joins only when fewer than 2 sure gates are open.
+- Fixed: multi-select information gain could go a hair below zero near certain inclusion.
 - The brief collapses whitespace and line breaks in the title and pitch, so a blank or multi-line title no longer breaks
   the Markdown heading; a blank pitch leaves out the "Original pitch" sentence.

@@ -1079,15 +1079,6 @@
           }
         },
         {
-          "flag": "has_management",
-          "when": {
-            "axis": "genre.family",
-            "in": [
-              "simulation"
-            ]
-          }
-        },
-        {
           "flag": "has_crafting",
           "when": {
             "axis": "genre.family",

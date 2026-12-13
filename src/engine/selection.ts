@@ -87,7 +87,8 @@ export function eigMulti(inclusion: PoleDist, shown: string[], acc = 0.9): numbe
     const pYes = q * acc + (1 - q) * (1 - acc);
     const postYes = (q * acc) / pYes;
     const postNo = (q * (1 - acc)) / (1 - pYes);
-    total += binaryEntropy(q) - (pYes * binaryEntropy(postYes) + (1 - pYes) * binaryEntropy(postNo));
+    // Clamped: near q = 0 or 1 rounding can make the expected posterior entropy a hair above the prior's.
+    total += Math.max(0, binaryEntropy(q) - (pYes * binaryEntropy(postYes) + (1 - pYes) * binaryEntropy(postNo)));
   }
   return total / shown.length;
 }
@@ -252,8 +253,11 @@ export function candidates(k: Knowledge, state: SessionState): Candidate[] {
 function systemsChecklist(state: SessionState, out: Candidate[]): Candidate | undefined {
   const best = new Map<string, number>();
   for (const c of out) if (isPresenceGate(c.axis.axis)) best.set(c.axis.axis.id, Math.max(best.get(c.axis.axis.id) ?? -Infinity, c.score));
-  const gates = [...state.axes.values()]
-    .filter((s) => best.has(s.axis.id) && s.applicable !== false)
+  const open = [...state.axes.values()].filter((s) => best.has(s.axis.id) && s.applicable !== false);
+  // Gates whose module surely applies come first; one whose module may not apply (vehicles before the avatar
+  // question) fills the checklist only when fewer than 2 sure gates are open.
+  const sure = open.filter((s) => s.applicable === true);
+  const gates = (sure.length >= 2 ? sure : open)
     .sort((x, y) => (best.get(y.axis.id) ?? 0) - (best.get(x.axis.id) ?? 0) || x.axis.id.localeCompare(y.axis.id))
     .slice(0, 4);
   if (gates.length < 2) return undefined;

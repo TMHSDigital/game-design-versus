@@ -130,7 +130,13 @@ export function runPersona(k: Knowledge, p: Persona, opts: { maxQuestions?: numb
  * above test that the engine converges; hybrids test that real sessions end well before the hard cap.
  */
 export type HybridOptions = { seed: number; mix?: 'module' | 'axis'; pBlend?: number; pUnsure?: number; pNoPref?: number; maxQuestions?: number };
-export type HybridResult = { questions: number; rounds: number; clarity: number; stopRecommended: boolean; coreReady: boolean; stopReasons: string[]; archetypes: [string, string] };
+export type HybridResult = {
+  questions: number; rounds: number; clarity: number; stopRecommended: boolean; coreReady: boolean; stopReasons: string[]; archetypes: [string, string];
+  /** Questions answered when frame, gates and core were first all settled (-1 if never). */
+  coreAt: number;
+  /** Questions asked per selection phase: 0 frame and gates, 1 core, 2 detail. */
+  phases: [number, number, number];
+};
 
 export function runHybrid(k: Knowledge, opts: HybridOptions): HybridResult {
   const { seed, mix = 'module', pBlend = 0.15, pUnsure = 0.1, pNoPref = 0.04, maxQuestions = ENGINE.maxQuestions } = opts;
@@ -154,13 +160,18 @@ export function runHybrid(k: Knowledge, opts: HybridOptions): HybridResult {
   let state = foldSession(k, events);
   let issued = 0;
   let rounds = 0;
+  let coreAt = -1;
+  const phases: [number, number, number] = [0, 0, 0];
   while (state.questionCount < maxQuestions) {
-    if (claritySummary(k, state).stop.recommended) break;
+    const sum = claritySummary(k, state);
+    if (sum.coreReady && coreAt < 0) coreAt = state.questionCount;
+    if (sum.stop.recommended) break;
     const qs = nextQuestions(k, state, { count: 4, issued });
     if (!qs.length) break;
     issued += qs.length;
     rounds++;
     for (const q of qs) {
+      phases[q.phase ?? 2]++;
       const r = rand();
       const games = !q.multi && q.options.some((o) => o.game);
       const a = k.axisById.get(q.axis);
@@ -176,6 +187,6 @@ export function runHybrid(k: Knowledge, opts: HybridOptions): HybridResult {
   const sum = claritySummary(k, state);
   return {
     questions: state.questionCount, rounds, clarity: sum.overall, stopRecommended: sum.stop.recommended, coreReady: sum.coreReady,
-    stopReasons: sum.stop.reasons, archetypes: [a1.id, a2.id],
+    stopReasons: sum.stop.reasons, archetypes: [a1.id, a2.id], coreAt: coreAt < 0 && sum.coreReady ? state.questionCount : coreAt, phases,
   };
 }
