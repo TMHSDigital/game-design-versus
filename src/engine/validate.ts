@@ -75,6 +75,8 @@ export function validateKnowledge(k: Knowledge, raw: RawData): string[] {
     if (!a.questionTemplate.trim()) errs.push(`axis ${a.id}: empty template`);
   }
   for (const t of k.tensions) errs.push(...validateExpr(t.when, k.axisById, `tension ${t.id}`));
+  for (const d of dupes(k.synergies.map((s) => s.id))) errs.push(`duplicate synergy id ${d}`);
+  for (const s of k.synergies) errs.push(...validateExpr(s.when, k.axisById, `synergy ${s.id}`));
   for (const ar of k.archetypes) {
     for (const [axisId, v] of Object.entries(ar.profile)) {
       const a = k.axisById.get(axisId);

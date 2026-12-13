@@ -1,7 +1,7 @@
 import { ENGINE } from './config';
 import type { Knowledge } from './data';
 import { applicability, computeFlags, type AxisStatus, type AxisView, type Flags, type GateContext, type Tri } from './gating';
-import { BLEND_POLE, isBinary, type Axis, type Lean, type Tension } from './ontology';
+import { BLEND_POLE, isBinary, type Axis, type Lean, type Synergy, type Tension } from './ontology';
 import {
   argmax, binPosterior, catPosterior, leanLik, leanOf, leanPercent, likForAnswer, multiPosterior, normalize,
   statedBinLik, uniform, type PoleDist,
@@ -9,7 +9,7 @@ import {
 import { binPrior, catPrior, multiPrior, rankArchetypes, uniformArchetypes, updateArchetypes, type Evidence } from './archetypes';
 import { axisClarity, weightedClarity } from './clarity';
 import { eloUpdate, type EloTable } from './affinity';
-import { evaluateTensions } from './tensions';
+import { evaluateSynergies, evaluateTensions } from './tensions';
 
 export const CHOICES = ['a', 'b', 'c', 'd', 'blend', 'neither', 'no_pref', 'na', 'skip', 'unsure'] as const;
 export type Choice = (typeof CHOICES)[number];
@@ -149,6 +149,8 @@ export type SessionState = {
   /** Questions answered on secondary detail axes (isDetailAxis), for the stop rule. */
   detailCount: number;
   tensions: Tension[];
+  /** Synergy rules that hold: positions that reinforce each other. */
+  synergies: Synergy[];
   /** The latest reply to each tension probe, by tension id. Replies to tensions that no longer fire stay in the log. */
   tensionReplies: Map<string, TensionReply>;
 };
@@ -477,6 +479,16 @@ export function foldSession(k: Knowledge, events: SessionEvent[]): SessionState 
   }
 
   // Elo for categorical and binary references was applied during the fold; custom axes finalize here.
+  // Synergies are advice, not warnings: they also count positions the evidence makes confident (an applicable open axis
+  // at 0.7 clarity or more), the same bar the brief uses for inferred items. Tensions stay on decided positions only.
+  const confidentView = (id: string): AxisView | undefined => {
+    const s = axes.get(id);
+    if (!s) return undefined;
+    const confident = s.status === 'open' && s.applicable === true && s.clarity >= 0.7;
+    return { status: confident ? 'decided' : s.status, lean: s.lean, poles: s.selected };
+  };
+  const confidentCtx: GateContext = { flags: computeFlags(k, confidentView, flags), axis: confidentView };
+
   const customOut = new Map<string, CustomAxisState>();
   for (const [id, c] of custom) {
     const dist = binPosterior(uniform(5), c.liks);
@@ -486,7 +498,7 @@ export function foldSession(k: Knowledge, events: SessionEvent[]): SessionState 
   return {
     id: start.sessionId, seed: start.seed, title: start.title, pitch: start.pitch, knownGames: start.knownGames ?? [],
     constraints: cons, createdAt: start.at, effective: eff, axes, custom: customOut, archetypePost, flags, elo, log,
-    history, usedComparisons: used, unknownGames, questionCount, detailCount, tensions: evaluateTensions(k, ctx),
+    history, usedComparisons: used, unknownGames, questionCount, detailCount, tensions: evaluateTensions(k, ctx), synergies: evaluateSynergies(k, confidentCtx),
     tensionReplies,
   };
 }

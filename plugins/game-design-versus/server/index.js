@@ -54777,6 +54777,43 @@ var conventions_default = {
   ]
 };
 
+// src/data/synergies.json
+var synergies_default = [
+  { id: "runs_with_meta_unlocks", when: { all: [{ flag: "is_run_based" }, { axis: "prog.meta", lean: "B" }] }, message: "Short runs plus permanent unlocks make every failed run still feel like progress.", exemplars: ["Hades", "Rogue Legacy"] },
+  { id: "stalker_you_hide_from", when: { all: [{ axis: "horror.threat", lean: "B" }, { axis: "horror.agency", lean: "A" }] }, message: "A systemic stalker you can only hide from turns every encounter into improvised tension.", exemplars: ["Alien: Isolation", "Amnesia: The Dark Descent"] },
+  { id: "escalating_stealth_systemic_ai", when: { all: [{ flag: "has_stealth" }, { axis: "stealth.failure", lean: "B" }, { axis: "combat.ai", lean: "B" }] }, message: "Detection that escalates instead of restarting, against systemic AI, lets a plan fall apart into a story worth telling.", exemplars: ["Metal Gear Solid V: The Phantom Pain", "Dishonored"] },
+  { id: "destruction_in_a_sandbox", when: { all: [{ axis: "world.destruction", lean: "B" }, { axis: "exp.agency", lean: "B" }] }, message: "A destructible world with open goals lets players invent solutions the designers never planned.", exemplars: ["Teardown", "Red Faction: Guerrilla"] },
+  { id: "permadeath_short_sessions", when: { all: [{ axis: "fail.penalty", in: ["permadeath"] }, { axis: "frame.session", lean: "A" }] }, message: "Permadeath fits short sessions: losing twenty minutes stings, losing twenty hours drives players away.", exemplars: ["FTL: Faster Than Light", "Into the Breach"] },
+  { id: "procedural_runs", when: { all: [{ axis: "world.authoring", lean: "B" }, { flag: "is_run_based" }] }, message: "Procedural levels keep repeated runs fresh, so the run structure does not wear out the content.", exemplars: ["Spelunky", "Dead Cells"] },
+  { id: "handbuilt_interconnected_map", when: { all: [{ axis: "world.structure", in: ["metroidvania"] }, { axis: "world.authoring", lean: "A" }] }, message: "A hand-built interconnected map makes ability gates and shortcuts feel designed rather than random.", exemplars: ["Super Metroid", "Hollow Knight"] },
+  { id: "relaxed_without_failure", when: { all: [{ axis: "exp.pace", lean: "A" }, { axis: "fail.penalty", in: ["none"] }] }, message: "A relaxed pace with no failure penalty lets players settle into a comfortable routine.", exemplars: ["Animal Crossing: New Horizons", "Unpacking"] },
+  { id: "meters_with_scarce_time", when: { all: [{ flag: "has_relationships" }, { axis: "social.model", lean: "A" }, { axis: "social.time", lean: "B" }] }, message: "Visible affinity plus scarce time turns friendship into a scheduling puzzle with clear progress.", exemplars: ["Persona 5 Royal", "Stardew Valley"] },
+  { id: "written_arcs_story_payoff", when: { all: [{ flag: "has_relationships" }, { axis: "social.model", lean: "B" }, { axis: "social.payoff", lean: "A" }] }, message: "Written relationship arcs that pay off in story give companions endings players remember.", exemplars: ["Mass Effect 2", "Baldur's Gate 3"] },
+  { id: "few_named_companions", when: { all: [{ flag: "has_collection" }, { axis: "collect.bond", lean: "B" }, { axis: "collect.roster", lean: "A" }] }, message: "A small roster of named companions makes losing or raising each one matter.", exemplars: ["Fire Emblem: Three Houses", "Monster Rancher"] },
+  { id: "huge_roster_earned", when: { all: [{ flag: "has_collection" }, { axis: "collect.roster", lean: "B" }, { axis: "collect.acquire", lean: "A" }] }, message: "A huge roster earned in play makes completing the collection a long-term goal of its own.", exemplars: ["Pokemon Red and Blue", "Shin Megami Tensei V"] },
+  { id: "simple_tools_public_sharing", when: { all: [{ flag: "has_ugc" }, { axis: "ugc.tools", lean: "A" }, { axis: "ugc.sharing", lean: "B" }] }, message: "Simple creation tools plus public sharing turn players into a steady content pipeline.", exemplars: ["Super Mario Maker 2", "LittleBigPlanet"] },
+  { id: "items_for_couch_races", when: { all: [{ flag: "is_racing" }, { axis: "race.catchup", lean: "B" }, { axis: "frame.players", in: ["local_versus"] }] }, message: "Catch-up items keep local races close, so groups of mixed skill all stay in it.", exemplars: ["Mario Kart 8 Deluxe", "Crash Team Racing Nitro-Fueled"] },
+  { id: "sim_handling_with_tuning", when: { all: [{ flag: "is_racing" }, { axis: "veh.handling", lean: "A" }, { axis: "race.tuning", lean: "B" }] }, message: "Simulated handling and garage tuning reward each other: every setup change is felt on the track.", exemplars: ["Gran Turismo 7", "Assetto Corsa"] },
+  { id: "hordes_need_teams", when: { all: [{ axis: "combat.crowd", lean: "B" }, { axis: "mp.mode", lean: "A" }] }, message: "Hordes and co-op fit together: crowds create pressure that only teamwork can handle.", exemplars: ["Left 4 Dead 2", "Deep Rock Galactic"] },
+  { id: "gear_at_stake_pvp", when: { all: [{ axis: "mp.loss", lean: "B" }, { axis: "fail.penalty", in: ["gear"] }] }, message: "Losing gear on death makes every extraction tense and every win valuable.", exemplars: ["Escape from Tarkov", "Hunt: Showdown"] },
+  { id: "adaptive_music_intensity", when: { all: [{ axis: "audio.music", lean: "B" }, { axis: "exp.pace", lean: "B" }] }, message: "Music that reacts to the action amplifies intense moments instead of just accompanying them.", exemplars: ["Doom (2016)", "Hi-Fi Rush"] },
+  { id: "diegetic_ui_vulnerability", when: { all: [{ axis: "ui.diegesis", lean: "A" }, { axis: "exp.fantasy", lean: "B" }] }, message: "Diegetic UI supports vulnerability: checking ammo or a map inside the world costs attention.", exemplars: ["Dead Space", "Metro 2033"] },
+  { id: "flat_energy_run_decks", when: { all: [{ flag: "is_card" }, { axis: "card.resource", lean: "B" }, { axis: "card.acquisition", lean: "A" }] }, message: "A fixed energy budget with decks built during the run makes each card pick about synergy rather than curve.", exemplars: ["Slay the Spire", "Monster Train"] },
+  { id: "mana_curve_constructed", when: { all: [{ flag: "is_card" }, { axis: "card.resource", lean: "A" }, { axis: "card.acquisition", lean: "B" }] }, message: "A growing resource with collected decks gives constructed play a clear early, mid and late game.", exemplars: ["Hearthstone", "Magic: The Gathering Arena"] },
+  { id: "indirect_control_individuals", when: { all: [{ flag: "has_management" }, { axis: "mgmt.control", lean: "B" }, { axis: "mgmt.agents", lean: "B" }] }, message: "Indirect control of named individuals produces stories nobody scripted.", exemplars: ["RimWorld", "Dwarf Fortress"] },
+  { id: "emergent_story_sandbox", when: { all: [{ flag: "has_narrative" }, { axis: "narr.source", lean: "B" }, { axis: "exp.agency", lean: "B" }] }, message: "Emergent stories thrive in a sandbox: the systems write the drama and players retell it.", exemplars: ["Crusader Kings III", "RimWorld"] },
+  { id: "branches_with_endings", when: { all: [{ flag: "has_narrative" }, { axis: "narr.branching", lean: "B" }, { axis: "narr.endings", lean: "B" }] }, message: "Branching choices with several endings give players a reason to replay and to compare notes.", exemplars: ["Detroit: Become Human", "Undertale"] },
+  { id: "knowledge_taught_wordlessly", when: { all: [{ axis: "prog.gating", in: ["knowledge"] }, { axis: "puzzle.teaching", lean: "B" }] }, message: "Progress gated by knowledge and taught without words makes every discovery the player's own.", exemplars: ["Outer Wilds", "Tunic"] },
+  { id: "prestige_and_offline", when: { all: [{ flag: "is_idle" }, { axis: "idle.prestige", lean: "B" }, { axis: "idle.offline", lean: "B" }] }, message: "Prestige resets plus offline progress give idle players a reason to come back and a reason to start over.", exemplars: ["Cookie Clicker", "AdVenture Capitalist"] },
+  { id: "phones_short_rounds", when: { all: [{ flag: "is_party" }, { axis: "party.input", lean: "B" }, { axis: "party.length", lean: "A" }] }, message: "Phones as controllers with short rounds let any group join in seconds.", exemplars: ["The Jackbox Party Pack 3", "Use Your Words"] },
+  { id: "stamina_and_commitment", when: { all: [{ axis: "combat.resource", lean: "A" }, { axis: "combat.commitment", lean: "A" }] }, message: "Stamina plus committed attacks make every swing a decision with a cost.", exemplars: ["Dark Souls", "Monster Hunter: World"] },
+  { id: "aggression_and_cancels", when: { all: [{ axis: "combat.resource", lean: "B" }, { axis: "combat.commitment", lean: "B" }] }, message: "Refilling resources by attacking plus cancelable moves rewards relentless offense.", exemplars: ["Doom Eternal", "Devil May Cry 5"] },
+  { id: "structural_building_under_threat", when: { all: [{ flag: "has_building" }, { axis: "build.integrity", lean: "B" }, { axis: "surv.pressure", lean: "B" }] }, message: "Structural building under lethal pressure makes base design a survival skill.", exemplars: ["7 Days to Die", "Rust"] },
+  { id: "cosmetics_keep_it_fair", when: { all: [{ axis: "frame.monetization", in: ["f2p_cosmetic"] }, { flag: "is_competitive" }] }, message: "Cosmetic-only monetization keeps competitive play fair, which is what keeps competitive players.", exemplars: ["Valorant", "Dota 2"] },
+  { id: "async_daily_habit", when: { all: [{ axis: "mp.async", lean: "B" }, { axis: "frame.session", lean: "A" }] }, message: "Asynchronous play in short sessions fits into a daily habit without scheduling anyone.", exemplars: ["Clash of Clans", "Words With Friends"] },
+  { id: "perfect_info_turns", when: { all: [{ axis: "combat.info", lean: "A" }, { axis: "loop.time", lean: "B" }] }, message: "Perfect information with turns makes each move a solvable puzzle, and each loss the player's own fault.", exemplars: ["Into the Breach", "Advance Wars"] }
+];
+
 // src/data/comparisons/camera_controls.json
 var camera_controls_default = [
   {
@@ -88079,6 +88116,12 @@ var TensionSchema = external_exports.object({
   message: external_exports.string(),
   probe: external_exports.string()
 }).strict();
+var SynergySchema = external_exports.object({
+  id: external_exports.string().regex(/^[a-z0-9_]+$/),
+  when: ExprSchema,
+  message: external_exports.string().min(1).max(200),
+  exemplars: external_exports.array(external_exports.string().min(1)).min(1).max(3)
+}).strict();
 var ConventionSchema = external_exports.object({
   id: external_exports.string().regex(/^[a-z0-9_]+$/),
   text: external_exports.string().min(1).max(160),
@@ -88120,12 +88163,13 @@ function isBinary(axis) {
 
 // src/engine/data.ts
 function rawData() {
-  return { ontology: axes_default, archetypes: archetypes_default, tensions: tensions_default, conventions: conventions_default, comparisonFiles: COMPARISON_FILES };
+  return { ontology: axes_default, archetypes: archetypes_default, tensions: tensions_default, conventions: conventions_default, synergies: synergies_default, comparisonFiles: COMPARISON_FILES };
 }
 function buildKnowledge(raw, opts = {}) {
   const ontology = OntologySchema.parse(raw.ontology);
   const archetypes = external_exports.array(ArchetypeSchema).parse(raw.archetypes);
   const tensions = external_exports.array(TensionSchema).parse(raw.tensions);
+  const synergies = external_exports.array(SynergySchema).parse(raw.synergies ?? []);
   const conventions = new Map(Object.entries(ConventionsSchema.parse(raw.conventions ?? {})));
   const allComparisons = [];
   const fileOf = /* @__PURE__ */ new Map();
@@ -88162,6 +88206,7 @@ function buildKnowledge(raw, opts = {}) {
     moduleById: new Map(ontology.modules.map((m) => [m.id, m])),
     archetypes,
     tensions,
+    synergies,
     conventions,
     allComparisons,
     comparisons,
@@ -88739,6 +88784,9 @@ function rankAffinity(t) {
 function evaluateTensions(k2, ctx) {
   return k2.tensions.filter((t) => evalExpr(t.when, ctx) === true);
 }
+function evaluateSynergies(k2, ctx) {
+  return k2.synergies.filter((s) => evalExpr(s.when, ctx) === true);
+}
 
 // src/engine/session.ts
 var CHOICES = ["a", "b", "c", "d", "blend", "neither", "no_pref", "na", "skip", "unsure"];
@@ -89057,6 +89105,13 @@ function foldSession(k2, events) {
     s.applicable = applicability(k2, s.axis, ctx);
     s.clarity = clarityOf(s);
   }
+  const confidentView = (id) => {
+    const s = axes.get(id);
+    if (!s) return void 0;
+    const confident = s.status === "open" && s.applicable === true && s.clarity >= 0.7;
+    return { status: confident ? "decided" : s.status, lean: s.lean, poles: s.selected };
+  };
+  const confidentCtx = { flags: computeFlags(k2, confidentView, flags), axis: confidentView };
   const customOut = /* @__PURE__ */ new Map();
   for (const [id, c] of custom2) {
     const dist = binPosterior(uniform(5), c.liks);
@@ -89083,6 +89138,7 @@ function foldSession(k2, events) {
     questionCount,
     detailCount,
     tensions: evaluateTensions(k2, ctx),
+    synergies: evaluateSynergies(k2, confidentCtx),
     tensionReplies
   };
 }
@@ -89811,6 +89867,7 @@ function buildBrief(k2, state) {
     genre: { families, forms, tags, archetypes: arch.map((a) => ({ label: a.label, p: round(a.p) })) },
     conventions: conventionsFor(k2, state, arch),
     pillars: pillars.slice(0, 5),
+    synergies: state.synergies.map((s) => ({ message: s.message, exemplars: s.exemplars })),
     coreLoop: coreLoop(state, verbs),
     systems,
     comparables: { headline, titles: comps },
@@ -90044,6 +90101,7 @@ function renderBriefMarkdown(b) {
     L.push("");
   }
   L.push("## 4. Design pillars", "", ...b.pillars.map((p, i) => `${i + 1}. **${p.title}**${p.description ? `. ${p.description}` : ""}${p.implication ? ` ${p.implication}` : ""}`), "");
+  if (b.synergies.length) L.push("**What reinforces what**", "", ...b.synergies.map((x) => `- ${x.message} (${x.exemplars.join(", ")})`), "");
   L.push("## 5. Core loop", "", `- ${b.coreLoop.moment}`, `- ${b.coreLoop.session}`, `- ${b.coreLoop.longTerm}`, "", "**Loop beats**", "", ...b.coreLoop.beats.map((x, i) => `${i + 1}. ${x}`), "");
   L.push("## 6. Systems spec", "");
   for (const m of b.systems) {

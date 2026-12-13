@@ -18,6 +18,8 @@ export type Brief = {
   conventions: { archetype: string; label: string; items: { text: string; exemplars: string[]; status: ConventionStatus; axis?: string }[] }[];
   /** implication: what the pillar commits the build to, and what it rules out. */
   pillars: { title: string; description: string; implication?: string }[];
+  /** Choices in this design that are known to reinforce each other, with games that prove it. */
+  synergies: { message: string; exemplars: string[] }[];
   /** beats: act, reward and invest steps of the loop, in the order a player meets them. */
   coreLoop: { moment: string; session: string; longTerm: string; beats: string[] };
   systems: { module: string; label: string; clarity: number; items: BriefSystemItem[] }[];
@@ -289,6 +291,7 @@ export function buildBrief(k: Knowledge, state: SessionState): Brief {
     genre: { families, forms, tags, archetypes: arch.map((a) => ({ label: a.label, p: round(a.p) })) },
     conventions: conventionsFor(k, state, arch),
     pillars: pillars.slice(0, 5),
+    synergies: state.synergies.map((s) => ({ message: s.message, exemplars: s.exemplars })),
     coreLoop: coreLoop(state, verbs),
     systems,
     comparables: { headline, titles: comps },
@@ -539,6 +542,7 @@ export function renderBriefMarkdown(b: Brief): string {
     L.push('');
   }
   L.push('## 4. Design pillars', '', ...b.pillars.map((p, i) => `${i + 1}. **${p.title}**${p.description ? `. ${p.description}` : ''}${p.implication ? ` ${p.implication}` : ''}`), '');
+  if (b.synergies.length) L.push('**What reinforces what**', '', ...b.synergies.map((x) => `- ${x.message} (${x.exemplars.join(', ')})`), '');
   L.push('## 5. Core loop', '', `- ${b.coreLoop.moment}`, `- ${b.coreLoop.session}`, `- ${b.coreLoop.longTerm}`, '', '**Loop beats**', '', ...b.coreLoop.beats.map((x, i) => `${i + 1}. ${x}`), '');
   L.push('## 6. Systems spec', '');
   for (const m of b.systems) {

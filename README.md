@@ -95,7 +95,7 @@ Inside the server:
 | Next question | Questions come in phases: core frame axes and gates, then core (importance 3) axes, then refinement. Within a phase: importance times expected information gain on the axis, plus 0.5 times the gain on the archetypes, plus gate and familiarity bonuses, minus repetition penalties. A per-session seed picks from the top 3, so sessions replay exactly (`GDV_DETERMINISTIC=1` forces the top pick). |
 | Stopping | Clarity per axis is 1 - H(p)/log(n). The brief is ready, and the server recommends stopping, when the core frame axes and gates are resolved, every core axis is at 0.6 clarity or more, and either overall clarity reaches 0.80 or two rounds (8 questions) went to refinement. Secondary axes still open become the brief's open questions; the user can keep going. From 48 questions the stop is recommended once frame and gates are resolved, with any open core axis listed first among the open questions. From 60 questions the stop is always recommended, but the user can keep refining. |
 | Comparable titles | Elo ratings over the games you picked (K 24, start 1500). |
-| Tensions | 72 rules (netcode risk for physics PvP, an MMO on a solo team, the patented Nemesis system, moderation for public player-made content and more) fire as answers arrive and come back with a probe question. |
+| Tensions | 72 rules (plus 33 synergy rules for combinations that work) (netcode risk for physics PvP, an MMO on a solo team, the patented Nemesis system, moderation for public player-made content and more) fire as answers arrive and come back with a probe question. |
 
 In simulation (`npm run simulate`), 8 personas answering from a hidden profile all get a ready brief within 32
 questions, none is asked about a module that does not apply, and each persona's own archetype ranks first. The same
@@ -148,7 +148,9 @@ the rest as open questions.
 
 - The genre section lists what players of the closest archetype expect (509 conventions across all 85 archetypes,
   each with the games that set it) and marks each one kept, broken or undecided from your answers, broken first.
-- Each pillar says what it commits the build to and what it rules out.
+- Each pillar says what it commits the build to and what it rules out. Under the pillars, "What reinforces what"
+  lists choices known to work together (33 synergy rules, such as stamina plus committed attacks, or indirect control
+  of named colonists), each with the games that prove it.
 - The core loop adds its beats: act, reward, invest, return.
 - Each comparable title says why it is there: games you picked, or exemplars of the closest archetype.
 - Scope sizes every module you would build (S, M or L, with cost drivers such as a branching story or dedicated

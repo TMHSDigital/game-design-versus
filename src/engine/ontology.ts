@@ -122,6 +122,17 @@ export const TensionSchema = z
   .strict();
 export type Tension = z.infer<typeof TensionSchema>;
 
+/** A combination of positions known to reinforce each other, with games that prove it. */
+export const SynergySchema = z
+  .object({
+    id: z.string().regex(/^[a-z0-9_]+$/),
+    when: ExprSchema,
+    message: z.string().min(1).max(200),
+    exemplars: z.array(z.string().min(1)).min(1).max(3),
+  })
+  .strict();
+export type Synergy = z.infer<typeof SynergySchema>;
+
 /** What players of an archetype expect. axis and pole link it to an ontology position when one exists. */
 export const ConventionSchema = z
   .object({

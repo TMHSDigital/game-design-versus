@@ -298,6 +298,7 @@ exports[`brief > matches the snapshot for a fixed scripted session 1`] = `
     "verticalSlice": "A 30 to 60 minute slice at shipping quality that shows every pillar.",
     "warning": "Scope: 19 active modules for a team of 2 to 5 on a timeline of 1 to 2 years. Cut to the pillars (Combat simulation, Tone) for the MVP.",
   },
+  "synergies": [],
   "systems": [
     "camera_controls",
     "loop",

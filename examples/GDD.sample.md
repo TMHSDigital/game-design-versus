@@ -55,6 +55,12 @@ Overall clarity 0.79 after 33 questions.
 4. **Run structure: Run-based**. Like Risk of Rain 2 (Items stack within a run and are lost on death; only unlocks carry over.), not Borderlands 2. Build for: play resets into discrete runs. Rules out: progress accumulates in one long playthrough.
 5. **World structure: Single arena**. Like Rocket League (Every ranked match is played in a standard arena with identical dimensions and boost pads; only the cosmetics of the stadium change.), not Forza Horizon 4 or Mario Kart 8 Deluxe. Build for: one map or board, replayed.
 
+**What reinforces what**
+
+- A destructible world with open goals lets players invent solutions the designers never planned. (Teardown, Red Faction: Guerrilla)
+- Music that reacts to the action amplifies intense moments instead of just accompanying them. (Doom (2016), Hi-Fi Rush)
+- Diegetic UI supports vulnerability: checking ammo or a map inside the world costs attention. (Dead Space, Metro 2033)
+
 ## 5. Core loop
 
 - Seconds: the player fights under constant pressure, reading the situation and executing in the moment; combat is physics-simulated.

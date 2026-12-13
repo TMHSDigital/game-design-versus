@@ -95,5 +95,9 @@
   section lists them for the closest archetype (and the second when it holds 20% or more), marked kept, broken
   (only when the user decided otherwise or ruled the module out) or undecided. Data validation checks coverage, ids,
   axes and poles.
+- Synergies (#35): `src/data/synergies.json` holds 33 rules for combinations of positions known to reinforce each
+  other, each with the games that prove it, in the tension rule format. They count positions the user decided and
+  ones the evidence makes confident (0.7 clarity), and the brief lists them under the pillars as "What reinforces
+  what". In simulation 71 of 85 archetypes get at least one.
 - The brief collapses whitespace and line breaks in the title and pitch, so a blank or multi-line title no longer breaks
   the Markdown heading; a blank pitch leaves out the "Original pitch" sentence.
