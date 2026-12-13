@@ -195,5 +195,173 @@
       { "url": "https://www.nintendo.com/us/store/products/mario-strikers-battle-league-switch/", "note": "Mario Strikers: Battle League: 5-on-5 soccer-like sport with no rules, items and Hyper Strikes" }
     ],
     "verification": { "status": "verified", "checkedAt": "2026-11-23", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.sport.control.olliolliworld-supermariostrikers",
+    "axis": "sport.control",
+    "options": [
+      { "pole": "athlete", "game": "OlliOlli World", "year": 2022, "how": "You are one customizable skater: flip, grind and trick your way through Radlandia with tight controls; the run is yours alone." },
+      { "pole": "team", "game": "Super Mario Strikers", "year": 2005, "how": "A captain, three sidekicks and a keeper per side; control jumps to whoever receives each pass, and you can swap to any teammate." }
+    ],
+    "tags": { "genres": ["sports", "platformer"], "platforms": ["pc", "console"], "era": "2000s", "indie": false },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/1190170/", "note": "OlliOlli World: customize your character's looks, tricks and style; super tight controls" },
+      { "url": "https://www.mariowiki.com/Super_Mario_Strikers", "note": "Super Mario Strikers: the game switches control automatically to the next player when the ball is passed" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.sport.control.lonelymountainsdownhill-mariosportsmix",
+    "axis": "sport.control",
+    "options": [
+      { "pole": "athlete", "game": "Lonely Mountains: Downhill", "year": 2019, "how": "Just you and your bike: one rider picks lines down the mountain, hunting secret shortcuts with tight, responsive controls." },
+      { "pole": "team", "game": "Mario Sports Mix", "year": 2010, "how": "Basketball, hockey, volleyball and dodgeball with up to three per side; a button swaps you to whichever CPU teammate the play needs." }
+    ],
+    "tags": { "genres": ["sports", "racing"], "platforms": ["pc", "console"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/711540/", "note": "Lonely Mountains: Downhill: just you and your bike, tight and responsive controls, secret shortcuts" },
+      { "url": "https://www.mariowiki.com/Mario_Sports_Mix", "note": "Mario Sports Mix: swap characters with B or C when teammates are CPU players; max 3 players a team" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.sport.control.sessionskatesim-mariosportssuperstars",
+    "axis": "sport.control",
+    "options": [
+      { "pole": "athlete", "game": "Session: Skate Sim", "year": 2022, "how": "Each stick is one of your skater's feet; you shift weight like on a real board, and challenges earn money for your own gear." },
+      { "pole": "team", "game": "Mario Sports Superstars", "year": 2017, "how": "11-a-side soccer and 9-man baseball where a Change Player button hands you the fielder or teammate nearest the action." }
+    ],
+    "tags": { "genres": ["sports", "simulation"], "platforms": ["pc", "console", "handheld"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/861650/", "note": "Session: Skate Sim: dual stick controls, each stick represents one of your feet" },
+      { "url": "https://www.mariowiki.com/Mario_Sports_Superstars", "note": "Mario Sports Superstars: 11 vs 11 soccer with Change Player; baseball defense Choose Player to Control" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.sport.control.undisputed-mariohoops3on3",
+    "axis": "sport.control",
+    "options": [
+      { "pole": "athlete", "game": "Undisputed", "year": 2024, "how": "One boxer from amateur tournaments to undisputed champion: footwork, 60-plus punches and stamina that flattens your feet." },
+      { "pole": "team", "game": "Mario Hoops 3-on-3", "year": 2006, "how": "Three per side; press L to take over the teammate closest to the ball, or flick the stylus to pass and switch in that direction." }
+    ],
+    "tags": { "genres": ["sports", "fighting"], "platforms": ["pc", "console", "handheld"], "era": "2000s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/1451190/", "note": "Undisputed: Career Mode from amateur tournaments to undisputed champion, footwork mechanics, 60+ punches" },
+      { "url": "https://www.mariowiki.com/Mario_Hoops_3-on-3", "note": "Mario Hoops 3-on-3: pressing L changes control to the player closest to the ball" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.sport.control.descenders-mariostrikersbattleleague",
+    "axis": "sport.control",
+    "options": [
+      { "pole": "athlete", "game": "Descenders", "year": 2019, "how": "You steer every subtle movement of one rider with freestyle bike physics; rep earned on runs unlocks new bikes and gear." },
+      { "pole": "team", "game": "Mario Strikers: Battle League", "year": 2022, "how": "Four outfielders plus an automatic goalie; press L or ZL to switch which teammate you control as the play moves." }
+    ],
+    "tags": { "genres": ["sports", "racing"], "platforms": ["pc", "console"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/681280/", "note": "Descenders: control every subtle movement of your rider, in-depth physics system, Rep unlocks bikes" },
+      { "url": "https://www.mariowiki.com/Mario_Strikers:_Battle_League", "note": "Mario Strikers: Battle League: switch characters with L or ZL; four players plus a goalie" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.sport.control.skaterxl-mariostrikerscharged",
+    "axis": "sport.control",
+    "options": [
+      { "pole": "athlete", "game": "Skater XL", "year": 2020, "how": "Each thumbstick drives one foot of your skater; physics-based, with no pre-programmed tricks beyond what your sticks do." },
+      { "pole": "team", "game": "Mario Strikers Charged", "year": 2007, "how": "You control whoever has the ball and change player by passing; on defense press A to switch to any of your sidekicks at will." }
+    ],
+    "tags": { "genres": ["sports", "simulation"], "platforms": ["pc", "console"], "era": "2000s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/962730/", "note": "Skater XL: each thumbstick connected to the corresponding foot, no pre-programmed tricks" },
+      { "url": "https://www.mariowiki.com/Mario_Strikers_Charged", "note": "Mario Strikers Charged: ball carrier is under your control; without the ball switch characters with A" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.sport.role.footballmanager2024-supermariostrikers",
+    "axis": "sport.role",
+    "options": [
+      { "pole": "manage", "game": "Football Manager 2024", "year": 2023, "how": "You craft tactics, work the transfer market and train players, then watch your plan play out on Matchdays in the match engine." },
+      { "pole": "play", "game": "Super Mario Strikers", "year": 2005, "how": "You are on the pitch: pass, tackle and shoot with the captain and sidekicks yourself, charging Super Strikes in real time." }
+    ],
+    "tags": { "genres": ["sports", "simulation"], "platforms": ["pc", "console"], "era": "2000s", "indie": false },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/2252570/", "note": "Football Manager 2024: craft tactics, master the transfer market, see your tactical vision on Matchdays" },
+      { "url": "https://www.mariowiki.com/Super_Mario_Strikers", "note": "Super Mario Strikers: passing, captains perform Super Strikes, control follows the ball" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.sport.role.ootp26-mariosuperstarbaseball",
+    "axis": "sport.role",
+    "options": [
+      { "pole": "manage", "game": "Out of the Park Baseball 26", "year": 2025, "how": "You set lineups and pitching staffs, trade and draft, then call the shots from the dugout play by play or sim the season." },
+      { "pole": "play", "game": "Mario Superstar Baseball", "year": 2005, "how": "You time charged swings and Star Pitches, steer the pitch path and make diving catches and throws as the fielder." }
+    ],
+    "tags": { "genres": ["sports", "simulation"], "platforms": ["pc", "console"], "era": "2000s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/3116890/", "note": "Out of the Park Baseball 26: set lineups, pitching staffs, call the shots from the dugout, trade talks" },
+      { "url": "https://www.mariowiki.com/Mario_Superstar_Baseball", "note": "Mario Superstar Baseball: charged pitches and swings, Star Pitch, diving catch, fielder throws" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.sport.role.franchisehockeymanager10-mariosportsmix",
+    "axis": "sport.role",
+    "options": [
+      { "pole": "manage", "game": "Franchise Hockey Manager 10", "year": 2023, "how": "You run an NHL club's finances, strategy and staff, make trades, sign free agents and draft, building toward a dynasty." },
+      { "pole": "play", "game": "Mario Sports Mix", "year": 2010, "how": "3-on-3 hockey on the ice: you skate, pass and shoot yourself, swapping to a CPU teammate with a button press." }
+    ],
+    "tags": { "genres": ["sports", "simulation"], "platforms": ["pc", "console"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/2384610/", "note": "Franchise Hockey Manager 10: oversee finances, select strategies, hire staff, make trades, draft" },
+      { "url": "https://www.mariowiki.com/Mario_Sports_Mix", "note": "Mario Sports Mix: hockey matches 3-on-3, swap characters with B or C" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.sport.role.frontofficefootball8-mutantfootballleague",
+    "axis": "sport.role",
+    "options": [
+      { "pole": "manage", "game": "Front Office Football Eight", "year": 2016, "how": "A text-based sim: as general manager you trade, negotiate contracts and draft, set game plans and depth charts, even call plays." },
+      { "pole": "play", "game": "Mutant Football League", "year": 2017, "how": "You take the field in 7-on-7 arcade football with skeletal and ghoulish teams, controlling All-Stars through the Mayhem Bowl." }
+    ],
+    "tags": { "genres": ["sports", "simulation"], "platforms": ["pc", "console"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/547900/", "note": "Front Office Football Eight: text-based sim, you play general manager, trades, contracts, draft, call plays" },
+      { "url": "https://store.steampowered.com/app/529520/", "note": "Mutant Football League: deep strategic 7-on-7 gameplay, 18 teams, season to the Mayhem Bowl" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.sport.role.procyclingmanager2024-descenders",
+    "axis": "sport.role",
+    "options": [
+      { "pole": "manage", "game": "Pro Cycling Manager 2024", "year": 2024, "how": "As sports director you land sponsors, recruit riders to their demands, buy equipment and set race objectives season by season." },
+      { "pole": "play", "game": "Descenders", "year": 2019, "how": "You ride the downhill yourself, controlling every subtle movement of the rider with freestyle bike physics." }
+    ],
+    "tags": { "genres": ["sports", "simulation", "racing"], "platforms": ["pc", "console"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/2494350/", "note": "Pro Cycling Manager 2024: sports director, sponsors, recruiting riders, equipment, race objectives" },
+      { "url": "https://store.steampowered.com/app/681280/", "note": "Descenders: control every subtle movement of your rider, freestyle bike controls" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.sport.role.probasketballmanager2027-basketballclassics",
+    "axis": "sport.role",
+    "options": [
+      { "pole": "manage", "game": "Pro Basketball Manager 2027", "year": 2026, "how": "You take charge of a club: scouting, contract talks, tactics, rotations and game plans, while games are simulated." },
+      { "pole": "play", "game": "Basketball Classics", "year": 2019, "how": "Side-scrolling 5-on-5 with simplified 3-button controls; you dribble and shoot while calling plays on the fly." }
+    ],
+    "tags": { "genres": ["sports", "simulation"], "platforms": ["pc"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/4411720/", "note": "Pro Basketball Manager 2027: take charge of a club, scouting, contracts, tactics, rotations, simulation" },
+      { "url": "https://store.steampowered.com/app/819630/", "note": "Basketball Classics: side-scrolling 5 on 5, simplified 3-button gameplay, seamless play calling" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
   }
 ]

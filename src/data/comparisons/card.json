@@ -750,5 +750,91 @@
       { "url": "https://tcgpocket.pokemon.com/en-us/", "note": "Pokemon Trading Card Game Pocket: open two booster packs every day at no cost, collect digital cards, build your dream deck" }
     ],
     "verification": { "status": "verified", "checkedAt": "2026-11-23", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.card.resource.hearthstonebattlegrounds-superautopets",
+    "axis": "card.resource",
+    "options": [
+      { "pole": "curve", "game": "Hearthstone Battlegrounds", "year": 2019, "how": "Recruit phase gold starts at 3 and rises by 1 each round to 10, so early shops are tight and late turns buy whole boards." },
+      { "pole": "flat", "game": "Super Auto Pets", "year": 2021, "how": "You get 10 gold every turn to buy and roll the pet shop, and unspent gold does not carry over." }
+    ],
+    "tags": { "genres": ["card", "strategy"], "platforms": ["pc", "mobile"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://hearthstone.wiki.gg/wiki/Battlegrounds", "note": "Hearthstone Battlegrounds: start with 3 Coins, gain one each round up to a maximum of ten" },
+      { "url": "https://superautopets.wiki.gg/wiki/Gold", "note": "Super Auto Pets: 10 gold gained each turn, does not carry over turns" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.card.resource.legendsofruneterra-cobaltcore",
+    "axis": "card.resource",
+    "options": [
+      { "pole": "curve", "game": "Legends of Runeterra", "year": 2020, "how": "Max mana rises by one every round and refills; unspent mana banks as up to 3 Spell Mana for later spells." },
+      { "pole": "flat", "game": "Cobalt Core", "year": 2023, "how": "You get 3 Energy at the start of every turn to spend on crew cards; only some artifacts change that number." }
+    ],
+    "tags": { "genres": ["card", "strategy"], "platforms": ["pc", "mobile", "console"], "era": "2020s", "indie": true },
+    "sources": [
+      { "url": "https://wiki.leagueoflegends.com/en-us/LoR:Board", "note": "Legends of Runeterra: gain one maximum mana every round, unspent mana becomes Spell Mana up to 3" },
+      { "url": "https://cobaltcore.wiki.gg/wiki/Energy", "note": "Cobalt Core: you get 3 Energy at the start of your turn, some Artifacts can change this" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.card.resource.hearthstone-balatro",
+    "axis": "card.resource",
+    "options": [
+      { "pole": "curve", "game": "Hearthstone", "year": 2014, "how": "Each turn you gain a permanent Mana Crystal and refill, up to 10, so card costs map onto the turn number." },
+      { "pole": "flat", "game": "Balatro", "year": 2024, "how": "Every round gives the same budget: 4 hands to play and 3 discards to beat the blind, so pacing comes from score targets, not resources." }
+    ],
+    "tags": { "genres": ["card", "strategy"], "platforms": ["pc", "console", "mobile"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://hearthstone.wiki.gg/wiki/Mana", "note": "Hearthstone: gain a new permanent Mana Crystal each turn, default maximum of 10" },
+      { "url": "https://balatrowiki.org/w/Hands", "note": "Balatro: most decks start each run with 4 hands per round" },
+      { "url": "https://balatrowiki.org/w/Discards", "note": "Balatro: each run starts with a total of 3 discards per round by default" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.card.resource.mtgarena-cobaltcore",
+    "axis": "card.resource",
+    "options": [
+      { "pole": "curve", "game": "Magic: The Gathering Arena", "year": 2019, "how": "You may play one land per turn and tap lands for mana, so your budget climbs only as fast as you draw and drop lands." },
+      { "pole": "flat", "game": "Cobalt Core", "year": 2023, "how": "3 Energy every turn no matter what you drew; the puzzle is sequencing crew cards inside that fixed budget." }
+    ],
+    "tags": { "genres": ["card", "strategy"], "platforms": ["pc", "mobile", "console"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://magic.wizards.com/en/how-to-play", "note": "Magic: The Gathering Arena: tap lands for mana, you may play one land during each of your turns" },
+      { "url": "https://cobaltcore.wiki.gg/wiki/Energy", "note": "Cobalt Core: you get 3 Energy at the start of your turn" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.card.resource.legendsofruneterra-balatro",
+    "axis": "card.resource",
+    "options": [
+      { "pole": "curve", "game": "Legends of Runeterra", "year": 2020, "how": "One more max mana each round, refilled every round, so big units and spells unlock on a predictable schedule." },
+      { "pole": "flat", "game": "Balatro", "year": 2024, "how": "The same 4 hands and 3 discards every round by default; the budget never grows, only the score target does." }
+    ],
+    "tags": { "genres": ["card", "strategy"], "platforms": ["pc", "mobile", "console"], "era": "2020s", "indie": true },
+    "sources": [
+      { "url": "https://wiki.leagueoflegends.com/en-us/LoR:Board", "note": "Legends of Runeterra: players gain one maximum mana every round and refill empty mana" },
+      { "url": "https://balatrowiki.org/w/Hands", "note": "Balatro: most decks start each run with 4 hands per round" },
+      { "url": "https://balatrowiki.org/w/Discards", "note": "Balatro: 3 discards per round by default" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.card.resource.hearthstone-superautopets",
+    "axis": "card.resource",
+    "options": [
+      { "pole": "curve", "game": "Hearthstone", "year": 2014, "how": "A new permanent Mana Crystal every turn up to 10 makes turn number the main gate on which cards you can play." },
+      { "pole": "flat", "game": "Super Auto Pets", "year": 2021, "how": "A flat 10 gold each turn for buying and rolling pets; leftover gold is lost, so every turn is a full spend." }
+    ],
+    "tags": { "genres": ["card", "strategy"], "platforms": ["pc", "mobile"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://hearthstone.wiki.gg/wiki/Mana", "note": "Hearthstone: gain a new permanent Mana Crystal each turn up to a default maximum of 10" },
+      { "url": "https://superautopets.wiki.gg/wiki/Gold", "note": "Super Auto Pets: 10 gold gained each turn, does not carry over" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
   }
 ]

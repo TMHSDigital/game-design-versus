@@ -96,13 +96,13 @@
         "pole": "weighty",
         "game": "Tomb Raider (1996)",
         "year": 1996,
-        "how": "Levels sit on a block grid and Lara's standing and running jumps cover fixed distances, so players line up and plan each leap."
+        "how": "Levels sit on a block grid that Lara's tank-control jumps are measured against, so players line up, step back and plan each leap."
       },
       {
         "pole": "acrobatic",
         "game": "Super Mario 64",
         "year": 1996,
-        "how": "Triple jumps, long jumps, backflips and wall kicks chain into fluid routes, with air control to correct mistakes."
+        "how": "Triple jumps, long jumps, backward somersaults and wall kicks chain into fluid routes through each course."
       }
     ],
     "tags": {
@@ -119,17 +119,17 @@
     },
     "sources": [
       {
-        "url": "https://strategywiki.org/wiki/Tomb_Raider",
-        "note": "Tomb Raider (1996): grid-based movement and jumps"
+        "url": "https://tombraider.com/news/video-games/10-things-you-need-to-know-before-playing-classic-era-tomb-raider",
+        "note": "Tomb Raider (1996): grid-based level design shapes Lara's movement and jumps"
       },
       {
         "url": "https://www.mariowiki.com/Triple_Jump",
-        "note": "Super Mario 64: triple jump, long jump and wall kick"
+        "note": "Super Mario 64: triple jump, long jump, backward somersault and wall kick"
       }
     ],
     "verification": {
-      "status": "unverified",
-      "checkedAt": "2026-11-23",
+      "status": "verified",
+      "checkedAt": "2026-12-13",
       "by": "claude-code"
     }
   },
@@ -186,13 +186,13 @@
         "pole": "weighty",
         "game": "Limbo",
         "year": 2010,
-        "how": "The boy walks and jumps with modest range while ropes, boxes and traps follow physics, so careful, grounded movement avoids death."
+        "how": "The boy only runs, jumps and grabs; progress hinges on pushing boxes and riding a realistic physics model, so movement is slow and careful."
       },
       {
         "pole": "acrobatic",
         "game": "Super Meat Boy",
         "year": 2010,
-        "how": "Meat Boy accelerates fast, wall-jumps and steers sharply mid-air, so levels are run at speed as one flowing sequence."
+        "how": "Meat Boy leaps from wall to wall over buzz saws in short twitch-reflex levels, so each stage is run as one flowing sequence."
       }
     ],
     "tags": {
@@ -210,17 +210,17 @@
     },
     "sources": [
       {
-        "url": "https://store.steampowered.com/app/48000/",
-        "note": "Limbo: physics puzzle platformer"
+        "url": "https://www.gamespot.com/reviews/limbo-review/1900-6269983/",
+        "note": "Limbo: puzzles solved by manipulating a realistic physics model"
       },
       {
         "url": "https://store.steampowered.com/app/40800/",
-        "note": "Super Meat Boy: twitch reflex platforming"
+        "note": "Super Meat Boy: leap from walls over buzz saws, twitch reflex platforming"
       }
     ],
     "verification": {
-      "status": "unverified",
-      "checkedAt": "2026-11-23",
+      "status": "verified",
+      "checkedAt": "2026-12-13",
       "by": "claude-code"
     }
   },
@@ -419,7 +419,7 @@
         "pole": "precise",
         "game": "Geometry Dash",
         "year": 2013,
-        "how": "A rhythm-based runner where a single input jumps, flies or flips; timing is synced to music and one mistake restarts the level."
+        "how": "One input jumps, flies or flips gravity in time with the music, and obstacle runs demand exact timing to clear."
       }
     ],
     "tags": {
@@ -438,29 +438,29 @@
     },
     "sources": [
       {
-        "url": "https://zeldawiki.wiki/wiki/The_Legend_of_Zelda:_Ocarina_of_Time",
-        "note": "The Legend of Zelda: Ocarina of Time: automatic jumping"
+        "url": "https://zeldawiki.wiki/wiki/Autojump",
+        "note": "The Legend of Zelda: Ocarina of Time: no jump button, Link auto-jumps from ledges"
       },
       {
         "url": "https://store.steampowered.com/app/322170/",
-        "note": "Geometry Dash: rhythm-based action platformer, jump, fly and flip"
+        "note": "Geometry Dash: rhythm-based action platforming, jump, fly and flip"
       }
     ],
     "verification": {
-      "status": "unverified",
-      "checkedAt": "2026-11-23",
+      "status": "verified",
+      "checkedAt": "2026-12-13",
       "by": "claude-code"
     }
   },
   {
-    "id": "cmp.move.precision.assassinscreed-jumpking",
+    "id": "cmp.move.precision.kirbyforgottenland-jumpking",
     "axis": "move.precision",
     "options": [
       {
         "pole": "forgiving",
-        "game": "Assassin's Creed",
-        "year": 2007,
-        "how": "Holding the free-run button makes Altair vault and grab handholds automatically; the game picks the next ledge for him."
+        "game": "Kirby and the Forgotten Land",
+        "year": 2022,
+        "how": "Kirby can hover over gaps, and falling into a pit only costs some health before he is put back near where he fell."
       },
       {
         "pole": "precise",
@@ -475,25 +475,29 @@
         "action"
       ],
       "platforms": [
-        "pc",
-        "console"
+        "console",
+        "pc"
       ],
-      "era": "2000s",
+      "era": "2010s",
       "indie": true
     },
     "sources": [
       {
-        "url": "https://store.steampowered.com/app/15100/",
-        "note": "Assassin's Creed: scale buildings"
+        "url": "https://www.wikirby.com/wiki/Bottomless_pit",
+        "note": "Kirby and the Forgotten Land: pits cost about 50 HP and return Kirby near the fall"
+      },
+      {
+        "url": "https://www.wikirby.com/wiki/Hover",
+        "note": "Kirby and the Forgotten Land: Kirby can hover, with a time limit"
       },
       {
         "url": "https://store.steampowered.com/app/1061090/",
-        "note": "Jump King: hold to charge, release to jump, higher jumps mean harder falls"
+        "note": "Jump King: hold to charge, release to jump, no turning back in the air"
       }
     ],
     "verification": {
-      "status": "unverified",
-      "checkedAt": "2026-11-23",
+      "status": "verified",
+      "checkedAt": "2026-12-13",
       "by": "claude-code"
     }
   },
@@ -641,13 +645,13 @@
         "pole": "on_foot",
         "game": "The Last of Us",
         "year": 2013,
-        "how": "Joel walks, runs, crouches and climbs set ledges; gaps need ladders or planks, keeping exploration grounded and slow."
+        "how": "Joel walks, runs and climbs set ledges; gaps and water need a ladder, plank or pallet found nearby, keeping exploration grounded and slow."
       },
       {
         "pole": "tools",
         "game": "Marvel's Spider-Man",
         "year": 2018,
-        "how": "Web-swinging, wall-running and web zips across Manhattan make traversal itself the main pleasure and a skill to master."
+        "how": "Web-swinging and fluid urban traversal across Manhattan make moving through the city itself the main pleasure and a skill to master."
       }
     ],
     "tags": {
@@ -664,8 +668,8 @@
     },
     "sources": [
       {
-        "url": "https://store.steampowered.com/app/1888930/",
-        "note": "The Last of Us: store page"
+        "url": "https://www.escapistmagazine.com/?p=55974",
+        "note": "The Last of Us: traversal means finding a ladder, plank or dumpster to reach the next area"
       },
       {
         "url": "https://store.steampowered.com/app/1817070/",
@@ -673,8 +677,8 @@
       }
     ],
     "verification": {
-      "status": "unverified",
-      "checkedAt": "2026-11-23",
+      "status": "verified",
+      "checkedAt": "2026-12-13",
       "by": "claude-code"
     }
   },
@@ -774,13 +778,13 @@
         "pole": "on_foot",
         "game": "Left 4 Dead 2",
         "year": 2009,
-        "how": "Survivors run, jump and crouch along authored paths, so pacing comes from the AI Director, not traversal choices."
+        "how": "Survivors run, jump and crouch through levels whose pathways the AI Director varies, so pacing comes from the Director, not traversal."
       },
       {
         "pole": "tools",
         "game": "Dying Light",
         "year": 2015,
-        "how": "Parkour lets players scale nearly any building, and a grappling hook unlocked later pulls them across rooftops away from zombies."
+        "how": "Parkour lets players scale every building and run the rooftops, so climbing is the main way to reach places and escape zombies."
       }
     ],
     "tags": {
@@ -799,16 +803,16 @@
     "sources": [
       {
         "url": "https://store.steampowered.com/app/550/",
-        "note": "Left 4 Dead 2: store page, AI Director"
+        "note": "Left 4 Dead 2: the AI Director changes pathways, enemies and weather"
       },
       {
         "url": "https://store.steampowered.com/app/239140/",
-        "note": "Dying Light: use parkour to scale every building"
+        "note": "Dying Light: use parkour to scale every building and reach remote areas"
       }
     ],
     "verification": {
-      "status": "unverified",
-      "checkedAt": "2026-11-23",
+      "status": "verified",
+      "checkedAt": "2026-12-13",
       "by": "claude-code"
     }
   },
@@ -917,13 +921,13 @@
         "pole": "authored",
         "game": "Prince of Persia: The Sands of Time",
         "year": 2003,
-        "how": "Wall-runs, column climbs and ledge grabs happen only at authored spots, so each room is a traversal puzzle with an intended route."
+        "how": "Wall-runs, pole swings and narrow ledges link set handholds, so each room is a traversal puzzle with an intended route."
       },
       {
         "pole": "anything",
         "game": "Marvel's Spider-Man",
         "year": 2018,
-        "how": "Spider-Man sticks to and runs along any building surface, so every wall is a path and no route is gated by climbing."
+        "how": "Spider-Man can run up and crawl along every building, so every wall is a path and no route is gated by climbing."
       }
     ],
     "tags": {
@@ -940,17 +944,21 @@
     },
     "sources": [
       {
-        "url": "https://store.steampowered.com/app/13600/",
-        "note": "Prince of Persia: The Sands of Time: gravity-defying acrobatics"
+        "url": "https://www.gamespot.com/reviews/prince-of-persia-the-sands-of-time-review/1900-6081685/",
+        "note": "Prince of Persia: The Sands of Time: wall-running, ledges, ropes and bars"
       },
       {
-        "url": "https://store.steampowered.com/app/1817070/",
-        "note": "Marvel's Spider-Man: fluid urban traversal"
+        "url": "https://www.redbull.com/ie-en/spider-man-ps4-review-our-final-verdict",
+        "note": "Marvel's Spider-Man: every building is crawlable"
+      },
+      {
+        "url": "https://www.shacknews.com/article/107038/marvels-spider-man-review-simply-spectacular",
+        "note": "Marvel's Spider-Man: hold R2 to swing, run up walls and parkour"
       }
     ],
     "verification": {
-      "status": "unverified",
-      "checkedAt": "2026-11-23",
+      "status": "verified",
+      "checkedAt": "2026-12-13",
       "by": "claude-code"
     }
   },
@@ -1055,13 +1063,13 @@
         "pole": "authored",
         "game": "Shadow of the Colossus",
         "year": 2005,
-        "how": "Wander grips colossi only at fur patches and ledges, and a grip meter limits holding, so each giant is a set climbing puzzle."
+        "how": "Wander climbs colossi by their fur and ledges while a grip meter drains, so each giant is a set climbing puzzle."
       },
       {
         "pole": "anything",
         "game": "inFamous",
         "year": 2009,
-        "how": "Cole can scale nearly any building in Empire City by grabbing pipes, ledges and signs, so rooftops are always reachable."
+        "how": "Cole can scale nearly any structure in Empire City by grabbing ledges, pipes and signs, so rooftops are always within reach."
       }
     ],
     "tags": {
@@ -1076,17 +1084,17 @@
     },
     "sources": [
       {
-        "url": "https://strategywiki.org/wiki/Shadow_of_the_Colossus",
-        "note": "Shadow of the Colossus: grip and climbing colossi"
+        "url": "https://www.videogamer.com/?p=166938",
+        "note": "Shadow of the Colossus: grip meter and climbing through colossus hair"
       },
       {
-        "url": "https://www.playstation.com/en-us/games/infamous/",
-        "note": "inFamous: official page"
+        "url": "https://www.gamesradar.com/infamous-review/",
+        "note": "inFamous: climbing the city's buildings and platforming"
       }
     ],
     "verification": {
-      "status": "unverified",
-      "checkedAt": "2026-11-23",
+      "status": "verified",
+      "checkedAt": "2026-12-13",
       "by": "claude-code"
     }
   },
@@ -1460,14 +1468,14 @@
     }
   },
   {
-    "id": "cmp.move.precision.kirbyforgottenland-jumpking",
+    "id": "cmp.move.precision.assassinscreed-jumpking",
     "axis": "move.precision",
     "options": [
       {
         "pole": "forgiving",
-        "game": "Kirby and the Forgotten Land",
-        "year": 2022,
-        "how": "Kirby can hover for up to 5 seconds to rescue a bad jump, and a defeat only costs Star Coins and restarts the current segment."
+        "game": "Assassin's Creed",
+        "year": 2007,
+        "how": "Holding the free-run buttons and pointing the stick makes Altair jump, swing from bars and grab ledges automatically."
       },
       {
         "pole": "precise",
@@ -1481,6 +1489,141 @@
         "platformer"
       ],
       "platforms": [
+        "pc",
+        "console"
+      ],
+      "era": "2000s",
+      "indie": true
+    },
+    "sources": [
+      {
+        "url": "https://news.ubisoft.com/en-us/article/7tPPFQdG9mmV7yCiUmkO1K/the-evolution-of-assassins-creeds-parkour",
+        "note": "Assassin's Creed: held buttons make Altair automatically make precise jumps and grab ledges"
+      },
+      {
+        "url": "https://store.steampowered.com/app/1061090/",
+        "note": "Jump King: hold to charge, release to jump, no turning back in the air"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-11-23",
+      "by": "claude-code"
+    }
+  },
+  {
+    "id": "cmp.veh.handling.lemansultimate-inertialdrift",
+    "axis": "veh.handling",
+    "options": [
+      {
+        "pole": "sim",
+        "game": "Le Mans Ultimate",
+        "year": 2024,
+        "how": "A brush tyre model renders slip angles and flat spots, and a 400Hz physics engine drives force feedback, so grip is managed every corner."
+      },
+      {
+        "pole": "arcade",
+        "game": "Inertial Drift",
+        "year": 2020,
+        "how": "The right stick controls the drift separately from steering, so cars slide through corners on a twin-stick drift model, not tyre grip."
+      }
+    ],
+    "tags": {
+      "genres": [
+        "racing",
+        "simulation"
+      ],
+      "platforms": [
+        "pc",
+        "console"
+      ],
+      "era": "2020s",
+      "indie": true
+    },
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/2399420/",
+        "note": "Le Mans Ultimate: brush tyre model with slip angles and flat spots, 400Hz physics to force feedback"
+      },
+      {
+        "url": "https://store.steampowered.com/app/1184480/",
+        "note": "Inertial Drift: arcade racer with a twin-stick drift handling model"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-12-13",
+      "by": "claude-code"
+    }
+  },
+  {
+    "id": "cmp.veh.handling.assettocorsacompetizione-hotwheelsunleashed",
+    "axis": "veh.handling",
+    "options": [
+      {
+        "pole": "sim",
+        "game": "Assetto Corsa Competizione",
+        "year": 2019,
+        "how": "A mathematical model of tyre grip, aerodynamics, suspension and electronics recreates GT3 cars, with ABS, traction control and ECU maps to manage."
+      },
+      {
+        "pole": "arcade",
+        "game": "Hot Wheels Unleashed",
+        "year": 2021,
+        "how": "Drift to charge the booster, then launch through loops; go too slow and gravity drops you off the track."
+      }
+    ],
+    "tags": {
+      "genres": [
+        "racing",
+        "simulation"
+      ],
+      "platforms": [
+        "pc",
+        "console"
+      ],
+      "era": "2010s",
+      "indie": false
+    },
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/805550/",
+        "note": "Assetto Corsa Competizione: model replicating tyre grip, aerodynamics, suspension and electronics"
+      },
+      {
+        "url": "https://store.steampowered.com/app/1271700/",
+        "note": "Hot Wheels Unleashed: drift, charge the booster and launch into loops"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-12-13",
+      "by": "claude-code"
+    }
+  },
+  {
+    "id": "cmp.veh.damage.fzero99-beamng",
+    "axis": "veh.damage",
+    "options": [
+      {
+        "pole": "cosmetic",
+        "game": "F-Zero 99",
+        "year": 2023,
+        "how": "Boosting and bashing rivals drain one power meter; machines never dent or shed parts, so damage is a number, not a shape."
+      },
+      {
+        "pole": "softbody",
+        "game": "BeamNG.drive",
+        "year": 2015,
+        "how": "A soft-body engine simulates every vehicle component in real time, so crashes bend frames and break parts through physics."
+      }
+    ],
+    "tags": {
+      "genres": [
+        "racing",
+        "simulation"
+      ],
+      "platforms": [
         "console",
         "pc"
       ],
@@ -1489,17 +1632,61 @@
     },
     "sources": [
       {
-        "url": "https://wikirby.com/wiki/Kirby_and_the_Forgotten_Land",
-        "note": "Kirby and the Forgotten Land: hover up to 5 seconds; defeat loses 100 Star Coins and restarts the segment"
+        "url": "https://www.nintendo.com/us/store/products/f-zero-99-switch/",
+        "note": "F-Zero 99: watch your power meter as you boost and bash"
       },
       {
-        "url": "https://store.steampowered.com/app/1061090/",
-        "note": "Jump King: hold to charge and release to leap; once in the air there is no turning back; a mistake means a long fall"
+        "url": "https://store.steampowered.com/app/284160/",
+        "note": "BeamNG.drive: soft-body physics simulates every component, accurate damage model"
       }
     ],
     "verification": {
       "status": "verified",
-      "checkedAt": "2026-11-23",
+      "checkedAt": "2026-12-13",
+      "by": "claude-code"
+    }
+  },
+  {
+    "id": "cmp.veh.damage.trackmania-wreckfest2",
+    "axis": "veh.damage",
+    "options": [
+      {
+        "pole": "cosmetic",
+        "game": "Trackmania",
+        "year": 2020,
+        "how": "Cars take loops, wall rides and jumps on asphalt, dirt and ice without wear; runs are about drift precision and time, never repairs."
+      },
+      {
+        "pole": "softbody",
+        "game": "Wreckfest 2",
+        "year": 2025,
+        "how": "A rebuilt physics engine simulates component damage, so rival cars are torn apart bit by bit in races and demolition derbies."
+      }
+    ],
+    "tags": {
+      "genres": [
+        "racing"
+      ],
+      "platforms": [
+        "pc",
+        "console"
+      ],
+      "era": "2020s",
+      "indie": false
+    },
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/2225070/",
+        "note": "Trackmania: drift with precision through jumps, loops and wall rides on any surface"
+      },
+      {
+        "url": "https://store.steampowered.com/app/1203190/",
+        "note": "Wreckfest 2: higher crash fidelity and component damage simulation"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-12-13",
       "by": "claude-code"
     }
   }

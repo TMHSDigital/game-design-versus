@@ -535,48 +535,47 @@
     }
   },
   {
-    "id": "cmp.cam.control.rocketleague-smashmelee",
+    "id": "cmp.cam.control.mario64-smashmelee",
     "axis": "cam.control",
     "options": [
       {
         "pole": "player",
-        "game": "Rocket League",
-        "year": 2015,
-        "how": "Each player controls their own camera and toggles Ball Cam to lock it on the ball."
+        "game": "Super Mario 64",
+        "year": 1996,
+        "how": "Lakitu films Mario and the player turns the camera with the C Buttons, looks in first person and toggles camera modes with R."
       },
       {
         "pole": "directed",
         "game": "Super Smash Bros. Melee",
         "year": 2001,
-        "how": "One shared camera automatically pans and zooms to keep every fighter on screen."
+        "how": "During a match one shared camera zooms automatically to show every fighter; manual zoom exists only in single-player modes."
       }
     ],
     "tags": {
       "genres": [
-        "sports",
+        "platformer",
         "fighting",
         "party"
       ],
       "platforms": [
-        "pc",
         "console"
       ],
-      "era": "2000s",
-      "indie": true
+      "era": "pre2000",
+      "indie": false
     },
     "sources": [
       {
-        "url": "https://en.wikipedia.org/wiki/Rocket_League",
-        "note": "Rocket League: Each player controls their own camera and toggles Ball Cam to lock it on the ball"
+        "url": "https://www.mariowiki.com/Lakitu_Bros.",
+        "note": "Super Mario 64: change the camera angle with the C Buttons, R toggles modes"
       },
       {
         "url": "https://www.ssbwiki.com/Camera",
-        "note": "Super Smash Bros. Melee: One shared camera automatically pans and zooms to keep every fighter on screen"
+        "note": "Super Smash Bros. Melee: camera zooms automatically to show all characters"
       }
     ],
     "verification": {
-      "status": "unverified",
-      "checkedAt": "2026-11-23",
+      "status": "verified",
+      "checkedAt": "2026-12-13",
       "by": "claude-code"
     }
   },
@@ -940,47 +939,49 @@
     }
   },
   {
-    "id": "cmp.ctl.physicality.humanfallflat-megaman2",
+    "id": "cmp.ctl.physicality.humanfallflat-intothebreach",
     "axis": "ctl.physicality",
     "options": [
       {
         "pole": "physics",
         "game": "Human: Fall Flat",
         "year": 2016,
-        "how": "Bob grabs objects and climbs ledges using both arms, steered through wobbly physics."
+        "how": "A physics platformer: wobbly Bob grabs and hauls objects, so getting a boulder onto a catapult means pushing simulated mass."
       },
       {
         "pole": "abstract",
-        "game": "Mega Man 2",
-        "year": 1988,
-        "how": "Fixed jump arcs and instant direction changes, with no momentum to manage."
+        "game": "Into the Breach",
+        "year": 2018,
+        "how": "Turn-based and fully telegraphed: every enemy attack is shown in advance, so each order resolves exactly as planned."
       }
     ],
     "tags": {
       "genres": [
         "platformer",
-        "puzzle"
+        "puzzle",
+        "strategy"
       ],
       "platforms": [
         "console",
-        "pc"
+        "pc",
+        "mobile"
       ],
-      "era": "pre2000",
+      "era": "2010s",
       "indie": true
     },
     "sources": [
       {
-        "url": "https://en.wikipedia.org/wiki/Human:_Fall_Flat",
-        "note": "Human: Fall Flat: Bob grabs objects and climbs ledges using both arms, steered through wobbly physics"
+        "url": "https://store.steampowered.com/app/477160/",
+        "note": "Human: Fall Flat: physics platformer, get a boulder onto a catapult"
       },
       {
-        "url": "https://en.wikipedia.org/wiki/Mega_Man_2",
-        "note": "Mega Man 2: Fixed jump arcs and instant direction changes, with no momentum to manage"
+        "url": "https://store.steampowered.com/app/590380/",
+        "note": "Into the Breach: all enemy attacks are telegraphed in turn-based combat"
       }
     ],
     "verification": {
-      "status": "unverified",
-      "checkedAt": "2026-11-23",
+      "status": "verified",
+      "checkedAt": "2026-12-13",
       "by": "claude-code"
     }
   },
@@ -1202,6 +1203,98 @@
     "verification": {
       "status": "verified",
       "checkedAt": "2026-11-23",
+      "by": "claude-code"
+    }
+  },
+  {
+    "id": "cmp.ctl.complexity.onefingerdeathpunch-dcsworld",
+    "axis": "ctl.complexity",
+    "options": [
+      {
+        "pole": "few",
+        "game": "One Finger Death Punch",
+        "year": 2014,
+        "how": "The whole game runs on two buttons, and every press must be timed, because button mashing gets you killed."
+      },
+      {
+        "pole": "many",
+        "game": "DCS World",
+        "year": 2013,
+        "how": "Mouse-interactive cockpits replicate each aircraft's weapons, sensors and targeting systems, which the pilot works directly."
+      }
+    ],
+    "tags": {
+      "genres": [
+        "action",
+        "simulation"
+      ],
+      "platforms": [
+        "pc",
+        "console"
+      ],
+      "era": "2010s",
+      "indie": true
+    },
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/264200/",
+        "note": "One Finger Death Punch: every press matters, do not button mash; So it's Just Two Buttons achievement"
+      },
+      {
+        "url": "https://store.steampowered.com/app/223750/",
+        "note": "DCS World: mouse interactive 6DOF cockpits, accurate weapons systems, sensors and targeting"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-12-13",
+      "by": "claude-code"
+    }
+  },
+  {
+    "id": "cmp.ctl.complexity.rhythmdoctor-starwarssquadrons",
+    "axis": "ctl.complexity",
+    "options": [
+      {
+        "pole": "few",
+        "game": "Rhythm Doctor",
+        "year": 2021,
+        "how": "Everything is played with the spacebar: press it in time on the 7th beat to treat each patient."
+      },
+      {
+        "pole": "many",
+        "game": "Star Wars: Squadrons",
+        "year": 2020,
+        "how": "Fly from the cockpit while diverting power between weapons, shields and engines and reading dashboards mid-dogfight."
+      }
+    ],
+    "tags": {
+      "genres": [
+        "rhythm",
+        "shooter",
+        "simulation"
+      ],
+      "platforms": [
+        "pc",
+        "console",
+        "vr"
+      ],
+      "era": "2020s",
+      "indie": true
+    },
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/774181/",
+        "note": "Rhythm Doctor: save lives with your spacebar, press on the 7th beat"
+      },
+      {
+        "url": "https://store.steampowered.com/app/1222730/",
+        "note": "Star Wars: Squadrons: divert power between weapons, shields and engines from the cockpit"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-12-13",
       "by": "claude-code"
     }
   }

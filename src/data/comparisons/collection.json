@@ -1,1 +1,594 @@
-[]
+[
+  {
+    "id": "cmp.collect.use.pokemonredblue-pikmin",
+    "axis": "collect.use",
+    "options": [
+      {
+        "pole": "battle",
+        "game": "Pokemon Red and Blue",
+        "year": 1996,
+        "how": "Every Pokemon you catch exists to battle: your party fights wild and trainer battles turn by turn, and catching more means a stronger team."
+      },
+      {
+        "pole": "utility",
+        "game": "Pikmin",
+        "year": 2001,
+        "how": "Pikmin lift pellets, parts and bodies back to the Onion or ship and carry fragments that build bridges; combat is just one of their jobs."
+      }
+    ],
+    "tags": { "genres": ["rpg", "strategy"], "platforms": ["handheld", "console"], "era": "pre2000", "indie": false },
+    "sources": [
+      { "url": "https://strategywiki.org/wiki/Pok%C3%A9mon_Red_and_Blue/Completing_the_Pok%C3%A9dex", "note": "Pokemon Red and Blue: catching and battling to fill the 151 entry Pokedex" },
+      { "url": "https://pikminwiki.com/Carry", "note": "Pikmin: groups lift objects and carry them to the Onion or ship; fragments build bridges" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.collect.use.darkestdungeon-palworld",
+    "axis": "collect.use",
+    "options": [
+      {
+        "pole": "battle",
+        "game": "Darkest Dungeon",
+        "year": 2016,
+        "how": "Heroes recruited at the Stage Coach exist to fight: you send four on expeditions and hire new ones to replace those who die."
+      },
+      {
+        "pole": "utility",
+        "game": "Palworld",
+        "year": 2024,
+        "how": "Pals left at base mine, log, plant, smelt and craft at stations their work suitability allows, so the base runs while you explore."
+      }
+    ],
+    "tags": { "genres": ["rpg", "strategy", "survival"], "platforms": ["pc", "console"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://darkestdungeon.wiki.gg/wiki/Stage_Coach", "note": "Darkest Dungeon: heroes recruited weekly at the Stage Coach, roster capped by Barracks upgrades" },
+      { "url": "https://darkestdungeon.wiki.gg/wiki/Expedition", "note": "Darkest Dungeon: heroes are sent into dungeons on expeditions" },
+      { "url": "https://palworld.wiki.gg/wiki/Work", "note": "Palworld: work suitabilities decide which base tasks each Pal can do" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.collect.use.temtem-slimerancher",
+    "axis": "collect.use",
+    "options": [
+      {
+        "pole": "battle",
+        "game": "Temtem",
+        "year": 2020,
+        "how": "Tamed Temtem form a squad of up to six and fight 2v2 turn-based battles where pairing synergies decide the outcome."
+      },
+      {
+        "pole": "utility",
+        "game": "Slime Rancher",
+        "year": 2016,
+        "how": "Corralled slimes never fight for you: fed slimes produce plorts that you sell at the Plort Market, so the herd is your income."
+      }
+    ],
+    "tags": { "genres": ["rpg", "simulation"], "platforms": ["pc", "console"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://temtem.wiki.gg/wiki/Squad", "note": "Temtem: squad of up to six Temtem used in battle" },
+      { "url": "https://www.thegamer.com/temtem-battles-take-pokemon-to-the-next-level/", "note": "Temtem: 2v2 battle format" },
+      { "url": "https://slimerancher.fandom.com/wiki/Plort_Market", "note": "Slime Rancher: fed slimes produce plorts sold at the Plort Market for Newbucks" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.collect.use.monstersanctuary-cultofthelamb",
+    "axis": "collect.use",
+    "options": [
+      {
+        "pole": "battle",
+        "game": "Monster Sanctuary",
+        "year": 2020,
+        "how": "Your monsters fight tactical 3v3 turn-based battles, and each has its own skill tree to build for a role in the team."
+      },
+      {
+        "pole": "utility",
+        "game": "Cult of the Lamb",
+        "year": 2022,
+        "how": "Recruited followers are given work such as the lumber yard or stone mine at your base, and their loyalty and devotion feed the cult."
+      }
+    ],
+    "tags": { "genres": ["rpg", "platformer", "action", "simulation"], "platforms": ["pc", "console"], "era": "2020s", "indie": true },
+    "sources": [
+      { "url": "https://www.team17.com/games/monster-sanctuary", "note": "Monster Sanctuary: tactical 3v3 combat, every monster has a unique skill tree" },
+      { "url": "https://www.pcgamer.com/cult-of-the-lamb-followers", "note": "Cult of the Lamb: followers assigned work, loyalty and leveling" },
+      { "url": "https://cultofthelamb.wiki.gg/wiki/Followers", "note": "Cult of the Lamb: follower loyalty, traits and tasks" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.collect.use.dragonquest5-dragonquestbuilders2",
+    "axis": "collect.use",
+    "options": [
+      {
+        "pole": "battle",
+        "game": "Dragon Quest V: Hand of the Heavenly Bride",
+        "year": 1992,
+        "how": "A monster you defeat may join; recruits ride in the wagon and fight beside the hero, with extras sent to a Monster Den."
+      },
+      {
+        "pole": "utility",
+        "game": "Dragon Quest Builders 2",
+        "year": 2018,
+        "how": "Residents you attract to the island take materials from chests to build from your blueprints, tend farms and cook while you explore."
+      }
+    ],
+    "tags": { "genres": ["rpg", "sandbox"], "platforms": ["console", "handheld", "pc"], "era": "pre2000", "indie": false },
+    "sources": [
+      { "url": "https://dragon-quest.org/wiki/Monster_recruitment", "note": "Dragon Quest V: defeated monsters may join, surplus recruits go to the Monster Den" },
+      { "url": "https://www.tomsguide.com/reviews/dragon-quest-builders-2", "note": "Dragon Quest Builders 2: villagers tend farms, cook and build from blueprints using chest materials" },
+      { "url": "https://www.square-enix-games.com/news/dragon-quest-builders-2", "note": "Dragon Quest Builders 2: official page on residents building and farming" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.collect.use.ninokuni-runefactory4",
+    "axis": "collect.use",
+    "options": [
+      {
+        "pole": "battle",
+        "game": "Ni no Kuni: Wrath of the White Witch",
+        "year": 2011,
+        "how": "Familiars tamed by serenading them after a battle fight in your stead and metamorphose into stronger forms as they level."
+      },
+      {
+        "pole": "utility",
+        "game": "Rune Factory 4",
+        "year": 2012,
+        "how": "Tamed monsters live in your barn and can be put to work watering and harvesting crops, as long as you feed and brush them."
+      }
+    ],
+    "tags": { "genres": ["rpg", "simulation"], "platforms": ["console", "handheld", "pc"], "era": "2010s", "indie": false },
+    "sources": [
+      { "url": "https://ninokuni.fandom.com/wiki/Familiars", "note": "Ni no Kuni: familiars tamed by Serenade after battle" },
+      { "url": "https://www.gamerguides.com/ni-no-kuni-wrath-of-the-white-witch/guide/introduction/contents/familiars", "note": "Ni no Kuni: familiar metamorphosis between levels 10 and 20" },
+      { "url": "https://www.thegamer.com/rune-factory-4-special-monster-farming-taming/", "note": "Rune Factory 4: barn monsters automate farming, need feeding and brushing" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.collect.acquire.octopath-mhstories2",
+    "axis": "collect.acquire",
+    "options": [
+      {
+        "pole": "earned",
+        "game": "Octopath Traveler",
+        "year": 2018,
+        "how": "Each traveler joins when you reach their starting town and take up their story; who you get depends only on where you go."
+      },
+      {
+        "pole": "chance",
+        "game": "Monster Hunter Stories 2: Wings of Ruin",
+        "year": 2021,
+        "how": "Monsties hatch from eggs taken from random dens; you pick one egg per nest and its rarity sets the genes of what hatches."
+      }
+    ],
+    "tags": { "genres": ["rpg"], "platforms": ["console", "pc"], "era": "2010s", "indie": false },
+    "sources": [
+      { "url": "https://kotaku.com/how-octopath-travelers-structure-actually-works-1827478495", "note": "Octopath Traveler: non-starting travelers are recruited at their starting locations" },
+      { "url": "https://www.pcgamer.com/monster-hunter-stories-2-den-rare-types", "note": "Monster Hunter Stories 2: eggs only from dens, random dens, one egg per den" },
+      { "url": "https://www.pcgamer.com/monster-hunter-stories-2-egg-rare-smell-weight", "note": "Monster Hunter Stories 2: egg rarity decides gene slots" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.collect.acquire.cassettebeasts-arknights",
+    "axis": "collect.acquire",
+    "options": [
+      {
+        "pole": "earned",
+        "game": "Cassette Beasts",
+        "year": 2023,
+        "how": "You record a monster's form onto a cassette in battle, so every form you can transform into was won in a fight."
+      },
+      {
+        "pole": "chance",
+        "game": "Arknights",
+        "year": 2019,
+        "how": "Operators come from Headhunting pulls: 2 percent for a 6 star, soft pity after 50 pulls, so the roster is what the draws give."
+      }
+    ],
+    "tags": { "genres": ["rpg", "strategy"], "platforms": ["pc", "console", "mobile"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://www.pcgamer.com/record-monsters-on-cassette-to-transform-into-them-in-cassette-beasts", "note": "Cassette Beasts: record monsters on cassette, transform into them in battle" },
+      { "url": "https://arknights.wiki.gg/wiki/Headhunting", "note": "Arknights: Headhunting rates, 6 star soft pity after 50 pulls" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.collect.acquire.threehouses-feheroes",
+    "axis": "collect.acquire",
+    "options": [
+      {
+        "pole": "earned",
+        "game": "Fire Emblem: Three Houses",
+        "year": 2019,
+        "how": "Students from other houses join once your stats, skill ranks or support with them meet their requirements; nothing is random."
+      },
+      {
+        "pole": "chance",
+        "game": "Fire Emblem Heroes",
+        "year": 2017,
+        "how": "Heroes are summoned with Orbs from banners at about 3 percent per 5 star, and each dry run of five pulls nudges that rate up."
+      }
+    ],
+    "tags": { "genres": ["strategy", "rpg"], "platforms": ["console", "mobile"], "era": "2010s", "indie": false },
+    "sources": [
+      { "url": "https://www.gamesradar.com/fire-emblem-three-houses-recruitment-guide", "note": "Fire Emblem: Three Houses: recruitment needs stats, skills or support rank" },
+      { "url": "https://www.rpgsite.net/feature/8748-fire-emblem-three-houses-recruitment-guide", "note": "Fire Emblem: Three Houses: support level lowers recruitment requirements" },
+      { "url": "https://www.fireemblemwiki.org/wiki/Summoning", "note": "Fire Emblem Heroes: Orb summoning rates and pity increase" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.collect.acquire.suikoden-honkaistarrail",
+    "axis": "collect.acquire",
+    "options": [
+      {
+        "pole": "earned",
+        "game": "Suikoden",
+        "year": 1995,
+        "how": "The 108 Stars of Destiny join when you find them, talk to them or meet their side conditions; gathering all changes the ending."
+      },
+      {
+        "pole": "chance",
+        "game": "Honkai: Star Rail",
+        "year": 2023,
+        "how": "Characters come from Warps paid with Stellar Jade; a 5 star is guaranteed by pull 90 and limited banners add a 50/50."
+      }
+    ],
+    "tags": { "genres": ["rpg"], "platforms": ["console", "pc", "mobile"], "era": "pre2000", "indie": false },
+    "sources": [
+      { "url": "https://www.rpgsite.net/guide/16941-suikoden-1-recruitment-guide-all-108-recruitable-characters-how-to-get-them", "note": "Suikoden: recruiting all 108 Stars by talking or side content, special ending" },
+      { "url": "https://www.prydwen.gg/star-rail/guides/gacha-system", "note": "Honkai: Star Rail: Warp costs, 90 pull hard pity, 50/50 on limited banners" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.collect.acquire.smtv-dragonquestmonsters",
+    "axis": "collect.acquire",
+    "options": [
+      {
+        "pole": "earned",
+        "game": "Shin Megami Tensei V",
+        "year": 2021,
+        "how": "You talk demons into joining mid-battle, answering to suit each one's personality; only demons below your level will sign on."
+      },
+      {
+        "pole": "chance",
+        "game": "Dragon Quest Monsters",
+        "year": 1998,
+        "how": "New monsters come from breeding a pedigree with a mate: the pair decides the species and offspring stats average the parents."
+      }
+    ],
+    "tags": { "genres": ["rpg"], "platforms": ["console", "handheld", "pc"], "era": "pre2000", "indie": false },
+    "sources": [
+      { "url": "https://www.rpgsite.net/feature/11952-shin-megami-tensei-v-tips-for-demon-negotiating", "note": "Shin Megami Tensei V: demon negotiation by personality, level limit" },
+      { "url": "https://dragon-quest.org/wiki/Breeding", "note": "Dragon Quest Monsters: breeding pedigree and mate, offspring by recipe" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.collect.acquire.pikmin-puzzleanddragons",
+    "axis": "collect.acquire",
+    "options": [
+      {
+        "pole": "earned",
+        "game": "Pikmin",
+        "year": 2001,
+        "how": "More Pikmin come from carrying pellets and objects back to the Onion matching the carriers' type, so you grow the army you work for."
+      },
+      {
+        "pole": "chance",
+        "game": "Puzzle & Dragons",
+        "year": 2012,
+        "how": "Monsters come from the Rare Egg Machine, a random pull paid in Magic Stones, with rotating Godfest lineups to chase."
+      }
+    ],
+    "tags": { "genres": ["strategy", "puzzle", "rpg"], "platforms": ["console", "mobile"], "era": "2000s", "indie": false },
+    "sources": [
+      { "url": "https://pikminwiki.com/Carry", "note": "Pikmin: carried objects go to the Onion matching most carriers' type" },
+      { "url": "https://www.puzzleanddragons.us/single-post/5-magic-stones-fest-exclusive-rare-egg-machine", "note": "Puzzle & Dragons: Rare Egg Machine pulls paid in Magic Stones" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.collect.roster.monsterrancher-pokemonredblue",
+    "axis": "collect.roster",
+    "options": [
+      {
+        "pole": "few",
+        "game": "Monster Rancher",
+        "year": 1997,
+        "how": "You raise one monster at a time, generated from a CD, through weekly training while watching its fatigue and limited lifespan."
+      },
+      {
+        "pole": "many",
+        "game": "Pokemon Red and Blue",
+        "year": 1996,
+        "how": "151 species fill the Pokedex, and completing it, trading for version exclusives, is the game's stated long goal."
+      }
+    ],
+    "tags": { "genres": ["rpg", "simulation"], "platforms": ["console", "handheld"], "era": "pre2000", "indie": false },
+    "sources": [
+      { "url": "https://www.gamespot.com/monster-rancher/reviews/monster-rancher-review-2548459/", "note": "Monster Rancher: monsters generated from CDs and raised through training" },
+      { "url": "https://www.legendcup.com/faqmr1walkthrough.php", "note": "Monster Rancher: gold and lifespan as the two budgets" },
+      { "url": "https://pokemondb.net/pokedex/game/red-blue-yellow", "note": "Pokemon Red and Blue: Kanto Pokedex of 151 Pokemon" },
+      { "url": "https://strategywiki.org/wiki/Pok%C3%A9mon_Red_and_Blue/Completing_the_Pok%C3%A9dex", "note": "Pokemon Red and Blue: completing the Pokedex requires trading" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.collect.roster.digimonworld-dragonquestmonsters",
+    "axis": "collect.roster",
+    "options": [
+      {
+        "pole": "few",
+        "game": "Digimon World",
+        "year": 1999,
+        "how": "You raise a single partner: feed it, train it, let it rest and get it to a toilet; care mistakes shape its digivolution until it fades."
+      },
+      {
+        "pole": "many",
+        "game": "Dragon Quest Monsters",
+        "year": 1998,
+        "how": "Breeding pairs unlocks species after species by pedigree and recipe, so the run is a long hunt across a large monster list."
+      }
+    ],
+    "tags": { "genres": ["rpg", "simulation"], "platforms": ["console", "handheld"], "era": "pre2000", "indie": false },
+    "sources": [
+      { "url": "https://www.giantbomb.com/games/3030-3899/", "note": "Digimon World: raising one partner, feeding, toilet, digivolution by care, lifespan" },
+      { "url": "https://dragon-quest.org/wiki/Dragon_Quest_Monsters", "note": "Dragon Quest Monsters: monster breeding to obtain new species" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.collect.roster.octopath-temtem",
+    "axis": "collect.roster",
+    "options": [
+      {
+        "pole": "few",
+        "game": "Octopath Traveler",
+        "year": 2018,
+        "how": "Eight travelers, each with a four chapter story of their own; four fight at once, and you get to know each one through their arc."
+      },
+      {
+        "pole": "many",
+        "game": "Temtem",
+        "year": 2020,
+        "how": "Temtem are caught with TemCards and stored in the TemDeck beyond your squad of six, with a large species list to fill."
+      }
+    ],
+    "tags": { "genres": ["rpg"], "platforms": ["console", "pc"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://www.pcgamer.com/octopath-traveler-pc-review", "note": "Octopath Traveler: eight travelers, four in the party at once" },
+      { "url": "https://www.engadget.com/2018/07/12/octopath-traveler-review-switch-rpg/", "note": "Octopath Traveler: eight stories of four chapters each" },
+      { "url": "https://temtem.fandom.com/wiki/Taming", "note": "Temtem: TemCards capture Temtem, extras go to the TemDeck" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.collect.roster.ffx-persona5",
+    "axis": "collect.roster",
+    "options": [
+      {
+        "pole": "few",
+        "game": "Final Fantasy X",
+        "year": 2001,
+        "how": "A handful of aeons, each earned by clearing a temple's Cloister of Trials, with a fixed identity such as Ifrit's Meteor Strike."
+      },
+      {
+        "pole": "many",
+        "game": "Persona 5",
+        "year": 2016,
+        "how": "Personas are fused in the Velvet Room and registered in the Compendium, where any registered Persona can be bought back later."
+      }
+    ],
+    "tags": { "genres": ["rpg"], "platforms": ["console", "pc"], "era": "2000s", "indie": false },
+    "sources": [
+      { "url": "https://gamerant.com/final-fantasy-x-how-to-unlock-every-aeon/", "note": "Final Fantasy X: aeons gained by clearing each temple's Cloister of Trials" },
+      { "url": "https://finalfantasy.fandom.com/wiki/Ifrit_(Final_Fantasy_X)", "note": "Final Fantasy X: Ifrit and Meteor Strike" },
+      { "url": "https://player.one/persona-5-fusion-guide-tips-mastering-velvet-room-592057", "note": "Persona 5: fusion, Compendium registration and resummoning" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.collect.roster.darkestdungeon-cassettebeasts",
+    "axis": "collect.roster",
+    "options": [
+      {
+        "pole": "few",
+        "game": "Darkest Dungeon",
+        "year": 2016,
+        "how": "A capped roster of heroes (12 after the first Barracks upgrade), each rolled with personal quirks, so you know who you send down."
+      },
+      {
+        "pole": "many",
+        "game": "Cassette Beasts",
+        "year": 2023,
+        "how": "120 monster forms to record, and any two can fuse into a unique creature, giving over 14,000 combinations to find."
+      }
+    ],
+    "tags": { "genres": ["rpg", "strategy"], "platforms": ["pc", "console"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://darkestdungeon.wiki.gg/wiki/Stage_Coach", "note": "Darkest Dungeon: roster cap from Barracks upgrades, recruits rolled with quirks" },
+      { "url": "https://www.pcgamer.com/pokemon-fusion-style-rpg-revealed-by-former-stardew-valley-devs/", "note": "Cassette Beasts: 120 forms, any two can fuse" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.collect.roster.spiritfarer-ninokuni",
+    "axis": "collect.roster",
+    "options": [
+      {
+        "pole": "few",
+        "game": "Spiritfarer",
+        "year": 2020,
+        "how": "A small crew of spirits rides your boat, each with a favorite food, quests and a house you build, until you take them to the Everdoor."
+      },
+      {
+        "pole": "many",
+        "game": "Ni no Kuni: Wrath of the White Witch",
+        "year": 2011,
+        "how": "Over 300 familiars across 14 genera can be tamed, so building and evolving a varied stable is a long collecting goal."
+      }
+    ],
+    "tags": { "genres": ["simulation", "rpg"], "platforms": ["pc", "console"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://www.imore.com/spiritfarer-review", "note": "Spiritfarer: managing spirit moods by feeding, talking, quests and hugs" },
+      { "url": "https://www.thegamer.com/spiritfarer-spirit-location-perks-likes-dislikes/", "note": "Spiritfarer: each spirit's favorite food and likes" },
+      { "url": "https://primagames.com/news/familiar-genuses-introduction", "note": "Ni no Kuni: 300 plus familiars in 14 genera" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.collect.bond.persona5-blazingblade",
+    "axis": "collect.bond",
+    "options": [
+      {
+        "pole": "tools",
+        "game": "Persona 5",
+        "year": 2016,
+        "how": "Personas are fused away into new ones for better skills; the Compendium can buy any registered one back, so none is precious."
+      },
+      {
+        "pole": "individuals",
+        "game": "Fire Emblem: The Blazing Blade",
+        "year": 2003,
+        "how": "Each recruit is a named character with supports and a personal ending, and one who falls in battle is gone for good."
+      }
+    ],
+    "tags": { "genres": ["rpg", "strategy"], "platforms": ["console", "handheld", "pc"], "era": "2000s", "indie": false },
+    "sources": [
+      { "url": "https://player.one/persona-5-fusion-guide-tips-mastering-velvet-room-592057", "note": "Persona 5: fused Personas are lost, registered ones can be repurchased" },
+      { "url": "https://fireemblemwiki.org/wiki/Death", "note": "Fire Emblem: The Blazing Blade: units reduced to zero HP die permanently" },
+      { "url": "https://fireemblemwiki.org/wiki/Fire_Emblem:_The_Blazing_Blade", "note": "Fire Emblem: The Blazing Blade: supports and individual character endings" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.collect.bond.slimerancher-cultofthelamb",
+    "axis": "collect.bond",
+    "options": [
+      {
+        "pole": "tools",
+        "game": "Slime Rancher",
+        "year": 2016,
+        "how": "Slimes are livestock by type: you pen them and feed them for plorts, and any slime of a kind does the same job."
+      },
+      {
+        "pole": "individuals",
+        "game": "Cult of the Lamb",
+        "year": 2022,
+        "how": "Each follower has a name, traits and a loyalty level that rises with blessings and sermons; neglected ones turn dissenter."
+      }
+    ],
+    "tags": { "genres": ["simulation", "action"], "platforms": ["pc", "console"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://slimerancher.fandom.com/wiki/Plort_Market", "note": "Slime Rancher: slimes fed for plorts sold by type" },
+      { "url": "https://primagames.com/gaming/cult-of-the-lamb-follower-loyalty-dissent-leveling-guide", "note": "Cult of the Lamb: loyalty, dissenters and leveling" },
+      { "url": "https://cult-of-the-lamb.fandom.com/wiki/Follower_traits", "note": "Cult of the Lamb: per-follower traits" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.collect.bond.overlord-monsterrancher",
+    "axis": "collect.bond",
+    "options": [
+      {
+        "pole": "tools",
+        "game": "Overlord",
+        "year": 2007,
+        "how": "You command a horde of minions by type, sending them to smash, steal and fight; losses are refilled, not mourned."
+      },
+      {
+        "pole": "individuals",
+        "game": "Monster Rancher",
+        "year": 1997,
+        "how": "Your one monster has its own random lifespan and grows tired and disobedient if overtrained, so you raise it like a pet."
+      }
+    ],
+    "tags": { "genres": ["action", "strategy", "simulation"], "platforms": ["pc", "console"], "era": "pre2000", "indie": false },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/11450/", "note": "Overlord: control a horde of minions to smash, destroy, kill and steal" },
+      { "url": "https://www.gamespot.com/monster-rancher/reviews/monster-rancher-review-2548459/", "note": "Monster Rancher: training, fatigue and disobedience" },
+      { "url": "https://legendcup.com/MRM/discus/messages/10/33978e98.php", "note": "Monster Rancher: lifespan varies per monster" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.collect.bond.pikmin4-suikoden",
+    "axis": "collect.bond",
+    "options": [
+      {
+        "pole": "tools",
+        "game": "Pikmin 4",
+        "year": 2023,
+        "how": "Pikmin are grown at Onions by type and picked for their traits (Ice, Glow and seven more); any one of a type is as good as another."
+      },
+      {
+        "pole": "individuals",
+        "game": "Suikoden",
+        "year": 1995,
+        "how": "Each of the 108 Stars is a named character with a recruitment story, and some can die in major battles and be lost for good."
+      }
+    ],
+    "tags": { "genres": ["strategy", "rpg"], "platforms": ["console"], "era": "pre2000", "indie": false },
+    "sources": [
+      { "url": "https://www.pikminwiki.com/Pikmin_4", "note": "Pikmin 4: Onions grow Pikmin by type, nine types including Ice and Glow" },
+      { "url": "https://www.rpgsite.net/guide/16978-suikoden-walkthrough-where-to-go-all-recruits-achievements-missables-step-by-step-guide", "note": "Suikoden: named recruits, some can die in major battles" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.collect.bond.smtv-digimonworld",
+    "axis": "collect.bond",
+    "options": [
+      {
+        "pole": "tools",
+        "game": "Shin Megami Tensei V",
+        "year": 2021,
+        "how": "Demons are fusion fodder: two combine into a new one and Essences pass skills around, so the party is rebuilt constantly."
+      },
+      {
+        "pole": "individuals",
+        "game": "Digimon World",
+        "year": 1999,
+        "how": "Your one partner depends on your daily care, evolves by how well you raised it, and fades back to an egg when it dies of age."
+      }
+    ],
+    "tags": { "genres": ["rpg", "simulation"], "platforms": ["console", "handheld", "pc"], "era": "pre2000", "indie": false },
+    "sources": [
+      { "url": "https://gematsu.com/2021/09/shin-megami-tensei-v-details-shoei-yakumo-nuwa-abdiel-negotiation-fusion-and-skill-stat-building", "note": "Shin Megami Tensei V: demon fusion and Demon Essences" },
+      { "url": "https://www.giantbomb.com/games/3030-3899/", "note": "Digimon World: partner care, care mistakes and lifespan" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.collect.bond.palworld-spiritfarer",
+    "axis": "collect.bond",
+    "options": [
+      {
+        "pole": "tools",
+        "game": "Palworld",
+        "year": 2024,
+        "how": "Pals are swapped in and out at the Palbox by work suitability; you pick the right type for a station like equipment."
+      },
+      {
+        "pole": "individuals",
+        "game": "Spiritfarer",
+        "year": 2020,
+        "how": "Every spirit is a person with a story, food likes and dislikes and a mood you tend with hugs, until they ask to go to the Everdoor."
+      }
+    ],
+    "tags": { "genres": ["survival", "simulation"], "platforms": ["pc", "console"], "era": "2020s", "indie": true },
+    "sources": [
+      { "url": "https://palworld.wiki.gg/wiki/Work", "note": "Palworld: work suitabilities and assigning Pals at base" },
+      { "url": "https://shacknews.com/article/138447/assign-pals-base-palworld", "note": "Palworld: the Palbox swaps any Pal for another" },
+      { "url": "https://www.imore.com/spiritfarer-review", "note": "Spiritfarer: moods, favorite foods, hugs and the Everdoor" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  }
+]

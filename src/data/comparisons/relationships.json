@@ -1,1 +1,589 @@
-[]
+[
+  {
+    "id": "cmp.social.model.coralisland-masseffect2",
+    "axis": "social.model",
+    "options": [
+      {
+        "pole": "meters",
+        "game": "Coral Island",
+        "year": 2023,
+        "how": "Gifts and good items fill a heart meter with each villager; dating opens at 8 hearts with a Locket, marriage at 10 with a ring."
+      },
+      {
+        "pole": "arcs",
+        "game": "Mass Effect 2",
+        "year": 2010,
+        "how": "Each squadmate has an authored loyalty mission; finishing it, and the choices inside it, decides whether they are loyal."
+      }
+    ],
+    "tags": { "genres": ["simulation", "rpg", "shooter"], "platforms": ["pc", "console"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://primagames.com/gaming/how-to-get-married-in-coral-island", "note": "Coral Island: hearts from gifts, 8 hearts and Locket to date, 10 hearts to propose" },
+      { "url": "https://www.gamespot.com/articles/coral-island-romance-options-and-their-favorite-gifts/1100-6519216/", "note": "Coral Island: romance candidates and favorite gifts" },
+      { "url": "https://www.gamesradar.com/mass-effect-2-loyalty-guide", "note": "Mass Effect 2: loyalty missions, some can be failed by choices" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.social.model.sims2-witcher3",
+    "axis": "social.model",
+    "options": [
+      {
+        "pole": "meters",
+        "game": "The Sims 2",
+        "year": 2004,
+        "how": "Every interaction moves a daily and a lifetime relationship score; daily scores decay, and romance needs a high lifetime score."
+      },
+      {
+        "pole": "arcs",
+        "game": "The Witcher 3: Wild Hunt",
+        "year": 2015,
+        "how": "Romance with Yennefer or Triss runs through authored quest scenes and a few key dialogue choices; courting both leaves Geralt alone."
+      }
+    ],
+    "tags": { "genres": ["simulation", "rpg"], "platforms": ["pc", "console"], "era": "2000s", "indie": false },
+    "sources": [
+      { "url": "https://strategywiki.org/wiki/The_Sims_2/Social_Interactions", "note": "The Sims 2: daily and lifetime relationship scores, daily decay" },
+      { "url": "https://www.pcgamer.com/the-witcher-3-romances/", "note": "The Witcher 3: romance options and how they are unlocked" },
+      { "url": "https://www.gamesradar.com/witcher-3-romance-yennefer-triss-keira-shani-syanna", "note": "The Witcher 3: committing to one partner, both leads to ending alone" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.social.model.portia-citizensleeper",
+    "axis": "social.model",
+    "options": [
+      {
+        "pole": "meters",
+        "game": "My Time at Portia",
+        "year": 2019,
+        "how": "Chatting, requests, gifts and dates raise a relationship level with each townsperson, from stranger up to friend and partner."
+      },
+      {
+        "pole": "arcs",
+        "game": "Citizen Sleeper",
+        "year": 2022,
+        "how": "People like Sabine and Lem have written arcs that advance through the drives you choose to follow, not a friendship score."
+      }
+    ],
+    "tags": { "genres": ["simulation", "rpg", "narrative"], "platforms": ["pc", "console"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/666140/", "note": "My Time at Portia: make friends, complete requests, exchange gifts, go on dates" },
+      { "url": "https://store.steampowered.com/app/1578650/", "note": "Citizen Sleeper: follow drives not quests, characters with their own histories" },
+      { "url": "https://www.destructoid.com/reviews/citizen-sleeper-review-pc-steam-game-pass/", "note": "Citizen Sleeper: Sabine, Lem and Ankhita arcs across stories" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.social.model.animalcrossing-dreamdaddy",
+    "axis": "social.model",
+    "options": [
+      {
+        "pole": "meters",
+        "game": "Animal Crossing",
+        "year": 2001,
+        "how": "Each villager keeps a hidden friendship number that letters and attached gifts raise, with wrapped gifts counting extra."
+      },
+      {
+        "pole": "arcs",
+        "game": "Dream Daddy: A Dad Dating Simulator",
+        "year": 2017,
+        "how": "Each of seven dads has an authored date path with choices, mini games and several endings of its own."
+      }
+    ],
+    "tags": { "genres": ["simulation", "narrative"], "platforms": ["console", "pc"], "era": "2000s", "indie": true },
+    "sources": [
+      { "url": "https://nookipedia.com/wiki/Friendship", "note": "Animal Crossing: hidden friendship scale, letters and wrapped gifts raise it" },
+      { "url": "https://store.steampowered.com/app/654880/", "note": "Dream Daddy: date paths, multiple endings per Dad" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.social.model.sunhaven-coffeetalk",
+    "axis": "social.model",
+    "options": [
+      {
+        "pole": "meters",
+        "game": "Sun Haven",
+        "year": 2023,
+        "how": "Gifts, dialogue, quests and dates build relationships with 23 marriage candidates, and the spouse bond must be kept up after."
+      },
+      {
+        "pole": "arcs",
+        "game": "Coffee Talk",
+        "year": 2020,
+        "how": "Each regular's story is written in advance and branches by the drinks you serve, not by dialogue picks; no affinity score."
+      }
+    ],
+    "tags": { "genres": ["simulation", "rpg", "narrative"], "platforms": ["pc", "console"], "era": "2020s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/1432860/", "note": "Sun Haven: marriage candidates through gifts, dialogue, events, quests, dates" },
+      { "url": "https://store.steampowered.com/app/914800/", "note": "Coffee Talk: branches determined by how you serve customers, not dialogue options" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.social.model.baldursgate3-hatofulboyfriend",
+    "axis": "social.model",
+    "options": [
+      {
+        "pole": "meters",
+        "game": "Baldur's Gate 3",
+        "year": 2023,
+        "how": "Each companion holds an approval number that choices nudge by 1, 5 or 10; romance needs enough of it, and -50 makes them leave."
+      },
+      {
+        "pole": "arcs",
+        "game": "Hatoful Boyfriend",
+        "year": 2011,
+        "how": "A visual novel: who you spend time with between classes picks a suitor's written route and its ending."
+      }
+    ],
+    "tags": { "genres": ["rpg", "narrative"], "platforms": ["pc", "console"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://bg3.wiki/wiki/Approval", "note": "Baldur's Gate 3: approval values, romance thresholds, leaving at -50" },
+      { "url": "https://store.steampowered.com/app/310080/", "note": "Hatoful Boyfriend: visual novel dating sim, spend time with suitors between classes, endings" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.social.romance.acnh-coralisland",
+    "axis": "social.romance",
+    "options": [
+      {
+        "pole": "none",
+        "game": "Animal Crossing: New Horizons",
+        "year": 2020,
+        "how": "Friendship points from daily talks, gifts and favors unlock catchphrase requests and framed photos; villagers never date you."
+      },
+      {
+        "pole": "romance",
+        "game": "Coral Island",
+        "year": 2023,
+        "how": "Marriage candidates can be dated with a Locket at 8 hearts and wed with a ring at 10, after their final heart events."
+      }
+    ],
+    "tags": { "genres": ["simulation"], "platforms": ["console", "pc"], "era": "2020s", "indie": true },
+    "sources": [
+      { "url": "https://nookipedia.com/wiki/Friendship", "note": "Animal Crossing: New Horizons: friendship points and their unlocks, no romance" },
+      { "url": "https://primagames.com/gaming/how-to-get-married-in-coral-island", "note": "Coral Island: Locket to date, ring to marry" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.social.romance.xenoblade-feawakening",
+    "axis": "social.romance",
+    "options": [
+      {
+        "pole": "none",
+        "game": "Xenoblade Chronicles",
+        "year": 2010,
+        "how": "Affinity between party members rises in battle and with gifts, unlocking Heart-to-Hearts and skill links, all as friendship."
+      },
+      {
+        "pole": "romance",
+        "game": "Fire Emblem Awakening",
+        "year": 2012,
+        "how": "Pairs that fight together raise supports up to S rank, where they marry and some later bring a child unit into the army."
+      }
+    ],
+    "tags": { "genres": ["rpg", "strategy"], "platforms": ["console", "handheld"], "era": "2010s", "indie": false },
+    "sources": [
+      { "url": "https://www.imore.com/xenoblade-chronicles-definitive-edition-affinity-guide", "note": "Xenoblade Chronicles: affinity, Heart-to-Hearts and skill links" },
+      { "url": "https://fireemblemwiki.org/wiki/Support", "note": "Fire Emblem Awakening: S supports lead to child units" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.social.romance.ooblets-portia",
+    "axis": "social.romance",
+    "options": [
+      {
+        "pole": "none",
+        "game": "Ooblets",
+        "year": 2022,
+        "how": "Friendship with townies grows by talking daily and filling their item requests; the developers left romance out on purpose."
+      },
+      {
+        "pole": "romance",
+        "game": "My Time at Portia",
+        "year": 2019,
+        "how": "Gifts and dates raise relationships until a townsperson can become your partner, so romance runs on top of friendship."
+      }
+    ],
+    "tags": { "genres": ["simulation"], "platforms": ["pc", "console"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://www.gamepressure.com/newsroom/can-you-romance-in-ooblets-answered/ze60ce", "note": "Ooblets: no romance, friendship from requests and daily talks" },
+      { "url": "https://www.siliconera.com/ooblets-friendships-can-happen-rather-easily/", "note": "Ooblets: friendship mechanics" },
+      { "url": "https://store.steampowered.com/app/666140/", "note": "My Time at Portia: exchange gifts, go on dates, romance" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.social.romance.dreamlightvalley-runefactory4",
+    "axis": "social.romance",
+    "options": [
+      {
+        "pole": "none",
+        "game": "Disney Dreamlight Valley",
+        "year": 2023,
+        "how": "Each character has ten friendship levels raised by talks, three favorite gifts a day and hangouts; nobody can be dated."
+      },
+      {
+        "pole": "romance",
+        "game": "Rune Factory 4",
+        "year": 2012,
+        "how": "Townsfolk become friends or more than friends; marriage candidates can be courted and wed alongside farming and dungeons."
+      }
+    ],
+    "tags": { "genres": ["simulation", "rpg"], "platforms": ["console", "pc", "handheld"], "era": "2010s", "indie": false },
+    "sources": [
+      { "url": "https://www.gamespot.com/articles/disney-dreamlight-valley-friendship-guide-how-to-level-up-quickly/1100-6508169/", "note": "Disney Dreamlight Valley: friendship levels, favorite gifts" },
+      { "url": "https://twinfinite.net/guides/is-there-romance-in-disney-dreamlight-valley-answered/", "note": "Disney Dreamlight Valley: no romance with NPCs" },
+      { "url": "https://store.steampowered.com/app/1580240/", "note": "Rune Factory 4 Special: friends or more than friends, marriage candidates" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.social.romance.animalcrossing-sims2",
+    "axis": "social.romance",
+    "options": [
+      {
+        "pole": "none",
+        "game": "Animal Crossing",
+        "year": 2001,
+        "how": "Villagers like or dislike you on a hidden scale fed by letters and gifts, and may move away; there is no dating at all."
+      },
+      {
+        "pole": "romance",
+        "game": "The Sims 2",
+        "year": 2004,
+        "how": "Romantic interactions need a high lifetime relationship score, and most actions that raise lifetime score are romantic ones."
+      }
+    ],
+    "tags": { "genres": ["simulation"], "platforms": ["console", "pc"], "era": "2000s", "indie": false },
+    "sources": [
+      { "url": "https://nookipedia.com/wiki/Friendship", "note": "Animal Crossing: hidden friendship scale, positive is friendship, negative dislike" },
+      { "url": "https://nookipedia.com/wiki/Moving", "note": "Animal Crossing: villagers move in and out" },
+      { "url": "https://strategywiki.org/wiki/The_Sims_2/Social_Interactions", "note": "The Sims 2: lifetime score and romantic interactions" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.social.romance.cozygrove-faefarm",
+    "axis": "social.romance",
+    "options": [
+      {
+        "pole": "none",
+        "game": "Cozy Grove",
+        "year": 2021,
+        "how": "You befriend ghost bears through daily quests, and rising friendship reveals each bear's past; the bonds are purely friendly."
+      },
+      {
+        "pole": "romance",
+        "game": "Fae Farm",
+        "year": 2023,
+        "how": "Friendships with Azoria's residents can turn into romance through dates, ending in a wedding at Town Hall."
+      }
+    ],
+    "tags": { "genres": ["simulation"], "platforms": ["pc", "console", "mobile"], "era": "2020s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/1458100/", "note": "Cozy Grove: befriend spirits, synced to real world time" },
+      { "url": "https://www.cubed3.com/games/reviews/nintendo-switch/cozy-grove", "note": "Cozy Grove: friendship levels reveal each bear's past" },
+      { "url": "https://store.steampowered.com/app/2230110/", "note": "Fae Farm: romance through dates, marriage at Town Hall" }
+    ],
+    "verification": { "status": "unverified", "checkedAt": "2026-12-13", "by": "claude-code" },
+    "note": "Cozy Grove lacking romance was not confirmed by a source this session."
+  },
+  {
+    "id": "cmp.social.payoff.witcher3-feawakening",
+    "axis": "social.payoff",
+    "options": [
+      {
+        "pole": "story",
+        "game": "The Witcher 3: Wild Hunt",
+        "year": 2015,
+        "how": "The romance pays off in the epilogue: commit to Yennefer and you retire together, commit to Triss and you settle in Kovir."
+      },
+      {
+        "pole": "mechanical",
+        "game": "Fire Emblem Awakening",
+        "year": 2012,
+        "how": "Support rank with paired and adjacent allies adds hit, avoid, crit and crit avoid, so friendships are a combat stat."
+      }
+    ],
+    "tags": { "genres": ["rpg", "strategy"], "platforms": ["pc", "console", "handheld"], "era": "2010s", "indie": false },
+    "sources": [
+      { "url": "https://www.gamesradar.com/witcher-3-romance-yennefer-triss-keira-shani-syanna", "note": "The Witcher 3: romance decides the epilogue partner" },
+      { "url": "https://fireemblemwiki.org/wiki/Support", "note": "Fire Emblem Awakening: supports boost hit, avoid, crit and crit avoid" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.social.payoff.dreamdaddy-blazingblade",
+    "axis": "social.payoff",
+    "options": [
+      {
+        "pole": "story",
+        "game": "Dream Daddy: A Dad Dating Simulator",
+        "year": 2017,
+        "how": "Dates pay off in story only: your choices on each dad's path decide which of his endings you see."
+      },
+      {
+        "pole": "mechanical",
+        "game": "Fire Emblem: The Blazing Blade",
+        "year": 2003,
+        "how": "Ranked supports between two units take effect within three spaces in battle, so who you pair up changes the fight."
+      }
+    ],
+    "tags": { "genres": ["narrative", "strategy", "rpg"], "platforms": ["pc", "console", "handheld"], "era": "2000s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/654880/", "note": "Dream Daddy: multiple endings per Dad" },
+      { "url": "https://fireemblemwiki.org/wiki/Support", "note": "Fire Emblem: The Blazing Blade: ranked two-way supports active within three spaces" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.social.payoff.monsterprom-xenoblade",
+    "axis": "social.payoff",
+    "options": [
+      {
+        "pole": "story",
+        "game": "Monster Prom",
+        "year": 2018,
+        "how": "Every choice serves one question: does your crush say yes before prom, which picks the ending scene you get."
+      },
+      {
+        "pole": "mechanical",
+        "game": "Xenoblade Chronicles",
+        "year": 2010,
+        "how": "Higher affinity between two party members opens more Skill Links, letting them share skills with each other."
+      }
+    ],
+    "tags": { "genres": ["narrative", "party", "rpg"], "platforms": ["pc", "console", "handheld"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/743450/", "note": "Monster Prom: 3 weeks to get a date to prom, lovers and losers" },
+      { "url": "https://www.imore.com/xenoblade-chronicles-definitive-edition-affinity-guide", "note": "Xenoblade Chronicles: affinity unlocks Skill Links" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.social.payoff.coffeetalk-feengage",
+    "axis": "social.payoff",
+    "options": [
+      {
+        "pole": "story",
+        "game": "Coffee Talk",
+        "year": 2020,
+        "how": "Serving the right drinks pays off only in how each customer's story turns out, such as the elf and succubus love story."
+      },
+      {
+        "pole": "mechanical",
+        "game": "Fire Emblem Engage",
+        "year": 2023,
+        "how": "Bond level with an Emblem raises stat bonuses and sync skills and lets the unit spend SP to inherit that Emblem's skills."
+      }
+    ],
+    "tags": { "genres": ["narrative", "strategy", "rpg"], "platforms": ["pc", "console"], "era": "2020s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/914800/", "note": "Coffee Talk: branching stories decided by how you serve customers" },
+      { "url": "https://fireemblemwiki.org/wiki/Bond_level", "note": "Fire Emblem Engage: bond level gives stat bonuses, sync skills, skill inheritance" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.social.payoff.masseffect2-arknights",
+    "axis": "social.payoff",
+    "options": [
+      {
+        "pole": "story",
+        "game": "Mass Effect 2",
+        "year": 2010,
+        "how": "Earning a squadmate's loyalty pays off in the suicide mission: loyal crew are far likelier to survive the finale."
+      },
+      {
+        "pole": "mechanical",
+        "game": "Arknights",
+        "year": 2019,
+        "how": "Each operator's Trust meter rises from clears and base duty and grants HP and ATK bonuses, maxing out at 100 percent."
+      }
+    ],
+    "tags": { "genres": ["rpg", "shooter", "strategy"], "platforms": ["pc", "console", "mobile"], "era": "2010s", "indie": false },
+    "sources": [
+      { "url": "https://www.gamesradar.com/mass-effect-2-loyalty-guide", "note": "Mass Effect 2: loyalty raises survival odds in the Suicide Mission" },
+      { "url": "https://www.rpgsite.net/feature/11118-mass-effect-2-suicide-mission-choices-how-to-make-sure-everyone-lives-to-get-the-best-ending", "note": "Mass Effect 2: non-loyal squadmates die first" },
+      { "url": "https://arknights.wiki.gg/wiki/Trust", "note": "Arknights: Trust raised by operations and RIIC, gives attribute bonuses" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.social.payoff.baldursgate3-ooblets",
+    "axis": "social.payoff",
+    "options": [
+      {
+        "pole": "story",
+        "game": "Baldur's Gate 3",
+        "year": 2023,
+        "how": "High approval opens romance and some personal quest outcomes, while very low approval makes a companion walk out."
+      },
+      {
+        "pole": "mechanical",
+        "game": "Ooblets",
+        "year": 2022,
+        "how": "Friendship ranks pay out stickers, seeds, clothing, furniture and ooblet accessories instead of romance or story scenes."
+      }
+    ],
+    "tags": { "genres": ["rpg", "simulation"], "platforms": ["pc", "console"], "era": "2020s", "indie": true },
+    "sources": [
+      { "url": "https://bg3.wiki/wiki/Approval", "note": "Baldur's Gate 3: approval gates romance and personal quest outcomes" },
+      { "url": "https://www.gamepressure.com/newsroom/can-you-romance-in-ooblets-answered/ze60ce", "note": "Ooblets: friendship rank rewards, no romance" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.social.time.dreamlightvalley-persona3reload",
+    "axis": "social.time",
+    "options": [
+      {
+        "pole": "free",
+        "game": "Disney Dreamlight Valley",
+        "year": 2023,
+        "how": "Any villager can be chatted with, gifted or taken along any day, so you raise every friendship at your own pace."
+      },
+      {
+        "pole": "scarce",
+        "game": "Persona 3 Reload",
+        "year": 2024,
+        "how": "Each day is a slot you spend on one activity, so forging a bond with one character means not seeing the others that day."
+      }
+    ],
+    "tags": { "genres": ["simulation", "rpg"], "platforms": ["pc", "console", "handheld"], "era": "2020s", "indie": false },
+    "sources": [
+      { "url": "https://www.gamespot.com/articles/disney-dreamlight-valley-friendship-guide-how-to-level-up-quickly/1100-6508169/", "note": "Disney Dreamlight Valley: daily talks, gifts and hangouts raise friendship" },
+      { "url": "https://store.steampowered.com/app/2161700/", "note": "Persona 3 Reload: choose how to spend each day, forging bonds" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.social.time.acnh-monsterprom",
+    "axis": "social.time",
+    "options": [
+      {
+        "pole": "free",
+        "game": "Animal Crossing: New Horizons",
+        "year": 2020,
+        "how": "Every villager can be greeted and gifted each day with no deadline; friendship just accrues while you play."
+      },
+      {
+        "pole": "scarce",
+        "game": "Monster Prom",
+        "year": 2018,
+        "how": "Only 3 weeks of turns before prom, shared with rival players, so every hangout spent on one crush is lost for the others."
+      }
+    ],
+    "tags": { "genres": ["simulation", "narrative", "party"], "platforms": ["console", "pc"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://nookipedia.com/wiki/Friendship", "note": "Animal Crossing: New Horizons: daily talk and gifts raise friendship" },
+      { "url": "https://store.steampowered.com/app/743450/", "note": "Monster Prom: 3 weeks before prom, one to four competing players" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.social.time.fieldsofmistria-threehouses",
+    "axis": "social.time",
+    "options": [
+      {
+        "pole": "free",
+        "game": "Fields of Mistria",
+        "year": 2024,
+        "how": "Twelve marriage candidates live in town alongside your farming, mining and fishing; you court whoever you like whenever."
+      },
+      {
+        "pole": "scarce",
+        "game": "Fire Emblem: Three Houses",
+        "year": 2019,
+        "how": "Each chapter is a calendar month of teaching weekdays; only weekends let you roam, share meals and talk to students."
+      }
+    ],
+    "tags": { "genres": ["simulation", "strategy", "rpg"], "platforms": ["pc", "console"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/2142790/", "note": "Fields of Mistria: 12 marriage candidates, farm, fish, mine and craft" },
+      { "url": "https://fireemblemwiki.org/wiki/Fire_Emblem:_Three_Houses", "note": "Fire Emblem: Three Houses: monthly calendar, weekdays teaching, weekends free time" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.social.time.sunhaven-citizensleeper",
+    "axis": "social.time",
+    "options": [
+      {
+        "pole": "free",
+        "game": "Sun Haven",
+        "year": 2023,
+        "how": "Candidates across four towns can be gifted, talked to and dated as you please; nothing on a clock closes a relationship."
+      },
+      {
+        "pole": "scarce",
+        "game": "Citizen Sleeper",
+        "year": 2022,
+        "how": "Each cycle gives a few dice to spend; helping one person means another's clock ticks on, and some clocks run out."
+      }
+    ],
+    "tags": { "genres": ["simulation", "rpg", "narrative"], "platforms": ["pc", "console"], "era": "2020s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/1432860/", "note": "Sun Haven: 23 marriage candidates across four towns, gifts, dialogue, dates" },
+      { "url": "https://store.steampowered.com/app/1578650/", "note": "Citizen Sleeper: dice assigned each cycle, clocks tick toward danger" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.social.time.faefarm-persona4golden",
+    "axis": "social.time",
+    "options": [
+      {
+        "pole": "free",
+        "game": "Fae Farm",
+        "year": 2023,
+        "how": "Residents of Azoria can be befriended and dated any day alongside farming; no calendar forces a choice of who to see."
+      },
+      {
+        "pole": "scarce",
+        "game": "Persona 4 Golden",
+        "year": 2012,
+        "how": "After school and evening slots on a fixed calendar limit how many Social Links you can rank up before the year ends."
+      }
+    ],
+    "tags": { "genres": ["simulation", "rpg"], "platforms": ["pc", "console", "handheld"], "era": "2010s", "indie": false },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/2230110/", "note": "Fae Farm: friendships, dates and marriage" },
+      { "url": "https://store.steampowered.com/app/1113000/", "note": "Persona 4 Golden: bonds with friends over the school year" }
+    ],
+    "verification": { "status": "unverified", "checkedAt": "2026-12-13", "by": "claude-code" },
+    "note": "Persona 4 Golden time slots were not confirmed by a reachable source this session."
+  },
+  {
+    "id": "cmp.social.time.spirittea-danganronpa",
+    "axis": "social.time",
+    "options": [
+      {
+        "pole": "free",
+        "game": "Spirittea",
+        "year": 2023,
+        "how": "Townspeople keep their own schedules and hobbies, and you can befriend any of them on any day around bathhouse work."
+      },
+      {
+        "pole": "scarce",
+        "game": "Danganronpa: Trigger Happy Havoc",
+        "year": 2010,
+        "how": "Free Time periods between cases allow only a few hangouts, so you choose which classmates to learn about before trials."
+      }
+    ],
+    "tags": { "genres": ["simulation", "narrative"], "platforms": ["pc", "console", "handheld"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/1931010/", "note": "Spirittea: making friends with townspeople who keep their own schedules" },
+      { "url": "https://store.steampowered.com/app/413410/", "note": "Danganronpa: talk to classmates between cases" }
+    ],
+    "verification": { "status": "unverified", "checkedAt": "2026-12-13", "by": "claude-code" },
+    "note": "Danganronpa Free Time limits were not confirmed by a reachable source this session."
+  }
+]

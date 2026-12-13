@@ -171,21 +171,20 @@ handles that axis and nothing else. Every option cites a source.
 Coverage for v0.1.0 (`npm run coverage`):
 
 ```
-Comparisons served: 653 (verified 653, unverified 128); targets >= 600, stretch 1000
-Distinct games: 705; top: Mario Kart 8 Deluxe 10, Darkest Dungeon 9, Animal Crossing: New Horizons 9, Terraria 9
-Indie share: 66.8% (target >= 30%)
-Eras: pre2000 15.9%, 2000s 21.6%, 2010s 51.0%, 2020s 11.5% (each >= 10%)
-Per genre: every family >= 33 (target 25)
-Thin bipolar axes (< 4): combat.commitment=2, combat.numbers=2, combat.ai=3, ranged.assist=3,
-  stealth.failure=3, ui.diegesis=2, audio.music=3, audio.sync=3, strat.micro=2, strat.victory=2
+Comparisons served: 962 (verified 962, unverified 47); targets >= 600, stretch 1000
+Distinct games: 979; top: Animal Crossing: New Horizons 12, Hearthstone 11, Darkest Dungeon 11, Balatro 10
+Indie share: 65.8% (target >= 30%)
+Eras: pre2000 16.5%, 2000s 21.5%, 2010s 48.5%, 2020s 13.4% (each >= 10%)
+Per genre: every family >= 36 (target 25)
+Thin bipolar axes (< 4): ui.diegesis=3, audio.music=3
 Uncovered categorical poles: none
 Overused games (> 12): none
 ```
 
-Only verified comparisons are served; set `GDV_ALLOW_UNVERIFIED=1` to include the rest. The 10 thin axes are reported
-as warnings, not failures, and unverified candidates already exist for most of them (`npm run coverage` lists their
-ids under each thin axis). Until they are sourced, an axis
-without a comparison falls back to a plain question about its two poles.
+Only verified comparisons are served; set `GDV_ALLOW_UNVERIFIED=1` to include the rest. Every bipolar axis aims for 6
+verified comparisons; 163 of 183 axes are there or need none, and the 20 still below 6 are the most useful place to
+help (`npm run coverage` lists unverified candidates under each thin axis). An axis without a comparison falls back
+to a plain question about its two poles.
 
 ### Contributing comparisons
 

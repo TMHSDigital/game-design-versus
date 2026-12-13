@@ -1125,13 +1125,13 @@
         "pole": "cosmetic",
         "game": "Final Fantasy XIV",
         "year": 2013,
-        "how": "Player housing lets you furnish and decorate a house or apartment as a social showcase."
+        "how": "Houses and apartments are furnished with indoor and outdoor furnishings, mostly player-crafted, as a social showcase rather than a tool."
       },
       {
         "pole": "functional",
         "game": "Dragon Quest Builders 2",
         "year": 2018,
-        "how": "Enclosed rooms that match a room recipe, like a kitchen or bedroom, gain functions residents use."
+        "how": "Walls two blocks high and a door make a room; matching a room recipe, like a bedroom or kitchen, gives residents a space that meets their needs."
       }
     ],
     "tags": {
@@ -1148,17 +1148,21 @@
     },
     "sources": [
       {
-        "url": "https://ffxiv.consolegameswiki.com/wiki/Crafting",
-        "note": "Final Fantasy XIV: quality raises the chance of an HQ item"
+        "url": "https://www.icy-veins.com/ffxiv/housing-guide",
+        "note": "Final Fantasy XIV: obtaining and decorating a house or apartment"
       },
       {
-        "url": "https://store.steampowered.com/app/1072420/DRAGON_QUEST_BUILDERS_2/",
-        "note": "Dragon Quest Builders 2: block building RPG"
+        "url": "https://www.pcgamer.com/dragon-quest-builders-2-recipes-room-food-cooking/",
+        "note": "Dragon Quest Builders 2: room recipes keep villagers content"
+      },
+      {
+        "url": "https://dragon-quest.org/wiki/List_of_room_recipes_in_Dragon_Quest_Builders_2",
+        "note": "Dragon Quest Builders 2: list of room recipes"
       }
     ],
     "verification": {
-      "status": "unverified",
-      "checkedAt": "2026-11-23",
+      "status": "verified",
+      "checkedAt": "2026-12-13",
       "by": "claude-code"
     }
   },
@@ -1713,6 +1717,337 @@
     "verification": {
       "status": "verified",
       "checkedAt": "2026-11-23",
+      "by": "claude-code"
+    }
+  },
+  {
+    "id": "cmp.build.purpose.hogwartslegacy-frostpunk",
+    "axis": "build.purpose",
+    "options": [
+      {
+        "pole": "cosmetic",
+        "game": "Hogwarts Legacy",
+        "year": 2023,
+        "how": "Hours in, the Room of Requirement opens as a quaint home-decorating space you furnish and style as you like, alongside the wider adventure."
+      },
+      {
+        "pole": "functional",
+        "game": "Frostpunk",
+        "year": 2018,
+        "how": "Every building does a job: labs research tech, sawmills and mines feed resources, pubs and medical centers keep the city alive."
+      }
+    ],
+    "tags": {
+      "genres": [
+        "rpg",
+        "action",
+        "strategy",
+        "survival"
+      ],
+      "platforms": [
+        "pc",
+        "console"
+      ],
+      "era": "2010s",
+      "indie": true
+    },
+    "sources": [
+      {
+        "url": "https://www.pcgamer.com/hogwarts-legacy-review/",
+        "note": "Hogwarts Legacy: also a quaint home decorating game"
+      },
+      {
+        "url": "https://www.pcgamer.com/frostpunk-review/",
+        "note": "Frostpunk: labs, sawmills, mines, pubs and medical centers each serve the city"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-12-13",
+      "by": "claude-code"
+    }
+  },
+  {
+    "id": "cmp.build.scale.houseflipper2-citiesskylines2",
+    "axis": "build.scale",
+    "options": [
+      {
+        "pole": "rooms",
+        "game": "House Flipper 2",
+        "year": 2023,
+        "how": "Clean, renovate and redecorate one home at a time room by room, or build a single house from scratch in sandbox mode."
+      },
+      {
+        "pole": "cities",
+        "game": "Cities: Skylines II",
+        "year": 2023,
+        "how": "Draw road networks and lay water pumping, treatment and sewer infrastructure for a whole city."
+      }
+    ],
+    "tags": {
+      "genres": [
+        "simulation"
+      ],
+      "platforms": [
+        "pc",
+        "console"
+      ],
+      "era": "2020s",
+      "indie": true
+    },
+    "sources": [
+      {
+        "url": "https://www.pcgamer.com/house-flipper-2-review/",
+        "note": "House Flipper 2: renovation jobs and building houses from scratch in sandbox"
+      },
+      {
+        "url": "https://www.pcgamer.com/cities-skylines-2-review/",
+        "note": "Cities: Skylines II: city-scale roads, water and sewage infrastructure"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-12-13",
+      "by": "claude-code"
+    }
+  },
+  {
+    "id": "cmp.build.scale.twopointhospital-frostpunk",
+    "axis": "build.scale",
+    "options": [
+      {
+        "pole": "rooms",
+        "game": "Two Point Hospital",
+        "year": 2018,
+        "how": "Build and furnish individual rooms inside a hospital, each one housing a treatment along with the staff and patients it needs."
+      },
+      {
+        "pole": "cities",
+        "game": "Frostpunk",
+        "year": 2018,
+        "how": "Build an entire city in a frozen crater: homes, sawmills, mines, research labs, pubs and medical centers."
+      }
+    ],
+    "tags": {
+      "genres": [
+        "simulation",
+        "strategy",
+        "survival"
+      ],
+      "platforms": [
+        "pc",
+        "console"
+      ],
+      "era": "2010s",
+      "indie": true
+    },
+    "sources": [
+      {
+        "url": "https://www.pcgamer.com/two-point-hospital-review/",
+        "note": "Two Point Hospital: staff and accompanying rooms per treatment"
+      },
+      {
+        "url": "https://www.pcgamer.com/frostpunk-review/",
+        "note": "Frostpunk: building out a city of labs, sawmills and mines in the crater"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-12-13",
+      "by": "claude-code"
+    }
+  },
+  {
+    "id": "cmp.build.placement.planetcoaster-rollercoastertycoon2",
+    "axis": "build.placement",
+    "options": [
+      {
+        "pole": "free",
+        "game": "Planet Coaster",
+        "year": 2016,
+        "how": "Scenery and building pieces are placed and combined freely without being confined to a grid, so themed areas take any shape."
+      },
+      {
+        "pole": "grid",
+        "game": "RollerCoaster Tycoon 2",
+        "year": 2002,
+        "how": "Paths, walls, roofs and scenery go down square by square on a tile grid, and adjacent path tiles join automatically."
+      }
+    ],
+    "tags": {
+      "genres": [
+        "simulation"
+      ],
+      "platforms": [
+        "pc",
+        "console",
+        "mobile"
+      ],
+      "era": "2000s",
+      "indie": true
+    },
+    "sources": [
+      {
+        "url": "https://www.pcworld.com/article/3143172/planet-coaster-review-this-joyful-theme-park-builder-is-a-world-of-pure-imagination.html",
+        "note": "Planet Coaster: scenery and buildings combined without a strict grid"
+      },
+      {
+        "url": "https://www.pcgamer.com/planet-coaster-review/",
+        "note": "Planet Coaster: theme park builder from Frontier"
+      },
+      {
+        "url": "https://rct.fandom.com/wiki/Paths",
+        "note": "RollerCoaster Tycoon 2: paths placed square by square on tiles"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-12-13",
+      "by": "claude-code"
+    }
+  },
+  {
+    "id": "cmp.craft.quality.atelierryza2-subnauticabelowzero",
+    "axis": "craft.quality",
+    "options": [
+      {
+        "pole": "tiers",
+        "game": "Atelier Ryza 2: Lost Legends & the Secret Fairy",
+        "year": 2020,
+        "how": "Each synthesis gets a quality value set by the materials used, and higher quality makes the same item more powerful; traits carry over too."
+      },
+      {
+        "pole": "fixed",
+        "game": "Subnautica: Below Zero",
+        "year": 2021,
+        "how": "The fabricator turns a fixed list of gathered materials into a set tool or part; the same recipe always gives the same item."
+      }
+    ],
+    "tags": {
+      "genres": [
+        "rpg",
+        "survival"
+      ],
+      "platforms": [
+        "pc",
+        "console",
+        "handheld"
+      ],
+      "era": "2020s",
+      "indie": true
+    },
+    "sources": [
+      {
+        "url": "https://www.koeitecmoamerica.com/manual/ryza2/en/4200.html",
+        "note": "Atelier Ryza 2: quality determined by materials, higher quality is more powerful"
+      },
+      {
+        "url": "https://www.pcgamer.com/subnautica-below-zero-review/",
+        "note": "Subnautica: Below Zero: gathered resources turned into tools at the fabricator"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-12-13",
+      "by": "claude-code"
+    }
+  },
+  {
+    "id": "cmp.craft.depth.dysonsphereprogram-raft",
+    "axis": "craft.depth",
+    "options": [
+      {
+        "pole": "deep",
+        "game": "Dyson Sphere Program",
+        "year": 2021,
+        "how": "Ores become ingots and processors, which feed quantum chips and Dyson sphere components: long chains of intermediate parts."
+      },
+      {
+        "pole": "shallow",
+        "game": "Raft",
+        "year": 2018,
+        "how": "Planks, plastic and scrap fished from the sea go almost straight into hooks, spears and raft pieces after researching each material."
+      }
+    ],
+    "tags": {
+      "genres": [
+        "simulation",
+        "strategy",
+        "survival"
+      ],
+      "platforms": [
+        "pc",
+        "console"
+      ],
+      "era": "2010s",
+      "indie": true
+    },
+    "sources": [
+      {
+        "url": "https://www.dsp-wiki.com/Processor",
+        "note": "Dyson Sphere Program: processors feed quantum chips and sphere components"
+      },
+      {
+        "url": "https://store.steampowered.com/app/1366540/Dyson_Sphere_Program/",
+        "note": "Dyson Sphere Program: automated production across star systems"
+      },
+      {
+        "url": "https://www.pcgamer.com/raft-review/",
+        "note": "Raft: crafting mostly replaces basic tools from fished-up trash"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-12-13",
+      "by": "claude-code"
+    }
+  },
+  {
+    "id": "cmp.surv.pressure.conanexiles-greenhell",
+    "axis": "surv.pressure",
+    "options": [
+      {
+        "pole": "relaxed",
+        "game": "Conan Exiles",
+        "year": 2018,
+        "how": "Hunger and thirst bars exist, but by the late game tending them is a formality; the danger comes from enemies and weather instead."
+      },
+      {
+        "pole": "lethal",
+        "game": "Green Hell",
+        "year": 2019,
+        "how": "Four nutrients plus hydration to balance, while parasites, leeches, infections and bites can kill you without the right medicine."
+      }
+    ],
+    "tags": {
+      "genres": [
+        "survival",
+        "action"
+      ],
+      "platforms": [
+        "pc",
+        "console"
+      ],
+      "era": "2010s",
+      "indie": true
+    },
+    "sources": [
+      {
+        "url": "https://www.pcgamer.com/conan-exiles-review/",
+        "note": "Conan Exiles: late in the game hunger and thirst bars are a formality"
+      },
+      {
+        "url": "https://www.gamepressure.com/green-hell/hunger-and-thirst/z9c859",
+        "note": "Green Hell: fats, carbs, proteins and hydration"
+      },
+      {
+        "url": "https://store.steampowered.com/app/815370/Green_Hell/",
+        "note": "Green Hell: Amazon jungle survival"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-12-13",
       "by": "claude-code"
     }
   }

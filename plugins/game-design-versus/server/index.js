@@ -54632,48 +54632,47 @@ var camera_controls_default = [
     }
   },
   {
-    id: "cmp.cam.control.rocketleague-smashmelee",
+    id: "cmp.cam.control.mario64-smashmelee",
     axis: "cam.control",
     options: [
       {
         pole: "player",
-        game: "Rocket League",
-        year: 2015,
-        how: "Each player controls their own camera and toggles Ball Cam to lock it on the ball."
+        game: "Super Mario 64",
+        year: 1996,
+        how: "Lakitu films Mario and the player turns the camera with the C Buttons, looks in first person and toggles camera modes with R."
       },
       {
         pole: "directed",
         game: "Super Smash Bros. Melee",
         year: 2001,
-        how: "One shared camera automatically pans and zooms to keep every fighter on screen."
+        how: "During a match one shared camera zooms automatically to show every fighter; manual zoom exists only in single-player modes."
       }
     ],
     tags: {
       genres: [
-        "sports",
+        "platformer",
         "fighting",
         "party"
       ],
       platforms: [
-        "pc",
         "console"
       ],
-      era: "2000s",
-      indie: true
+      era: "pre2000",
+      indie: false
     },
     sources: [
       {
-        url: "https://en.wikipedia.org/wiki/Rocket_League",
-        note: "Rocket League: Each player controls their own camera and toggles Ball Cam to lock it on the ball"
+        url: "https://www.mariowiki.com/Lakitu_Bros.",
+        note: "Super Mario 64: change the camera angle with the C Buttons, R toggles modes"
       },
       {
         url: "https://www.ssbwiki.com/Camera",
-        note: "Super Smash Bros. Melee: One shared camera automatically pans and zooms to keep every fighter on screen"
+        note: "Super Smash Bros. Melee: camera zooms automatically to show all characters"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -55037,47 +55036,49 @@ var camera_controls_default = [
     }
   },
   {
-    id: "cmp.ctl.physicality.humanfallflat-megaman2",
+    id: "cmp.ctl.physicality.humanfallflat-intothebreach",
     axis: "ctl.physicality",
     options: [
       {
         pole: "physics",
         game: "Human: Fall Flat",
         year: 2016,
-        how: "Bob grabs objects and climbs ledges using both arms, steered through wobbly physics."
+        how: "A physics platformer: wobbly Bob grabs and hauls objects, so getting a boulder onto a catapult means pushing simulated mass."
       },
       {
         pole: "abstract",
-        game: "Mega Man 2",
-        year: 1988,
-        how: "Fixed jump arcs and instant direction changes, with no momentum to manage."
+        game: "Into the Breach",
+        year: 2018,
+        how: "Turn-based and fully telegraphed: every enemy attack is shown in advance, so each order resolves exactly as planned."
       }
     ],
     tags: {
       genres: [
         "platformer",
-        "puzzle"
+        "puzzle",
+        "strategy"
       ],
       platforms: [
         "console",
-        "pc"
+        "pc",
+        "mobile"
       ],
-      era: "pre2000",
+      era: "2010s",
       indie: true
     },
     sources: [
       {
-        url: "https://en.wikipedia.org/wiki/Human:_Fall_Flat",
-        note: "Human: Fall Flat: Bob grabs objects and climbs ledges using both arms, steered through wobbly physics"
+        url: "https://store.steampowered.com/app/477160/",
+        note: "Human: Fall Flat: physics platformer, get a boulder onto a catapult"
       },
       {
-        url: "https://en.wikipedia.org/wiki/Mega_Man_2",
-        note: "Mega Man 2: Fixed jump arcs and instant direction changes, with no momentum to manage"
+        url: "https://store.steampowered.com/app/590380/",
+        note: "Into the Breach: all enemy attacks are telegraphed in turn-based combat"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -55299,6 +55300,98 @@ var camera_controls_default = [
     verification: {
       status: "verified",
       checkedAt: "2026-11-23",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.ctl.complexity.onefingerdeathpunch-dcsworld",
+    axis: "ctl.complexity",
+    options: [
+      {
+        pole: "few",
+        game: "One Finger Death Punch",
+        year: 2014,
+        how: "The whole game runs on two buttons, and every press must be timed, because button mashing gets you killed."
+      },
+      {
+        pole: "many",
+        game: "DCS World",
+        year: 2013,
+        how: "Mouse-interactive cockpits replicate each aircraft's weapons, sensors and targeting systems, which the pilot works directly."
+      }
+    ],
+    tags: {
+      genres: [
+        "action",
+        "simulation"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2010s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://store.steampowered.com/app/264200/",
+        note: "One Finger Death Punch: every press matters, do not button mash; So it's Just Two Buttons achievement"
+      },
+      {
+        url: "https://store.steampowered.com/app/223750/",
+        note: "DCS World: mouse interactive 6DOF cockpits, accurate weapons systems, sensors and targeting"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.ctl.complexity.rhythmdoctor-starwarssquadrons",
+    axis: "ctl.complexity",
+    options: [
+      {
+        pole: "few",
+        game: "Rhythm Doctor",
+        year: 2021,
+        how: "Everything is played with the spacebar: press it in time on the 7th beat to treat each patient."
+      },
+      {
+        pole: "many",
+        game: "Star Wars: Squadrons",
+        year: 2020,
+        how: "Fly from the cockpit while diverting power between weapons, shields and engines and reading dashboards mid-dogfight."
+      }
+    ],
+    tags: {
+      genres: [
+        "rhythm",
+        "shooter",
+        "simulation"
+      ],
+      platforms: [
+        "pc",
+        "console",
+        "vr"
+      ],
+      era: "2020s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://store.steampowered.com/app/774181/",
+        note: "Rhythm Doctor: save lives with your spacebar, press on the 7th beat"
+      },
+      {
+        url: "https://store.steampowered.com/app/1222730/",
+        note: "Star Wars: Squadrons: divert power between weapons, shields and engines from the cockpit"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   }
@@ -56057,11 +56150,690 @@ var card_default = [
       { url: "https://tcgpocket.pokemon.com/en-us/", note: "Pokemon Trading Card Game Pocket: open two booster packs every day at no cost, collect digital cards, build your dream deck" }
     ],
     verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
+  },
+  {
+    id: "cmp.card.resource.hearthstonebattlegrounds-superautopets",
+    axis: "card.resource",
+    options: [
+      { pole: "curve", game: "Hearthstone Battlegrounds", year: 2019, how: "Recruit phase gold starts at 3 and rises by 1 each round to 10, so early shops are tight and late turns buy whole boards." },
+      { pole: "flat", game: "Super Auto Pets", year: 2021, how: "You get 10 gold every turn to buy and roll the pet shop, and unspent gold does not carry over." }
+    ],
+    tags: { genres: ["card", "strategy"], platforms: ["pc", "mobile"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://hearthstone.wiki.gg/wiki/Battlegrounds", note: "Hearthstone Battlegrounds: start with 3 Coins, gain one each round up to a maximum of ten" },
+      { url: "https://superautopets.wiki.gg/wiki/Gold", note: "Super Auto Pets: 10 gold gained each turn, does not carry over turns" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.card.resource.legendsofruneterra-cobaltcore",
+    axis: "card.resource",
+    options: [
+      { pole: "curve", game: "Legends of Runeterra", year: 2020, how: "Max mana rises by one every round and refills; unspent mana banks as up to 3 Spell Mana for later spells." },
+      { pole: "flat", game: "Cobalt Core", year: 2023, how: "You get 3 Energy at the start of every turn to spend on crew cards; only some artifacts change that number." }
+    ],
+    tags: { genres: ["card", "strategy"], platforms: ["pc", "mobile", "console"], era: "2020s", indie: true },
+    sources: [
+      { url: "https://wiki.leagueoflegends.com/en-us/LoR:Board", note: "Legends of Runeterra: gain one maximum mana every round, unspent mana becomes Spell Mana up to 3" },
+      { url: "https://cobaltcore.wiki.gg/wiki/Energy", note: "Cobalt Core: you get 3 Energy at the start of your turn, some Artifacts can change this" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.card.resource.hearthstone-balatro",
+    axis: "card.resource",
+    options: [
+      { pole: "curve", game: "Hearthstone", year: 2014, how: "Each turn you gain a permanent Mana Crystal and refill, up to 10, so card costs map onto the turn number." },
+      { pole: "flat", game: "Balatro", year: 2024, how: "Every round gives the same budget: 4 hands to play and 3 discards to beat the blind, so pacing comes from score targets, not resources." }
+    ],
+    tags: { genres: ["card", "strategy"], platforms: ["pc", "console", "mobile"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://hearthstone.wiki.gg/wiki/Mana", note: "Hearthstone: gain a new permanent Mana Crystal each turn, default maximum of 10" },
+      { url: "https://balatrowiki.org/w/Hands", note: "Balatro: most decks start each run with 4 hands per round" },
+      { url: "https://balatrowiki.org/w/Discards", note: "Balatro: each run starts with a total of 3 discards per round by default" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.card.resource.mtgarena-cobaltcore",
+    axis: "card.resource",
+    options: [
+      { pole: "curve", game: "Magic: The Gathering Arena", year: 2019, how: "You may play one land per turn and tap lands for mana, so your budget climbs only as fast as you draw and drop lands." },
+      { pole: "flat", game: "Cobalt Core", year: 2023, how: "3 Energy every turn no matter what you drew; the puzzle is sequencing crew cards inside that fixed budget." }
+    ],
+    tags: { genres: ["card", "strategy"], platforms: ["pc", "mobile", "console"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://magic.wizards.com/en/how-to-play", note: "Magic: The Gathering Arena: tap lands for mana, you may play one land during each of your turns" },
+      { url: "https://cobaltcore.wiki.gg/wiki/Energy", note: "Cobalt Core: you get 3 Energy at the start of your turn" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.card.resource.legendsofruneterra-balatro",
+    axis: "card.resource",
+    options: [
+      { pole: "curve", game: "Legends of Runeterra", year: 2020, how: "One more max mana each round, refilled every round, so big units and spells unlock on a predictable schedule." },
+      { pole: "flat", game: "Balatro", year: 2024, how: "The same 4 hands and 3 discards every round by default; the budget never grows, only the score target does." }
+    ],
+    tags: { genres: ["card", "strategy"], platforms: ["pc", "mobile", "console"], era: "2020s", indie: true },
+    sources: [
+      { url: "https://wiki.leagueoflegends.com/en-us/LoR:Board", note: "Legends of Runeterra: players gain one maximum mana every round and refill empty mana" },
+      { url: "https://balatrowiki.org/w/Hands", note: "Balatro: most decks start each run with 4 hands per round" },
+      { url: "https://balatrowiki.org/w/Discards", note: "Balatro: 3 discards per round by default" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.card.resource.hearthstone-superautopets",
+    axis: "card.resource",
+    options: [
+      { pole: "curve", game: "Hearthstone", year: 2014, how: "A new permanent Mana Crystal every turn up to 10 makes turn number the main gate on which cards you can play." },
+      { pole: "flat", game: "Super Auto Pets", year: 2021, how: "A flat 10 gold each turn for buying and rolling pets; leftover gold is lost, so every turn is a full spend." }
+    ],
+    tags: { genres: ["card", "strategy"], platforms: ["pc", "mobile"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://hearthstone.wiki.gg/wiki/Mana", note: "Hearthstone: gain a new permanent Mana Crystal each turn up to a default maximum of 10" },
+      { url: "https://superautopets.wiki.gg/wiki/Gold", note: "Super Auto Pets: 10 gold gained each turn, does not carry over" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
   }
 ];
 
 // src/data/comparisons/collection.json
-var collection_default = [];
+var collection_default = [
+  {
+    id: "cmp.collect.use.pokemonredblue-pikmin",
+    axis: "collect.use",
+    options: [
+      {
+        pole: "battle",
+        game: "Pokemon Red and Blue",
+        year: 1996,
+        how: "Every Pokemon you catch exists to battle: your party fights wild and trainer battles turn by turn, and catching more means a stronger team."
+      },
+      {
+        pole: "utility",
+        game: "Pikmin",
+        year: 2001,
+        how: "Pikmin lift pellets, parts and bodies back to the Onion or ship and carry fragments that build bridges; combat is just one of their jobs."
+      }
+    ],
+    tags: { genres: ["rpg", "strategy"], platforms: ["handheld", "console"], era: "pre2000", indie: false },
+    sources: [
+      { url: "https://strategywiki.org/wiki/Pok%C3%A9mon_Red_and_Blue/Completing_the_Pok%C3%A9dex", note: "Pokemon Red and Blue: catching and battling to fill the 151 entry Pokedex" },
+      { url: "https://pikminwiki.com/Carry", note: "Pikmin: groups lift objects and carry them to the Onion or ship; fragments build bridges" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.collect.use.darkestdungeon-palworld",
+    axis: "collect.use",
+    options: [
+      {
+        pole: "battle",
+        game: "Darkest Dungeon",
+        year: 2016,
+        how: "Heroes recruited at the Stage Coach exist to fight: you send four on expeditions and hire new ones to replace those who die."
+      },
+      {
+        pole: "utility",
+        game: "Palworld",
+        year: 2024,
+        how: "Pals left at base mine, log, plant, smelt and craft at stations their work suitability allows, so the base runs while you explore."
+      }
+    ],
+    tags: { genres: ["rpg", "strategy", "survival"], platforms: ["pc", "console"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://darkestdungeon.wiki.gg/wiki/Stage_Coach", note: "Darkest Dungeon: heroes recruited weekly at the Stage Coach, roster capped by Barracks upgrades" },
+      { url: "https://darkestdungeon.wiki.gg/wiki/Expedition", note: "Darkest Dungeon: heroes are sent into dungeons on expeditions" },
+      { url: "https://palworld.wiki.gg/wiki/Work", note: "Palworld: work suitabilities decide which base tasks each Pal can do" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.collect.use.temtem-slimerancher",
+    axis: "collect.use",
+    options: [
+      {
+        pole: "battle",
+        game: "Temtem",
+        year: 2020,
+        how: "Tamed Temtem form a squad of up to six and fight 2v2 turn-based battles where pairing synergies decide the outcome."
+      },
+      {
+        pole: "utility",
+        game: "Slime Rancher",
+        year: 2016,
+        how: "Corralled slimes never fight for you: fed slimes produce plorts that you sell at the Plort Market, so the herd is your income."
+      }
+    ],
+    tags: { genres: ["rpg", "simulation"], platforms: ["pc", "console"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://temtem.wiki.gg/wiki/Squad", note: "Temtem: squad of up to six Temtem used in battle" },
+      { url: "https://www.thegamer.com/temtem-battles-take-pokemon-to-the-next-level/", note: "Temtem: 2v2 battle format" },
+      { url: "https://slimerancher.fandom.com/wiki/Plort_Market", note: "Slime Rancher: fed slimes produce plorts sold at the Plort Market for Newbucks" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.collect.use.monstersanctuary-cultofthelamb",
+    axis: "collect.use",
+    options: [
+      {
+        pole: "battle",
+        game: "Monster Sanctuary",
+        year: 2020,
+        how: "Your monsters fight tactical 3v3 turn-based battles, and each has its own skill tree to build for a role in the team."
+      },
+      {
+        pole: "utility",
+        game: "Cult of the Lamb",
+        year: 2022,
+        how: "Recruited followers are given work such as the lumber yard or stone mine at your base, and their loyalty and devotion feed the cult."
+      }
+    ],
+    tags: { genres: ["rpg", "platformer", "action", "simulation"], platforms: ["pc", "console"], era: "2020s", indie: true },
+    sources: [
+      { url: "https://www.team17.com/games/monster-sanctuary", note: "Monster Sanctuary: tactical 3v3 combat, every monster has a unique skill tree" },
+      { url: "https://www.pcgamer.com/cult-of-the-lamb-followers", note: "Cult of the Lamb: followers assigned work, loyalty and leveling" },
+      { url: "https://cultofthelamb.wiki.gg/wiki/Followers", note: "Cult of the Lamb: follower loyalty, traits and tasks" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.collect.use.dragonquest5-dragonquestbuilders2",
+    axis: "collect.use",
+    options: [
+      {
+        pole: "battle",
+        game: "Dragon Quest V: Hand of the Heavenly Bride",
+        year: 1992,
+        how: "A monster you defeat may join; recruits ride in the wagon and fight beside the hero, with extras sent to a Monster Den."
+      },
+      {
+        pole: "utility",
+        game: "Dragon Quest Builders 2",
+        year: 2018,
+        how: "Residents you attract to the island take materials from chests to build from your blueprints, tend farms and cook while you explore."
+      }
+    ],
+    tags: { genres: ["rpg", "sandbox"], platforms: ["console", "handheld", "pc"], era: "pre2000", indie: false },
+    sources: [
+      { url: "https://dragon-quest.org/wiki/Monster_recruitment", note: "Dragon Quest V: defeated monsters may join, surplus recruits go to the Monster Den" },
+      { url: "https://www.tomsguide.com/reviews/dragon-quest-builders-2", note: "Dragon Quest Builders 2: villagers tend farms, cook and build from blueprints using chest materials" },
+      { url: "https://www.square-enix-games.com/news/dragon-quest-builders-2", note: "Dragon Quest Builders 2: official page on residents building and farming" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.collect.use.ninokuni-runefactory4",
+    axis: "collect.use",
+    options: [
+      {
+        pole: "battle",
+        game: "Ni no Kuni: Wrath of the White Witch",
+        year: 2011,
+        how: "Familiars tamed by serenading them after a battle fight in your stead and metamorphose into stronger forms as they level."
+      },
+      {
+        pole: "utility",
+        game: "Rune Factory 4",
+        year: 2012,
+        how: "Tamed monsters live in your barn and can be put to work watering and harvesting crops, as long as you feed and brush them."
+      }
+    ],
+    tags: { genres: ["rpg", "simulation"], platforms: ["console", "handheld", "pc"], era: "2010s", indie: false },
+    sources: [
+      { url: "https://ninokuni.fandom.com/wiki/Familiars", note: "Ni no Kuni: familiars tamed by Serenade after battle" },
+      { url: "https://www.gamerguides.com/ni-no-kuni-wrath-of-the-white-witch/guide/introduction/contents/familiars", note: "Ni no Kuni: familiar metamorphosis between levels 10 and 20" },
+      { url: "https://www.thegamer.com/rune-factory-4-special-monster-farming-taming/", note: "Rune Factory 4: barn monsters automate farming, need feeding and brushing" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.collect.acquire.octopath-mhstories2",
+    axis: "collect.acquire",
+    options: [
+      {
+        pole: "earned",
+        game: "Octopath Traveler",
+        year: 2018,
+        how: "Each traveler joins when you reach their starting town and take up their story; who you get depends only on where you go."
+      },
+      {
+        pole: "chance",
+        game: "Monster Hunter Stories 2: Wings of Ruin",
+        year: 2021,
+        how: "Monsties hatch from eggs taken from random dens; you pick one egg per nest and its rarity sets the genes of what hatches."
+      }
+    ],
+    tags: { genres: ["rpg"], platforms: ["console", "pc"], era: "2010s", indie: false },
+    sources: [
+      { url: "https://kotaku.com/how-octopath-travelers-structure-actually-works-1827478495", note: "Octopath Traveler: non-starting travelers are recruited at their starting locations" },
+      { url: "https://www.pcgamer.com/monster-hunter-stories-2-den-rare-types", note: "Monster Hunter Stories 2: eggs only from dens, random dens, one egg per den" },
+      { url: "https://www.pcgamer.com/monster-hunter-stories-2-egg-rare-smell-weight", note: "Monster Hunter Stories 2: egg rarity decides gene slots" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.collect.acquire.cassettebeasts-arknights",
+    axis: "collect.acquire",
+    options: [
+      {
+        pole: "earned",
+        game: "Cassette Beasts",
+        year: 2023,
+        how: "You record a monster's form onto a cassette in battle, so every form you can transform into was won in a fight."
+      },
+      {
+        pole: "chance",
+        game: "Arknights",
+        year: 2019,
+        how: "Operators come from Headhunting pulls: 2 percent for a 6 star, soft pity after 50 pulls, so the roster is what the draws give."
+      }
+    ],
+    tags: { genres: ["rpg", "strategy"], platforms: ["pc", "console", "mobile"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://www.pcgamer.com/record-monsters-on-cassette-to-transform-into-them-in-cassette-beasts", note: "Cassette Beasts: record monsters on cassette, transform into them in battle" },
+      { url: "https://arknights.wiki.gg/wiki/Headhunting", note: "Arknights: Headhunting rates, 6 star soft pity after 50 pulls" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.collect.acquire.threehouses-feheroes",
+    axis: "collect.acquire",
+    options: [
+      {
+        pole: "earned",
+        game: "Fire Emblem: Three Houses",
+        year: 2019,
+        how: "Students from other houses join once your stats, skill ranks or support with them meet their requirements; nothing is random."
+      },
+      {
+        pole: "chance",
+        game: "Fire Emblem Heroes",
+        year: 2017,
+        how: "Heroes are summoned with Orbs from banners at about 3 percent per 5 star, and each dry run of five pulls nudges that rate up."
+      }
+    ],
+    tags: { genres: ["strategy", "rpg"], platforms: ["console", "mobile"], era: "2010s", indie: false },
+    sources: [
+      { url: "https://www.gamesradar.com/fire-emblem-three-houses-recruitment-guide", note: "Fire Emblem: Three Houses: recruitment needs stats, skills or support rank" },
+      { url: "https://www.rpgsite.net/feature/8748-fire-emblem-three-houses-recruitment-guide", note: "Fire Emblem: Three Houses: support level lowers recruitment requirements" },
+      { url: "https://www.fireemblemwiki.org/wiki/Summoning", note: "Fire Emblem Heroes: Orb summoning rates and pity increase" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.collect.acquire.suikoden-honkaistarrail",
+    axis: "collect.acquire",
+    options: [
+      {
+        pole: "earned",
+        game: "Suikoden",
+        year: 1995,
+        how: "The 108 Stars of Destiny join when you find them, talk to them or meet their side conditions; gathering all changes the ending."
+      },
+      {
+        pole: "chance",
+        game: "Honkai: Star Rail",
+        year: 2023,
+        how: "Characters come from Warps paid with Stellar Jade; a 5 star is guaranteed by pull 90 and limited banners add a 50/50."
+      }
+    ],
+    tags: { genres: ["rpg"], platforms: ["console", "pc", "mobile"], era: "pre2000", indie: false },
+    sources: [
+      { url: "https://www.rpgsite.net/guide/16941-suikoden-1-recruitment-guide-all-108-recruitable-characters-how-to-get-them", note: "Suikoden: recruiting all 108 Stars by talking or side content, special ending" },
+      { url: "https://www.prydwen.gg/star-rail/guides/gacha-system", note: "Honkai: Star Rail: Warp costs, 90 pull hard pity, 50/50 on limited banners" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.collect.acquire.smtv-dragonquestmonsters",
+    axis: "collect.acquire",
+    options: [
+      {
+        pole: "earned",
+        game: "Shin Megami Tensei V",
+        year: 2021,
+        how: "You talk demons into joining mid-battle, answering to suit each one's personality; only demons below your level will sign on."
+      },
+      {
+        pole: "chance",
+        game: "Dragon Quest Monsters",
+        year: 1998,
+        how: "New monsters come from breeding a pedigree with a mate: the pair decides the species and offspring stats average the parents."
+      }
+    ],
+    tags: { genres: ["rpg"], platforms: ["console", "handheld", "pc"], era: "pre2000", indie: false },
+    sources: [
+      { url: "https://www.rpgsite.net/feature/11952-shin-megami-tensei-v-tips-for-demon-negotiating", note: "Shin Megami Tensei V: demon negotiation by personality, level limit" },
+      { url: "https://dragon-quest.org/wiki/Breeding", note: "Dragon Quest Monsters: breeding pedigree and mate, offspring by recipe" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.collect.acquire.pikmin-puzzleanddragons",
+    axis: "collect.acquire",
+    options: [
+      {
+        pole: "earned",
+        game: "Pikmin",
+        year: 2001,
+        how: "More Pikmin come from carrying pellets and objects back to the Onion matching the carriers' type, so you grow the army you work for."
+      },
+      {
+        pole: "chance",
+        game: "Puzzle & Dragons",
+        year: 2012,
+        how: "Monsters come from the Rare Egg Machine, a random pull paid in Magic Stones, with rotating Godfest lineups to chase."
+      }
+    ],
+    tags: { genres: ["strategy", "puzzle", "rpg"], platforms: ["console", "mobile"], era: "2000s", indie: false },
+    sources: [
+      { url: "https://pikminwiki.com/Carry", note: "Pikmin: carried objects go to the Onion matching most carriers' type" },
+      { url: "https://www.puzzleanddragons.us/single-post/5-magic-stones-fest-exclusive-rare-egg-machine", note: "Puzzle & Dragons: Rare Egg Machine pulls paid in Magic Stones" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.collect.roster.monsterrancher-pokemonredblue",
+    axis: "collect.roster",
+    options: [
+      {
+        pole: "few",
+        game: "Monster Rancher",
+        year: 1997,
+        how: "You raise one monster at a time, generated from a CD, through weekly training while watching its fatigue and limited lifespan."
+      },
+      {
+        pole: "many",
+        game: "Pokemon Red and Blue",
+        year: 1996,
+        how: "151 species fill the Pokedex, and completing it, trading for version exclusives, is the game's stated long goal."
+      }
+    ],
+    tags: { genres: ["rpg", "simulation"], platforms: ["console", "handheld"], era: "pre2000", indie: false },
+    sources: [
+      { url: "https://www.gamespot.com/monster-rancher/reviews/monster-rancher-review-2548459/", note: "Monster Rancher: monsters generated from CDs and raised through training" },
+      { url: "https://www.legendcup.com/faqmr1walkthrough.php", note: "Monster Rancher: gold and lifespan as the two budgets" },
+      { url: "https://pokemondb.net/pokedex/game/red-blue-yellow", note: "Pokemon Red and Blue: Kanto Pokedex of 151 Pokemon" },
+      { url: "https://strategywiki.org/wiki/Pok%C3%A9mon_Red_and_Blue/Completing_the_Pok%C3%A9dex", note: "Pokemon Red and Blue: completing the Pokedex requires trading" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.collect.roster.digimonworld-dragonquestmonsters",
+    axis: "collect.roster",
+    options: [
+      {
+        pole: "few",
+        game: "Digimon World",
+        year: 1999,
+        how: "You raise a single partner: feed it, train it, let it rest and get it to a toilet; care mistakes shape its digivolution until it fades."
+      },
+      {
+        pole: "many",
+        game: "Dragon Quest Monsters",
+        year: 1998,
+        how: "Breeding pairs unlocks species after species by pedigree and recipe, so the run is a long hunt across a large monster list."
+      }
+    ],
+    tags: { genres: ["rpg", "simulation"], platforms: ["console", "handheld"], era: "pre2000", indie: false },
+    sources: [
+      { url: "https://www.giantbomb.com/games/3030-3899/", note: "Digimon World: raising one partner, feeding, toilet, digivolution by care, lifespan" },
+      { url: "https://dragon-quest.org/wiki/Dragon_Quest_Monsters", note: "Dragon Quest Monsters: monster breeding to obtain new species" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.collect.roster.octopath-temtem",
+    axis: "collect.roster",
+    options: [
+      {
+        pole: "few",
+        game: "Octopath Traveler",
+        year: 2018,
+        how: "Eight travelers, each with a four chapter story of their own; four fight at once, and you get to know each one through their arc."
+      },
+      {
+        pole: "many",
+        game: "Temtem",
+        year: 2020,
+        how: "Temtem are caught with TemCards and stored in the TemDeck beyond your squad of six, with a large species list to fill."
+      }
+    ],
+    tags: { genres: ["rpg"], platforms: ["console", "pc"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://www.pcgamer.com/octopath-traveler-pc-review", note: "Octopath Traveler: eight travelers, four in the party at once" },
+      { url: "https://www.engadget.com/2018/07/12/octopath-traveler-review-switch-rpg/", note: "Octopath Traveler: eight stories of four chapters each" },
+      { url: "https://temtem.fandom.com/wiki/Taming", note: "Temtem: TemCards capture Temtem, extras go to the TemDeck" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.collect.roster.ffx-persona5",
+    axis: "collect.roster",
+    options: [
+      {
+        pole: "few",
+        game: "Final Fantasy X",
+        year: 2001,
+        how: "A handful of aeons, each earned by clearing a temple's Cloister of Trials, with a fixed identity such as Ifrit's Meteor Strike."
+      },
+      {
+        pole: "many",
+        game: "Persona 5",
+        year: 2016,
+        how: "Personas are fused in the Velvet Room and registered in the Compendium, where any registered Persona can be bought back later."
+      }
+    ],
+    tags: { genres: ["rpg"], platforms: ["console", "pc"], era: "2000s", indie: false },
+    sources: [
+      { url: "https://gamerant.com/final-fantasy-x-how-to-unlock-every-aeon/", note: "Final Fantasy X: aeons gained by clearing each temple's Cloister of Trials" },
+      { url: "https://finalfantasy.fandom.com/wiki/Ifrit_(Final_Fantasy_X)", note: "Final Fantasy X: Ifrit and Meteor Strike" },
+      { url: "https://player.one/persona-5-fusion-guide-tips-mastering-velvet-room-592057", note: "Persona 5: fusion, Compendium registration and resummoning" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.collect.roster.darkestdungeon-cassettebeasts",
+    axis: "collect.roster",
+    options: [
+      {
+        pole: "few",
+        game: "Darkest Dungeon",
+        year: 2016,
+        how: "A capped roster of heroes (12 after the first Barracks upgrade), each rolled with personal quirks, so you know who you send down."
+      },
+      {
+        pole: "many",
+        game: "Cassette Beasts",
+        year: 2023,
+        how: "120 monster forms to record, and any two can fuse into a unique creature, giving over 14,000 combinations to find."
+      }
+    ],
+    tags: { genres: ["rpg", "strategy"], platforms: ["pc", "console"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://darkestdungeon.wiki.gg/wiki/Stage_Coach", note: "Darkest Dungeon: roster cap from Barracks upgrades, recruits rolled with quirks" },
+      { url: "https://www.pcgamer.com/pokemon-fusion-style-rpg-revealed-by-former-stardew-valley-devs/", note: "Cassette Beasts: 120 forms, any two can fuse" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.collect.roster.spiritfarer-ninokuni",
+    axis: "collect.roster",
+    options: [
+      {
+        pole: "few",
+        game: "Spiritfarer",
+        year: 2020,
+        how: "A small crew of spirits rides your boat, each with a favorite food, quests and a house you build, until you take them to the Everdoor."
+      },
+      {
+        pole: "many",
+        game: "Ni no Kuni: Wrath of the White Witch",
+        year: 2011,
+        how: "Over 300 familiars across 14 genera can be tamed, so building and evolving a varied stable is a long collecting goal."
+      }
+    ],
+    tags: { genres: ["simulation", "rpg"], platforms: ["pc", "console"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://www.imore.com/spiritfarer-review", note: "Spiritfarer: managing spirit moods by feeding, talking, quests and hugs" },
+      { url: "https://www.thegamer.com/spiritfarer-spirit-location-perks-likes-dislikes/", note: "Spiritfarer: each spirit's favorite food and likes" },
+      { url: "https://primagames.com/news/familiar-genuses-introduction", note: "Ni no Kuni: 300 plus familiars in 14 genera" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.collect.bond.persona5-blazingblade",
+    axis: "collect.bond",
+    options: [
+      {
+        pole: "tools",
+        game: "Persona 5",
+        year: 2016,
+        how: "Personas are fused away into new ones for better skills; the Compendium can buy any registered one back, so none is precious."
+      },
+      {
+        pole: "individuals",
+        game: "Fire Emblem: The Blazing Blade",
+        year: 2003,
+        how: "Each recruit is a named character with supports and a personal ending, and one who falls in battle is gone for good."
+      }
+    ],
+    tags: { genres: ["rpg", "strategy"], platforms: ["console", "handheld", "pc"], era: "2000s", indie: false },
+    sources: [
+      { url: "https://player.one/persona-5-fusion-guide-tips-mastering-velvet-room-592057", note: "Persona 5: fused Personas are lost, registered ones can be repurchased" },
+      { url: "https://fireemblemwiki.org/wiki/Death", note: "Fire Emblem: The Blazing Blade: units reduced to zero HP die permanently" },
+      { url: "https://fireemblemwiki.org/wiki/Fire_Emblem:_The_Blazing_Blade", note: "Fire Emblem: The Blazing Blade: supports and individual character endings" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.collect.bond.slimerancher-cultofthelamb",
+    axis: "collect.bond",
+    options: [
+      {
+        pole: "tools",
+        game: "Slime Rancher",
+        year: 2016,
+        how: "Slimes are livestock by type: you pen them and feed them for plorts, and any slime of a kind does the same job."
+      },
+      {
+        pole: "individuals",
+        game: "Cult of the Lamb",
+        year: 2022,
+        how: "Each follower has a name, traits and a loyalty level that rises with blessings and sermons; neglected ones turn dissenter."
+      }
+    ],
+    tags: { genres: ["simulation", "action"], platforms: ["pc", "console"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://slimerancher.fandom.com/wiki/Plort_Market", note: "Slime Rancher: slimes fed for plorts sold by type" },
+      { url: "https://primagames.com/gaming/cult-of-the-lamb-follower-loyalty-dissent-leveling-guide", note: "Cult of the Lamb: loyalty, dissenters and leveling" },
+      { url: "https://cult-of-the-lamb.fandom.com/wiki/Follower_traits", note: "Cult of the Lamb: per-follower traits" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.collect.bond.overlord-monsterrancher",
+    axis: "collect.bond",
+    options: [
+      {
+        pole: "tools",
+        game: "Overlord",
+        year: 2007,
+        how: "You command a horde of minions by type, sending them to smash, steal and fight; losses are refilled, not mourned."
+      },
+      {
+        pole: "individuals",
+        game: "Monster Rancher",
+        year: 1997,
+        how: "Your one monster has its own random lifespan and grows tired and disobedient if overtrained, so you raise it like a pet."
+      }
+    ],
+    tags: { genres: ["action", "strategy", "simulation"], platforms: ["pc", "console"], era: "pre2000", indie: false },
+    sources: [
+      { url: "https://store.steampowered.com/app/11450/", note: "Overlord: control a horde of minions to smash, destroy, kill and steal" },
+      { url: "https://www.gamespot.com/monster-rancher/reviews/monster-rancher-review-2548459/", note: "Monster Rancher: training, fatigue and disobedience" },
+      { url: "https://legendcup.com/MRM/discus/messages/10/33978e98.php", note: "Monster Rancher: lifespan varies per monster" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.collect.bond.pikmin4-suikoden",
+    axis: "collect.bond",
+    options: [
+      {
+        pole: "tools",
+        game: "Pikmin 4",
+        year: 2023,
+        how: "Pikmin are grown at Onions by type and picked for their traits (Ice, Glow and seven more); any one of a type is as good as another."
+      },
+      {
+        pole: "individuals",
+        game: "Suikoden",
+        year: 1995,
+        how: "Each of the 108 Stars is a named character with a recruitment story, and some can die in major battles and be lost for good."
+      }
+    ],
+    tags: { genres: ["strategy", "rpg"], platforms: ["console"], era: "pre2000", indie: false },
+    sources: [
+      { url: "https://www.pikminwiki.com/Pikmin_4", note: "Pikmin 4: Onions grow Pikmin by type, nine types including Ice and Glow" },
+      { url: "https://www.rpgsite.net/guide/16978-suikoden-walkthrough-where-to-go-all-recruits-achievements-missables-step-by-step-guide", note: "Suikoden: named recruits, some can die in major battles" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.collect.bond.smtv-digimonworld",
+    axis: "collect.bond",
+    options: [
+      {
+        pole: "tools",
+        game: "Shin Megami Tensei V",
+        year: 2021,
+        how: "Demons are fusion fodder: two combine into a new one and Essences pass skills around, so the party is rebuilt constantly."
+      },
+      {
+        pole: "individuals",
+        game: "Digimon World",
+        year: 1999,
+        how: "Your one partner depends on your daily care, evolves by how well you raised it, and fades back to an egg when it dies of age."
+      }
+    ],
+    tags: { genres: ["rpg", "simulation"], platforms: ["console", "handheld", "pc"], era: "pre2000", indie: false },
+    sources: [
+      { url: "https://gematsu.com/2021/09/shin-megami-tensei-v-details-shoei-yakumo-nuwa-abdiel-negotiation-fusion-and-skill-stat-building", note: "Shin Megami Tensei V: demon fusion and Demon Essences" },
+      { url: "https://www.giantbomb.com/games/3030-3899/", note: "Digimon World: partner care, care mistakes and lifespan" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.collect.bond.palworld-spiritfarer",
+    axis: "collect.bond",
+    options: [
+      {
+        pole: "tools",
+        game: "Palworld",
+        year: 2024,
+        how: "Pals are swapped in and out at the Palbox by work suitability; you pick the right type for a station like equipment."
+      },
+      {
+        pole: "individuals",
+        game: "Spiritfarer",
+        year: 2020,
+        how: "Every spirit is a person with a story, food likes and dislikes and a mood you tend with hugs, until they ask to go to the Everdoor."
+      }
+    ],
+    tags: { genres: ["survival", "simulation"], platforms: ["pc", "console"], era: "2020s", indie: true },
+    sources: [
+      { url: "https://palworld.wiki.gg/wiki/Work", note: "Palworld: work suitabilities and assigning Pals at base" },
+      { url: "https://shacknews.com/article/138447/assign-pals-base-palworld", note: "Palworld: the Palbox swaps any Pal for another" },
+      { url: "https://www.imore.com/spiritfarer-review", note: "Spiritfarer: moods, favorite foods, hugs and the Everdoor" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  }
+];
 
 // src/data/comparisons/combat.json
 var combat_default = [
@@ -56164,13 +56936,13 @@ var combat_default = [
         pole: "hitscan",
         game: "Valorant",
         year: 2020,
-        how: "Guns hit instantly; skill lives in first-shot accuracy, recoil patterns and stopping before firing, since moving shots are inaccurate."
+        how: "Shots resolve at the moment of firing where the crosshair points; spread and movement error, not bullet travel, are what you manage."
       },
       {
         pole: "simulated",
         game: "Squad",
         year: 2015,
-        how: "Rounds use real muzzle velocities with exaggerated drop, so long shots need holdover, and bullets can pass through thin cover."
+        how: "Rounds use real muzzle velocities with a boosted gravity multiplier, so long shots need holdover, and bullets can punch through walls."
       }
     ],
     tags: {
@@ -56187,16 +56959,20 @@ var combat_default = [
     sources: [
       {
         url: "https://playvalorant.com/en-us/news/dev/the-state-of-hit-registration/",
-        note: "Valorant: Riot on how shots are resolved at the shot timestamp"
+        note: "Valorant: Riot says the server rewinds to the shot timestamp and shots go where you aim, apart from spread or movement error"
       },
       {
         url: "https://www.joinsquad.com/archive/infantry-combat-overhaul-10b70",
-        note: "Squad: Infantry Combat Overhaul notes, bullet penetration through walls"
+        note: "Squad: Infantry Combat Overhaul notes, exit effects show bullets coming through walls"
+      },
+      {
+        url: "https://squad.fandom.com/wiki/Ballistics",
+        note: "Squad: community wiki, real muzzle speeds with an increased gravity multiplier, penetration weakens with distance"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -56432,13 +57208,13 @@ var combat_default = [
         pole: "assist",
         game: "Grand Theft Auto V",
         year: 2013,
-        how: "Default targeting snaps the reticle onto nearby enemies when aiming; players can switch between assisted, partial and free aim."
+        how: "Assisted aiming widens the targeting area and steers toward the biggest threat; even free aim slows the reticle near targets."
       },
       {
         pole: "raw",
         game: "Counter-Strike: Global Offensive",
         year: 2012,
-        how: "No assistance of any kind: crosshair placement, recoil control and stopping to shoot are entirely the player's job."
+        how: "Mouse aim with fixed spray patterns plus movement inaccuracy: hits come from stopping, placing the crosshair and pulling against recoil."
       }
     ],
     tags: {
@@ -56455,17 +57231,17 @@ var combat_default = [
     },
     sources: [
       {
-        url: "https://store.steampowered.com/app/271590/",
-        note: "Grand Theft Auto V: store page"
+        url: "https://gameinformer.com/games/grand_theft_auto_v/b/xbox360/archive/2013/07/09/grand-theft-auto-v-gun-combat.aspx",
+        note: "Grand Theft Auto V: Game Informer on assisted aiming, traditional and free aim modes, reticle help near targets"
       },
       {
-        url: "https://store.steampowered.com/app/730/",
-        note: "Counter-Strike: Global Offensive: store page"
+        url: "https://counterstrike.fandom.com/wiki/Inaccuracy",
+        note: "Counter-Strike: Global Offensive: community wiki on movement inaccuracy and recoil"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -56477,7 +57253,7 @@ var combat_default = [
         pole: "assist",
         game: "Max Payne 3",
         year: 2012,
-        how: "Players choose hard lock, soft lock or free aim; lock modes pull the reticle onto enemies while bullet time slows the action."
+        how: "Players choose Hard Lock, Soft Lock or Free Aim; Hard Lock snaps the reticle to the nearest enemy, Free Aim turns help off."
       },
       {
         pole: "raw",
@@ -56500,17 +57276,17 @@ var combat_default = [
     },
     sources: [
       {
-        url: "https://store.steampowered.com/app/204100/",
-        note: "Max Payne 3: store page"
+        url: "https://support.rockstargames.com/articles/4zeNf5cXqAvv9r4lydo8ST/information-about-difficulty-settings-in-Max-Payne-3",
+        note: "Max Payne 3: Rockstar support on Hard Lock, Soft Lock and Free Aim settings"
       },
       {
         url: "https://store.steampowered.com/app/422970/",
-        note: "Devil Daggers: shot and rapid fire daggers, homing daggers earned later"
+        note: "Devil Daggers: shot and rapid fire daggers, homing daggers earned by surviving"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -56688,17 +57464,21 @@ var combat_default = [
     },
     sources: [
       {
-        url: "https://strategywiki.org/wiki/Metal_Gear_Solid_3:_Snake_Eater",
-        note: "Metal Gear Solid 3: Snake Eater: camouflage index"
+        url: "https://metalgear.fandom.com/wiki/Stealth_camouflage",
+        note: "Metal Gear Solid 3: Snake Eater: wiki on the camo index rating, stealth camo sets it to 80% in any environment"
+      },
+      {
+        url: "https://strategywiki.org/wiki/Metal_Gear_Solid_3%3A_Snake_Eater/Camouflage",
+        note: "Metal Gear Solid 3: Snake Eater: camo patterns worn to match terrain"
       },
       {
         url: "https://store.steampowered.com/app/6860/",
-        note: "Hitman: Blood Money: notoriety reduced by bribing witnesses, guards probe odd conduct"
+        note: "Hitman: Blood Money: notoriety reduced by bribing witnesses, guards investigate suspicious items and behaviour"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -56800,13 +57580,13 @@ var combat_default = [
         pole: "light_sound",
         game: "Tenchu: Stealth Assassins",
         year: 1998,
-        how: "A ki meter shows how aware nearby enemies are, so the ninja approaches from rooftops and out of sight lines."
+        how: "A ki meter shows how close and how aware nearby enemies are, so the ninja approaches from rooftops and out of sight lines."
       },
       {
         pole: "social",
         game: "Hitman 2: Silent Assassin",
         year: 2002,
-        how: "47 takes clothes from knocked-out characters to pass as staff or guards; a suspicion meter fills if he lingers near wary NPCs."
+        how: "47 takes clothes from downed characters to pass as staff or guards; a suspicion bar fills near wary NPCs and blows his cover if full."
       }
     ],
     tags: {
@@ -56822,17 +57602,17 @@ var combat_default = [
     },
     sources: [
       {
-        url: "https://strategywiki.org/wiki/Tenchu:_Stealth_Assassins",
-        note: "Tenchu: Stealth Assassins: ki meter"
+        url: "https://strategywiki.org/wiki/Tenchu%3A_Stealth_Assassins/Gameplay",
+        note: "Tenchu: Stealth Assassins: ki meter shows enemy distance and awareness"
       },
       {
-        url: "https://store.steampowered.com/app/6850/",
-        note: "Hitman 2: Silent Assassin: balance stealth and aggression"
+        url: "https://www.pcgamer.com/hitman-2-silent-assassin-was-the-birth-of-everything-that-makes-the-series-great/",
+        note: "Hitman 2: Silent Assassin: PC Gamer on the suspicion meter and disguises"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -56980,13 +57760,13 @@ var combat_default = [
         pole: "restart",
         game: "Assassin's Creed IV: Black Flag",
         year: 2013,
-        how: "Eavesdrop and tail missions desynchronize and restart from a checkpoint if Edward is spotted or loses the target."
+        how: "Tail and eavesdrop missions desynchronize and send you back to a checkpoint if Edward is discovered or strays out of range."
       },
       {
         pole: "escalate",
         game: "Batman: Arkham Asylum",
         year: 2009,
-        how: "In predator rooms, a spotted Batman draws gunfire from armed thugs and must grapple away to vanish and strike again."
+        how: "In predator rooms armed thugs open fire once they spot Batman and a few bursts kill him, so he retreats to vantage points and strikes again."
       }
     ],
     tags: {
@@ -57002,17 +57782,25 @@ var combat_default = [
     },
     sources: [
       {
-        url: "https://store.steampowered.com/app/242050/",
-        note: "Assassin's Creed IV: Black Flag: store page"
+        url: "https://www.gamereactor.eu/?p=123421",
+        note: "Assassin's Creed IV: Black Flag: Ubisoft on how the original desynced tailing and eavesdropping missions"
+      },
+      {
+        url: "https://dotesports.com/assassins-creed/reviews/assassins-creed-black-flag-review",
+        note: "Assassin's Creed IV: Black Flag: the Resynced review notes discovery in these missions no longer forces immediate desync"
+      },
+      {
+        url: "https://gamesradar.com/batman-arkham-asylum-hands-on/2",
+        note: "Batman: Arkham Asylum: one burst of gunfire kills Batman, so armed packs demand stealth"
       },
       {
         url: "https://store.steampowered.com/app/35140/",
-        note: "Batman: Arkham Asylum: Invisible Predator stealth"
+        note: "Batman: Arkham Asylum: Invisible Predator, fear takedowns and vantage point system"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -57341,7 +58129,7 @@ var combat_default = [
         pole: "physics",
         game: "Toribash",
         year: 2006,
-        how: "Turn-based physics fighting: you set each joint to contract, extend, hold or relax, then the simulation plays out the clash"
+        how: "Turn-based physics fighting: you set each joint to one of four states, then the simulation plays out the clash and decides the damage"
       },
       {
         pole: "animated",
@@ -57364,16 +58152,16 @@ var combat_default = [
     sources: [
       {
         url: "https://store.steampowered.com/app/248570/Toribash/",
-        note: "Toribash: Steam confirms turn-based fighting where each joint has 4 states (how listed only 3; hold added); released 2006."
+        note: "Toribash: move your character by controlling joints, each with 4 states"
       },
       {
-        url: "https://store.steampowered.com/app/586200/Street_Fighter_30th_Anniversary_Collection/",
-        note: "Street Fighter II: store page (release and platform reference)"
+        url: "https://wiki.supercombo.gg/w/Street_Fighter_2:_The_World_Warrior/Ryu",
+        note: "Street Fighter II: per-move hitboxes, frame data and damage values"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -57430,13 +58218,13 @@ var combat_default = [
         pole: "melee",
         game: "Golden Axe",
         year: 1989,
-        how: "Close-range sword and axe combos, dashing attacks and throws against walking enemies; magic is the only ranged option"
+        how: "Sword and axe strikes up close against walking foes; potions fuel magic, the only attack that reaches the whole screen"
       },
       {
         pole: "ranged",
         game: "Contra",
         year: 1987,
-        how: "Run and gun: you shoot in eight directions, collect spread and laser guns, and one hit from anything kills you"
+        how: "Run and gun: you fire in eight directions, even mid-jump, and grab the spread gun that fans five shots across the screen"
       }
     ],
     tags: {
@@ -57452,17 +58240,17 @@ var combat_default = [
     },
     sources: [
       {
-        url: "https://store.steampowered.com/app/34270/SEGA_Mega_Drive_and_Genesis_Classics/",
-        note: "Golden Axe: store page (release and platform reference)"
+        url: "https://www.hardcoregaming101.net/golden-axe/",
+        note: "Golden Axe: weapons-based beat em up with potion-powered magic"
       },
       {
-        url: "https://store.steampowered.com/app/1018020/Contra_Anniversary_Collection/",
-        note: "Contra: store page (release and platform reference)"
+        url: "https://www.mobygames.com/game/98429/contra/reviews/",
+        note: "Contra: reviews on eight-way shooting and the five-shot spread gun"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -57519,13 +58307,13 @@ var combat_default = [
         pole: "melee",
         game: "Bayonetta",
         year: 2009,
-        how: "Punch and kick combos end in Wicked Weaves; guns mostly extend combos, close-range strikes deal the damage"
+        how: "Close-range punch and kick combos ending in special attacks carry the damage; the fluid combo system, not gunplay, is the core"
       },
       {
         pole: "ranged",
         game: "Vanquish",
         year: 2010,
-        how: "Cover shooter where rocket-sliding and slow-motion AR mode serve gunplay; melee is a costly emergency move"
+        how: "Cover shooter where boosting and slow-motion AR mode serve gunplay; a landed melee hit drains the whole suit gauge"
       }
     ],
     tags: {
@@ -57543,16 +58331,20 @@ var combat_default = [
     sources: [
       {
         url: "https://store.steampowered.com/app/460790/Bayonetta/",
-        note: "Bayonetta: fluid combat with combos and special attacks"
+        note: "Bayonetta: fluid combat system with deadly combos and special attacks"
+      },
+      {
+        url: "https://www.pcgamer.com/vanquish-review/",
+        note: "Vanquish: review on AR mode, boosting and melee draining the suit's energy"
       },
       {
         url: "https://store.steampowered.com/app/460810/Vanquish/",
-        note: "Vanquish: combat built on boosting, evading and Augmented Reaction mode"
+        note: "Vanquish: boosting, evading and Augmented Reaction mode"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -58347,47 +59139,48 @@ var combat_default = [
     }
   },
   {
-    id: "cmp.combat.commitment.mortalshell-dmc3",
+    id: "cmp.combat.commitment.mortalshell-guiltygearstrive",
     axis: "combat.commitment",
     options: [
       {
         pole: "committed",
         game: "Mortal Shell",
         year: 2020,
-        how: "Slow, heavy attacks commit you; Harden (turning to stone mid-swing) is the main safety tool"
+        how: "You commit your sword only when an opening appears; Harden (turning to stone) blocks a hit or adds weight to a swing"
       },
       {
         pole: "cancel",
-        game: "Devil May Cry 3: Dante's Awakening",
-        year: 2005,
-        how: "Jump cancels and mid-combo weapon swaps let skilled players chain moves; the style is picked at mission start or statues, not switched mid-fight"
+        game: "Guilty Gear -Strive-",
+        year: 2021,
+        how: "Cancelable normals and specials chain together, and a Tension-fuelled Roman Cancel interrupts your own attack mid-animation"
       }
     ],
     tags: {
       genres: [
         "action",
-        "rpg"
+        "rpg",
+        "fighting"
       ],
       platforms: [
         "pc",
         "console"
       ],
-      era: "2000s",
+      era: "2020s",
       indie: true
     },
     sources: [
       {
         url: "https://store.steampowered.com/app/1110910/",
-        note: "Mortal Shell: Steam says entomb your shell in stone to block attacks or add weight to sword swings; original Aug 2020, Steam 2021."
+        note: "Mortal Shell: commit your sword only when an opportunity opens; stone form blocks or weights swings"
       },
       {
-        url: "https://store.steampowered.com/app/6550/",
-        note: "Devil May Cry 3: Dante's Awakening: Dantes Awakening: Steam says you choose Dante's fighting style; on-the-fly style switching arrived in DMC4, so the claim looks wrong."
+        url: "https://www.guiltygear.com/ggst/en/system/",
+        note: "Guilty Gear -Strive-: official system page, Roman Cancel used while attacking, cancelable normal and special moves"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -58731,7 +59524,7 @@ var combat_default = [
         pole: "long",
         game: "Final Fight",
         year: 1989,
-        how: "Thugs take several punch combos or throws each, with visible health bars, and you have a large life bar"
+        how: "Thugs take several punch combos or throws each, and named enemy health bars show how many hits are left"
       }
     ],
     tags: {
@@ -58752,13 +59545,13 @@ var combat_default = [
         note: "Hotline Miami: every shot is deadly, each move must be quick and decisive"
       },
       {
-        url: "https://store.steampowered.com/app/885150/Capcom_Beat_Em_Up_Bundle/",
-        note: "Final Fight: store page (release and platform reference)"
+        url: "https://www.hardcoregaming101.net/final-fight/",
+        note: "Final Fight: enemy health bars with names show how many hits each takes"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -59091,20 +59884,20 @@ var combat_default = [
     }
   },
   {
-    id: "cmp.combat.ai.shadowofmordor-megaman2",
+    id: "cmp.combat.ai.shadowofmordor-rabiribi",
     axis: "combat.ai",
     options: [
       {
         pole: "systemic",
         game: "Middle-earth: Shadow of Mordor",
         year: 2014,
-        how: "Nemesis system: orc captains remember you, get promoted when they kill you and gain strengths and fears"
+        how: "Nemesis system: orc captains get generated strengths, weaknesses and fears, remember past fights with you and vie for power"
       },
       {
         pole: "patterned",
-        game: "Mega Man 2",
-        year: 1988,
-        how: "Robot Masters loop fixed attack patterns that you learn and exploit with the right weapon"
+        game: "Rabi-Ribi",
+        year: 2016,
+        how: "Bullet-hell bosses fire authored attack patterns, over a thousand in all, that you learn and weave through"
       }
     ],
     tags: {
@@ -59116,23 +59909,27 @@ var combat_default = [
         "pc",
         "console"
       ],
-      era: "pre2000",
-      indie: false
+      era: "2010s",
+      indie: true
     },
     sources: [
       {
-        url: "https://store.steampowered.com/app/241930/Middleearth_Shadow_of_Mordor/",
-        note: "Middle-earth: Shadow of Mordor: store page (release and platform reference)"
+        url: "https://www.gamesradar.com/shadow-mordor-nemesis-system-amazing-how-works/",
+        note: "Middle-earth: Shadow of Mordor: GamesRadar on how the Nemesis system works"
       },
       {
-        url: "https://store.steampowered.com/app/363440/Mega_Man_Legacy_Collection/",
-        note: "Mega Man 2: store page (release and platform reference)"
+        url: "https://shadowofwar.fandom.com/wiki/Nemesis",
+        note: "Middle-earth: Shadow of Mordor: wiki on captains remembering the player, strengths, weaknesses and fears"
+      },
+      {
+        url: "https://store.steampowered.com/app/400910/",
+        note: "Rabi-Ribi: 40+ boss battles with 1000+ attack patterns"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
-      by: "seed"
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
     },
     note: "patented: do not clone literally"
   },
@@ -59196,7 +59993,7 @@ var combat_default = [
         pole: "patterned",
         game: "Crypt of the NecroDancer",
         year: 2015,
-        how: "Each monster type moves on the beat in a fixed, learnable pattern you read and exploit"
+        how: "Each monster type moves to the beat on its own fixed cycle, such as skeletons raising arms one beat and stepping the next"
       }
     ],
     tags: {
@@ -59213,62 +60010,68 @@ var combat_default = [
     },
     sources: [
       {
-        url: "https://store.steampowered.com/app/287700/METAL_GEAR_SOLID_V_THE_PHANTOM_PAIN/",
-        note: "Metal Gear Solid V: The Phantom Pain: store page, open-world tactical freedom"
+        url: "https://metalgear.fandom.com/wiki/Revenge_System_(enemy_preparedness)",
+        note: "Metal Gear Solid V: The Phantom Pain: helmets after headshots, night vision after night raids"
       },
       {
-        url: "https://store.steampowered.com/app/247080/Crypt_of_the_NecroDancer/",
+        url: "https://www.pcgamer.com/crypt-of-the-necrodancer-review",
+        note: "Crypt of the NecroDancer: review on enemy beat patterns"
+      },
+      {
+        url: "https://store.steampowered.com/app/247080/",
         note: "Crypt of the NecroDancer: move on the beat, dancing monsters"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
   {
-    id: "cmp.combat.ai.stalker-contra",
+    id: "cmp.combat.ai.stalker-backpackhero",
     axis: "combat.ai",
     options: [
       {
         pole: "systemic",
         game: "S.T.A.L.K.E.R.: Shadow of Chernobyl",
         year: 2007,
-        how: "Opponents and NPCs live their own lives across the Zone and react to changes, so stalkers and mutants clash and fights emerge from the simulation"
+        how: "Opponents and NPCs live their own lives across the Zone and react to changes, so stalkers and mutants clash and fights emerge"
       },
       {
         pole: "patterned",
-        game: "Contra",
-        year: 1987,
-        how: "Soldiers and turrets spawn at fixed points and fire on set timings, so runs can be memorized"
+        game: "Backpack Hero",
+        year: 2023,
+        how: "Dungeon foes repeat attack patterns that you learn and plan around while arranging the items in your backpack"
       }
     ],
     tags: {
       genres: [
         "shooter",
-        "action"
+        "action",
+        "rpg",
+        "strategy"
       ],
       platforms: [
         "pc",
         "console"
       ],
-      era: "pre2000",
-      indie: false
+      era: "2000s",
+      indie: true
     },
     sources: [
       {
-        url: "https://store.steampowered.com/app/4500/STALKER_Shadow_of_Chernobyl/",
+        url: "https://store.steampowered.com/app/4500/",
         note: "S.T.A.L.K.E.R.: Shadow of Chernobyl: smart AI, NPCs live their own lives and react to changes"
       },
       {
-        url: "https://store.steampowered.com/app/1018020/Contra_Anniversary_Collection/",
-        note: "Contra: store page (release and platform reference)"
+        url: "https://store.steampowered.com/app/1970580/",
+        note: "Backpack Hero: learn their attack patterns and vanquish your foes"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -60090,6 +60893,1016 @@ var combat_default = [
     verification: {
       status: "verified",
       checkedAt: "2026-11-23",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.combat.centrality.davethediver-ninesols",
+    axis: "combat.centrality",
+    options: [
+      {
+        pole: "occasional",
+        game: "Dave the Diver",
+        year: 2023,
+        how: "Harpoon fights with sea creatures punctuate diving, gathering and running a sushi restaurant at night"
+      },
+      {
+        pole: "pillar",
+        game: "Nine Sols",
+        year: 2024,
+        how: "A combat-first action platformer: Sekiro-inspired deflection fights against bosses and soldiers drive the whole game"
+      }
+    ],
+    tags: {
+      genres: [
+        "action",
+        "platformer",
+        "simulation",
+        "rpg"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2020s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://store.steampowered.com/app/1868140/",
+        note: "Dave the Diver: adventure, RPG and management hybrid, casual combat while diving by day, sushi restaurant by night"
+      },
+      {
+        url: "https://store.steampowered.com/app/1809540/",
+        note: "Nine Sols: 2D action-platformer featuring Sekiro-inspired deflection focused combat"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.combat.centrality.moonlighter-riskofrain2",
+    axis: "combat.centrality",
+    options: [
+      {
+        pole: "occasional",
+        game: "Moonlighter",
+        year: 2018,
+        how: "Dungeon fights alternate with running the shop: pricing loot, managing gold and upgrading the store in Rynoka"
+      },
+      {
+        pole: "pillar",
+        game: "Risk of Rain 2",
+        year: 2020,
+        how: "Runs are continuous fighting: you battle monsters and bosses stage after stage while enemies scale up over time"
+      }
+    ],
+    tags: {
+      genres: [
+        "action",
+        "rpg",
+        "simulation",
+        "shooter"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2010s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://store.steampowered.com/app/606150/",
+        note: "Moonlighter: action RPG about a shopkeeper, set prices, manage gold and upgrade the shop"
+      },
+      {
+        url: "https://store.steampowered.com/app/632360/",
+        note: "Risk of Rain 2: fight your way to the final boss, scaling system makes foes stronger over time"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.combat.sim.partyanimals-brawlhalla",
+    axis: "combat.sim",
+    options: [
+      {
+        pole: "physics",
+        game: "Party Animals",
+        year: 2023,
+        how: "Animal brawlers are physics-driven bodies, so knockouts come from collisions, momentum and falls rather than set moves"
+      },
+      {
+        pole: "animated",
+        game: "Brawlhalla",
+        year: 2017,
+        how: "Each weapon has set attacks and per-Legend signature moves; Strength stats scale damage and knockback"
+      }
+    ],
+    tags: {
+      genres: [
+        "party",
+        "fighting"
+      ],
+      platforms: [
+        "pc",
+        "console",
+        "mobile"
+      ],
+      era: "2010s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://www.pcgamer.com/its-no-gang-beasts-killer-but-party-animals-has-made-me-fall-in-love-with-physics-based-mayhem-all-over-again",
+        note: "Party Animals: PC Gamer on its physics-based brawling"
+      },
+      {
+        url: "https://brawlhalla.wiki.gg/wiki/Stats",
+        note: "Brawlhalla: wiki on Strength and Defense scaling damage and knockback"
+      },
+      {
+        url: "https://brawlhalla.wiki.gg/wiki/Weapons",
+        note: "Brawlhalla: weapons with fixed attacks and signature moves per Legend"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.combat.targeting.wolong-halfsword",
+    axis: "combat.targeting",
+    options: [
+      {
+        pole: "lockon",
+        game: "Wo Long: Fallen Dynasty",
+        year: 2023,
+        how: "R3 locks the camera on one enemy and shows its HP and Spirit; the right stick switches between targets"
+      },
+      {
+        pole: "free",
+        game: "Half Sword",
+        year: 2026,
+        how: "You steer the weapon with the mouse, so the path of each swing, not a target lock, decides what it hits"
+      }
+    ],
+    tags: {
+      genres: [
+        "action",
+        "rpg",
+        "simulation"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2020s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://wolong.wiki.fextralife.com/Combat",
+        note: "Wo Long: Fallen Dynasty: lock-on centers the camera on the target and shows its HP and Spirit"
+      },
+      {
+        url: "https://store.steampowered.com/app/2397300/",
+        note: "Half Sword: wield your weapon with precision using your mouse"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.combat.targeting.ocarinaoftime-sniperelite5",
+    axis: "combat.targeting",
+    options: [
+      {
+        pole: "lockon",
+        game: "The Legend of Zelda: Ocarina of Time",
+        year: 1998,
+        how: "Z-targeting: Navi marks one enemy and all of Link's attacks are directed at it until the lock is released"
+      },
+      {
+        pole: "free",
+        game: "Sniper Elite 5",
+        year: 2022,
+        how: "You line up the scope yourself, factoring gravity, wind and heart rate; nothing snaps to the target"
+      }
+    ],
+    tags: {
+      genres: [
+        "action",
+        "shooter"
+      ],
+      platforms: [
+        "console",
+        "pc",
+        "handheld"
+      ],
+      era: "pre2000",
+      indie: false
+    },
+    sources: [
+      {
+        url: "https://zeldawiki.wiki/wiki/Z-Targeting",
+        note: "The Legend of Zelda: Ocarina of Time: Z-targeted enemy gets Navi's marker and all of Link's attacks"
+      },
+      {
+        url: "https://store.steampowered.com/app/1029690/",
+        note: "Sniper Elite 5: factor in gravity, wind and heart rate while you line up your sights"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.combat.input.hellishquart-tekken8",
+    axis: "combat.input",
+    options: [
+      {
+        pole: "directional",
+        game: "Hellish Quart",
+        year: 2021,
+        how: "Four gamepad buttons map to four attack angles, so each cut's direction is chosen with motion-captured fencing timing"
+      },
+      {
+        pole: "combo",
+        game: "Tekken 8",
+        year: 2024,
+        how: "Attack buttons chain into combo strings; the Special Style scheme even performs combos from a single button"
+      }
+    ],
+    tags: {
+      genres: [
+        "fighting"
+      ],
+      platforms: [
+        "pc",
+        "console",
+        "vr"
+      ],
+      era: "2020s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://store.steampowered.com/app/1000360/",
+        note: "Hellish Quart: four gamepad buttons representing four attack angles, button combinations for specials and combos"
+      },
+      {
+        url: "https://store.steampowered.com/app/1778820/",
+        note: "Tekken 8: Special Style performs powerful combos with a simple button; Heat system"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.combat.input.absolver-scarletnexus",
+    axis: "combat.input",
+    options: [
+      {
+        pole: "directional",
+        game: "Absolver",
+        year: 2017,
+        how: "You fight from one of four tactical stances chosen in real time, with your attack flow arranged in a combat deck"
+      },
+      {
+        pole: "combo",
+        game: "Scarlet Nexus",
+        year: 2021,
+        how: "Weapon strings mix with psychokinetic throws of lifted objects, building attack combos from button presses"
+      }
+    ],
+    tags: {
+      genres: [
+        "action",
+        "fighting",
+        "rpg"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2010s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://store.steampowered.com/app/473690/",
+        note: "Absolver: position yourself in one of four tactical stances, arrange attacks in your Combat Deck"
+      },
+      {
+        url: "https://store.steampowered.com/app/775500/",
+        note: "Scarlet Nexus: lift, break and throw pieces of the environment to build attack combos"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.combat.resource.lordsofthefallen-wolong",
+    axis: "combat.resource",
+    options: [
+      {
+        pole: "stamina",
+        game: "Lords of the Fallen (2014)",
+        year: 2014,
+        how: "Attacks, blocks, rolls and sprints all drain one energy bar, so every swing is budgeted against your defense"
+      },
+      {
+        pole: "aggression",
+        game: "Wo Long: Fallen Dynasty",
+        year: 2023,
+        how: "Hitting enemies and deflecting fill the Spirit gauge that pays for dodges, martial arts and spells"
+      }
+    ],
+    tags: {
+      genres: [
+        "action",
+        "rpg"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2010s",
+      indie: false
+    },
+    sources: [
+      {
+        url: "https://lordsofthefallen.wiki.fextralife.com/Combat",
+        note: "Lords of the Fallen (2014): attacks, blocking, rolling and sprinting drain energy"
+      },
+      {
+        url: "https://wolong.wiki.fextralife.com/Combat",
+        note: "Wo Long: Fallen Dynasty: Spirit increases when you attack or deflect, acts as a form of stamina"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.combat.resource.monsterhunterrise-bloodborne",
+    axis: "combat.resource",
+    options: [
+      {
+        pole: "stamina",
+        game: "Monster Hunter Rise",
+        year: 2021,
+        how: "Dashing, evading and blocking spend stamina, and the maximum shrinks over a hunt, so you pick your moments"
+      },
+      {
+        pole: "aggression",
+        game: "Bloodborne",
+        year: 2015,
+        how: "The Rally system lets you win back health lost to a hit by striking the enemy within a few seconds"
+      }
+    ],
+    tags: {
+      genres: [
+        "action",
+        "rpg"
+      ],
+      platforms: [
+        "console",
+        "pc",
+        "handheld"
+      ],
+      era: "2010s",
+      indie: false
+    },
+    sources: [
+      {
+        url: "https://monsterhunterrise.wiki.fextralife.com/Combat",
+        note: "Monster Hunter Rise: dashing, evading and blocking deplete stamina, max stamina decreases over time"
+      },
+      {
+        url: "https://bloodborne.wiki.fextralife.com/Regain",
+        note: "Bloodborne: attack within 5 seconds of being hit to recover lost health"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.combat.commitment.monsterhunterworld-sakuna",
+    axis: "combat.commitment",
+    options: [
+      {
+        pole: "committed",
+        game: "Monster Hunter: World",
+        year: 2018,
+        how: "The Great Sword swings slow and ponderous, and charged attacks wind up long enough to leave the hunter open"
+      },
+      {
+        pole: "cancel",
+        game: "Sakuna: Of Rice and Ruin",
+        year: 2020,
+        how: "Farm-tool weapons chain quick, heavy and special attacks into one another, and the divine raiment grapples between foes"
+      }
+    ],
+    tags: {
+      genres: [
+        "action",
+        "rpg",
+        "platformer",
+        "simulation"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2010s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://monsterhunterworld.wiki.fextralife.com/Great+Sword",
+        note: "Monster Hunter: World: slow ponderous swings, charged attacks slow to wind up leaving hunters open"
+      },
+      {
+        url: "https://store.steampowered.com/app/1356670/",
+        note: "Sakuna: Of Rice and Ruin: chain together quick, heavy and special attacks"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.combat.ttk.katanazero-finalfight",
+    axis: "combat.ttk",
+    options: [
+      {
+        pole: "short",
+        game: "Katana ZERO",
+        year: 2019,
+        how: "Instant-death combat: one slash kills a guard and one bullet kills you, so rooms are solved as fast plans"
+      },
+      {
+        pole: "long",
+        game: "Final Fight",
+        year: 1989,
+        how: "Each thug soaks several combos or throws, with a named health bar showing how many hits remain"
+      }
+    ],
+    tags: {
+      genres: [
+        "action",
+        "platformer"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "pre2000",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://store.steampowered.com/app/460950/",
+        note: "Katana ZERO: action-platformer featuring breakneck action and instant-death combat"
+      },
+      {
+        url: "https://www.hardcoregaming101.net/final-fight/",
+        note: "Final Fight: enemy health bars show how many hits each enemy takes"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.combat.numbers.katanazero-vampiresurvivors",
+    axis: "combat.numbers",
+    options: [
+      {
+        pole: "hidden",
+        game: "Katana ZERO",
+        year: 2019,
+        how: "Instant-death combat leaves no damage to tally: a hit either kills or it does not, read from the body hitting the floor"
+      },
+      {
+        pole: "visible",
+        game: "Vampire Survivors",
+        year: 2022,
+        how: "Damage numbers pop off every enemy you hit, a display the options menu lets you toggle"
+      }
+    ],
+    tags: {
+      genres: [
+        "action"
+      ],
+      platforms: [
+        "pc",
+        "console",
+        "mobile"
+      ],
+      era: "2010s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://store.steampowered.com/app/460950/",
+        note: "Katana ZERO: instant-death combat"
+      },
+      {
+        url: "https://vampire.survivors.wiki/w/Options",
+        note: "Vampire Survivors: Damage Numbers option enables or disables displaying damage numbers"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.combat.numbers.diebytheblade-disgaea5",
+    axis: "combat.numbers",
+    options: [
+      {
+        pole: "hidden",
+        game: "Die by the Blade",
+        year: 2024,
+        how: "No health bars at all: any clean strike kills, so you read stance and spacing instead of numbers"
+      },
+      {
+        pole: "visible",
+        game: "Disgaea 5 Complete",
+        year: 2017,
+        how: "Tactical attacks print damage numbers so large they are a selling point, climbing ever higher as units grow"
+      }
+    ],
+    tags: {
+      genres: [
+        "fighting",
+        "strategy",
+        "rpg"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2010s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://store.steampowered.com/app/1154670/",
+        note: "Die by the Blade: a game with no health bars, every strike can mean death"
+      },
+      {
+        url: "https://store.steampowered.com/app/803600/",
+        note: "Disgaea 5 Complete: damage numbers are surely headed for the record books"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.combat.crowd.diebytheblade-hallsoftorment",
+    axis: "combat.crowd",
+    options: [
+      {
+        pole: "duels",
+        game: "Die by the Blade",
+        year: 2024,
+        how: "Strictly one versus one: two swordfighters read each other, parry and dodge until one clean strike ends it"
+      },
+      {
+        pole: "hordes",
+        game: "Halls of Torment",
+        year: 2023,
+        how: "A horde survival game: wave after wave of monsters floods the halls while you stack traits, abilities and items"
+      }
+    ],
+    tags: {
+      genres: [
+        "fighting",
+        "action",
+        "rpg"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2020s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://store.steampowered.com/app/1154670/",
+        note: "Die by the Blade: 1v1 weapons-focused fighter"
+      },
+      {
+        url: "https://store.steampowered.com/app/2218750/",
+        note: "Halls of Torment: horde survival, survive wave after wave of enemies"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.combat.crowd.hellishquart-brotato",
+    axis: "combat.crowd",
+    options: [
+      {
+        pole: "duels",
+        game: "Hellish Quart",
+        year: 2021,
+        how: "Two fencers face off on one screen, each bout a duel decided by timing, technique and speed"
+      },
+      {
+        pole: "hordes",
+        game: "Brotato",
+        year: 2023,
+        how: "Waves of 20 to 90 seconds pour aliens at you while six weapons fire at once to thin the swarm"
+      }
+    ],
+    tags: {
+      genres: [
+        "fighting",
+        "action"
+      ],
+      platforms: [
+        "pc",
+        "console",
+        "mobile"
+      ],
+      era: "2020s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://store.steampowered.com/app/1000360/",
+        note: "Hellish Quart: physics-based sword fighting, two players on one PC, defeat your opponents"
+      },
+      {
+        url: "https://store.steampowered.com/app/1942280/",
+        note: "Brotato: survive waves lasting 20 to 90 seconds and kill as many aliens as you can"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.combat.party.trianglestrategy-tunic",
+    axis: "combat.party",
+    options: [
+      {
+        pole: "party",
+        game: "Triangle Strategy",
+        year: 2022,
+        how: "You field a party of units on a grid, using elevation, flanking follow-ups and allies' abilities together"
+      },
+      {
+        pole: "single",
+        game: "Tunic",
+        year: 2022,
+        how: "You are one small fox who dodges, blocks, parries and strikes alone against colossal beasts"
+      }
+    ],
+    tags: {
+      genres: [
+        "strategy",
+        "rpg",
+        "action"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2020s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://store.steampowered.com/app/1850510/",
+        note: "Triangle Strategy: party formation, flanking follow-up attacks and coordinated ally abilities"
+      },
+      {
+        url: "https://store.steampowered.com/app/553420/",
+        note: "Tunic: isometric action game about a small fox; dodge, block, parry and strike"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.combat.party.seaofstars-undertale",
+    axis: "combat.party",
+    options: [
+      {
+        pole: "party",
+        game: "Sea of Stars",
+        year: 2023,
+        how: "Turn-based fights with a party whose members join in multi-character combo attacks and timed hits"
+      },
+      {
+        pole: "single",
+        game: "Undertale",
+        year: 2015,
+        how: "You control one human: time your own attacks, dodge bullet patterns, or talk your way out of the fight"
+      }
+    ],
+    tags: {
+      genres: [
+        "rpg"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2010s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://store.steampowered.com/app/1244090/",
+        note: "Sea of Stars: timed hits, multi-character combo attacks, boosting and locks"
+      },
+      {
+        url: "https://store.steampowered.com/app/391540/",
+        note: "Undertale: you control a human; time attacks, dodge attacks, or negotiate out of danger"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.combat.info.intothebreach-battlebrothers",
+    axis: "combat.info",
+    options: [
+      {
+        pole: "perfect",
+        game: "Into the Breach",
+        year: 2018,
+        how: "Every enemy attack is telegraphed before your turn, so you plan pushes and blocks against known outcomes"
+      },
+      {
+        pole: "hidden",
+        game: "Battle Brothers",
+        year: 2017,
+        how: "Attacks roll against hit chances, and lasting injuries like broken arms can cripple a brother, so plans need slack"
+      }
+    ],
+    tags: {
+      genres: [
+        "strategy"
+      ],
+      platforms: [
+        "pc",
+        "console",
+        "mobile"
+      ],
+      era: "2010s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://store.steampowered.com/app/590380/",
+        note: "Into the Breach: all enemy attacks are telegraphed in turn-based combat"
+      },
+      {
+        url: "https://store.steampowered.com/app/365360/",
+        note: "Battle Brothers: hit chances, injuries like broken arms or elbows"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.combat.gore.deadisland2-pvzbattleforneighborville",
+    axis: "combat.gore",
+    options: [
+      {
+        pole: "visceral",
+        game: "Dead Island 2",
+        year: 2023,
+        how: "Weapons tear and dismember zombie bodies; Steam rates it for intense violence or gore"
+      },
+      {
+        pole: "stylized",
+        game: "Plants vs. Zombies: Battle for Neighborville",
+        year: 2019,
+        how: "Cartoon plants and zombies trade pea shots and goofy attacks, with no gore and no mature content warning"
+      }
+    ],
+    tags: {
+      genres: [
+        "shooter",
+        "action",
+        "horror"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2010s",
+      indie: false
+    },
+    sources: [
+      {
+        url: "https://store.steampowered.com/app/934700/",
+        note: "Dead Island 2: intense violence or gore descriptor; German version disables further dismembering of corpses"
+      },
+      {
+        url: "https://store.steampowered.com/app/1262240/",
+        note: "Plants vs. Zombies: Battle for Neighborville: plant-on-zombie shooter, no mature content descriptors"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.combat.gore.mortalkombat1-brawlhalla",
+    axis: "combat.gore",
+    options: [
+      {
+        pole: "visceral",
+        game: "Mortal Kombat 1",
+        year: 2023,
+        how: "Violence is shown in graphic detail: Steam flags frequent violence or gore and gates the game at age 18"
+      },
+      {
+        pole: "stylized",
+        game: "Brawlhalla",
+        year: 2017,
+        how: "Knockouts launch cartoon Legends off the stage with no blood, and Steam lists no mature content"
+      }
+    ],
+    tags: {
+      genres: [
+        "fighting",
+        "party"
+      ],
+      platforms: [
+        "pc",
+        "console",
+        "mobile"
+      ],
+      era: "2010s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://store.steampowered.com/app/1971870/",
+        note: "Mortal Kombat 1: frequent violence or gore content descriptor"
+      },
+      {
+        url: "https://store.steampowered.com/app/291550/",
+        note: "Brawlhalla: free platform fighter, no mature content descriptors"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.ranged.ballistics.valorant-sniperelite5",
+    axis: "ranged.ballistics",
+    options: [
+      {
+        pole: "hitscan",
+        game: "Valorant",
+        year: 2020,
+        how: "The server checks each shot at its fire timestamp along your aim; there is no bullet flight time to lead"
+      },
+      {
+        pole: "simulated",
+        game: "Sniper Elite 5",
+        year: 2022,
+        how: "Rounds drop with gravity and drift with wind, and the X-ray kill cam shows bones deflecting them"
+      }
+    ],
+    tags: {
+      genres: [
+        "shooter"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2020s",
+      indie: false
+    },
+    sources: [
+      {
+        url: "https://playvalorant.com/en-us/news/dev/the-state-of-hit-registration/",
+        note: "Valorant: server rewinds to the shot timestamp and evaluates the hit along your aim"
+      },
+      {
+        url: "https://store.steampowered.com/app/1029690/",
+        note: "Sniper Elite 5: gravity, wind and heart rate, bones deflect bullets in the kill cam"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.ranged.assist.brotato-devildaggers",
+    axis: "ranged.assist",
+    options: [
+      {
+        pole: "assist",
+        game: "Brotato",
+        year: 2023,
+        how: "Weapons auto-aim and auto-fire at nearby aliens by default, so you focus on movement; manual aim is optional"
+      },
+      {
+        pole: "raw",
+        game: "Devil Daggers",
+        year: 2016,
+        how: "Daggers fly where the mouse points while you circle-strafe the swarm; only earned homing daggers seek targets"
+      }
+    ],
+    tags: {
+      genres: [
+        "action",
+        "shooter"
+      ],
+      platforms: [
+        "pc",
+        "console",
+        "mobile"
+      ],
+      era: "2010s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://store.steampowered.com/app/1942280/",
+        note: "Brotato: auto-firing weapons by default with a manual aiming option"
+      },
+      {
+        url: "https://store.steampowered.com/app/422970/",
+        note: "Devil Daggers: shot and rapid fire daggers, circle strafing, homing daggers earned later"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   }
@@ -61223,13 +63036,13 @@ var crafting_building_survival_default = [
         pole: "cosmetic",
         game: "Final Fantasy XIV",
         year: 2013,
-        how: "Player housing lets you furnish and decorate a house or apartment as a social showcase."
+        how: "Houses and apartments are furnished with indoor and outdoor furnishings, mostly player-crafted, as a social showcase rather than a tool."
       },
       {
         pole: "functional",
         game: "Dragon Quest Builders 2",
         year: 2018,
-        how: "Enclosed rooms that match a room recipe, like a kitchen or bedroom, gain functions residents use."
+        how: "Walls two blocks high and a door make a room; matching a room recipe, like a bedroom or kitchen, gives residents a space that meets their needs."
       }
     ],
     tags: {
@@ -61246,17 +63059,21 @@ var crafting_building_survival_default = [
     },
     sources: [
       {
-        url: "https://ffxiv.consolegameswiki.com/wiki/Crafting",
-        note: "Final Fantasy XIV: quality raises the chance of an HQ item"
+        url: "https://www.icy-veins.com/ffxiv/housing-guide",
+        note: "Final Fantasy XIV: obtaining and decorating a house or apartment"
       },
       {
-        url: "https://store.steampowered.com/app/1072420/DRAGON_QUEST_BUILDERS_2/",
-        note: "Dragon Quest Builders 2: block building RPG"
+        url: "https://www.pcgamer.com/dragon-quest-builders-2-recipes-room-food-cooking/",
+        note: "Dragon Quest Builders 2: room recipes keep villagers content"
+      },
+      {
+        url: "https://dragon-quest.org/wiki/List_of_room_recipes_in_Dragon_Quest_Builders_2",
+        note: "Dragon Quest Builders 2: list of room recipes"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -61813,11 +63630,680 @@ var crafting_building_survival_default = [
       checkedAt: "2026-11-23",
       by: "claude-code"
     }
+  },
+  {
+    id: "cmp.build.purpose.hogwartslegacy-frostpunk",
+    axis: "build.purpose",
+    options: [
+      {
+        pole: "cosmetic",
+        game: "Hogwarts Legacy",
+        year: 2023,
+        how: "Hours in, the Room of Requirement opens as a quaint home-decorating space you furnish and style as you like, alongside the wider adventure."
+      },
+      {
+        pole: "functional",
+        game: "Frostpunk",
+        year: 2018,
+        how: "Every building does a job: labs research tech, sawmills and mines feed resources, pubs and medical centers keep the city alive."
+      }
+    ],
+    tags: {
+      genres: [
+        "rpg",
+        "action",
+        "strategy",
+        "survival"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2010s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://www.pcgamer.com/hogwarts-legacy-review/",
+        note: "Hogwarts Legacy: also a quaint home decorating game"
+      },
+      {
+        url: "https://www.pcgamer.com/frostpunk-review/",
+        note: "Frostpunk: labs, sawmills, mines, pubs and medical centers each serve the city"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.build.scale.houseflipper2-citiesskylines2",
+    axis: "build.scale",
+    options: [
+      {
+        pole: "rooms",
+        game: "House Flipper 2",
+        year: 2023,
+        how: "Clean, renovate and redecorate one home at a time room by room, or build a single house from scratch in sandbox mode."
+      },
+      {
+        pole: "cities",
+        game: "Cities: Skylines II",
+        year: 2023,
+        how: "Draw road networks and lay water pumping, treatment and sewer infrastructure for a whole city."
+      }
+    ],
+    tags: {
+      genres: [
+        "simulation"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2020s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://www.pcgamer.com/house-flipper-2-review/",
+        note: "House Flipper 2: renovation jobs and building houses from scratch in sandbox"
+      },
+      {
+        url: "https://www.pcgamer.com/cities-skylines-2-review/",
+        note: "Cities: Skylines II: city-scale roads, water and sewage infrastructure"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.build.scale.twopointhospital-frostpunk",
+    axis: "build.scale",
+    options: [
+      {
+        pole: "rooms",
+        game: "Two Point Hospital",
+        year: 2018,
+        how: "Build and furnish individual rooms inside a hospital, each one housing a treatment along with the staff and patients it needs."
+      },
+      {
+        pole: "cities",
+        game: "Frostpunk",
+        year: 2018,
+        how: "Build an entire city in a frozen crater: homes, sawmills, mines, research labs, pubs and medical centers."
+      }
+    ],
+    tags: {
+      genres: [
+        "simulation",
+        "strategy",
+        "survival"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2010s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://www.pcgamer.com/two-point-hospital-review/",
+        note: "Two Point Hospital: staff and accompanying rooms per treatment"
+      },
+      {
+        url: "https://www.pcgamer.com/frostpunk-review/",
+        note: "Frostpunk: building out a city of labs, sawmills and mines in the crater"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.build.placement.planetcoaster-rollercoastertycoon2",
+    axis: "build.placement",
+    options: [
+      {
+        pole: "free",
+        game: "Planet Coaster",
+        year: 2016,
+        how: "Scenery and building pieces are placed and combined freely without being confined to a grid, so themed areas take any shape."
+      },
+      {
+        pole: "grid",
+        game: "RollerCoaster Tycoon 2",
+        year: 2002,
+        how: "Paths, walls, roofs and scenery go down square by square on a tile grid, and adjacent path tiles join automatically."
+      }
+    ],
+    tags: {
+      genres: [
+        "simulation"
+      ],
+      platforms: [
+        "pc",
+        "console",
+        "mobile"
+      ],
+      era: "2000s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://www.pcworld.com/article/3143172/planet-coaster-review-this-joyful-theme-park-builder-is-a-world-of-pure-imagination.html",
+        note: "Planet Coaster: scenery and buildings combined without a strict grid"
+      },
+      {
+        url: "https://www.pcgamer.com/planet-coaster-review/",
+        note: "Planet Coaster: theme park builder from Frontier"
+      },
+      {
+        url: "https://rct.fandom.com/wiki/Paths",
+        note: "RollerCoaster Tycoon 2: paths placed square by square on tiles"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.craft.quality.atelierryza2-subnauticabelowzero",
+    axis: "craft.quality",
+    options: [
+      {
+        pole: "tiers",
+        game: "Atelier Ryza 2: Lost Legends & the Secret Fairy",
+        year: 2020,
+        how: "Each synthesis gets a quality value set by the materials used, and higher quality makes the same item more powerful; traits carry over too."
+      },
+      {
+        pole: "fixed",
+        game: "Subnautica: Below Zero",
+        year: 2021,
+        how: "The fabricator turns a fixed list of gathered materials into a set tool or part; the same recipe always gives the same item."
+      }
+    ],
+    tags: {
+      genres: [
+        "rpg",
+        "survival"
+      ],
+      platforms: [
+        "pc",
+        "console",
+        "handheld"
+      ],
+      era: "2020s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://www.koeitecmoamerica.com/manual/ryza2/en/4200.html",
+        note: "Atelier Ryza 2: quality determined by materials, higher quality is more powerful"
+      },
+      {
+        url: "https://www.pcgamer.com/subnautica-below-zero-review/",
+        note: "Subnautica: Below Zero: gathered resources turned into tools at the fabricator"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.craft.depth.dysonsphereprogram-raft",
+    axis: "craft.depth",
+    options: [
+      {
+        pole: "deep",
+        game: "Dyson Sphere Program",
+        year: 2021,
+        how: "Ores become ingots and processors, which feed quantum chips and Dyson sphere components: long chains of intermediate parts."
+      },
+      {
+        pole: "shallow",
+        game: "Raft",
+        year: 2018,
+        how: "Planks, plastic and scrap fished from the sea go almost straight into hooks, spears and raft pieces after researching each material."
+      }
+    ],
+    tags: {
+      genres: [
+        "simulation",
+        "strategy",
+        "survival"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2010s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://www.dsp-wiki.com/Processor",
+        note: "Dyson Sphere Program: processors feed quantum chips and sphere components"
+      },
+      {
+        url: "https://store.steampowered.com/app/1366540/Dyson_Sphere_Program/",
+        note: "Dyson Sphere Program: automated production across star systems"
+      },
+      {
+        url: "https://www.pcgamer.com/raft-review/",
+        note: "Raft: crafting mostly replaces basic tools from fished-up trash"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.surv.pressure.conanexiles-greenhell",
+    axis: "surv.pressure",
+    options: [
+      {
+        pole: "relaxed",
+        game: "Conan Exiles",
+        year: 2018,
+        how: "Hunger and thirst bars exist, but by the late game tending them is a formality; the danger comes from enemies and weather instead."
+      },
+      {
+        pole: "lethal",
+        game: "Green Hell",
+        year: 2019,
+        how: "Four nutrients plus hydration to balance, while parasites, leeches, infections and bites can kill you without the right medicine."
+      }
+    ],
+    tags: {
+      genres: [
+        "survival",
+        "action"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2010s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://www.pcgamer.com/conan-exiles-review/",
+        note: "Conan Exiles: late in the game hunger and thirst bars are a formality"
+      },
+      {
+        url: "https://www.gamepressure.com/green-hell/hunger-and-thirst/z9c859",
+        note: "Green Hell: fats, carbs, proteins and hydration"
+      },
+      {
+        url: "https://store.steampowered.com/app/815370/Green_Hell/",
+        note: "Green Hell: Amazon jungle survival"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
   }
 ];
 
 // src/data/comparisons/creation.json
-var creation_default = [];
+var creation_default = [
+  {
+    id: "cmp.ugc.tools.smm2-tabletopsimulator",
+    axis: "ugc.tools",
+    options: [
+      { pole: "kit", game: "Super Mario Maker 2", year: 2019, how: "Pick a style and theme, then drop ready-made parts on the grid and press a button to test; no code anywhere." },
+      { pole: "editor", game: "Tabletop Simulator", year: 2015, how: "Import your own images and 3D models to build boards and pieces, then automate the rules with Lua scripting." }
+    ],
+    tags: { genres: ["platformer", "sandbox", "card"], platforms: ["console", "handheld", "pc"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://www.nintendo.com/us/store/products/super-mario-maker-2-switch/", note: "Super Mario Maker 2: Course Maker with a wide range of parts and tools" },
+      { url: "https://www.mariowiki.com/Super_Mario_Maker_2", note: "Super Mario Maker 2: style, theme and time limit per course; switch between play and edit" },
+      { url: "https://store.steampowered.com/app/286160/", note: "Tabletop Simulator: custom boards from imported images and models; Lua scripting support" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.ugc.tools.tippingstars-rpgmakermz",
+    axis: "ugc.tools",
+    options: [
+      { pole: "kit", game: "Mario vs. Donkey Kong: Tipping Stars", year: 2015, how: "The Workshop Editor places puzzle pieces and Minis; more parts unlock by spending stars." },
+      { pole: "editor", game: "RPG Maker MZ", year: 2020, how: "A menu-driven event system scripts NPCs, chests and puzzles, and code plugins can change almost anything." }
+    ],
+    tags: { genres: ["puzzle", "platformer", "rpg"], platforms: ["console", "handheld", "pc"], era: "2010s", indie: false },
+    sources: [
+      { url: "https://www.mariowiki.com/Mario_vs._Donkey_Kong:_Tipping_Stars", note: "Mario vs. Donkey Kong: Tipping Stars: Workshop Editor, parts unlocked with stars" },
+      { url: "https://store.steampowered.com/app/1096900/", note: "RPG Maker MZ: event system and plugins that are bits of code" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.ugc.tools.halo3-warcraft3",
+    axis: "ugc.tools",
+    options: [
+      { pole: "kit", game: "Halo 3", year: 2007, how: "Forge places weapons, vehicles and props on existing maps under a budget; map geometry cannot change." },
+      { pole: "editor", game: "Warcraft III: Reign of Chaos", year: 2002, how: "The World Editor adds a trigger language and an Object Editor that rewrites every unit's stats and art." }
+    ],
+    tags: { genres: ["shooter", "strategy"], platforms: ["console", "pc"], era: "2000s", indie: false },
+    sources: [
+      { url: "https://www.halopedia.org/Forge_(Halo_3)", note: "Halo 3: Forge object budget; basic map geometry cannot be altered" },
+      { url: "https://warcraft.wiki.gg/wiki/Warcraft_III_World_Editor", note: "Warcraft III: Trigger Editor programming language and Object Editor" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.ugc.tools.portal2-teardown",
+    axis: "ugc.tools",
+    options: [
+      { pole: "kit", game: "Portal 2", year: 2011, how: "The Puzzle Maker places and links test elements with a few clicks; anything beyond its limits means exporting to Hammer." },
+      { pole: "editor", game: "Teardown", year: 2022, how: "Modders get the same editor the developers used for maps, tools, vehicles and modes, plus Lua scripting." }
+    ],
+    tags: { genres: ["puzzle", "sandbox", "action"], platforms: ["pc", "console"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://theportalwiki.com/wiki/Puzzle_Maker", note: "Portal 2: Puzzle Maker connects items; limitations can be overcome by exporting to Hammer" },
+      { url: "https://store.steampowered.com/app/1167630/", note: "Teardown: built-in mod support, Lua scripting, the developers' own editor" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.ugc.tools.supermariomaker-dreams",
+    axis: "ugc.tools",
+    options: [
+      { pole: "kit", game: "Super Mario Maker", year: 2015, how: "Draw courses on the GamePad touchscreen from Mario parts; shake an item to change it." },
+      { pole: "editor", game: "Dreams", year: 2020, how: "One toolset to sculpt, paint, animate, compose music and build whole games, taught by tutorials." }
+    ],
+    tags: { genres: ["platformer", "sandbox"], platforms: ["console", "handheld"], era: "2010s", indie: false },
+    sources: [
+      { url: "https://www.mariowiki.com/Super_Mario_Maker", note: "Super Mario Maker: courses designed on the GamePad touchscreen, items changed by shaking" },
+      { url: "https://www.playstation.com/en-us/games/dreams/", note: "Dreams: make games, music, paintings, animation, sculpture; Dream Shaping tutorials" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.ugc.tools.levelhead-core",
+    axis: "ugc.tools",
+    options: [
+      { pole: "kit", game: "Levelhead", year: 2020, how: "Hundreds of items, from enemies to paths and programmable switches, dropped into the Workshop editor." },
+      { pole: "editor", game: "Core", year: 2021, how: "An Unreal-powered editor with terrain sculpting, materials, VFX and Lua scripting." }
+    ],
+    tags: { genres: ["platformer", "sandbox"], platforms: ["pc", "console", "mobile"], era: "2020s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/792710/", note: "Levelhead: Workshop level editor with hundreds of items and programmable switches" },
+      { url: "https://docs.coregames.com/", note: "Core: tools powered by Unreal Engine; Lua scripting" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.ugc.role.portal2-vrchat",
+    axis: "ugc.role",
+    options: [
+      { pole: "side", game: "Portal 2", year: 2011, how: "Full solo and co-op campaigns come first; the Perpetual Testing Initiative adds player-made chambers on top." },
+      { pole: "platform", game: "VRChat", year: 2017, how: "Hundreds of thousands of worlds and millions of avatars, all made by users with the SDK." }
+    ],
+    tags: { genres: ["puzzle", "sandbox"], platforms: ["pc", "vr", "console", "mobile"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/620/", note: "Portal 2: single-player and separate co-op campaigns; Perpetual Testing Initiative for player puzzles" },
+      { url: "https://store.steampowered.com/app/438100/", note: "VRChat: everything built by the community using the VRChat SDK" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.ugc.role.spore-smm2",
+    axis: "ugc.role",
+    options: [
+      { pole: "side", game: "Spore", year: 2008, how: "Creature, vehicle, building and ship editors feed a five-stage game from cell to space." },
+      { pole: "platform", game: "Super Mario Maker 2", year: 2019, how: "Story Mode has 100+ built-in courses, but online play draws on a near-endless supply made by others." }
+    ],
+    tags: { genres: ["simulation", "platformer"], platforms: ["pc", "console", "handheld"], era: "2000s", indie: false },
+    sources: [
+      { url: "https://store.steampowered.com/app/17390/", note: "Spore: creation tools for creatures, vehicles, buildings and starships across five stages" },
+      { url: "https://www.nintendo.com/us/store/products/super-mario-maker-2-switch/", note: "Super Mario Maker 2: over 100 built-in courses and a near-endless supply made by others" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.ugc.role.brawl-garrysmod",
+    axis: "ugc.role",
+    options: [
+      { pole: "side", game: "Super Smash Bros. Brawl", year: 2008, how: "Stage Builder is one mode in a full fighting game; custom stages sit beside the official ones." },
+      { pole: "platform", game: "Garry's Mod", year: 2006, how: "No goals of its own; play happens in hundreds of community modes like Prop Hunt and Trouble in Terrorist Town." }
+    ],
+    tags: { genres: ["fighting", "sandbox"], platforms: ["console", "pc"], era: "2000s", indie: true },
+    sources: [
+      { url: "https://www.ssbwiki.com/Stage_Builder", note: "Super Smash Bros. Brawl: Stage Builder mode for custom stages" },
+      { url: "https://store.steampowered.com/app/4000/", note: "Garry's Mod: no predefined aims; hundreds of community-made modes" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.ugc.role.citiesskylines-core",
+    axis: "ugc.role",
+    options: [
+      { pole: "side", game: "Cities: Skylines", year: 2015, how: "A complete city builder; the map and asset editors and the Workshop extend it." },
+      { pole: "platform", game: "Core", year: 2021, how: "A launcher of community games: one-click publishing, and creators reuse each other's objects and scripts." }
+    ],
+    tags: { genres: ["simulation", "sandbox"], platforms: ["pc", "console"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/255710/", note: "Cities: Skylines: city simulation with an editor and Steam Workshop sharing" },
+      { url: "https://docs.coregames.com/", note: "Core: one-click publishing; objects, scripts and games shared by other creators" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.ugc.role.tf2-roblox",
+    axis: "ugc.role",
+    options: [
+      { pole: "side", game: "Team Fortress 2", year: 2007, how: "Valve's class shooter is the core; community maps, cosmetics and taunts are submitted and the best are added." },
+      { pole: "platform", game: "Roblox", year: 2006, how: "Roblox ships no game of its own; every experience is built by creators in Studio, who earn from its sales." }
+    ],
+    tags: { genres: ["shooter", "sandbox"], platforms: ["pc", "console", "mobile"], era: "2000s", indie: false },
+    sources: [
+      { url: "https://wiki.teamfortress.com/wiki/Steam_Workshop", note: "Team Fortress 2: community maps, weapons, cosmetics and taunts chosen by quality" },
+      { url: "https://create.roblox.com/docs/production/earning-on-roblox", note: "Roblox: creators earn from what they sell in their own experiences" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.ugc.role.warcraft3-dreams",
+    axis: "ugc.role",
+    options: [
+      { pole: "side", game: "Warcraft III: Reign of Chaos", year: 2002, how: "A full RTS campaign ships first; the World Editor lets players make custom maps and campaigns beside it." },
+      { pole: "platform", game: "Dreams", year: 2020, how: "Media Molecule's Art's Dream is a showcase; the main draw is browsing the Dreamiverse of player creations." }
+    ],
+    tags: { genres: ["strategy", "sandbox"], platforms: ["pc", "console"], era: "2000s", indie: false },
+    sources: [
+      { url: "https://warcraft.wiki.gg/wiki/World_Editor", note: "Warcraft III: World Editor creates custom maps and campaigns" },
+      { url: "https://www.playstation.com/en-us/games/dreams/", note: "Dreams: Art's Dream campaign by Media Molecule; browse creations uploaded by players" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.ugc.sharing.smm3ds-supermariomaker",
+    axis: "ugc.sharing",
+    options: [
+      { pole: "friends", game: "Super Mario Maker for Nintendo 3DS", year: 2016, how: "No online uploads: courses travel by local wireless and StreetPass, and friends can co-build them." },
+      { pole: "public", game: "Super Mario Maker", year: 2015, how: "Courses were uploaded one at a time to a public pool, with a most-starred list to browse." }
+    ],
+    tags: { genres: ["platformer"], platforms: ["handheld", "console"], era: "2010s", indie: false },
+    sources: [
+      { url: "https://www.mariowiki.com/Super_Mario_Maker_for_Nintendo_3DS", note: "Super Mario Maker for Nintendo 3DS: no uploading; sharing by local wireless and StreetPass" },
+      { url: "https://www.mariowiki.com/Super_Mario_Maker", note: "Super Mario Maker: single-course uploads and the most-starred courses list" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.ugc.sharing.warioware-diy-levelhead",
+    axis: "ugc.sharing",
+    options: [
+      { pole: "friends", game: "WarioWare: D.I.Y.", year: 2009, how: "Microgames were saved online for registered friends or swapped between DS units; only Nintendo picked games to distribute." },
+      { pole: "public", game: "Levelhead", year: 2020, how: "Publish to the whole world; search, curation and following systems surface levels." }
+    ],
+    tags: { genres: ["party", "platformer"], platforms: ["handheld", "pc", "console", "mobile"], era: "2000s", indie: true },
+    sources: [
+      { url: "https://www.mariowiki.com/WarioWare:_D.I.Y.", note: "WarioWare: D.I.Y.: save products online so registered friends can download them" },
+      { url: "https://store.steampowered.com/app/792710/", note: "Levelhead: publish levels to the world; curation and Following systems" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.ugc.sharing.brawl-osu",
+    axis: "ugc.sharing",
+    options: [
+      { pole: "friends", game: "Super Smash Bros. Brawl", year: 2008, how: "Send custom stages to friends; the only other route was one random player stage from Nintendo's service." },
+      { pole: "public", game: "osu!", year: 2007, how: "Beatmaps go public, and two Beatmap Nominators must approve one before it is Ranked with leaderboards." }
+    ],
+    tags: { genres: ["fighting", "rhythm"], platforms: ["console", "pc"], era: "2000s", indie: true },
+    sources: [
+      { url: "https://www.ssbwiki.com/Stage_Builder", note: "Super Smash Bros. Brawl: send stages to friends; receive a random uploaded stage" },
+      { url: "https://osu.ppy.sh/wiki/en/Beatmap/Category", note: "osu!: nomination by two Beatmap Nominators leads to Ranked status and leaderboards" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.ugc.sharing.mvdk2-citiesskylines",
+    axis: "ugc.sharing",
+    options: [
+      { pole: "friends", game: "Mario vs. Donkey Kong 2: March of the Minis", year: 2006, how: "Construction Zone levels pass DS to DS by Multi-Card or are sent and received over Nintendo Wi-Fi." },
+      { pole: "public", game: "Cities: Skylines", year: 2015, how: "Maps and assets go to the Steam Workshop, where anyone can browse and subscribe." }
+    ],
+    tags: { genres: ["puzzle", "simulation"], platforms: ["handheld", "pc", "console"], era: "2000s", indie: false },
+    sources: [
+      { url: "https://www.mariowiki.com/Mario_vs._Donkey_Kong_2:_March_of_the_Minis", note: "Mario vs. Donkey Kong 2: Multi-Card level exchange and Nintendo WFC send and receive" },
+      { url: "https://store.steampowered.com/app/255710/", note: "Cities: Skylines: share creations through the Steam Workshop" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.ugc.sharing.halo3-polybridge2",
+    axis: "ugc.sharing",
+    options: [
+      { pole: "friends", game: "Halo 3", year: 2007, how: "Map variants sit in your own File Share, tied to your gamertag, for others to download." },
+      { pole: "public", game: "Poly Bridge 2", year: 2020, how: "Submit levels to the in-game Workshop, browse others' levels and string them into Workshop Campaigns." }
+    ],
+    tags: { genres: ["shooter", "puzzle"], platforms: ["console", "pc", "mobile"], era: "2000s", indie: true },
+    sources: [
+      { url: "https://www.halopedia.org/File_Share", note: "Halo 3: File Share of map variants and films tied to the player's gamertag" },
+      { url: "https://store.steampowered.com/app/1062160/", note: "Poly Bridge 2: in-game Workshop browsing and Workshop Campaigns" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.ugc.sharing.smm3ds-geometrydash",
+    axis: "ugc.sharing",
+    options: [
+      { pole: "friends", game: "Super Mario Maker for Nintendo 3DS", year: 2016, how: "Finished or half-built courses are handed over in person by local wireless or StreetPass." },
+      { pole: "public", game: "Geometry Dash", year: 2013, how: "Build a level and share it online, where thousands of player levels sit beside the official ones." }
+    ],
+    tags: { genres: ["platformer", "rhythm"], platforms: ["handheld", "pc", "mobile"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://www.mariowiki.com/Super_Mario_Maker_for_Nintendo_3DS", note: "Super Mario Maker for Nintendo 3DS: local wireless and StreetPass sharing, collaborative courses" },
+      { url: "https://store.steampowered.com/app/322170/", note: "Geometry Dash: build and share levels; thousands of user generated levels" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.ugc.rewards.roblox-tippingstars",
+    axis: "ugc.rewards",
+    options: [
+      { pole: "paid", game: "Roblox", year: 2006, how: "Creators keep 70% of in-experience sales in Robux and can cash earned Robux out through DevEx." },
+      { pole: "fame", game: "Mario vs. Donkey Kong: Tipping Stars", year: 2015, how: "Players tip stars to creators of levels they like; stars unlock editor parts, never money." }
+    ],
+    tags: { genres: ["sandbox", "puzzle"], platforms: ["pc", "mobile", "console", "handheld"], era: "2000s", indie: false },
+    sources: [
+      { url: "https://create.roblox.com/docs/production/earning-on-roblox", note: "Roblox: 70% of sales and Developer Exchange cash-out" },
+      { url: "https://www.mariowiki.com/Mario_vs._Donkey_Kong:_Tipping_Stars", note: "Mario vs. Donkey Kong: Tipping Stars: tip creators with stars; stars unlock parts" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.ugc.rewards.tf2-osu",
+    axis: "ugc.rewards",
+    options: [
+      { pole: "paid", game: "Team Fortress 2", year: 2007, how: "Workshop items Valve accepts pay their creators 25% of direct store sales." },
+      { pole: "fame", game: "osu!", year: 2007, how: "Mappers work for Ranked status: approved maps get leaderboards and award performance points." }
+    ],
+    tags: { genres: ["shooter", "rhythm"], platforms: ["pc", "console", "mobile"], era: "2000s", indie: true },
+    sources: [
+      { url: "https://steamcommunity.com/workshop/about/?appid=440", note: "Team Fortress 2: 25% revenue share for accepted items" },
+      { url: "https://osu.ppy.sh/wiki/en/Beatmap/Category", note: "osu!: Ranked beatmaps are endorsed as official content with leaderboards and performance points" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.ugc.rewards.dota2-garrysmod",
+    axis: "ugc.rewards",
+    options: [
+      { pole: "paid", game: "Dota 2", year: 2013, how: "Creators of Workshop items chosen for the game receive a share of those items' store sales." },
+      { pole: "fame", game: "Garry's Mod", year: 2006, how: "Over 300,000 Workshop models, maps and contraptions, all free to download, so the payoff is popularity." }
+    ],
+    tags: { genres: ["strategy", "sandbox"], platforms: ["pc"], era: "2000s", indie: true },
+    sources: [
+      { url: "https://www.dota2.com/workshop/", note: "Dota 2: creators of chosen items receive a share of sales" },
+      { url: "https://store.steampowered.com/app/4000/", note: "Garry's Mod: over 300,000 free Workshop items" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.ugc.rewards.cs2-teardown",
+    axis: "ugc.rewards",
+    options: [
+      { pole: "paid", game: "Counter-Strike 2", year: 2023, how: "Accepted Workshop items pay their creators 25% of revenue from direct sales." },
+      { pole: "fame", game: "Teardown", year: 2022, how: "Thousands of free Workshop mods built with the developers' own editor and Lua." }
+    ],
+    tags: { genres: ["shooter", "sandbox"], platforms: ["pc", "console"], era: "2020s", indie: true },
+    sources: [
+      { url: "https://steamcommunity.com/workshop/about/?appid=730", note: "Counter-Strike 2: 25% revenue share for accepted items" },
+      { url: "https://store.steampowered.com/app/1167630/", note: "Teardown: thousands of community mods via Steam Workshop" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.ugc.rewards.vrchat-peopleplayground",
+    axis: "ugc.rewards",
+    options: [
+      { pole: "paid", game: "VRChat", year: 2017, how: "Creators sell listings that unlock avatars or world features for VRChat Credits, then pay out via PayPal or bank." },
+      { pole: "fame", game: "People Playground", year: 2019, how: "Modders share contraptions and add-ons through the Steam Workshop for free." }
+    ],
+    tags: { genres: ["sandbox", "simulation"], platforms: ["pc", "vr"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://creators.vrchat.com/economy/", note: "VRChat: sell listings for VRChat Credits; payouts via PayPal or bank transfer" },
+      { url: "https://store.steampowered.com/app/1118200/", note: "People Playground: Workshop mods and contraptions" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.ugc.rewards.unturned-polybridge2",
+    axis: "ugc.rewards",
+    options: [
+      { pole: "paid", game: "Unturned", year: 2017, how: "Curated Workshop items accepted for sale pay their creators 25% of direct sales." },
+      { pole: "fame", game: "Poly Bridge 2", year: 2020, how: "Levels go to the in-game Workshop for others to browse and play; recognition is the only reward." }
+    ],
+    tags: { genres: ["survival", "puzzle"], platforms: ["pc", "console", "mobile"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://steamcommunity.com/workshop/about/?appid=304930", note: "Unturned: 25% revenue share for accepted items" },
+      { url: "https://store.steampowered.com/app/1062160/", note: "Poly Bridge 2: in-game Workshop for player levels" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  }
+];
 
 // src/data/comparisons/economy.json
 var economy_default = [
@@ -62087,17 +64573,21 @@ var economy_default = [
     },
     sources: [
       {
+        url: "https://www.pcgamer.com/two-point-hospital-hands-on-theme-hospital-fans-are-getting-the-exact-game-they-want-with-a-few-twists/",
+        note: "Theme Hospital: build rooms and hire individual doctors, nurses and handymen"
+      },
+      {
         url: "https://strategywiki.org/wiki/Theme_Hospital",
-        note: "Theme Hospital: rooms, staff hiring and charges"
+        note: "Theme Hospital: rooms, staff hiring and treatment charges"
       },
       {
         url: "https://strategywiki.org/wiki/SimCity",
-        note: "SimCity: tax rate and yearly budget"
+        note: "SimCity: zoning, tax rate and budget funding for police, fire and transit"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -62302,7 +64792,7 @@ var economy_default = [
         pole: "single",
         game: "The Legend of Zelda: A Link to the Past",
         year: 1991,
-        how: "Rupees are the one currency, found in grass, pots and chests and spent at shops and minigames."
+        how: "Rupees are the one currency, found in grass, pots and chests and spent at shops, minigames and the upgrade fairy pond."
       },
       {
         pole: "many",
@@ -62328,16 +64818,20 @@ var economy_default = [
     sources: [
       {
         url: "https://zeldawiki.wiki/wiki/Rupee",
-        note: "The Legend of Zelda: A Link to the Past: Rupees as currency"
+        note: "The Legend of Zelda: A Link to the Past: green, blue and red rupees from grass, pots and chests"
       },
       {
-        url: "https://clashofclans.fandom.com/wiki/Resources",
-        note: "Clash of Clans: gold, elixir, dark elixir and gems"
+        url: "https://clashofclans.fandom.com/wiki/Resource_Buildings",
+        note: "Clash of Clans: Gold, Elixir and Dark Elixir from separate collectors"
+      },
+      {
+        url: "https://clashofclans.fandom.com/wiki/Gems",
+        note: "Clash of Clans: Gems as premium currency that speeds up upgrades"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -62373,16 +64867,20 @@ var economy_default = [
     sources: [
       {
         url: "https://diablo.fandom.com/wiki/Gold",
-        note: "Diablo: gold as the single currency"
+        note: "Diablo: gold buys goods and repairs and occupies inventory slots"
       },
       {
         url: "https://www.poewiki.net/wiki/Currency",
-        note: "Path of Exile: currency items used for crafting and trade"
+        note: "Path of Exile: orbs and scrolls as currency items"
+      },
+      {
+        url: "https://www.gamedeveloper.com/design/path-of-exile-economy-currency-trading",
+        note: "Path of Exile: currency items consumed in crafting, used as barter"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -62600,16 +65098,16 @@ var economy_default = [
     sources: [
       {
         url: "https://counterstrike.fandom.com/wiki/Skins",
-        note: "Counter-Strike: Global Offensive: skins traded on the Steam Community Market"
+        note: "Counter-Strike: Global Offensive: skins traded and sold on the Steam Community Market"
       },
       {
-        url: "https://valorant.fandom.com/wiki/Store",
-        note: "Valorant: skins sold in the Riot store, no trading"
+        url: "https://www.pcgamer.com/valorant-skin-pricing-the-type-of-content-that-we-make-isnt-meant-to-be-cheap/",
+        note: "Valorant: skins sold at fixed store prices; Riot rules out trading"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -62644,16 +65142,20 @@ var economy_default = [
     sources: [
       {
         url: "https://www.mtgo.com/",
-        note: "Magic: The Gathering Online: official site, card trading"
+        note: "Magic: The Gathering Online: official site, tradeable digital collection"
+      },
+      {
+        url: "https://www.gamedeveloper.com/business/magic-arena-is-not-magic-the-gathering",
+        note: "Magic: The Gathering Arena: no trading, wildcards instead"
       },
       {
         url: "https://magic.wizards.com/en/mtgarena",
-        note: "Magic: The Gathering Arena: official site, wildcard collection"
+        note: "Magic: The Gathering Arena: official site"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -62810,7 +65312,7 @@ var economy_default = [
         pole: "fixed",
         game: "Warcraft III",
         year: 2002,
-        how: "Shops sell items and mercenaries at fixed gold prices; economic levers are mining, lumber and upkeep, not prices."
+        how: "Goblin Merchants and shops sell items and mercenaries at set gold costs; economic levers are mining, lumber and upkeep, not prices."
       }
     ],
     tags: {
@@ -62826,16 +65328,16 @@ var economy_default = [
     sources: [
       {
         url: "https://ageofempires.fandom.com/wiki/Market_(Age_of_Empires_II)",
-        note: "Age of Empires II: market prices change with each trade"
+        note: "Age of Empires II: Market prices are universal and move with every trade"
       },
       {
-        url: "https://wowpedia.fandom.com/wiki/Warcraft_III_items",
-        note: "Warcraft III: shop items at fixed gold costs"
+        url: "https://warcraft.wiki.gg/wiki/Goblin_Merchant",
+        note: "Warcraft III: Goblin Merchant sells items to heroes for gold"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -62919,17 +65421,21 @@ var economy_default = [
     },
     sources: [
       {
+        url: "https://www.pcgamer.com/mount-and-blade-bannerlord-caravan-how-to-best-start/",
+        note: "Mount & Blade II: Bannerlord: caravans profit from town price differences"
+      },
+      {
         url: "https://store.steampowered.com/app/261550/",
-        note: "Mount & Blade II: Bannerlord: trade and fiefdom economy"
+        note: "Mount & Blade II: Bannerlord: dynamic town economies"
       },
       {
         url: "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9_Mart",
-        note: "Pokemon Red and Blue: fixed Poke Mart prices, items sell for half"
+        note: "Pokemon Red and Blue: Poke Mart items at fixed prices, sold back for half"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -63131,7 +65637,7 @@ var economy_default = [
         pole: "scarce",
         game: "System Shock 2",
         year: 1999,
-        how: "Ammo is scarce and nanites, the currency, are limited, so every replicator purchase and fight is rationed."
+        how: "Ammo is scarce and nanites, the currency, are limited, so replicator purchases, hacking choices and every fight are rationed."
       },
       {
         pole: "abundant",
@@ -63157,17 +65663,21 @@ var economy_default = [
     },
     sources: [
       {
+        url: "https://www.pcgamer.com/reinstall-system-shock-2/",
+        note: "System Shock 2: a game about fear and scarcity"
+      },
+      {
         url: "https://shodan.fandom.com/wiki/Nanites",
-        note: "System Shock 2: nanites currency and scarce supplies"
+        note: "System Shock 2: nanites as currency for replicators"
       },
       {
         url: "https://titanquest.fandom.com/wiki/Items",
-        note: "Titan Quest: item rarity tiers"
+        note: "Titan Quest: item rarity tiers by name color, frequent drops"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -63204,17 +65714,21 @@ var economy_default = [
     },
     sources: [
       {
-        url: "https://metro.fandom.com/wiki/Military-grade_ammunition",
-        note: "Metro 2033: military-grade ammunition as currency"
+        url: "https://metrovideogame.fandom.com/wiki/Military-grade_ammunition",
+        note: "Metro 2033: military-grade rounds are currency and stronger ammo"
       },
       {
-        url: "https://nioh.fandom.com/wiki/Offering",
-        note: "Nioh: offering surplus gear at shrines"
+        url: "https://nioh.wiki.fextralife.com/Shrine",
+        note: "Nioh: offer surplus gear at shrines for Amrita"
+      },
+      {
+        url: "https://www.gamespot.com/gallery/nioh-beginners-guide/2900-1090/",
+        note: "Nioh: large stash of looted weapons and armor to manage"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -63249,18 +65763,22 @@ var economy_default = [
     },
     sources: [
       {
+        url: "https://www.gamedeveloper.com/design/path-of-exile-economy-currency-trading",
+        note: "Path of Exile: currency items are consumed when used, draining supply"
+      },
+      {
         url: "https://www.poewiki.net/wiki/Currency",
-        note: "Path of Exile: currency items consumed in crafting and used to trade"
+        note: "Path of Exile: currency items double as crafting consumables"
       },
       {
         url: "https://diablo.fandom.com/wiki/Gold_(Diablo_II)",
-        note: "Diablo II: gold uses and limits"
+        note: "Diablo II: gold for repairs, potions and gambling; rarely used in trades"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
-      by: "seed"
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
     },
     note: "Path of Exile option from the seed list; Diablo II counterpart added and not yet verified"
   },
@@ -63390,17 +65908,17 @@ var economy_default = [
     },
     sources: [
       {
-        url: "https://sims.fandom.com/wiki/Bills",
-        note: "The Sims: bills and repossession"
+        url: "https://www.thesimswiki.com/wiki/Bills",
+        note: "The Sims: bills every three days based on lot value; unpaid bills bring the repo-man"
       },
       {
-        url: "https://spelunky.fandom.com/wiki/Money",
-        note: "Spelunky: money as score and shop currency"
+        url: "https://spelunky.fandom.com/wiki/Treasure",
+        note: "Spelunky: treasure raises score, which is spent at shops"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -63627,17 +66145,21 @@ var economy_default = [
     },
     sources: [
       {
+        url: "https://www.gamepressure.com/editorials/the-great-and-forgotten-mechanics-of-old-games/pathways-a-la-the-settlers/z72e0",
+        note: "The Settlers: settlers carry goods between workplaces along roads"
+      },
+      {
         url: "https://settlers.fandom.com/wiki/The_Settlers",
-        note: "The Settlers: automated production chains"
+        note: "The Settlers: woodcutter, sawmill and production chain buildings"
       },
       {
         url: "https://runescape.wiki/w/Woodcutting",
-        note: "RuneScape: Woodcutting is a gathering skill, click a tree to chop"
+        note: "RuneScape: Woodcutting is a gathering skill, chopping trees for logs"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -63796,7 +66318,7 @@ var economy_default = [
         pole: "none",
         game: "Everspace",
         year: 2017,
-        how: "Loot wrecks and craft equipment between runs; there is no commodity trading loop."
+        how: "Credits from kills buy ship upgrades between runs; resources are looted or mined for crafting, and buying from traders is a convenience, not a loop."
       }
     ],
     tags: {
@@ -63814,17 +66336,25 @@ var economy_default = [
     },
     sources: [
       {
+        url: "https://www.bbcelite.com/deep_dives/market_item_prices_and_availability.html",
+        note: "Elite: cargo prices generated per system by economy type"
+      },
+      {
         url: "https://elite.fandom.com/wiki/Trading",
-        note: "Elite: commodity trading between systems"
+        note: "Elite: buying and selling commodities between systems"
+      },
+      {
+        url: "https://www.pcgamer.com/death-is-the-road-to-glory-in-everspace/",
+        note: "Everspace: loot, crafting and between-run upgrades"
       },
       {
         url: "https://store.steampowered.com/app/396750/",
-        note: "Everspace: shoot, craft and loot"
+        note: "Everspace: roguelike space shooter with crafting"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -63903,17 +66433,21 @@ var economy_default = [
     },
     sources: [
       {
+        url: "https://www.pcgamer.com/offworld-trading-company-review/",
+        note: "Offworld Trading Company: fluctuating market prices and rival buyouts"
+      },
+      {
         url: "https://store.steampowered.com/app/271240/",
-        note: "Offworld Trading Company: market forces as weapons, goods to build and sell"
+        note: "Offworld Trading Company: economic RTS on a shared market"
       },
       {
         url: "https://starcraft.fandom.com/wiki/Resource",
-        note: "StarCraft: minerals and vespene gas"
+        note: "StarCraft: minerals and vespene gas harvested by workers"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -64017,7 +66551,7 @@ var economy_default = [
         pole: "physical",
         game: "The Settlers",
         year: 1993,
-        how: "Carriers walk every good flag to flag along roads you build; a jammed road starves the next building."
+        how: "Carriers walk every good flag to flag along roads you build, one carrier per segment; a jammed road starves the next building."
       },
       {
         pole: "global",
@@ -64039,17 +66573,21 @@ var economy_default = [
     },
     sources: [
       {
-        url: "https://settlers.fandom.com/wiki/Carrier",
-        note: "The Settlers: carriers on road segments"
+        url: "https://www.gamepressure.com/editorials/the-great-and-forgotten-mechanics-of-old-games/pathways-a-la-the-settlers/z72e0",
+        note: "The Settlers: road and flag network that carriers walk"
       },
       {
-        url: "https://ageofempires.fandom.com/wiki/Resources",
-        note: "Age of Empires II: resources dropped off into a shared stockpile"
+        url: "https://settlers.fandom.com/wiki/Carrier",
+        note: "The Settlers: carriers move goods between flags"
+      },
+      {
+        url: "https://ageofempires.fandom.com/wiki/Town_Center_(Age_of_Empires_II)",
+        note: "Age of Empires II: drop-off points add resources to one stockpile"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -64175,17 +66713,21 @@ var economy_default = [
     },
     sources: [
       {
-        url: "https://deathstranding.fandom.com/wiki/Cargo",
-        note: "Death Stranding: cargo weight and balance"
+        url: "https://www.gamespot.com/articles/death-stranding-inventory-guide-how-to-manage-your/1100-6471199/",
+        note: "Death Stranding: cargo weight and balance on Sam's back"
       },
       {
-        url: "https://metalgear.fandom.com/wiki/Mother_Base",
-        note: "Metal Gear Solid V: Fulton extraction to Mother Base"
+        url: "https://deathstranding.fandom.com/wiki/Cargo",
+        note: "Death Stranding: cargo carried on foot or by vehicle"
+      },
+      {
+        url: "https://www.gamesradar.com/how-mgs-5s-mother-base-works/",
+        note: "Metal Gear Solid V: The Phantom Pain: Fulton extraction feeds Mother Base resources"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -64237,7 +66779,7 @@ var economy_default = [
     }
   },
   {
-    id: "cmp.econ.monetized.diabloimmortal-pathofexile",
+    id: "cmp.econ.monetized.diabloimmortal-diablo2",
     axis: "econ.monetized",
     options: [
       {
@@ -64248,9 +66790,9 @@ var economy_default = [
       },
       {
         pole: "none",
-        game: "Path of Exile",
-        year: 2013,
-        how: "The store sells cosmetics and stash tabs; currency orbs come only from play and trading."
+        game: "Diablo II",
+        year: 2e3,
+        how: "Gold drops from monsters and pays for repairs, potions and gambling; the boxed game sells no currency, so all wealth comes from play."
       }
     ],
     tags: {
@@ -64263,22 +66805,26 @@ var economy_default = [
         "console",
         "mobile"
       ],
-      era: "2010s",
+      era: "2000s",
       indie: false
     },
     sources: [
       {
-        url: "https://diablo.fandom.com/wiki/Eternal_Orb",
-        note: "Diablo Immortal: Eternal Orbs as premium currency"
+        url: "https://news.blizzard.com/en-us/article/23580185/our-free-to-play-approach-and-values",
+        note: "Diablo Immortal: Eternal Orbs acquired with real money, spent on Crests and more"
       },
       {
-        url: "https://www.pathofexile.com/shop",
-        note: "Path of Exile: official shop sells cosmetics and stash tabs"
+        url: "https://www.pcgamer.com/diablo-immortal-isnt-quite-pay-to-win-but-its-close/",
+        note: "Diablo Immortal: Legendary Crests bought with real money boost rift rewards"
+      },
+      {
+        url: "https://diablo.fandom.com/wiki/Gold_(Diablo_II)",
+        note: "Diablo II: gold from play for NPC purchases, repairs and gambling"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -64649,6 +67195,102 @@ var economy_default = [
     verification: {
       status: "verified",
       checkedAt: "2026-11-23",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.econ.production.againstthestorm-subnauticabelowzero",
+    axis: "econ.production",
+    options: [
+      {
+        pole: "automated",
+        game: "Against the Storm",
+        year: 2023,
+        how: "Assign villagers to camps and workshops; they gather, haul and run recipes into goods while you plan the chain and settle shortfalls."
+      },
+      {
+        pole: "manual",
+        game: "Subnautica: Below Zero",
+        year: 2021,
+        how: "Swim out and pick up every ore chunk and plant sample by hand, then carry it back to a fabricator to craft tools and parts."
+      }
+    ],
+    tags: {
+      genres: [
+        "strategy",
+        "simulation",
+        "survival"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2020s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://wiki.hoodedhorse.com/Against_the_Storm/Building",
+        note: "Against the Storm: villagers assigned to production buildings run recipes"
+      },
+      {
+        url: "https://www.pcgamer.com/subnautica-below-zero-review/",
+        note: "Subnautica: Below Zero: gathering resources by hand for the fabricator"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.econ.monetized.marvelsnap-monstertrain",
+    axis: "econ.monetized",
+    options: [
+      {
+        pole: "real",
+        game: "Marvel Snap",
+        year: 2022,
+        how: "Gold, the premium currency, is sold for real money and buys Credits, the season pass and cosmetics; free players earn small amounts."
+      },
+      {
+        pole: "none",
+        game: "Monster Train",
+        year: 2020,
+        how: "Gold exists only inside a run, earned from battles and spent at merchants on upgrades and artifacts; none of it can be bought."
+      }
+    ],
+    tags: {
+      genres: [
+        "card",
+        "strategy"
+      ],
+      platforms: [
+        "pc",
+        "console",
+        "mobile"
+      ],
+      era: "2020s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://www.gamespot.com/articles/marvel-snaps-microtransactions-are-all-over-the-place/1100-6510978/",
+        note: "Marvel Snap: Gold sold for real money in the shop"
+      },
+      {
+        url: "https://www.gog.com/en/game/monster_train",
+        note: "Monster Train: premium roguelike deckbuilder"
+      },
+      {
+        url: "https://store.steampowered.com/app/1102190/",
+        note: "Monster Train: in-run gold spent at merchants"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   }
@@ -65393,30 +68035,30 @@ var experience_default = [
     }
   },
   {
-    id: "cmp.exp.challenge.journey-gettingoverit",
+    id: "cmp.exp.challenge.unpacking-gettingoverit",
     axis: "exp.challenge",
     options: [
       {
         pole: "accessible",
-        game: "Journey",
-        year: 2012,
-        how: "No death, no lives and no fail screen; the player can always walk on toward the mountain."
+        game: "Unpacking",
+        year: 2021,
+        how: "Meditative play with no timers, meters or scores: there is nothing to fail, only each home to arrange at your own pace."
       },
       {
         pole: "punishing",
         game: "Getting Over It with Bennett Foddy",
         year: 2017,
-        how: "Climb with a hammer and no checkpoints; one slip can drop the player back to the very start."
+        how: "Climb a mountain with only a hammer moved by the mouse; one slip can lose all your progress, over and over."
       }
     ],
     tags: {
       genres: [
-        "narrative",
+        "puzzle",
         "platformer"
       ],
       platforms: [
-        "console",
         "pc",
+        "console",
         "mobile"
       ],
       era: "2010s",
@@ -65424,17 +68066,17 @@ var experience_default = [
     },
     sources: [
       {
-        url: "https://en.wikipedia.org/wiki/Journey_(2012_video_game)",
-        note: "Journey: No death, no lives and no fail screen; the player can always walk on toward the mountain"
+        url: "https://store.steampowered.com/app/1135690/",
+        note: "Unpacking: meditative gameplay with no timers, meters or scores"
       },
       {
-        url: "https://en.wikipedia.org/wiki/Getting_Over_It_with_Bennett_Foddy",
-        note: "Getting Over It with Bennett Foddy: Climb with a hammer and no checkpoints; one slip can drop the player back to the very"
+        url: "https://store.steampowered.com/app/240720/",
+        note: "Getting Over It with Bennett Foddy: climb with a hammer, lose all your progress over and over"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -66125,976 +68767,307 @@ var failure_difficulty_default = [
     id: "cmp.diff.options.sekiro-celeste",
     axis: "diff.options",
     options: [
-      {
-        pole: "one",
-        game: "Sekiro: Shadows Die Twice",
-        year: 2019,
-        how: "One difficulty for everyone with no selector at launch; the director argued separate modes would fragment the shared challenge."
-      },
-      {
-        pole: "many",
-        game: "Celeste",
-        year: 2018,
-        how: "Assist Mode toggles game speed down to 50%, infinite stamina, extra or infinite air dashes, dash assist and invincibility."
-      }
+      { pole: "one", game: "Sekiro: Shadows Die Twice", year: 2019, how: "One difficulty for everyone with no selector at launch; the director argued separate modes would fragment the shared challenge." },
+      { pole: "many", game: "Celeste", year: 2018, how: "Assist Mode toggles game speed down to 50%, infinite stamina, extra or infinite air dashes, dash assist and invincibility." }
     ],
-    tags: {
-      genres: [
-        "action",
-        "platformer"
-      ],
-      platforms: [
-        "pc",
-        "console",
-        "handheld"
-      ],
-      era: "2010s",
-      indie: true
-    },
+    tags: { genres: ["action", "platformer"], platforms: ["pc", "console", "handheld"], era: "2010s", indie: true },
     sources: [
-      {
-        url: "https://www.gamespot.com/articles/e3-2018-from-software-explains-why-dark-souls-bloo/1100-6459827/",
-        note: "Sekiro: FromSoftware on why there are no difficulty options"
-      },
-      {
-        url: "https://www.gamedeveloper.com/design/check-out-i-celeste-s-i-remarkably-granular-assist-options",
-        note: "Celeste: granular Assist Mode options"
-      }
+      { url: "https://www.gamespot.com/articles/e3-2018-from-software-explains-why-dark-souls-bloo/1100-6459827/", note: "Sekiro: FromSoftware on why there are no difficulty options" },
+      { url: "https://www.gamedeveloper.com/design/check-out-i-celeste-s-i-remarkably-granular-assist-options", note: "Celeste: granular Assist Mode options" }
     ],
-    verification: {
-      status: "verified",
-      checkedAt: "2026-11-23",
-      by: "seed"
-    }
+    verification: { status: "verified", checkedAt: "2026-11-23", by: "seed" }
   },
   {
     id: "cmp.diff.dynamic.re4-hades-celeste",
     axis: "diff.dynamic",
     options: [
-      {
-        pole: "dynamic",
-        game: "Resident Evil 4 (2005)",
-        year: 2005,
-        how: "A hidden rank shifts enemy aggression and damage as you take hits or die; the Professional setting locks it high so it never eases."
-      },
-      {
-        pole: "blend",
-        game: "Hades",
-        year: 2020,
-        how: "Opt-in God Mode starts at 20% damage resistance and adds 2% after each death up to 80%: adaptive, but visible and player-chosen."
-      },
-      {
-        pole: "static",
-        game: "Celeste",
-        year: 2018,
-        how: "The game never adjusts itself; Assist Mode changes only when the player toggles a setting, so the tuned challenge holds."
-      }
+      { pole: "dynamic", game: "Resident Evil 4 (2005)", year: 2005, how: "A hidden rank shifts enemy aggression and damage as you take hits or die; the Professional setting locks it high so it never eases." },
+      { pole: "blend", game: "Hades", year: 2020, how: "Opt-in God Mode starts at 20% damage resistance and adds 2% after each death up to 80%: adaptive, but visible and player-chosen." },
+      { pole: "static", game: "Celeste", year: 2018, how: "The game never adjusts itself; Assist Mode changes only when the player toggles a setting, so the tuned challenge holds." }
     ],
-    tags: {
-      genres: [
-        "horror",
-        "action",
-        "shooter",
-        "platformer",
-        "rpg"
-      ],
-      platforms: [
-        "console",
-        "pc",
-        "handheld"
-      ],
-      era: "2000s",
-      indie: true
-    },
+    tags: { genres: ["horror", "action", "shooter", "platformer", "rpg"], platforms: ["console", "pc", "handheld"], era: "2000s", indie: true },
     sources: [
-      {
-        url: "https://www.engadget.com/2015-06-03-resident-evil-4-difficulty.html",
-        note: "Resident Evil 4 (2005): hidden dynamic difficulty"
-      },
-      {
-        url: "https://www.inverse.com/gaming/hades-god-mode-interview",
-        note: "Hades: God Mode 20% resistance, +2% per death, cap 80%"
-      },
-      {
-        url: "https://www.gamedeveloper.com/design/check-out-i-celeste-s-i-remarkably-granular-assist-options",
-        note: "Celeste: Assist options set manually by the player"
-      }
+      { url: "https://www.engadget.com/2015-06-03-resident-evil-4-difficulty.html", note: "Resident Evil 4 (2005): hidden dynamic difficulty" },
+      { url: "https://www.inverse.com/gaming/hades-god-mode-interview", note: "Hades: God Mode 20% resistance, +2% per death, cap 80%" },
+      { url: "https://www.gamedeveloper.com/design/check-out-i-celeste-s-i-remarkably-granular-assist-options", note: "Celeste: Assist options set manually by the player" }
     ],
-    verification: {
-      status: "verified",
-      checkedAt: "2026-11-23",
-      by: "seed"
-    }
+    verification: { status: "verified", checkedAt: "2026-11-23", by: "seed" }
   },
   {
     id: "cmp.fail.penalty.darksouls-celeste-xcom2",
     axis: "fail.penalty",
     options: [
-      {
-        pole: "drop_recover",
-        game: "Dark Souls",
-        year: 2011,
-        how: "Death leaves your souls and humanity at a bloodstain; touch it to recover them, but die again first and they are gone for good."
-      },
-      {
-        pole: "none",
-        game: "Celeste",
-        year: 2018,
-        how: "Death returns Madeline to the start of the screen instantly with infinite lives; the only cost is a few seconds."
-      },
-      {
-        pole: "permadeath",
-        game: "XCOM 2",
-        year: 2016,
-        how: "On Ironman, one save is overwritten through every mission, so a soldier killed in combat is gone for good with no reload."
-      }
+      { pole: "drop_recover", game: "Dark Souls", year: 2011, how: "Death leaves your souls and humanity at a bloodstain; touch it to recover them, but die again first and they are gone for good." },
+      { pole: "none", game: "Celeste", year: 2018, how: "Death returns Madeline to the start of the screen instantly with infinite lives; the only cost is a few seconds." },
+      { pole: "permadeath", game: "XCOM 2", year: 2016, how: "On Ironman, one save is overwritten through every mission, so a soldier killed in combat is gone for good with no reload." }
     ],
-    tags: {
-      genres: [
-        "action",
-        "rpg",
-        "platformer",
-        "strategy"
-      ],
-      platforms: [
-        "pc",
-        "console",
-        "handheld"
-      ],
-      era: "2010s",
-      indie: true
-    },
+    tags: { genres: ["action", "rpg", "platformer", "strategy"], platforms: ["pc", "console", "handheld"], era: "2010s", indie: true },
     sources: [
-      {
-        url: "https://darksouls.fandom.com/wiki/Bloodstain",
-        note: "Dark Souls: bloodstain recovery and loss on second death"
-      },
-      {
-        url: "https://www.vice.com/en/article/d3w887/celeste-difficulty-assist-mode",
-        note: "Celeste: instant warp to the start of the screen on death"
-      },
-      {
-        url: "https://xcom.com/news/xcom-2-s-bleak-future-impossible-iron-man-is-canon/amp",
-        note: "XCOM 2: Ironman single save, no do-overs"
-      }
+      { url: "https://darksouls.fandom.com/wiki/Bloodstain", note: "Dark Souls: bloodstain recovery and loss on second death" },
+      { url: "https://www.vice.com/en/article/d3w887/celeste-difficulty-assist-mode", note: "Celeste: instant warp to the start of the screen on death" },
+      { url: "https://xcom.com/news/xcom-2-s-bleak-future-impossible-iron-man-is-canon/amp", note: "XCOM 2: Ironman single save, no do-overs" }
     ],
-    verification: {
-      status: "verified",
-      checkedAt: "2026-11-23",
-      by: "seed"
-    }
+    verification: { status: "verified", checkedAt: "2026-11-23", by: "seed" }
   },
   {
     id: "cmp.fail.penalty.terraria-ftl",
     axis: "fail.penalty",
     options: [
-      {
-        pole: "drop_recover",
-        game: "Terraria",
-        year: 2011,
-        how: "On Classic characters death drops half of each carried coin stack at a tombstone near the death spot; walk back to pick it up."
-      },
-      {
-        pole: "permadeath",
-        game: "FTL: Faster Than Light",
-        year: 2012,
-        how: "Losing the ship ends the run and deletes the save; there is no reload, so every jump and fight is final."
-      }
+      { pole: "drop_recover", game: "Terraria", year: 2011, how: "On Classic characters death drops half of each carried coin stack at a tombstone near the death spot; walk back to pick it up." },
+      { pole: "permadeath", game: "FTL: Faster Than Light", year: 2012, how: "Losing the ship ends the run and deletes the save; there is no reload, so every jump and fight is final." }
     ],
-    tags: {
-      genres: [
-        "sandbox",
-        "survival",
-        "action",
-        "strategy"
-      ],
-      platforms: [
-        "pc",
-        "console",
-        "handheld",
-        "mobile"
-      ],
-      era: "2010s",
-      indie: true
-    },
+    tags: { genres: ["sandbox", "survival", "action", "strategy"], platforms: ["pc", "console", "handheld", "mobile"], era: "2010s", indie: true },
     sources: [
-      {
-        url: "https://terraria.wiki.gg/wiki/Death",
-        note: "Terraria: Classic drops coins at a tombstone, Mediumcore drops items, Hardcore deletes"
-      },
-      {
-        url: "https://store.steampowered.com/app/212680/FTL_Faster_Than_Light/",
-        note: "FTL: permadeath, no second chances"
-      }
+      { url: "https://terraria.wiki.gg/wiki/Death", note: "Terraria: Classic drops coins at a tombstone, Mediumcore drops items, Hardcore deletes" },
+      { url: "https://store.steampowered.com/app/212680/FTL_Faster_Than_Light/", note: "FTL: permadeath, no second chances" }
     ],
-    verification: {
-      status: "verified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
   },
   {
     id: "cmp.fail.save.residentevil-godofwar2018",
     axis: "fail.save",
     options: [
-      {
-        pole: "limited",
-        game: "Resident Evil (1996)",
-        year: 1996,
-        how: "Saving needs a typewriter and consumes one Ink Ribbon; ribbons are finite, so each save is a resource you choose to spend."
-      },
-      {
-        pole: "checkpoints",
-        game: "God of War (2018)",
-        year: 2018,
-        how: "Autosaves trigger often after key moments and areas, so a death rarely costs more than a few minutes of play."
-      }
+      { pole: "limited", game: "Resident Evil (1996)", year: 1996, how: "Saving needs a typewriter and consumes one Ink Ribbon; ribbons are finite, so each save is a resource you choose to spend." },
+      { pole: "checkpoints", game: "God of War (2018)", year: 2018, how: "Autosaves trigger often after key moments and areas, so a death rarely costs more than a few minutes of play." }
     ],
-    tags: {
-      genres: [
-        "horror",
-        "action"
-      ],
-      platforms: [
-        "console",
-        "pc"
-      ],
-      era: "pre2000",
-      indie: false
-    },
+    tags: { genres: ["horror", "action"], platforms: ["console", "pc"], era: "pre2000", indie: false },
     sources: [
-      {
-        url: "https://residentevil.fandom.com/wiki/Ink_Ribbon_(special_item)",
-        note: "Resident Evil: Ink Ribbons consumed by typewriter saves"
-      },
-      {
-        url: "https://gamerant.com/god-of-war-how-save-game/",
-        note: "God of War (2018): frequent autosave"
-      }
+      { url: "https://residentevil.fandom.com/wiki/Ink_Ribbon_(special_item)", note: "Resident Evil: Ink Ribbons consumed by typewriter saves" },
+      { url: "https://gamerant.com/god-of-war-how-save-game/", note: "God of War (2018): frequent autosave" }
     ],
-    verification: {
-      status: "verified",
-      checkedAt: "2026-11-23",
-      by: "seed"
-    }
+    verification: { status: "verified", checkedAt: "2026-11-23", by: "seed" }
   },
   {
     id: "cmp.fail.save.alienisolation-dontstarve",
     axis: "fail.save",
     options: [
-      {
-        pole: "limited",
-        game: "Alien: Isolation",
-        year: 2014,
-        how: "Progress saves only at emergency phone stations, with no checkpoints; saving takes seconds and the alien can still find you mid-save."
-      },
-      {
-        pole: "ironman",
-        game: "Don't Starve",
-        year: 2013,
-        how: "The game autosaves about once a day with no manual slots; in Survival, dying without a resurrection item deletes the save."
-      }
+      { pole: "limited", game: "Alien: Isolation", year: 2014, how: "Progress saves only at emergency phone stations, with no checkpoints; saving takes seconds and the alien can still find you mid-save." },
+      { pole: "ironman", game: "Don't Starve", year: 2013, how: "The game autosaves about once a day with no manual slots; in Survival, dying without a resurrection item deletes the save." }
     ],
-    tags: {
-      genres: [
-        "horror",
-        "survival"
-      ],
-      platforms: [
-        "pc",
-        "console",
-        "handheld",
-        "mobile"
-      ],
-      era: "2010s",
-      indie: true
-    },
+    tags: { genres: ["horror", "survival"], platforms: ["pc", "console", "handheld", "mobile"], era: "2010s", indie: true },
     sources: [
-      {
-        url: "https://www.gamedeveloper.com/design/game-design-deep-dive-the-save-system-of-i-alien-isolation-i-",
-        note: "Alien: Isolation: manual save stations, no soft saves"
-      },
-      {
-        url: "https://dontstarve.wiki.gg/wiki/Saving",
-        note: "Don't Starve: random-interval autosave, save deleted on death"
-      }
+      { url: "https://www.gamedeveloper.com/design/game-design-deep-dive-the-save-system-of-i-alien-isolation-i-", note: "Alien: Isolation: manual save stations, no soft saves" },
+      { url: "https://dontstarve.wiki.gg/wiki/Saving", note: "Don't Starve: random-interval autosave, save deleted on death" }
     ],
-    verification: {
-      status: "verified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
   },
   {
     id: "cmp.fail.save.halflife-uncharted2-supermarioworld",
     axis: "fail.save",
     options: [
-      {
-        pole: "free",
-        game: "Half-Life",
-        year: 1998,
-        how: "Quicksave and quickload sit on single keys and work almost anywhere, so any fight can be retried from seconds earlier."
-      },
-      {
-        pole: "checkpoints",
-        game: "Uncharted 2: Among Thieves",
-        year: 2009,
-        how: "Automatic checkpoints land every few encounters and set pieces; there are no manual saves to manage, and death reloads the last one."
-      },
-      {
-        pole: "limited",
-        game: "Super Mario World",
-        year: 1990,
-        how: "The game offers a save only after clearing a castle, fortress, ghost house or switch palace, so quitting mid-world loses the levels between."
-      }
+      { pole: "free", game: "Half-Life", year: 1998, how: "Quicksave and quickload sit on single keys and work almost anywhere, so any fight can be retried from seconds earlier." },
+      { pole: "checkpoints", game: "Uncharted 2: Among Thieves", year: 2009, how: "Automatic checkpoints land every few encounters and set pieces; there are no manual saves to manage, and death reloads the last one." },
+      { pole: "limited", game: "Super Mario World", year: 1990, how: "The game offers a save only after clearing a castle, fortress, ghost house or switch palace, so quitting mid-world loses the levels between." }
     ],
-    tags: {
-      genres: [
-        "shooter",
-        "action",
-        "platformer"
-      ],
-      platforms: [
-        "pc",
-        "console",
-        "handheld"
-      ],
-      era: "pre2000",
-      indie: false
-    },
+    tags: { genres: ["shooter", "action", "platformer"], platforms: ["pc", "console", "handheld"], era: "pre2000", indie: false },
     sources: [
-      {
-        url: "https://store.steampowered.com/app/70/HalfLife/",
-        note: "Half-Life: PC shooter with quicksave"
-      },
-      {
-        url: "https://www.playstation.com/en-us/games/uncharted-legacy-of-thieves-collection/",
-        note: "Uncharted 2: Among Thieves: checkpoint-based progress"
-      },
-      {
-        url: "https://www.mariowiki.com/Super_Mario_World",
-        note: "Super Mario World: saving after Game Over continues from the last save"
-      }
+      { url: "https://store.steampowered.com/app/70/HalfLife/", note: "Half-Life: PC shooter with quicksave" },
+      { url: "https://www.playstation.com/en-us/games/uncharted-legacy-of-thieves-collection/", note: "Uncharted 2: Among Thieves: checkpoint-based progress" },
+      { url: "https://www.mariowiki.com/Super_Mario_World", note: "Super Mario World: saving after Game Over continues from the last save" }
     ],
-    verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "unverified", checkedAt: "2026-11-23", by: "claude-code" }
   },
   {
     id: "cmp.diff.options.supermarioodyssey-returnal",
     axis: "diff.options",
     options: [
-      {
-        pole: "many",
-        game: "Super Mario Odyssey",
-        year: 2017,
-        how: "Assist Mode doubles health to six, shows guide arrows, and returns Mario to safe ground in a bubble after a fall instead of killing him."
-      },
-      {
-        pole: "one",
-        game: "Returnal",
-        year: 2021,
-        how: "Housemarque deliberately left out difficulty settings; only aim assist strength can be raised, so everyone faces the same tuned loop."
-      }
+      { pole: "many", game: "Super Mario Odyssey", year: 2017, how: "Assist Mode doubles health to six, shows guide arrows, and returns Mario to safe ground in a bubble after a fall instead of killing him." },
+      { pole: "one", game: "Returnal", year: 2021, how: "Housemarque deliberately left out difficulty settings; only aim assist strength can be raised, so everyone faces the same tuned loop." }
     ],
-    tags: {
-      genres: [
-        "platformer",
-        "shooter",
-        "action"
-      ],
-      platforms: [
-        "console",
-        "handheld",
-        "pc"
-      ],
-      era: "2010s",
-      indie: false
-    },
+    tags: { genres: ["platformer", "shooter", "action"], platforms: ["console", "handheld", "pc"], era: "2010s", indie: false },
     sources: [
-      {
-        url: "https://www.mariowiki.com/Assist_Mode",
-        note: "Super Mario Odyssey: Assist Mode gives six health, guide arrows and bubble rescue after falls"
-      },
-      {
-        url: "https://www.videogameschronicle.com/news/returnal-director-says-housemarque-could-always-do-more-to-make-games-more-accesible",
-        note: "Returnal: director on the deliberate choice of no difficulty settings"
-      }
+      { url: "https://www.mariowiki.com/Assist_Mode", note: "Super Mario Odyssey: Assist Mode gives six health, guide arrows and bubble rescue after falls" },
+      { url: "https://www.videogameschronicle.com/news/returnal-director-says-housemarque-could-always-do-more-to-make-games-more-accesible", note: "Returnal: director on the deliberate choice of no difficulty settings" }
     ],
-    verification: {
-      status: "verified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
   },
   {
-    id: "cmp.diff.options.beatsaber-rhythmheaven",
+    id: "cmp.diff.options.beatsaber-armoredcore6",
     axis: "diff.options",
     options: [
-      {
-        pole: "many",
-        game: "Beat Saber",
-        year: 2019,
-        how: "Five difficulty levels per song plus 15 gameplay modifiers, such as faster song speed or no fail, let each player set the challenge."
-      },
-      {
-        pole: "one",
-        game: "Rhythm Heaven",
-        year: 2006,
-        how: "Each rhythm game has one fixed tempo and timing window; there is no difficulty select, only optional medals and perfect runs."
-      }
+      { pole: "many", game: "Beat Saber", year: 2019, how: "Five difficulty levels per song plus 15 gameplay modifiers let each player set the challenge before a track." },
+      { pole: "one", game: "Armored Core VI: Fires of Rubicon", year: 2023, how: "No easy, medium or hard modes; players adapt to the one tuning by rebuilding their mech's parts and loadout." }
     ],
-    tags: {
-      genres: [
-        "rhythm"
-      ],
-      platforms: [
-        "vr",
-        "pc",
-        "console",
-        "handheld"
-      ],
-      era: "2000s",
-      indie: true
-    },
+    tags: { genres: ["rhythm", "action", "shooter"], platforms: ["vr", "pc", "console"], era: "2010s", indie: true },
     sources: [
-      {
-        url: "https://store.steampowered.com/app/620980/",
-        note: "Beat Saber: 5 difficulty levels and 15 gameplay modifiers"
-      },
-      {
-        url: "https://www.nintendo.com/",
-        note: "Rhythm Heaven: Nintendo rhythm series with no difficulty settings"
-      }
+      { url: "https://store.steampowered.com/app/620980/", note: "Beat Saber: 5 difficulty levels and 15 gameplay modifiers" },
+      { url: "https://www.gamerevolution.com/guides/944966-armored-core-6-difficulty-settings", note: "Armored Core VI: Fires of Rubicon: no easy, medium or hard modes" },
+      { url: "https://www.escapistmagazine.com/can-turn-down-difficulty-armored-core-6/", note: "Armored Core VI: Fires of Rubicon: difficulty adjusted indirectly through mech customization" }
     ],
-    verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
   },
   {
     id: "cmp.diff.options.mariokart8deluxe-returnal",
     axis: "diff.options",
     options: [
-      {
-        pole: "many",
-        game: "Mario Kart 8 Deluxe",
-        year: 2017,
-        how: "Each player toggles Smart Steering and Auto-Accelerate, and races run from 50cc to 200cc, so mixed-skill groups tune their own challenge."
-      },
-      {
-        pole: "one",
-        game: "Returnal",
-        year: 2021,
-        how: "No difficulty select by design; the studio bakes challenge into the run structure, and aim assist is the only lever players get."
-      }
+      { pole: "many", game: "Mario Kart 8 Deluxe", year: 2017, how: "Each player toggles Smart Steering and Auto-Accelerate, and races run from 50cc to 200cc, so mixed-skill groups tune their own challenge." },
+      { pole: "one", game: "Returnal", year: 2021, how: "No difficulty select by design; the studio bakes challenge into the run structure, and aim assist is the only lever players get." }
     ],
-    tags: {
-      genres: [
-        "racing",
-        "party",
-        "shooter",
-        "action"
-      ],
-      platforms: [
-        "console",
-        "handheld",
-        "pc"
-      ],
-      era: "2010s",
-      indie: false
-    },
+    tags: { genres: ["racing", "party", "shooter", "action"], platforms: ["console", "handheld", "pc"], era: "2010s", indie: false },
     sources: [
-      {
-        url: "https://www.mariowiki.com/Mario_Kart_8_Deluxe",
-        note: "Mario Kart 8 Deluxe: Smart Steering and Auto-Accelerate per player; 50, 100, 150, Mirror and 200cc classes"
-      },
-      {
-        url: "https://www.videogameschronicle.com/news/returnal-director-says-housemarque-could-always-do-more-to-make-games-more-accesible",
-        note: "Returnal: no difficulty settings, a deliberate decision by Housemarque"
-      }
+      { url: "https://www.mariowiki.com/Mario_Kart_8_Deluxe", note: "Mario Kart 8 Deluxe: Smart Steering and Auto-Accelerate per player; 50, 100, 150, Mirror and 200cc classes" },
+      { url: "https://www.videogameschronicle.com/news/returnal-director-says-housemarque-could-always-do-more-to-make-games-more-accesible", note: "Returnal: no difficulty settings, a deliberate decision by Housemarque" }
     ],
-    verification: {
-      status: "verified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
   },
   {
     id: "cmp.diff.dynamic.left4dead-halocombatevolved",
     axis: "diff.dynamic",
     options: [
-      {
-        pole: "dynamic",
-        game: "Left 4 Dead",
-        year: 2008,
-        how: "The AI Director tailors the frequency and ferocity of zombie attacks to how the team is doing, so pacing shifts every run."
-      },
-      {
-        pole: "static",
-        game: "Halo: Combat Evolved",
-        year: 2001,
-        how: "Difficulty is one of four presets, Easy to Legendary, scaling enemy damage, health and shields; it holds steady while you play."
-      }
+      { pole: "dynamic", game: "Left 4 Dead", year: 2008, how: "The AI Director tailors the frequency and ferocity of zombie attacks to how the team is doing, so pacing shifts every run." },
+      { pole: "static", game: "Halo: Combat Evolved", year: 2001, how: "Difficulty is one of four presets, Easy to Legendary, scaling enemy damage, health and shields; it holds steady while you play." }
     ],
-    tags: {
-      genres: [
-        "shooter",
-        "horror",
-        "action"
-      ],
-      platforms: [
-        "pc",
-        "console"
-      ],
-      era: "2000s",
-      indie: false
-    },
+    tags: { genres: ["shooter", "horror", "action"], platforms: ["pc", "console"], era: "2000s", indie: false },
     sources: [
-      {
-        url: "https://store.steampowered.com/app/500/",
-        note: "Left 4 Dead: the Director tailors attacks to your performance"
-      },
-      {
-        url: "https://www.halopedia.org/Difficulty",
-        note: "Halo: Combat Evolved: preset difficulty levels with enemy multipliers"
-      }
+      { url: "https://store.steampowered.com/app/500/", note: "Left 4 Dead: the Director tailors attacks to your performance" },
+      { url: "https://www.halopedia.org/Difficulty", note: "Halo: Combat Evolved: preset difficulty levels with enemy multipliers" }
     ],
-    verification: {
-      status: "verified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
   },
   {
     id: "cmp.diff.dynamic.crashbandicoot-quake",
     axis: "diff.dynamic",
     options: [
-      {
-        pole: "dynamic",
-        game: "Crash Bandicoot",
-        year: 1996,
-        how: "After repeated deaths the game quietly adds an Aku Aku mask, slows hazards like the boulder, or turns a crate into a checkpoint."
-      },
-      {
-        pole: "static",
-        game: "Quake",
-        year: 1996,
-        how: "Four fixed skill levels from Easy to Nightmare are set before play and change only on a level restart; nothing adapts to performance."
-      }
+      { pole: "dynamic", game: "Crash Bandicoot", year: 1996, how: "After repeated deaths the game quietly adds an Aku Aku mask, slows hazards like the boulder, or turns a crate into a checkpoint." },
+      { pole: "static", game: "Quake", year: 1996, how: "Four fixed skill levels from Easy to Nightmare are set before play and change only on a level restart; nothing adapts to performance." }
     ],
-    tags: {
-      genres: [
-        "platformer",
-        "shooter",
-        "action"
-      ],
-      platforms: [
-        "console",
-        "pc"
-      ],
-      era: "pre2000",
-      indie: true
-    },
+    tags: { genres: ["platformer", "shooter", "action"], platforms: ["console", "pc"], era: "pre2000", indie: true },
     sources: [
-      {
-        url: "https://all-things-andy-gavin.com/2011/02/07/making-crash-bandicoot-part-6/",
-        note: "Crash Bandicoot: Jason Rubin on Dynamic Difficulty Adjustment (Aku Aku, slower boulder, crate continue points)"
-      },
-      {
-        url: "https://quakewiki.org/wiki/skill",
-        note: "Quake: skill levels 0 Easy to 3 Nightmare; changes take effect on level restart"
-      }
+      { url: "https://all-things-andy-gavin.com/2011/02/07/making-crash-bandicoot-part-6/", note: "Crash Bandicoot: Jason Rubin on Dynamic Difficulty Adjustment (Aku Aku, slower boulder, crate continue points)" },
+      { url: "https://quakewiki.org/wiki/skill", note: "Quake: skill levels 0 Easy to 3 Nightmare; changes take effect on level restart" }
     ],
-    verification: {
-      status: "verified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
   },
   {
     id: "cmp.diff.dynamic.nbajam-rocketleague",
     axis: "diff.dynamic",
     options: [
-      {
-        pole: "dynamic",
-        game: "NBA Jam",
-        year: 1993,
-        how: "Catch-up logic quietly helps the trailing team, making late comebacks likely so blowouts stay rare and games stay close."
-      },
-      {
-        pole: "static",
-        game: "Rocket League",
-        year: 2015,
-        how: "Both teams always share identical car stats and physics with no comeback help; matchmaking alone sets the level of challenge."
-      }
+      { pole: "dynamic", game: "NBA Jam", year: 1993, how: "Rubber banding: a trailing CPU team shoves harder and gets surer dunks while your shots get less accurate, so games stay close." },
+      { pole: "static", game: "Rocket League", year: 2015, how: "All cars share identical stats and physics with no comeback help; matchmaking alone sets the level of challenge." }
     ],
-    tags: {
-      genres: [
-        "sports"
-      ],
-      platforms: [
-        "console",
-        "pc"
-      ],
-      era: "pre2000",
-      indie: false
-    },
+    tags: { genres: ["sports"], platforms: ["console", "pc"], era: "pre2000", indie: false },
     sources: [
-      {
-        url: "https://nba-jam.fandom.com/wiki/NBA_Jam",
-        note: "NBA Jam: comeback logic for the trailing team"
-      },
-      {
-        url: "https://www.epicgames.com/help/en-US/c-182/c-7261959845275/a202300000018007",
-        note: "Rocket League: all cars have the same stats"
-      }
+      { url: "https://www.giantbomb.com/wiki/Concepts/Rubber_Band_AI", note: "NBA Jam: trailing computer team shoves harder, gets unblockable dunks, player shots less accurate" },
+      { url: "https://www.reviewgeek.com/54514/the-nba-jam-arcade-cabinet-proves-arcade1up-is-almost-on-fire/", note: "NBA Jam: CPU switches to a harder mode when the player pulls ahead" },
+      { url: "https://www.epicgames.com/help/en-US/c-182/c-7261959845275/a202300000018007", note: "Rocket League: cars share identical stats, only hitboxes differ" }
     ],
-    verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
   },
   {
     id: "cmp.diff.dynamic.maxpayne-doom",
     axis: "diff.dynamic",
     options: [
-      {
-        pole: "dynamic",
-        game: "Max Payne",
-        year: 2001,
-        how: "Adaptive difficulty tunes enemy toughness and aim assist up or down behind the scenes according to how well you are doing."
-      },
-      {
-        pole: "static",
-        game: "Doom",
-        year: 1993,
-        how: "The skill level chosen at the start fixes enemy damage and ammo for the run; the game never reacts to how you play."
-      }
+      { pole: "dynamic", game: "Max Payne", year: 2001, how: "Adaptive difficulty quietly ramps the challenge up when you play well and eases off when you struggle." },
+      { pole: "static", game: "Doom", year: 1993, how: "The skill level chosen at the start fixes monster count, damage and ammo for the run; the game never reacts to how you play." }
     ],
-    tags: {
-      genres: [
-        "shooter",
-        "action"
-      ],
-      platforms: [
-        "pc",
-        "console"
-      ],
-      era: "pre2000",
-      indie: false
-    },
+    tags: { genres: ["shooter", "action"], platforms: ["pc", "console"], era: "pre2000", indie: false },
     sources: [
-      {
-        url: "https://store.steampowered.com/app/12140/Max_Payne/",
-        note: "Max Payne: action shooter with adaptive difficulty"
-      },
-      {
-        url: "https://doomwiki.org/wiki/Skill_level",
-        note: "Doom: fixed skill levels"
-      }
+      { url: "https://gamingbolt.com/15-times-you-accidentally-made-games-easier/15", note: "Max Payne: dynamic difficulty that adjusts to the player" },
+      { url: "https://www.moddb.com/downloads/mpadaptivedifficultyremover", note: "Max Payne: adaptive difficulty system, removable by mod" },
+      { url: "https://doomwiki.org/wiki/Skill_level", note: "Doom: five fixed skill levels setting monsters, damage and ammo" }
     ],
-    verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
   },
   {
     id: "cmp.fail.penalty.supermariobros-darkestdungeon",
     axis: "fail.penalty",
     options: [
-      {
-        pole: "recent",
-        game: "Super Mario Bros.",
-        year: 1985,
-        how: "A death costs a life and restarts the level, or the midway point if reached; Game Over sends you back to the start of the world."
-      },
-      {
-        pole: "permadeath",
-        game: "Darkest Dungeon",
-        year: 2016,
-        how: "Heroes who die stay dead, and constant autosaving makes the loss final; you hire and level a replacement from the coach."
-      }
+      { pole: "recent", game: "Super Mario Bros.", year: 1985, how: "A death costs a life and restarts the level, or the midway point if reached; Game Over sends you back to the start of the world." },
+      { pole: "permadeath", game: "Darkest Dungeon", year: 2016, how: "Heroes who die stay dead, and constant autosaving makes the loss final; you hire and level a replacement from the coach." }
     ],
-    tags: {
-      genres: [
-        "platformer",
-        "rpg",
-        "strategy",
-        "horror"
-      ],
-      platforms: [
-        "console",
-        "pc",
-        "handheld",
-        "mobile"
-      ],
-      era: "pre2000",
-      indie: true
-    },
+    tags: { genres: ["platformer", "rpg", "strategy", "horror"], platforms: ["console", "pc", "handheld", "mobile"], era: "pre2000", indie: true },
     sources: [
-      {
-        url: "https://www.mariowiki.com/Super_Mario_Bros.",
-        note: "Super Mario Bros.: lives, checkpoints and continuing from the start of the world"
-      },
-      {
-        url: "https://darkestdungeon.wiki.gg/wiki/Darkest_Dungeon",
-        note: "Darkest Dungeon: dead heroes stay dead, progress autosaves constantly"
-      }
+      { url: "https://www.mariowiki.com/Super_Mario_Bros.", note: "Super Mario Bros.: lives, checkpoints and continuing from the start of the world" },
+      { url: "https://darkestdungeon.wiki.gg/wiki/Darkest_Dungeon", note: "Darkest Dungeon: dead heroes stay dead, progress autosaves constantly" }
     ],
-    verification: {
-      status: "verified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
   },
   {
     id: "cmp.fail.penalty.shovelknight-rust-hotlinemiami",
     axis: "fail.penalty",
     options: [
-      {
-        pole: "drop_recover",
-        game: "Shovel Knight",
-        year: 2014,
-        how: "Dying drops part of your gold as floating money bags at the spot; reach them on the next try to win it back, or lose it."
-      },
-      {
-        pole: "gear",
-        game: "Rust",
-        year: 2018,
-        how: "Death leaves your whole inventory in a bag anyone can loot; you respawn with only a rock and a torch."
-      },
-      {
-        pole: "none",
-        game: "Hotline Miami",
-        year: 2012,
-        how: "One hit kills you, and a key press restarts the floor instantly; the only cost is replaying a few seconds."
-      }
+      { pole: "drop_recover", game: "Shovel Knight", year: 2014, how: "Dying drops part of your gold as floating money bags at the spot; reach them on the next try to win it back, or lose it." },
+      { pole: "gear", game: "Rust", year: 2018, how: "Death leaves your whole inventory in a bag anyone can loot; you respawn with only a rock and a torch." },
+      { pole: "none", game: "Hotline Miami", year: 2012, how: "One hit kills you, and a key press restarts the floor instantly; the only cost is replaying a few seconds." }
     ],
-    tags: {
-      genres: [
-        "action",
-        "platformer",
-        "survival",
-        "shooter"
-      ],
-      platforms: [
-        "pc",
-        "console",
-        "handheld"
-      ],
-      era: "2010s",
-      indie: true
-    },
+    tags: { genres: ["action", "platformer", "survival", "shooter"], platforms: ["pc", "console", "handheld"], era: "2010s", indie: true },
     sources: [
-      {
-        url: "https://shovelknight.fandom.com/wiki/Shovel_Knight:_Shovel_of_Hope",
-        note: "Shovel Knight: gold dropped on death and recovered"
-      },
-      {
-        url: "https://rust.facepunch.com/",
-        note: "Rust: survival game where death drops your inventory"
-      },
-      {
-        url: "https://store.steampowered.com/app/219150/",
-        note: "Hotline Miami: instant restart after death"
-      }
+      { url: "https://shovelknight.fandom.com/wiki/Shovel_Knight:_Shovel_of_Hope", note: "Shovel Knight: gold dropped on death and recovered" },
+      { url: "https://rust.facepunch.com/", note: "Rust: survival game where death drops your inventory" },
+      { url: "https://store.steampowered.com/app/219150/", note: "Hotline Miami: instant restart after death" }
     ],
-    verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "unverified", checkedAt: "2026-11-23", by: "claude-code" }
   },
   {
     id: "cmp.diff.options.grappledog-bloodborne",
     axis: "diff.options",
     options: [
-      {
-        pole: "many",
-        game: "Grapple Dog",
-        year: 2022,
-        how: "Many built-in accessibility options let players ease the platforming, while optional collectibles and Time Trials raise it for experts."
-      },
-      {
-        pole: "one",
-        game: "Bloodborne",
-        year: 2015,
-        how: "No difficulty select: FromSoftware gives every player the same tuned challenge so everyone shares one experience to discuss."
-      }
+      { pole: "many", game: "Grapple Dog", year: 2022, how: "Many built-in accessibility options let players ease the platforming, while optional collectibles and Time Trials raise it for experts." },
+      { pole: "one", game: "Bloodborne", year: 2015, how: "No difficulty select: FromSoftware gives every player the same tuned challenge so everyone shares one experience to discuss." }
     ],
-    tags: {
-      genres: [
-        "platformer",
-        "action",
-        "rpg"
-      ],
-      platforms: [
-        "pc",
-        "console"
-      ],
-      era: "2010s",
-      indie: true
-    },
+    tags: { genres: ["platformer", "action", "rpg"], platforms: ["pc", "console"], era: "2010s", indie: true },
     sources: [
-      {
-        url: "https://store.steampowered.com/app/1345860/",
-        note: "Grapple Dog: play your way with optional collectibles, a Time Trial mode, or the many in-built accessibility options"
-      },
-      {
-        url: "https://www.gamespot.com/articles/e3-2018-from-software-explains-why-dark-souls-bloo/1100-6459827/",
-        note: "Bloodborne: FromSoftware explains why Dark Souls, Bloodborne and Sekiro have no difficulty options"
-      }
+      { url: "https://store.steampowered.com/app/1345860/", note: "Grapple Dog: play your way with optional collectibles, a Time Trial mode, or the many in-built accessibility options" },
+      { url: "https://www.gamespot.com/articles/e3-2018-from-software-explains-why-dark-souls-bloo/1100-6459827/", note: "Bloodborne: FromSoftware explains why Dark Souls, Bloodborne and Sekiro have no difficulty options" }
     ],
-    verification: {
-      status: "verified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
   },
   {
     id: "cmp.diff.dynamic.mariokart8deluxe-quake",
     axis: "diff.dynamic",
     options: [
-      {
-        pole: "dynamic",
-        game: "Mario Kart 8 Deluxe",
-        year: 2017,
-        how: "Item boxes deal items by distance and placement, so trailing racers get stronger tools to catch up and races stay close."
-      },
-      {
-        pole: "static",
-        game: "Quake",
-        year: 1996,
-        how: "The chosen skill level fixes the challenge for the run; enemies never ease off or ramp up based on how well you are doing."
-      }
+      { pole: "dynamic", game: "Mario Kart 8 Deluxe", year: 2017, how: "Item boxes deal items by distance and placement, so trailing racers get stronger tools to catch up and races stay close." },
+      { pole: "static", game: "Quake", year: 1996, how: "The chosen skill level fixes the challenge for the run; enemies never ease off or ramp up based on how well you are doing." }
     ],
-    tags: {
-      genres: [
-        "racing",
-        "party",
-        "shooter"
-      ],
-      platforms: [
-        "console",
-        "handheld",
-        "pc"
-      ],
-      era: "pre2000",
-      indie: true
-    },
+    tags: { genres: ["racing", "party", "shooter"], platforms: ["console", "handheld", "pc"], era: "pre2000", indie: true },
     sources: [
-      {
-        url: "https://www.mariowiki.com/Mario_Kart_8_Deluxe",
-        note: "Mario Kart 8 Deluxe: items are based on both distance and placement"
-      },
-      {
-        url: "https://quakewiki.org/wiki/skill",
-        note: "Quake: fixed skill settings Easy, Normal, Hard, Nightmare"
-      }
+      { url: "https://www.mariowiki.com/Mario_Kart_8_Deluxe", note: "Mario Kart 8 Deluxe: items are based on both distance and placement" },
+      { url: "https://quakewiki.org/wiki/skill", note: "Quake: fixed skill settings Easy, Normal, Hard, Nightmare" }
     ],
-    verification: {
-      status: "verified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
   },
   {
     id: "cmp.fail.save.fallout4-darkestdungeon",
     axis: "fail.save",
     options: [
-      {
-        pole: "free",
-        game: "Fallout 4",
-        year: 2015,
-        how: "On normal difficulties manual saves, quicksaves and autosaves are all available, so any risky choice can be undone in seconds."
-      },
-      {
-        pole: "ironman",
-        game: "Darkest Dungeon",
-        year: 2016,
-        how: "Progress autosaves constantly, so every action is permanent; a hero who dies stays dead with no reload to undo it."
-      }
+      { pole: "free", game: "Fallout 4", year: 2015, how: "On normal difficulties manual saves, quicksaves and autosaves are all available, so any risky choice can be undone in seconds." },
+      { pole: "ironman", game: "Darkest Dungeon", year: 2016, how: "Progress autosaves constantly, so every action is permanent; a hero who dies stays dead with no reload to undo it." }
     ],
-    tags: {
-      genres: [
-        "rpg",
-        "shooter",
-        "strategy"
-      ],
-      platforms: [
-        "pc",
-        "console"
-      ],
-      era: "2010s",
-      indie: true
-    },
+    tags: { genres: ["rpg", "shooter", "strategy"], platforms: ["pc", "console"], era: "2010s", indie: true },
     sources: [
-      {
-        url: "https://fallout.wiki/wiki/Survival_mode",
-        note: "Fallout 4: on normal difficulty manual, quicksaving and autosaves are available (Survival restricts saving to beds)"
-      },
-      {
-        url: "https://darkestdungeon.wiki.gg/wiki/Darkest_Dungeon",
-        note: "Darkest Dungeon: progress autosaves constantly, so actions are permanent; dead heroes stay dead"
-      }
+      { url: "https://fallout.wiki/wiki/Survival_mode", note: "Fallout 4: on normal difficulty manual, quicksaving and autosaves are available (Survival restricts saving to beds)" },
+      { url: "https://darkestdungeon.wiki.gg/wiki/Darkest_Dungeon", note: "Darkest Dungeon: progress autosaves constantly, so actions are permanent; dead heroes stay dead" }
     ],
-    verification: {
-      status: "verified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
   },
   {
     id: "cmp.fail.penalty.oldschoolrunescape-kirbyforgottenland",
     axis: "fail.penalty",
     options: [
-      {
-        pole: "gear",
-        game: "Old School RuneScape",
-        year: 2013,
-        how: "Die to a player in the Wilderness and all but your 3 most valuable items drop for the killer (none if skulled), so gear is risked."
-      },
-      {
-        pole: "recent",
-        game: "Kirby and the Forgotten Land",
-        year: 2022,
-        how: "There are no lives; a defeat costs 100 Star Coins and restarts the current segment of the stage."
-      }
+      { pole: "gear", game: "Old School RuneScape", year: 2013, how: "Die to a player in the Wilderness and all but your 3 most valuable items drop for the killer (none if skulled), so gear is risked." },
+      { pole: "recent", game: "Kirby and the Forgotten Land", year: 2022, how: "There are no lives; a defeat costs 100 Star Coins and restarts the current segment of the stage." }
     ],
-    tags: {
-      genres: [
-        "rpg",
-        "platformer"
-      ],
-      platforms: [
-        "pc",
-        "mobile",
-        "console"
-      ],
-      era: "2010s",
-      indie: true
-    },
+    tags: { genres: ["rpg", "platformer"], platforms: ["pc", "mobile", "console"], era: "2010s", indie: true },
     sources: [
-      {
-        url: "https://oldschool.runescape.wiki/w/Items_Kept_on_Death",
-        note: "Old School RuneScape: keep 3 most valuable items (0 when skulled); in the Wilderness non-protected items drop for the killer"
-      },
-      {
-        url: "https://wikirby.com/wiki/Kirby_and_the_Forgotten_Land",
-        note: "Kirby and the Forgotten Land: no extra life system; defeat loses 100 Star Coins and restarts the segment"
-      }
+      { url: "https://oldschool.runescape.wiki/w/Items_Kept_on_Death", note: "Old School RuneScape: keep 3 most valuable items (0 when skulled); in the Wilderness non-protected items drop for the killer" },
+      { url: "https://wikirby.com/wiki/Kirby_and_the_Forgotten_Land", note: "Kirby and the Forgotten Land: no extra life system; defeat loses 100 Star Coins and restarts the segment" }
     ],
-    verification: {
-      status: "verified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
+  },
+  {
+    id: "cmp.diff.options.thelastofuspart2-armoredcore6",
+    axis: "diff.options",
+    options: [
+      { pole: "many", game: "The Last of Us Part II", year: 2020, how: "Five presets plus separate sliders for incoming damage, enemy and ally strength, stealth and resources, among 60+ accessibility settings." },
+      { pole: "one", game: "Armored Core VI: Fires of Rubicon", year: 2023, how: "One difficulty for everyone; the director chose to give players freedom in mech building rather than lower the challenge." }
+    ],
+    tags: { genres: ["action", "shooter", "horror"], platforms: ["console", "pc"], era: "2020s", indie: false },
+    sources: [
+      { url: "https://www.playstation.com/en-us/games/the-last-of-us-part-ii/accessibility/", note: "The Last of Us Part II: five challenge presets, individual difficulty factors, 60+ accessibility settings" },
+      { url: "https://www.escapistmagazine.com/can-turn-down-difficulty-armored-core-6/", note: "Armored Core VI: Fires of Rubicon: no difficulty setting; freedom through mech customization" },
+      { url: "https://primagames.com/tips/can-you-change-the-difficulty-in-armored-core-6-answered", note: "Armored Core VI: Fires of Rubicon: you cannot change the difficulty" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
   }
 ];
 
@@ -67329,6 +69302,176 @@ var fighting_default = [
       { url: "https://www.dustloop.com/w/P4U2R/Yu_Narukami", note: "Persona 4 Arena Ultimax: Yu Narukami health 9,500" }
     ],
     verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
+  },
+  {
+    id: "cmp.fight.roster.3rdstrike-mvc2",
+    axis: "fight.roster",
+    options: [
+      { pole: "deep", game: "Street Fighter III: 3rd Strike", year: 1999, how: "Only 19 fighters, all sharing the parry system, so players master one character and its matchups for years." },
+      { pole: "wide", game: "Marvel vs. Capcom 2: New Age of Heroes", year: 2e3, how: "56 fighters from Marvel and Capcom; picking three from that pool makes team building the real game." }
+    ],
+    tags: { genres: ["fighting"], platforms: ["console"], era: "pre2000", indie: false },
+    sources: [
+      { url: "https://streetfighter.fandom.com/wiki/3rd_Strike", note: "Street Fighter III: 3rd Strike: roster extended to 19 characters" },
+      { url: "https://www.gamesradar.com/the-56-characters-of-marvel-vs-capcom-2/", note: "Marvel vs. Capcom 2: the 56-character roster" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.fight.roster.themsfightinherds-smashultimate",
+    axis: "fight.roster",
+    options: [
+      { pole: "deep", game: "Them's Fightin' Herds", year: 2020, how: "Launched with 7 four-legged fighters and grew slowly by DLC to about a dozen." },
+      { pole: "wide", game: "Super Smash Bros. Ultimate", year: 2018, how: "Every fighter in series history returns: 76 in the base game and 89 with DLC, counting echo fighters." }
+    ],
+    tags: { genres: ["fighting"], platforms: ["pc", "console", "handheld"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/574980/", note: "Them's Fightin' Herds: Mane6 indie fighter, seven characters at launch plus DLC" },
+      { url: "https://www.ssbwiki.com/Super_Smash_Bros._Ultimate", note: "Super Smash Bros. Ultimate: 74 (76) base, 86 (89) total playable characters" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.fight.roster.virtuafighter5-budokaitenkaichi3",
+    axis: "fight.roster",
+    options: [
+      { pole: "deep", game: "Virtua Fighter 5", year: 2006, how: "17 fighters plus the boss Dural, each with a long move list rooted in a real martial art." },
+      { pole: "wide", game: "Dragon Ball Z: Budokai Tenkaichi 3", year: 2007, how: "98 characters in 161 forms; the appeal is fielding almost anyone from the series." }
+    ],
+    tags: { genres: ["fighting"], platforms: ["console"], era: "2000s", indie: false },
+    sources: [
+      { url: "https://www.giantbomb.com/games/3030-707/", note: "Virtua Fighter 5: 17 playable characters plus the boss Dural" },
+      { url: "https://www.giantbomb.com/games/3030-21195/", note: "Dragon Ball Z: Budokai Tenkaichi 3: largest Dragon Ball roster of its time, about 161 playable forms" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.fight.roster.pocketrumble-brawlhalla",
+    axis: "fight.roster",
+    options: [
+      { pole: "deep", game: "Pocket Rumble", year: 2018, how: "8 fighters on two buttons with simple special inputs, in the mold of Neo Geo Pocket fighters." },
+      { pole: "wide", game: "Brawlhalla", year: 2017, how: "60+ Legends, grown from 34 at launch, with new Legends still being added years after launch." }
+    ],
+    tags: { genres: ["fighting"], platforms: ["pc", "console", "handheld", "mobile"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/389050/", note: "Pocket Rumble: 8 base characters, simple 2-button controls" },
+      { url: "https://brawlhalla.wiki.gg/wiki/Legend", note: "Brawlhalla: 62 Legends as of 2024, up from 34 at launch" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.fight.roster.samuraishodown2019-mkarmageddon",
+    axis: "fight.roster",
+    options: [
+      { pole: "deep", game: "Samurai Shodown (2019)", year: 2019, how: "16 base fighters, mostly series veterans; each sword style is distinct, with no repeats." },
+      { pole: "wide", game: "Mortal Kombat: Armageddon", year: 2006, how: "62 kombatants, nearly every character from earlier games, plus a create-a-fighter mode." }
+    ],
+    tags: { genres: ["fighting"], platforms: ["console", "pc"], era: "2000s", indie: false },
+    sources: [
+      { url: "https://www.destructoid.com/reviews/review-samurai-shodown/", note: "Samurai Shodown (2019): 16-character roster, every one unique, no repeats" },
+      { url: "https://www.giantbomb.com/games/3030-11843/", note: "Mortal Kombat: Armageddon: 62 playable characters and Kreate a Fighter" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.fight.roster.garou-cvs2",
+    axis: "fight.roster",
+    options: [
+      { pole: "deep", game: "Garou: Mark of the Wolves", year: 1999, how: "14 fighters, all new except Terry Bogard: a small cast for long study." },
+      { pole: "wide", game: "Capcom vs. SNK 2", year: 2001, how: "44 fighters from two companies, plus six Grooves and a Ratio budget to split across your team." }
+    ],
+    tags: { genres: ["fighting"], platforms: ["console", "pc"], era: "pre2000", indie: false },
+    sources: [
+      { url: "https://store.steampowered.com/app/366240/", note: "Garou: Mark of the Wolves: 14 characters" },
+      { url: "https://wiki.supercombo.gg/w/Capcom_vs_SNK_2", note: "Capcom vs. SNK 2: 44 arcade characters, six Grooves, Ratio system" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.fight.format.mvc2-3rdstrike",
+    axis: "fight.format",
+    options: [
+      { pole: "team", game: "Marvel vs. Capcom 2: New Age of Heroes", year: 2e3, how: "Pick three; tag partners in at any time or call them as assists; benched fighters take extra damage." },
+      { pole: "duel", game: "Street Fighter III: 3rd Strike", year: 1999, how: "One fighter each, round by round; depth comes from spacing, parries and footsies, not team building." }
+    ],
+    tags: { genres: ["fighting"], platforms: ["console"], era: "pre2000", indie: false },
+    sources: [
+      { url: "https://www.giantbomb.com/games/3030-2612/", note: "Marvel vs. Capcom 2: three-character teams with tag and assist" },
+      { url: "https://streetfighter.fandom.com/wiki/3rd_Strike", note: "Street Fighter III: 3rd Strike: one-on-one bouts with parrying and Super Art selection" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.fight.format.kof2002-virtuafighter5",
+    axis: "fight.format",
+    options: [
+      { pole: "team", game: "The King of Fighters 2002", year: 2002, how: "Three fighters per side in a set order; the round winner stays in with some health back until a team runs out." },
+      { pole: "duel", game: "Virtua Fighter 5", year: 2006, how: "Strict one-on-one 3D rounds with ring outs; no partners, assists or meter." }
+    ],
+    tags: { genres: ["fighting"], platforms: ["console"], era: "2000s", indie: false },
+    sources: [
+      { url: "https://www.giantbomb.com/the-king-of-fighters-2002-challenge-to-ultimate-ba/3030-7581/", note: "The King of Fighters 2002: 3-on-3 single-elimination team battles, winners regain some vitality" },
+      { url: "https://www.giantbomb.com/games/3030-707/", note: "Virtua Fighter 5: one-on-one 3D fighter" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.fight.format.ttt2-soulcalibur6",
+    axis: "fight.format",
+    options: [
+      { pole: "team", game: "Tekken Tag Tournament 2", year: 2011, how: "Two fighters per side; the benched one regains red health, and Tag Assaults put both in one combo." },
+      { pole: "duel", game: "Soulcalibur VI", year: 2018, how: "One weapon fighter each; the Reversal Edge counter stance turns exchanges into a one-on-one guess." }
+    ],
+    tags: { genres: ["fighting"], platforms: ["console", "pc"], era: "2010s", indie: false },
+    sources: [
+      { url: "https://tekken.fandom.com/wiki/Tag_Throw", note: "Tekken Tag Tournament 2: tag throws and team play with two characters" },
+      { url: "https://www.gamespot.com/reviews/tekken-tag-tournament-2-review/1900-6396294/", note: "Tekken Tag Tournament 2: Tag Assaults, recoverable red health on the bench" },
+      { url: "https://www.gameinformer.com/review/soulcalibur-vi/burning-brighter-than-ever", note: "Soulcalibur VI: Reversal Edge in one-on-one weapon combat" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.fight.format.skullgirls-themsfightinherds",
+    axis: "fight.format",
+    options: [
+      { pole: "team", game: "Skullgirls", year: 2012, how: "Choose 1, 2 or 3 fighters; solos get more health and damage, teams get assists and tag supers." },
+      { pole: "duel", game: "Them's Fightin' Herds", year: 2020, how: "One four-legged fighter each and no assists; depth lives inside each character." }
+    ],
+    tags: { genres: ["fighting"], platforms: ["pc", "console"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://wiki.gbl.gg/w/Skullgirls/Team_Building", note: "Skullgirls: ratio system of 1 to 3 characters, assists for teams" },
+      { url: "https://store.steampowered.com/app/574980/", note: "Them's Fightin' Herds: one-on-one 2D fighter by Mane6" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.fight.format.2xko-streetfighter6",
+    axis: "fight.format",
+    options: [
+      { pole: "team", game: "2XKO", year: 2025, how: "Two champions per side, both must be KO'd; Fuses change tag rules, and two friends can split one team." },
+      { pole: "duel", game: "Street Fighter 6", year: 2023, how: "One fighter each; a single Drive Gauge funds every system, and burnout punishes overuse." }
+    ],
+    tags: { genres: ["fighting"], platforms: ["pc", "console"], era: "2020s", indie: false },
+    sources: [
+      { url: "https://2xko.riotgames.com/en-us/news/game-updates/new-duo-features-coming-to-2xko-next-week", note: "2XKO: duo play, two players sharing a team" },
+      { url: "https://www.escapistmagazine.com/2xko-fuses-guide/", note: "2XKO: Fuses change how teams function" },
+      { url: "https://www.gamesradar.com/street-fighter-6-review/", note: "Street Fighter 6: Drive Gauge and burnout in one-on-one fights" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.fight.format.bbtag-killerinstinct",
+    axis: "fight.format",
+    options: [
+      { pole: "team", game: "BlazBlue: Cross Tag Battle", year: 2018, how: "Two per side; swap or call a partner mid-combo, and a lone survivor gets Resonance Blaze." },
+      { pole: "duel", game: "Killer Instinct (2013)", year: 2013, how: "One fighter each; the core is attacker versus defender, with combo breakers and counter breakers." }
+    ],
+    tags: { genres: ["fighting"], platforms: ["console", "pc", "handheld"], era: "2010s", indie: false },
+    sources: [
+      { url: "https://www.destructoid.com/reviews/review-blazblue-cross-tag-battle/", note: "BlazBlue: Cross Tag Battle: partner assists, tags and Resonance Blaze" },
+      { url: "https://www.shacknews.com/article/82067/killer-instinct-review-combo-broken", note: "Killer Instinct (2013): combo breakers and counter breakers" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
   }
 ];
 
@@ -68005,6 +70148,34 @@ var frame_default = [
       { url: "https://store.steampowered.com/app/753640/", note: "Outer Wilds: explore a solar system of planets" }
     ],
     verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
+  },
+  {
+    id: "cmp.frame.session.marvelsnap-europauniversalis4",
+    axis: "frame.session",
+    options: [
+      { pole: "short", game: "Marvel Snap", year: 2022, how: "A match lasts six turns, then whoever holds two of three locations wins, so a session can be one fast game." },
+      { pole: "long", game: "Europa Universalis IV", year: 2013, how: "A campaign leads one nation through four centuries of history, a sprawling game played across many long sittings." }
+    ],
+    tags: { genres: ["card", "strategy"], platforms: ["mobile", "pc"], era: "2010s", indie: false },
+    sources: [
+      { url: "https://store.steampowered.com/app/1997040/", note: "Marvel Snap: fast-paced, win by controlling two of three locations after six turns" },
+      { url: "https://store.steampowered.com/app/236850/", note: "Europa Universalis IV: lead a nation through four centuries" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.frame.session.minimetro-crusaderkings3",
+    axis: "frame.session",
+    options: [
+      { pole: "short", game: "Mini Metro", year: 2015, how: "Normal mode is built for quick scored games: lines grow until the network eventually fails and the round ends." },
+      { pole: "long", game: "Crusader Kings III", year: 2020, how: "A Middle Ages epic spanning generations: when your ruler dies, play goes on with an heir, so one campaign fills many sittings." }
+    ],
+    tags: { genres: ["puzzle", "strategy", "simulation"], platforms: ["pc", "mobile", "console"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/287980/", note: "Mini Metro: Normal mode for quick scored games, your network will eventually fail" },
+      { url: "https://store.steampowered.com/app/1158310/", note: "Crusader Kings III: an epic that spans generations, play continues with new heirs" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
   }
 ];
 
@@ -68236,6 +70407,174 @@ var horror_default = [
       { url: "https://store.steampowered.com/app/2178380/", note: "SCP: Containment Breach: escaped entities roaming; SCP-173 frozen while watched" }
     ],
     verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
+  },
+  {
+    id: "cmp.horror.source.dinocrisis-fatalframemaskofthelunareclipse",
+    axis: "horror.source",
+    options: [
+      { pole: "grounded", game: "Dino Crisis", year: 1999, how: "The threat is animal: dinosaurs loose in an island research facility chase you room to room and burst through doors and windows." },
+      { pole: "supernatural", game: "Fatal Frame: Mask of the Lunar Eclipse", year: 2008, how: "Vengeful ghosts haunt an island; the Camera Obscura repels and seals them, so you fight by photographing spirits." }
+    ],
+    tags: { genres: ["horror", "action"], platforms: ["pc", "console"], era: "pre2000", indie: false },
+    sources: [
+      { url: "https://www.gog.com/en/game/dino_crisis", note: "Dino Crisis: dinosaurs chase you from room to room bursting through doors and windows, 1999 original" },
+      { url: "https://store.steampowered.com/app/2130460/", note: "Fatal Frame: Mask of the Lunar Eclipse: Camera Obscura repels vengeful ghosts by photographing them, 2008 original" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.horror.source.texaschainsawmassacre-phasmophobia",
+    axis: "horror.source",
+    options: [
+      { pole: "grounded", game: "The Texas Chain Saw Massacre", year: 2023, how: "Human killers: players are the Slaughter family hunting victims, or victims using stealth and tools to escape them." },
+      { pole: "supernatural", game: "Phasmophobia", year: 2020, how: "Co-op paranormal investigators use EMF readers and spirit boxes to gather evidence and identify one of 20-plus ghost types." }
+    ],
+    tags: { genres: ["horror"], platforms: ["pc", "console", "vr"], era: "2020s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/1433140/", note: "The Texas Chain Saw Massacre: play the Slaughter family or their victims, based on the 1974 film" },
+      { url: "https://store.steampowered.com/app/739630/", note: "Phasmophobia: over 20 ghost types, EMF readers and spirit boxes to gather paranormal evidence" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.horror.source.killerfrequency-mortuaryassistant",
+    axis: "horror.source",
+    options: [
+      { pole: "grounded", game: "Killer Frequency", year: 2023, how: "A 1987 slasher: as a late-night radio host you solve puzzles over the phone to save callers from a mysterious slasher killer." },
+      { pole: "supernatural", game: "The Mortuary Assistant", year: 2022, how: "While embalming bodies you hold demonic forces at bay and perform occult rituals to identify and banish the demon." }
+    ],
+    tags: { genres: ["horror", "puzzle"], platforms: ["pc", "console"], era: "2020s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/1903620/", note: "Killer Frequency: radio host whose callers are stalked by a mysterious killer, 1987 slasher setting" },
+      { url: "https://store.steampowered.com/app/1295920/", note: "The Mortuary Assistant: embalming tasks, demonic forces, occult rituals to identify demonic entities" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.horror.source.dyinglight-songofhorror",
+    axis: "horror.source",
+    options: [
+      { pole: "grounded", game: "Dying Light", year: 2015, how: "A mysterious virus epidemic fills the city with infected; the hunter becomes the hunted at sundown." },
+      { pole: "supernatural", game: "Song of Horror", year: 2019, how: "The Presence, a nameless supernatural entity you cannot fight, haunts cursed places where unseen spirits linger." }
+    ],
+    tags: { genres: ["horror", "action", "survival"], platforms: ["pc", "console"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/239140/", note: "Dying Light: city beset by a zombie virus, hordes of the infected, hunter to hunted at sundown" },
+      { url: "https://store.steampowered.com/app/1096570/", note: "Song of Horror: the Presence, a supernatural entity you cannot fight; spirits and lost souls linger" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.horror.source.lastofuspart1-silenthill2remake",
+    axis: "horror.source",
+    options: [
+      { pole: "grounded", game: "The Last of Us Part I", year: 2022, how: "Post-apocalyptic America where the infected and hardened human survivors are the threats outside the quarantine zone." },
+      { pole: "supernatural", game: "Silent Hill 2 (2024)", year: 2024, how: "A letter from a dead wife draws James into a fog-cloaked ghost town prowled by disturbing monsters." }
+    ],
+    tags: { genres: ["horror", "action"], platforms: ["pc", "console"], era: "2020s", indie: false },
+    sources: [
+      { url: "https://store.steampowered.com/app/1888930/", note: "The Last of Us Part I: infected and hardened survivors run rampant, military quarantine zone" },
+      { url: "https://store.steampowered.com/app/2124490/", note: "Silent Hill 2 (2024): ghost town prowled by disturbing monsters, cloaked in deep fog" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.horror.source.stayoutofthehouse-detention",
+    axis: "horror.source",
+    options: [
+      { pole: "grounded", game: "Stay Out of the House", year: 2022, how: "A realistic serial killer escape sim: kidnapped and held in a cannibal butcher's house, you sneak out before you become dinner." },
+      { pole: "supernatural", game: "Detention", year: 2017, how: "Taoist, Buddhist and Chinese myth shape a cursed 1960s Taiwanese school where you hide from rampaging otherworldly monsters." }
+    ],
+    tags: { genres: ["horror", "narrative"], platforms: ["pc", "console"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/896520/", note: "Stay Out of the House: realistic serial killer escape sim in a cannibal butcher's house" },
+      { url: "https://store.steampowered.com/app/555220/", note: "Detention: Taoism, Buddhism and Chinese mythology, hiding from rampaging monsters in a cursed school" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.horror.scares.clocktower-sense",
+    axis: "horror.scares",
+    options: [
+      { pole: "jump", game: "Clock Tower", year: 1995, how: "Scissorman can burst in at randomized moments while you run and hide; randomized elements are sold as more jump scares." },
+      { pole: "dread", game: "Sense: A Cyberpunk Ghost Story", year: 2020, how: "Built on the slow, fearful creep of dread instead of action or jump scares; ghosts are threats to avoid, not monsters to kill." }
+    ],
+    tags: { genres: ["horror"], platforms: ["pc", "console"], era: "pre2000", indie: true },
+    sources: [
+      { url: "https://www.gog.com/en/game/clock_tower_rewind", note: "Clock Tower: evade the psychotic Scissorman; randomized gameplay elements maximize replayability (and jump scares)" },
+      { url: "https://www.gog.com/en/game/sense_a_cyberpunk_ghost_story", note: "Sense: A Cyberpunk Ghost Story: slow, fearful creep of dread instead of jump scares" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.horror.scares.dinocrisis-scarlethollow",
+    axis: "horror.scares",
+    options: [
+      { pole: "jump", game: "Dino Crisis", year: 1999, how: "Dinosaurs burst through doors and windows as they chase you room to room, and the screen shakes as a T-Rex closes in." },
+      { pole: "dread", game: "Scarlet Hollow", year: 2021, how: "No jump scares: horror comes from dread, tension and disturbing imagery around cryptid-inspired monsters in a choice-driven story." }
+    ],
+    tags: { genres: ["horror", "narrative", "action"], platforms: ["pc", "console"], era: "pre2000", indie: true },
+    sources: [
+      { url: "https://www.gog.com/en/game/dino_crisis", note: "Dino Crisis: dinosaurs chase you room to room bursting through doors and windows" },
+      { url: "https://www.gog.com/en/game/scarlet_hollow", note: "Scarlet Hollow: no jumpscares, horror comes from dread, tension and disturbing imagery" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.horror.scares.witchshouse-firework",
+    axis: "horror.scares",
+    options: [
+      { pole: "jump", game: "The Witch's House", year: 2012, how: "A Japanese horror RPG with heavy emphasis on puzzle-solving and jump scares as the house turns on you." },
+      { pole: "dread", game: "Firework", year: 2021, how: "No jump scares and barely a visible ghost: horror comes from mood and implied threat as you investigate." }
+    ],
+    tags: { genres: ["horror", "puzzle", "rpg"], platforms: ["pc"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://www.gog.com/en/game/the_witchs_house_mv", note: "The Witch's House: heavy emphasis on puzzle-solving and jump scares, originally released in 2012" },
+      { url: "https://www.gog.com/en/game/firework", note: "Firework: no jump scares, you can barely see any ghosts but feel the horror" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.horror.scares.devour-ironlung",
+    axis: "horror.scares",
+    options: [
+      { pole: "jump", game: "DEVOUR", year: 2021, how: "Co-op runs where possessed cultists rush you in the dark, with a UV flashlight as your only defence and loud jump scares." },
+      { pole: "dread", game: "Iron Lung", year: 2022, how: "Dread and paranoia: you navigate a submarine blind, by map and proximity sensors, seeing out only through still photos." }
+    ],
+    tags: { genres: ["horror"], platforms: ["pc"], era: "2020s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/1274570/", note: "DEVOUR: loud jump scares, possessed cultists, UV flashlight is your only defence" },
+      { url: "https://store.steampowered.com/app/1846170/", note: "Iron Lung: horror based around building dread and paranoia, blind navigation by map and sensors" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.horror.scares.spookysjumpscaremansion-songofhorror",
+    axis: "horror.scares",
+    options: [
+      { pole: "jump", game: "Spooky's Jump Scare Mansion", year: 2015, how: "1000 rooms of cute terror that sour into running for your life as hideous beings lunge out; the scares are the structure." },
+      { pole: "dread", game: "Song of Horror", year: 2019, how: "An adaptive AI entity hunts you unpredictably, so tension builds naturally instead of coming from scripted scare sequences." }
+    ],
+    tags: { genres: ["horror"], platforms: ["pc", "console"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/356670/", note: "Spooky's Jump Scare Mansion: 1000 rooms of cute terror, running from hideous beings" },
+      { url: "https://store.steampowered.com/app/1096570/", note: "Song of Horror: AI that adapts, tension builds naturally instead of from scripted sequences" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.horror.scares.trenches-kholat",
+    axis: "horror.scares",
+    options: [
+      { pole: "jump", game: "Trenches - World War 1 Horror Survival Game", year: 2023, how: "WW1 trenches where enemies hear your footsteps and breathing and come for you; it warns of jump scares and intense horror." },
+      { pole: "dread", game: "Kholat", year: 2015, how: "Open exploration of the Dyatlov Pass in the Urals, built on a chilling atmosphere and slow-building tension." }
+    ],
+    tags: { genres: ["horror"], platforms: ["pc", "console"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://www.gog.com/en/game/trenches_world_war_1_horror_survival_game", note: "Trenches: contains jump scares and intense horror; enemies hear your footsteps and breathing" },
+      { url: "https://store.steampowered.com/app/343710/", note: "Kholat: chilling atmosphere and tension, exploration inspired by the Dyatlov Pass incident" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
   }
 ];
 
@@ -69754,13 +72093,13 @@ var management_default = [
         pole: "peaceful",
         game: "Game Dev Tycoon",
         year: 2012,
-        how: "No enemies: the pushback is market trends, review scores and cash flow as you choose topics and genres."
+        how: "No enemies: success comes from researching technologies, inventing new game types and becoming the market leader."
       },
       {
         pole: "threats",
         game: "Dungeon Keeper",
         year: 1997,
-        how: "Heroes invade to loot your gold; your creatures and traps must repel them before they reach the Dungeon Heart."
+        how: "You guard the dungeon with traps, spells and an army of demons, because heroes come for the gold your imps mine."
       }
     ],
     tags: {
@@ -69779,16 +72118,16 @@ var management_default = [
     sources: [
       {
         url: "https://store.steampowered.com/app/239820/Game_Dev_Tycoon/",
-        note: "Game Dev Tycoon: run a game studio"
+        note: "Game Dev Tycoon: research technologies, invent game types, lead the market"
       },
       {
         url: "https://www.gog.com/en/game/dungeon_keeper",
-        note: "Dungeon Keeper: heroes come for your gold; dig a dungeon with imps"
+        note: "Dungeon Keeper: protect the dungeon with traps, spells and demons; heroes come for your gold"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -70115,20 +72454,20 @@ var management_default = [
     }
   },
   {
-    id: "cmp.mgmt.control.themehospital-overcooked",
+    id: "cmp.mgmt.control.twopointhospital-overcooked",
     axis: "mgmt.control",
     options: [
       {
         pole: "indirect",
-        game: "Theme Hospital",
-        year: 1997,
-        how: "You build rooms and hire staff; doctors, nurses and handymen walk to jobs and treat patients on their own."
+        game: "Two Point Hospital",
+        year: 2018,
+        how: "You build rooms and hire and train staff with their own traits; doctors and nurses then treat patients without your direct input."
       },
       {
         pole: "direct",
         game: "Overcooked!",
         year: 2016,
-        how: "You run the kitchen with your own chef: chop, cook, plate and serve each order by hand, nothing happens unless you do it."
+        how: "Chefs must prepare, cook and serve every order by hand; nothing in the kitchen happens unless a player does it."
       }
     ],
     tags: {
@@ -70140,22 +72479,22 @@ var management_default = [
         "pc",
         "console"
       ],
-      era: "pre2000",
+      era: "2010s",
       indie: true
     },
     sources: [
       {
-        url: "https://www.gog.com/en/game/theme_hospital",
-        note: "Theme Hospital: design and manage a hospital from an empty building"
+        url: "https://store.steampowered.com/app/535930/",
+        note: "Two Point Hospital: build rooms, hire and train staff with personality types and traits"
       },
       {
-        url: "https://store.steampowered.com/app/448510/Overcooked/",
-        note: "Overcooked!: co-op kitchen orders"
+        url: "https://store.steampowered.com/app/448510/",
+        note: "Overcooked!: prepare, cook and serve up a variety of orders"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -70167,13 +72506,13 @@ var management_default = [
         pole: "indirect",
         game: "Prison Architect",
         year: 2015,
-        how: "You lay blueprints and set regimes; hired workers build them and prisoners act on their own needs."
+        how: "You design the compound and set labor schedules and reform programs; hired guards, doctors and psychologists run the prison day to day."
       },
       {
         pole: "direct",
         game: "Cook, Serve, Delicious!",
         year: 2012,
-        how: "You prepare every order yourself, pressing a key per ingredient and step, then serve it before the customer leaves."
+        how: "You cook every order yourself to climb from a one-star eatery to five stars; in co-op one player sends orders while the other cooks."
       }
     ],
     tags: {
@@ -70191,16 +72530,16 @@ var management_default = [
     sources: [
       {
         url: "https://store.steampowered.com/app/233450/Prison_Architect/",
-        note: "Prison Architect: build and manage a prison"
+        note: "Prison Architect: design the penitentiary, staff it with guards, psychologists and doctors, labor schedules"
       },
       {
         url: "https://store.steampowered.com/app/247020/Cook_Serve_Delicious/",
-        note: "Cook, Serve, Delicious!: typing-driven restaurant cooking"
+        note: "Cook, Serve, Delicious!: cook orders, from one-star eatery to five-star restaurant"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -70483,13 +72822,13 @@ var management_default = [
         pole: "scenario",
         game: "RollerCoaster Tycoon",
         year: 1999,
-        how: "Each scenario sets a target, such as a guest count and park rating, to reach by a deadline."
+        how: "Progress through park scenarios, each a set challenge met by running marketing and finances to attract guests."
       },
       {
         pole: "open",
         game: "Planet Zoo",
         year: 2019,
-        how: "Sandbox mode drops career objectives, so you design and grow the zoo with no win condition."
+        how: "Beside the campaign, Sandbox mode drops the goals so you design and grow the zoo freely."
       }
     ],
     tags: {
@@ -70506,16 +72845,16 @@ var management_default = [
     sources: [
       {
         url: "https://store.steampowered.com/app/683900/RollerCoaster_Tycoon_Classic/",
-        note: "RollerCoaster Tycoon: scenario-based park building"
+        note: "RollerCoaster Tycoon: 95 classic park scenarios with unique challenges"
       },
       {
         url: "https://store.steampowered.com/app/703080/Planet_Zoo/",
-        note: "Planet Zoo: animal welfare, habitats and a sandbox mode"
+        note: "Planet Zoo: campaign or the freedom of Sandbox mode"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -70527,13 +72866,13 @@ var management_default = [
         pole: "scenario",
         game: "Caesar III",
         year: 1998,
-        how: "Each mission sets target ratings for culture, prosperity, peace and favor that you must reach to be promoted."
+        how: "The campaign is a governor's career of city assignments, where you advance by pleasing the emperor."
       },
       {
         pole: "open",
         game: "SimCity 2000",
         year: 1993,
-        how: "The main mode has no win condition: you grow the city as large or as strange as you like."
+        how: "There is no win condition: you design any city you can imagine and rule or ruin it as you please."
       }
     ],
     tags: {
@@ -70550,16 +72889,16 @@ var management_default = [
     sources: [
       {
         url: "https://www.gog.com/en/game/caesar_3",
-        note: "Caesar III: a governor career of city missions pleasing the emperor"
+        note: "Caesar III: make a career out of pleasing the emperor"
       },
       {
         url: "https://www.gog.com/en/game/simcity_2000_special_edition",
-        note: "SimCity 2000: design any city you can imagine"
+        note: "SimCity 2000: design any city you can imagine, rule or ruin as you please"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -70786,6 +73125,96 @@ var management_default = [
       checkedAt: "2026-11-23",
       by: "claude-code"
     }
+  },
+  {
+    id: "cmp.mgmt.agents.simcity4-goingmedieval",
+    axis: "mgmt.agents",
+    options: [
+      {
+        pole: "abstract",
+        game: "SimCity 4",
+        year: 2003,
+        how: "Population is a city total you grow by zoning; Sims show up as commuter traffic and crowds, not as named people with needs."
+      },
+      {
+        pole: "individuals",
+        game: "Going Medieval",
+        year: 2021,
+        how: "Each settler is a unique character with needs, a personality and talents, such as a Savage swineherd who makes a strong brawler."
+      }
+    ],
+    tags: {
+      genres: [
+        "simulation",
+        "strategy",
+        "survival"
+      ],
+      platforms: [
+        "pc"
+      ],
+      era: "2000s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://store.steampowered.com/app/24780/",
+        note: "SimCity 4: watch your population skyrocket, read the rhythm of commuters and crowds"
+      },
+      {
+        url: "https://store.steampowered.com/app/1029780/",
+        note: "Going Medieval: each settler is a unique character with needs, personality and talents"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.mgmt.agents.pharaohanewera-prisonarchitect",
+    axis: "mgmt.agents",
+    options: [
+      {
+        pole: "abstract",
+        game: "Pharaoh: A New Era",
+        year: 2023,
+        how: "Workers come from a global labor pool at a fixed ratio, and the population's mood is read from city-wide indicators, not from people."
+      },
+      {
+        pole: "individuals",
+        game: "Prison Architect",
+        year: 2015,
+        how: "Each prisoner has a criminal history that calls for a custom mix of treatment programs, labor schedules and reform workshops."
+      }
+    ],
+    tags: {
+      genres: [
+        "simulation",
+        "strategy"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2010s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://store.steampowered.com/app/1351080/",
+        note: "Pharaoh: A New Era: Global Labor Pool, Fixed Worker Ratio, population mood tools"
+      },
+      {
+        url: "https://store.steampowered.com/app/233450/Prison_Architect/",
+        note: "Prison Architect: each prisoner's criminal history requires custom treatment programs"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
   }
 ];
 
@@ -70849,32 +73278,32 @@ var meta_default = [
     verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
   },
   {
-    id: "cmp.live.model.burnout3-forzahorizon5",
+    id: "cmp.live.model.supermariokart-forzahorizon5",
     axis: "live.model",
     options: [
-      { pole: "finished", game: "Burnout 3: Takedown", year: 2004, how: "Shipped complete on disc with its full event list and cars; no seasons or content drops." },
-      { pole: "live", game: "Forza Horizon 5", year: 2021, how: "Over 40 content updates added cars, races and features, with a rotating Festival Playlist of seasonal events." }
+      { pole: "finished", game: "Super Mario Kart", year: 1992, how: "A cartridge with 20 courses in four cups and 4 battle courses; everything was on the cart at launch." },
+      { pole: "live", game: "Forza Horizon 5", year: 2021, how: "Over 40 content updates added cars, races and features to an ever-evolving open world after launch." }
     ],
-    tags: { genres: ["racing"], platforms: ["console", "pc"], era: "2000s", indie: false },
+    tags: { genres: ["racing"], platforms: ["console", "pc"], era: "pre2000", indie: false },
     sources: [
-      { url: "https://www.gamespot.com/reviews/burnout-3-takedown-review/1900-6106325/", note: "Burnout 3: Takedown: complete boxed release" },
-      { url: "https://forza.net/forzahorizon5", note: "Forza Horizon 5: over 40 content updates, Festival Playlist" }
+      { url: "https://www.mariowiki.com/Super_Mario_Kart", note: "Super Mario Kart: 1992 cartridge, 20 courses in four cups, 4 battle courses" },
+      { url: "https://forza.net/forzahorizon5", note: "Forza Horizon 5: over 40 content updates with more cars, races and features" }
     ],
-    verification: { status: "unverified", checkedAt: "2026-11-23", by: "claude-code" }
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
   },
   {
     id: "cmp.live.model.supermario64-everquest",
     axis: "live.model",
     options: [
       { pole: "finished", game: "Super Mario 64", year: 1996, how: "A cartridge with 120 Power Stars and nothing more to download; the design had to be complete on day one." },
-      { pole: "live", game: "EverQuest", year: 1999, how: "A subscription world that has kept adding expansions for decades, dozens so far, with new zones and level caps." }
+      { pole: "live", game: "EverQuest", year: 1999, how: "Running for more than two decades with annual expansions and seasonal events that keep adding zones, raids and systems." }
     ],
     tags: { genres: ["platformer", "rpg"], platforms: ["console", "pc"], era: "pre2000", indie: false },
     sources: [
       { url: "https://www.mariowiki.com/Super_Mario_64", note: "Super Mario 64: 120 Power Stars" },
-      { url: "https://www.everquest.com/expansions", note: "EverQuest: dozens of expansions" }
+      { url: "https://store.steampowered.com/app/205710/", note: "EverQuest: more than two decades, annual expansions and seasonal events" }
     ],
-    verification: { status: "unverified", checkedAt: "2026-11-23", by: "claude-code" }
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
   },
   {
     id: "cmp.mod.support.skyrim-valorant-roblox",
@@ -70924,29 +73353,29 @@ var meta_default = [
     id: "cmp.mod.support.doom-hearthstone",
     axis: "mod.support",
     options: [
-      { pole: "mods", game: "Doom", year: 1993, how: "Levels and assets live in WAD files; players load PWADs on top of the base game, so fan maps spread freely." },
-      { pole: "closed", game: "Hearthstone", year: 2014, how: "Blizzard designs every card and set; collections live on its servers, so players cannot add content." }
+      { pole: "mods", game: "Doom", year: 1993, how: "Fans have made levels and mods for decades; the current release even publishes hundreds of community mods through an in-game browser." },
+      { pole: "closed", game: "Hearthstone", year: 2014, how: "Every card comes from official sets released into the game; players collect and build decks but cannot add cards." }
     ],
     tags: { genres: ["shooter", "card"], platforms: ["pc", "console", "mobile"], era: "pre2000", indie: false },
     sources: [
-      { url: "https://doomwiki.org/wiki/WAD", note: "Doom: IWAD and PWAD files" },
-      { url: "https://hearthstone.wiki.gg/wiki/Card_set", note: "Hearthstone: Blizzard-released card sets" }
+      { url: "https://store.steampowered.com/app/2280/", note: "Doom: community mod support with in-game mod browser; hundreds of mods from the past 25 years" },
+      { url: "https://hearthstone.wiki.gg/wiki/Card_set", note: "Hearthstone: card sets released into the game, Core set as base set" }
     ],
-    verification: { status: "unverified", checkedAt: "2026-11-23", by: "claude-code" }
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
   },
   {
-    id: "cmp.mod.support.littlebigplanet-raymanlegends",
+    id: "cmp.mod.support.littlebigplanet3-raymanlegends",
     axis: "mod.support",
     options: [
-      { pole: "mods", game: "LittleBigPlanet", year: 2008, how: "Create mode ships the same tools the levels were built with; players publish levels online for others to play." },
-      { pole: "closed", game: "Rayman Legends", year: 2013, how: "Every level is hand-built by the developer, with daily and weekly online challenges instead of user content." }
+      { pole: "mods", game: "LittleBigPlanet 3", year: 2014, how: "Ships a sack of creation tools for designing your own games, and millions of home-built levels can be played and shared online." },
+      { pole: "closed", game: "Rayman Legends", year: 2013, how: "Five hand-built worlds made by the developer; there is no level editor or level sharing." }
     ],
-    tags: { genres: ["platformer"], platforms: ["console", "pc", "handheld"], era: "2000s", indie: false },
+    tags: { genres: ["platformer"], platforms: ["console", "pc", "handheld"], era: "2010s", indie: false },
     sources: [
-      { url: "https://littlebigplanet.fandom.com/wiki/LittleBigPlanet", note: "LittleBigPlanet: create and share levels" },
-      { url: "https://store.steampowered.com/app/242550/Rayman_Legends/", note: "Rayman Legends: developer-built levels and challenges" }
+      { url: "https://www.playstation.com/en-us/games/littlebigplanet-3/", note: "LittleBigPlanet 3: tools to design your own games, play millions of home-built levels" },
+      { url: "https://store.steampowered.com/app/242550/", note: "Rayman Legends: five worlds of developer-made levels, no creation tools listed" }
     ],
-    verification: { status: "unverified", checkedAt: "2026-11-23", by: "claude-code" }
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
   },
   {
     id: "cmp.mod.support.halflife-warzone",
@@ -70991,32 +73420,32 @@ var meta_default = [
     verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
   },
   {
-    id: "cmp.replay.source.nethack-chronotrigger",
+    id: "cmp.replay.source.nethack-stanleyparable",
     axis: "replay.source",
     options: [
-      { pole: "systems", game: "NetHack", year: 1987, how: "Random dungeons and permanent death; replay comes from item, monster and terrain interactions, not new content." },
-      { pole: "content", game: "Chrono Trigger", year: 1995, how: "New Game+ and over a dozen endings reward replays with authored scenes based on when you face the final boss." }
+      { pole: "systems", game: "NetHack", year: 1987, how: "A roguelike with permanent death and no reloading; replay comes from item, monster and terrain interactions, not new content." },
+      { pole: "content", game: "The Stanley Parable: Ultra Deluxe", year: 2022, how: "Replays mean taking other doors and choices to reach other authored outcomes; Ultra Deluxe added new content, choices and secrets." }
     ],
-    tags: { genres: ["rpg"], platforms: ["pc", "console", "mobile", "handheld"], era: "pre2000", indie: true },
+    tags: { genres: ["rpg", "narrative"], platforms: ["pc", "console"], era: "pre2000", indie: true },
     sources: [
-      { url: "https://nethackwiki.com/wiki/NetHack", note: "NetHack: 1987 release, permanent death" },
-      { url: "https://store.steampowered.com/app/613830/CHRONO_TRIGGER/", note: "Chrono Trigger: multiple endings" }
+      { url: "https://nethackwiki.com/wiki/NetHack", note: "NetHack: first released July 1987; if you die you stay dead, no save-and-reload" },
+      { url: "https://store.steampowered.com/app/1703340/", note: "The Stanley Parable: Ultra Deluxe: choices, new content, new choices and new secrets" }
     ],
-    verification: { status: "unverified", checkedAt: "2026-11-23", by: "claude-code" }
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
   },
   {
     id: "cmp.replay.source.ck2-baldursgate3",
     axis: "replay.source",
     options: [
-      { pole: "systems", game: "Crusader Kings II", year: 2012, how: "You play a dynasty through successive heirs; traits, claims and plots between AI characters create each campaign's story." },
-      { pole: "content", game: "Baldur's Gate 3", year: 2023, how: "Origin characters, classes and branching quest choices unlock different authored scenes, companions and endings." }
+      { pole: "systems", game: "Crusader Kings II", year: 2012, how: "You play a dynasty through successive heirs while courtiers and vassals pursue their own agendas and plots, so each campaign's story emerges." },
+      { pole: "content", game: "Baldur's Gate 3", year: 2023, how: "Seven origin characters, each with their own class and story, plus choices like resisting or embracing mind flayer power, change the authored campaign." }
     ],
     tags: { genres: ["strategy", "rpg"], platforms: ["pc", "console"], era: "2010s", indie: true },
     sources: [
-      { url: "https://ck2.paradoxwikis.com/Crusader_Kings_II_Wiki", note: "Crusader Kings II: dynasty play through heirs" },
-      { url: "https://baldursgate3.game/", note: "Baldur's Gate 3: origins and branching choices" }
+      { url: "https://store.steampowered.com/app/203770/", note: "Crusader Kings II: play a line of descendants; courtiers and vassals with their own agendas and plots" },
+      { url: "https://baldursgate3.game/", note: "Baldur's Gate 3: seven origin characters with classes; resist or embrace corruption" }
     ],
-    verification: { status: "unverified", checkedAt: "2026-11-23", by: "claude-code" }
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
   },
   {
     id: "cmp.replay.source.tetris-beatsaber",
@@ -71161,13 +73590,13 @@ var movement_default = [
         pole: "weighty",
         game: "Tomb Raider (1996)",
         year: 1996,
-        how: "Levels sit on a block grid and Lara's standing and running jumps cover fixed distances, so players line up and plan each leap."
+        how: "Levels sit on a block grid that Lara's tank-control jumps are measured against, so players line up, step back and plan each leap."
       },
       {
         pole: "acrobatic",
         game: "Super Mario 64",
         year: 1996,
-        how: "Triple jumps, long jumps, backflips and wall kicks chain into fluid routes, with air control to correct mistakes."
+        how: "Triple jumps, long jumps, backward somersaults and wall kicks chain into fluid routes through each course."
       }
     ],
     tags: {
@@ -71184,17 +73613,17 @@ var movement_default = [
     },
     sources: [
       {
-        url: "https://strategywiki.org/wiki/Tomb_Raider",
-        note: "Tomb Raider (1996): grid-based movement and jumps"
+        url: "https://tombraider.com/news/video-games/10-things-you-need-to-know-before-playing-classic-era-tomb-raider",
+        note: "Tomb Raider (1996): grid-based level design shapes Lara's movement and jumps"
       },
       {
         url: "https://www.mariowiki.com/Triple_Jump",
-        note: "Super Mario 64: triple jump, long jump and wall kick"
+        note: "Super Mario 64: triple jump, long jump, backward somersault and wall kick"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -71251,13 +73680,13 @@ var movement_default = [
         pole: "weighty",
         game: "Limbo",
         year: 2010,
-        how: "The boy walks and jumps with modest range while ropes, boxes and traps follow physics, so careful, grounded movement avoids death."
+        how: "The boy only runs, jumps and grabs; progress hinges on pushing boxes and riding a realistic physics model, so movement is slow and careful."
       },
       {
         pole: "acrobatic",
         game: "Super Meat Boy",
         year: 2010,
-        how: "Meat Boy accelerates fast, wall-jumps and steers sharply mid-air, so levels are run at speed as one flowing sequence."
+        how: "Meat Boy leaps from wall to wall over buzz saws in short twitch-reflex levels, so each stage is run as one flowing sequence."
       }
     ],
     tags: {
@@ -71275,17 +73704,17 @@ var movement_default = [
     },
     sources: [
       {
-        url: "https://store.steampowered.com/app/48000/",
-        note: "Limbo: physics puzzle platformer"
+        url: "https://www.gamespot.com/reviews/limbo-review/1900-6269983/",
+        note: "Limbo: puzzles solved by manipulating a realistic physics model"
       },
       {
         url: "https://store.steampowered.com/app/40800/",
-        note: "Super Meat Boy: twitch reflex platforming"
+        note: "Super Meat Boy: leap from walls over buzz saws, twitch reflex platforming"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -71484,7 +73913,7 @@ var movement_default = [
         pole: "precise",
         game: "Geometry Dash",
         year: 2013,
-        how: "A rhythm-based runner where a single input jumps, flies or flips; timing is synced to music and one mistake restarts the level."
+        how: "One input jumps, flies or flips gravity in time with the music, and obstacle runs demand exact timing to clear."
       }
     ],
     tags: {
@@ -71503,29 +73932,29 @@ var movement_default = [
     },
     sources: [
       {
-        url: "https://zeldawiki.wiki/wiki/The_Legend_of_Zelda:_Ocarina_of_Time",
-        note: "The Legend of Zelda: Ocarina of Time: automatic jumping"
+        url: "https://zeldawiki.wiki/wiki/Autojump",
+        note: "The Legend of Zelda: Ocarina of Time: no jump button, Link auto-jumps from ledges"
       },
       {
         url: "https://store.steampowered.com/app/322170/",
-        note: "Geometry Dash: rhythm-based action platformer, jump, fly and flip"
+        note: "Geometry Dash: rhythm-based action platforming, jump, fly and flip"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
   {
-    id: "cmp.move.precision.assassinscreed-jumpking",
+    id: "cmp.move.precision.kirbyforgottenland-jumpking",
     axis: "move.precision",
     options: [
       {
         pole: "forgiving",
-        game: "Assassin's Creed",
-        year: 2007,
-        how: "Holding the free-run button makes Altair vault and grab handholds automatically; the game picks the next ledge for him."
+        game: "Kirby and the Forgotten Land",
+        year: 2022,
+        how: "Kirby can hover over gaps, and falling into a pit only costs some health before he is put back near where he fell."
       },
       {
         pole: "precise",
@@ -71540,25 +73969,29 @@ var movement_default = [
         "action"
       ],
       platforms: [
-        "pc",
-        "console"
+        "console",
+        "pc"
       ],
-      era: "2000s",
+      era: "2010s",
       indie: true
     },
     sources: [
       {
-        url: "https://store.steampowered.com/app/15100/",
-        note: "Assassin's Creed: scale buildings"
+        url: "https://www.wikirby.com/wiki/Bottomless_pit",
+        note: "Kirby and the Forgotten Land: pits cost about 50 HP and return Kirby near the fall"
+      },
+      {
+        url: "https://www.wikirby.com/wiki/Hover",
+        note: "Kirby and the Forgotten Land: Kirby can hover, with a time limit"
       },
       {
         url: "https://store.steampowered.com/app/1061090/",
-        note: "Jump King: hold to charge, release to jump, higher jumps mean harder falls"
+        note: "Jump King: hold to charge, release to jump, no turning back in the air"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -71706,13 +74139,13 @@ var movement_default = [
         pole: "on_foot",
         game: "The Last of Us",
         year: 2013,
-        how: "Joel walks, runs, crouches and climbs set ledges; gaps need ladders or planks, keeping exploration grounded and slow."
+        how: "Joel walks, runs and climbs set ledges; gaps and water need a ladder, plank or pallet found nearby, keeping exploration grounded and slow."
       },
       {
         pole: "tools",
         game: "Marvel's Spider-Man",
         year: 2018,
-        how: "Web-swinging, wall-running and web zips across Manhattan make traversal itself the main pleasure and a skill to master."
+        how: "Web-swinging and fluid urban traversal across Manhattan make moving through the city itself the main pleasure and a skill to master."
       }
     ],
     tags: {
@@ -71729,8 +74162,8 @@ var movement_default = [
     },
     sources: [
       {
-        url: "https://store.steampowered.com/app/1888930/",
-        note: "The Last of Us: store page"
+        url: "https://www.escapistmagazine.com/?p=55974",
+        note: "The Last of Us: traversal means finding a ladder, plank or dumpster to reach the next area"
       },
       {
         url: "https://store.steampowered.com/app/1817070/",
@@ -71738,8 +74171,8 @@ var movement_default = [
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -71839,13 +74272,13 @@ var movement_default = [
         pole: "on_foot",
         game: "Left 4 Dead 2",
         year: 2009,
-        how: "Survivors run, jump and crouch along authored paths, so pacing comes from the AI Director, not traversal choices."
+        how: "Survivors run, jump and crouch through levels whose pathways the AI Director varies, so pacing comes from the Director, not traversal."
       },
       {
         pole: "tools",
         game: "Dying Light",
         year: 2015,
-        how: "Parkour lets players scale nearly any building, and a grappling hook unlocked later pulls them across rooftops away from zombies."
+        how: "Parkour lets players scale every building and run the rooftops, so climbing is the main way to reach places and escape zombies."
       }
     ],
     tags: {
@@ -71864,16 +74297,16 @@ var movement_default = [
     sources: [
       {
         url: "https://store.steampowered.com/app/550/",
-        note: "Left 4 Dead 2: store page, AI Director"
+        note: "Left 4 Dead 2: the AI Director changes pathways, enemies and weather"
       },
       {
         url: "https://store.steampowered.com/app/239140/",
-        note: "Dying Light: use parkour to scale every building"
+        note: "Dying Light: use parkour to scale every building and reach remote areas"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -71982,13 +74415,13 @@ var movement_default = [
         pole: "authored",
         game: "Prince of Persia: The Sands of Time",
         year: 2003,
-        how: "Wall-runs, column climbs and ledge grabs happen only at authored spots, so each room is a traversal puzzle with an intended route."
+        how: "Wall-runs, pole swings and narrow ledges link set handholds, so each room is a traversal puzzle with an intended route."
       },
       {
         pole: "anything",
         game: "Marvel's Spider-Man",
         year: 2018,
-        how: "Spider-Man sticks to and runs along any building surface, so every wall is a path and no route is gated by climbing."
+        how: "Spider-Man can run up and crawl along every building, so every wall is a path and no route is gated by climbing."
       }
     ],
     tags: {
@@ -72005,17 +74438,21 @@ var movement_default = [
     },
     sources: [
       {
-        url: "https://store.steampowered.com/app/13600/",
-        note: "Prince of Persia: The Sands of Time: gravity-defying acrobatics"
+        url: "https://www.gamespot.com/reviews/prince-of-persia-the-sands-of-time-review/1900-6081685/",
+        note: "Prince of Persia: The Sands of Time: wall-running, ledges, ropes and bars"
       },
       {
-        url: "https://store.steampowered.com/app/1817070/",
-        note: "Marvel's Spider-Man: fluid urban traversal"
+        url: "https://www.redbull.com/ie-en/spider-man-ps4-review-our-final-verdict",
+        note: "Marvel's Spider-Man: every building is crawlable"
+      },
+      {
+        url: "https://www.shacknews.com/article/107038/marvels-spider-man-review-simply-spectacular",
+        note: "Marvel's Spider-Man: hold R2 to swing, run up walls and parkour"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -72120,13 +74557,13 @@ var movement_default = [
         pole: "authored",
         game: "Shadow of the Colossus",
         year: 2005,
-        how: "Wander grips colossi only at fur patches and ledges, and a grip meter limits holding, so each giant is a set climbing puzzle."
+        how: "Wander climbs colossi by their fur and ledges while a grip meter drains, so each giant is a set climbing puzzle."
       },
       {
         pole: "anything",
         game: "inFamous",
         year: 2009,
-        how: "Cole can scale nearly any building in Empire City by grabbing pipes, ledges and signs, so rooftops are always reachable."
+        how: "Cole can scale nearly any structure in Empire City by grabbing ledges, pipes and signs, so rooftops are always within reach."
       }
     ],
     tags: {
@@ -72141,17 +74578,17 @@ var movement_default = [
     },
     sources: [
       {
-        url: "https://strategywiki.org/wiki/Shadow_of_the_Colossus",
-        note: "Shadow of the Colossus: grip and climbing colossi"
+        url: "https://www.videogamer.com/?p=166938",
+        note: "Shadow of the Colossus: grip meter and climbing through colossus hair"
       },
       {
-        url: "https://www.playstation.com/en-us/games/infamous/",
-        note: "inFamous: official page"
+        url: "https://www.gamesradar.com/infamous-review/",
+        note: "inFamous: climbing the city's buildings and platforming"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -72525,14 +74962,14 @@ var movement_default = [
     }
   },
   {
-    id: "cmp.move.precision.kirbyforgottenland-jumpking",
+    id: "cmp.move.precision.assassinscreed-jumpking",
     axis: "move.precision",
     options: [
       {
         pole: "forgiving",
-        game: "Kirby and the Forgotten Land",
-        year: 2022,
-        how: "Kirby can hover for up to 5 seconds to rescue a bad jump, and a defeat only costs Star Coins and restarts the current segment."
+        game: "Assassin's Creed",
+        year: 2007,
+        how: "Holding the free-run buttons and pointing the stick makes Altair jump, swing from bars and grab ledges automatically."
       },
       {
         pole: "precise",
@@ -72546,6 +74983,141 @@ var movement_default = [
         "platformer"
       ],
       platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2000s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://news.ubisoft.com/en-us/article/7tPPFQdG9mmV7yCiUmkO1K/the-evolution-of-assassins-creeds-parkour",
+        note: "Assassin's Creed: held buttons make Altair automatically make precise jumps and grab ledges"
+      },
+      {
+        url: "https://store.steampowered.com/app/1061090/",
+        note: "Jump King: hold to charge, release to jump, no turning back in the air"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-11-23",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.veh.handling.lemansultimate-inertialdrift",
+    axis: "veh.handling",
+    options: [
+      {
+        pole: "sim",
+        game: "Le Mans Ultimate",
+        year: 2024,
+        how: "A brush tyre model renders slip angles and flat spots, and a 400Hz physics engine drives force feedback, so grip is managed every corner."
+      },
+      {
+        pole: "arcade",
+        game: "Inertial Drift",
+        year: 2020,
+        how: "The right stick controls the drift separately from steering, so cars slide through corners on a twin-stick drift model, not tyre grip."
+      }
+    ],
+    tags: {
+      genres: [
+        "racing",
+        "simulation"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2020s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://store.steampowered.com/app/2399420/",
+        note: "Le Mans Ultimate: brush tyre model with slip angles and flat spots, 400Hz physics to force feedback"
+      },
+      {
+        url: "https://store.steampowered.com/app/1184480/",
+        note: "Inertial Drift: arcade racer with a twin-stick drift handling model"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.veh.handling.assettocorsacompetizione-hotwheelsunleashed",
+    axis: "veh.handling",
+    options: [
+      {
+        pole: "sim",
+        game: "Assetto Corsa Competizione",
+        year: 2019,
+        how: "A mathematical model of tyre grip, aerodynamics, suspension and electronics recreates GT3 cars, with ABS, traction control and ECU maps to manage."
+      },
+      {
+        pole: "arcade",
+        game: "Hot Wheels Unleashed",
+        year: 2021,
+        how: "Drift to charge the booster, then launch through loops; go too slow and gravity drops you off the track."
+      }
+    ],
+    tags: {
+      genres: [
+        "racing",
+        "simulation"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2010s",
+      indie: false
+    },
+    sources: [
+      {
+        url: "https://store.steampowered.com/app/805550/",
+        note: "Assetto Corsa Competizione: model replicating tyre grip, aerodynamics, suspension and electronics"
+      },
+      {
+        url: "https://store.steampowered.com/app/1271700/",
+        note: "Hot Wheels Unleashed: drift, charge the booster and launch into loops"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.veh.damage.fzero99-beamng",
+    axis: "veh.damage",
+    options: [
+      {
+        pole: "cosmetic",
+        game: "F-Zero 99",
+        year: 2023,
+        how: "Boosting and bashing rivals drain one power meter; machines never dent or shed parts, so damage is a number, not a shape."
+      },
+      {
+        pole: "softbody",
+        game: "BeamNG.drive",
+        year: 2015,
+        how: "A soft-body engine simulates every vehicle component in real time, so crashes bend frames and break parts through physics."
+      }
+    ],
+    tags: {
+      genres: [
+        "racing",
+        "simulation"
+      ],
+      platforms: [
         "console",
         "pc"
       ],
@@ -72554,17 +75126,61 @@ var movement_default = [
     },
     sources: [
       {
-        url: "https://wikirby.com/wiki/Kirby_and_the_Forgotten_Land",
-        note: "Kirby and the Forgotten Land: hover up to 5 seconds; defeat loses 100 Star Coins and restarts the segment"
+        url: "https://www.nintendo.com/us/store/products/f-zero-99-switch/",
+        note: "F-Zero 99: watch your power meter as you boost and bash"
       },
       {
-        url: "https://store.steampowered.com/app/1061090/",
-        note: "Jump King: hold to charge and release to leap; once in the air there is no turning back; a mistake means a long fall"
+        url: "https://store.steampowered.com/app/284160/",
+        note: "BeamNG.drive: soft-body physics simulates every component, accurate damage model"
       }
     ],
     verification: {
       status: "verified",
-      checkedAt: "2026-11-23",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.veh.damage.trackmania-wreckfest2",
+    axis: "veh.damage",
+    options: [
+      {
+        pole: "cosmetic",
+        game: "Trackmania",
+        year: 2020,
+        how: "Cars take loops, wall rides and jumps on asphalt, dirt and ice without wear; runs are about drift precision and time, never repairs."
+      },
+      {
+        pole: "softbody",
+        game: "Wreckfest 2",
+        year: 2025,
+        how: "A rebuilt physics engine simulates component damage, so rival cars are torn apart bit by bit in races and demolition derbies."
+      }
+    ],
+    tags: {
+      genres: [
+        "racing"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2020s",
+      indie: false
+    },
+    sources: [
+      {
+        url: "https://store.steampowered.com/app/2225070/",
+        note: "Trackmania: drift with precision through jumps, loops and wall rides on any surface"
+      },
+      {
+        url: "https://store.steampowered.com/app/1203190/",
+        note: "Wreckfest 2: higher crash fidelity and component damage simulation"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   }
@@ -72576,663 +75192,2506 @@ var multiplayer_default = [
     id: "cmp.mp.mode.deeprockgalactic-dota2-lol",
     axis: "mp.mode",
     options: [
-      { pole: "coop", game: "Deep Rock Galactic", year: 2020, how: "1 to 4 players drop into a cave together; four classes (Scout, Gunner, Engineer, Driller) each cover a job the team needs to finish the mission." },
-      { pole: "competitive", game: "Dota 2", year: 2013, how: "Two teams of five fight over lanes; you can deny allied creeps below 50% health so the enemy loses the gold and experience." },
-      { pole: "competitive", game: "League of Legends", year: 2009, how: "Two teams of five; last hits on minions earn gold, but you cannot kill your own minions, so lane pressure comes only from attacking." }
+      {
+        pole: "coop",
+        game: "Deep Rock Galactic",
+        year: 2020,
+        how: "1 to 4 players drop into a cave together; four classes (Scout, Gunner, Engineer, Driller) each cover a job the team needs to finish the mission."
+      },
+      {
+        pole: "competitive",
+        game: "Dota 2",
+        year: 2013,
+        how: "Two teams of five fight over lanes; you can deny allied creeps below 50% health so the enemy loses the gold and experience."
+      },
+      {
+        pole: "competitive",
+        game: "League of Legends",
+        year: 2009,
+        how: "Two teams of five; last hits on minions earn gold, but you cannot kill your own minions, so lane pressure comes only from attacking."
+      }
     ],
-    tags: { genres: ["action", "shooter", "strategy"], platforms: ["pc", "console"], era: "2000s", indie: true },
+    tags: {
+      genres: [
+        "action",
+        "shooter",
+        "strategy"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2000s",
+      indie: true
+    },
     sources: [
-      { url: "https://store.steampowered.com/app/548430/Deep_Rock_Galactic/", note: "Deep Rock Galactic: 1 to 4 player co-op FPS with four classes" },
-      { url: "https://liquipedia.net/dota2/Last_hit", note: "Dota 2: allied units deniable below a health threshold, creeps at 50%" },
-      { url: "https://wiki.leagueoflegends.com/en-us/Farming", note: "League of Legends: farming by last hitting minions; no deny mechanic" }
+      {
+        url: "https://store.steampowered.com/app/548430/Deep_Rock_Galactic/",
+        note: "Deep Rock Galactic: 1 to 4 player co-op FPS with four classes"
+      },
+      {
+        url: "https://liquipedia.net/dota2/Last_hit",
+        note: "Dota 2: allied units deniable below a health threshold, creeps at 50%"
+      },
+      {
+        url: "https://wiki.leagueoflegends.com/en-us/Farming",
+        note: "League of Legends: farming by last hitting minions; no deny mechanic"
+      }
     ],
-    verification: { status: "verified", checkedAt: "2026-11-23", by: "seed" }
+    verification: {
+      status: "verified",
+      checkedAt: "2026-11-23",
+      by: "seed"
+    }
   },
   {
     id: "cmp.mp.mode.left4dead-unrealtournament",
     axis: "mp.mode",
     options: [
-      { pole: "coop", game: "Left 4 Dead", year: 2008, how: "Four survivors must revive and cover each other against AI-spawned hordes; bots fill empty slots and players can join mid-campaign." },
-      { pole: "competitive", game: "Unreal Tournament", year: 1999, how: "Deathmatch scores kills and subtracts suicides; Capture the Flag pits two teams stealing each other's flag." }
+      {
+        pole: "coop",
+        game: "Left 4 Dead",
+        year: 2008,
+        how: "Four survivors must revive and cover each other against AI-spawned hordes; bots fill empty slots and players can join mid-campaign."
+      },
+      {
+        pole: "competitive",
+        game: "Unreal Tournament",
+        year: 1999,
+        how: "Deathmatch scores kills and subtracts suicides; Capture the Flag pits two teams stealing each other's flag."
+      }
     ],
-    tags: { genres: ["shooter", "action", "horror"], platforms: ["pc", "console"], era: "pre2000", indie: false },
+    tags: {
+      genres: [
+        "shooter",
+        "action",
+        "horror"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "pre2000",
+      indie: false
+    },
     sources: [
-      { url: "https://developer.valvesoftware.com/wiki/Left_4_Dead", note: "Left 4 Dead: four survivors, bots fill slots, players join at any time" },
-      { url: "https://unreal.fandom.com/wiki/Unreal_Tournament", note: "Unreal Tournament: Deathmatch and Capture the Flag modes" }
+      {
+        url: "https://developer.valvesoftware.com/wiki/Left_4_Dead",
+        note: "Left 4 Dead: four survivors, bots fill slots, players join at any time"
+      },
+      {
+        url: "https://unreal.fandom.com/wiki/Unreal_Tournament",
+        note: "Unreal Tournament: Deathmatch and Capture the Flag modes"
+      }
     ],
-    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
+    verification: {
+      status: "verified",
+      checkedAt: "2026-11-23",
+      by: "claude-code"
+    }
   },
   {
     id: "cmp.mp.mode.overcooked2-melee",
     axis: "mp.mode",
     options: [
-      { pole: "coop", game: "Overcooked! 2", year: 2018, how: "Up to four chefs share one kitchen and one order queue, locally or online; the score belongs to the whole team." },
-      { pole: "competitive", game: "Super Smash Bros. Melee", year: 2001, how: "Up to four players knock each other off the stage; damage percent raises launch distance and the last stock standing wins." }
+      {
+        pole: "coop",
+        game: "Overcooked! 2",
+        year: 2018,
+        how: "Up to four chefs share one kitchen and one order queue, locally or online; the score belongs to the whole team."
+      },
+      {
+        pole: "competitive",
+        game: "Super Smash Bros. Melee",
+        year: 2001,
+        how: "Up to four players knock each other off the stage; damage percent raises launch distance and the last stock standing wins."
+      }
     ],
-    tags: { genres: ["party", "fighting"], platforms: ["pc", "console"], era: "2000s", indie: true },
+    tags: {
+      genres: [
+        "party",
+        "fighting"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2000s",
+      indie: true
+    },
     sources: [
-      { url: "https://store.steampowered.com/app/728880/Overcooked_2/", note: "Overcooked! 2: online and local co-op for up to four" },
-      { url: "https://www.mariowiki.com/Super_Smash_Bros._Melee", note: "Super Smash Bros. Melee: four-player Stock and Time battles" }
+      {
+        url: "https://store.steampowered.com/app/728880/Overcooked_2/",
+        note: "Overcooked! 2: online and local co-op for up to four"
+      },
+      {
+        url: "https://www.mariowiki.com/Super_Smash_Bros._Melee",
+        note: "Super Smash Bros. Melee: four-player Stock and Time battles"
+      }
     ],
-    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
+    verification: {
+      status: "verified",
+      checkedAt: "2026-11-23",
+      by: "claude-code"
+    }
   },
   {
     id: "cmp.mp.mode.diablo2-starcraft",
     axis: "mp.mode",
     options: [
-      { pole: "coop", game: "Diablo II", year: 2e3, how: "Up to 8 players per Battle.net game; a party shares experience, gold, quest progress and map locations." },
-      { pole: "competitive", game: "StarCraft", year: 1998, how: "Players race to destroy each other's bases on Battle.net, in unranked melee or ranked ladder games." }
+      {
+        pole: "coop",
+        game: "Diablo II",
+        year: 2e3,
+        how: "Up to 8 players per Battle.net game; a party shares experience, gold, quest progress and map locations."
+      },
+      {
+        pole: "competitive",
+        game: "StarCraft",
+        year: 1998,
+        how: "Players race to destroy each other's bases on Battle.net, in unranked melee or ranked ladder games."
+      }
     ],
-    tags: { genres: ["rpg", "action", "strategy"], platforms: ["pc"], era: "pre2000", indie: false },
+    tags: {
+      genres: [
+        "rpg",
+        "action",
+        "strategy"
+      ],
+      platforms: [
+        "pc"
+      ],
+      era: "pre2000",
+      indie: false
+    },
     sources: [
-      { url: "https://classic.battle.net/diablo2exp/basics/parties.shtml", note: "Diablo II: parties share experience, gold, location and quest info" },
-      { url: "https://starcraft.fandom.com/wiki/Battle.net", note: "StarCraft: Battle.net melee and ladder play" }
+      {
+        url: "https://classic.battle.net/diablo2exp/basics/parties.shtml",
+        note: "Diablo II: parties share experience, gold, location and quest info"
+      },
+      {
+        url: "https://starcraft.fandom.com/wiki/Battle.net",
+        note: "StarCraft: Battle.net melee and ladder play"
+      }
     ],
-    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
+    verification: {
+      status: "verified",
+      checkedAt: "2026-11-23",
+      by: "claude-code"
+    }
   },
   {
     id: "cmp.mp.mode.keeptalking-hearthstone",
     axis: "mp.mode",
     options: [
-      { pole: "coop", game: "Keep Talking and Nobody Explodes", year: 2015, how: "The defuser sees the bomb but not the manual; experts hold the manual but cannot see the bomb. Only talking defuses it." },
-      { pole: "competitive", game: "Hearthstone", year: 2014, how: "One-versus-one card duels; Ranked pairs you with opponents by rank and matchmaking rating." }
+      {
+        pole: "coop",
+        game: "Keep Talking and Nobody Explodes",
+        year: 2015,
+        how: "The defuser sees the bomb but not the manual; experts hold the manual but cannot see the bomb. Only talking defuses it."
+      },
+      {
+        pole: "competitive",
+        game: "Hearthstone",
+        year: 2014,
+        how: "One-versus-one card duels; Ranked pairs you with opponents by rank and matchmaking rating."
+      }
     ],
-    tags: { genres: ["puzzle", "party", "card"], platforms: ["pc", "console", "vr", "mobile"], era: "2010s", indie: true },
+    tags: {
+      genres: [
+        "puzzle",
+        "party",
+        "card"
+      ],
+      platforms: [
+        "pc",
+        "console",
+        "vr",
+        "mobile"
+      ],
+      era: "2010s",
+      indie: true
+    },
     sources: [
-      { url: "https://keeptalkinggame.com/how-to-play-remotely/", note: "Keep Talking and Nobody Explodes: defuser and experts split information" },
-      { url: "https://hearthstone.wiki.gg/wiki/Matchmaking", note: "Hearthstone: one-on-one matchmaking by MMR" }
+      {
+        url: "https://keeptalkinggame.com/how-to-play-remotely/",
+        note: "Keep Talking and Nobody Explodes: defuser and experts split information"
+      },
+      {
+        url: "https://hearthstone.wiki.gg/wiki/Matchmaking",
+        note: "Hearthstone: one-on-one matchmaking by MMR"
+      }
     ],
-    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
+    verification: {
+      status: "verified",
+      checkedAt: "2026-11-23",
+      by: "claude-code"
+    }
   },
   {
     id: "cmp.mp.mode.rockband-ddr",
     axis: "mp.mode",
     options: [
-      { pole: "coop", game: "Rock Band", year: 2007, how: "The band earns one shared score; a failed player can be saved by a bandmate's Overdrive, and if the band meter empties everyone fails." },
-      { pole: "competitive", game: "Dance Dance Revolution", year: 1998, how: "Versus mode puts two players side by side on one cabinet, each on their own pad, competing for the better score." }
+      {
+        pole: "coop",
+        game: "Rock Band",
+        year: 2007,
+        how: "The band earns one shared score; a failed player can be saved by a bandmate's Overdrive, and if the band meter empties everyone fails."
+      },
+      {
+        pole: "competitive",
+        game: "Dance Dance Revolution",
+        year: 1998,
+        how: "Versus mode puts two players side by side on one cabinet, each on their own pad, competing for the better score."
+      }
     ],
-    tags: { genres: ["rhythm", "party"], platforms: ["console"], era: "pre2000", indie: false },
+    tags: {
+      genres: [
+        "rhythm",
+        "party"
+      ],
+      platforms: [
+        "console"
+      ],
+      era: "pre2000",
+      indie: false
+    },
     sources: [
-      { url: "https://rockband.fandom.com/wiki/Rock_Band", note: "Rock Band: shared band score and saving failed bandmates with Overdrive" },
-      { url: "https://dancedancerevolution.fandom.com/wiki/Dance_Dance_Revolution_(1998)", note: "Dance Dance Revolution: two-player Versus mode" }
+      {
+        url: "https://rockband.fandom.com/wiki/Rock_Band",
+        note: "Rock Band: shared band score and saving failed bandmates with Overdrive"
+      },
+      {
+        url: "https://dancedancerevolution.fandom.com/wiki/Dance_Dance_Revolution_(1998)",
+        note: "Dance Dance Revolution: two-player Versus mode"
+      }
     ],
-    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
+    verification: {
+      status: "verified",
+      checkedAt: "2026-11-23",
+      by: "claude-code"
+    }
   },
   {
     id: "cmp.mp.size.ittakestwo-pubg",
     axis: "mp.size",
     options: [
-      { pole: "two", game: "It Takes Two", year: 2021, how: "Exactly two players, co-op only; the Friend's Pass lets one owner invite a second player free, so every level is built for a pair." },
-      { pole: "hundred", game: "PUBG: Battlegrounds", year: 2017, how: "Up to 100 players parachute onto one map; a shrinking Blue Zone forces the crowd together until one player or squad is left." }
+      {
+        pole: "two",
+        game: "It Takes Two",
+        year: 2021,
+        how: "Exactly two players, co-op only; the Friend's Pass lets one owner invite a second player free, so every level is built for a pair."
+      },
+      {
+        pole: "hundred",
+        game: "PUBG: Battlegrounds",
+        year: 2017,
+        how: "Up to 100 players parachute onto one map; a shrinking Blue Zone forces the crowd together until one player or squad is left."
+      }
     ],
-    tags: { genres: ["platformer", "shooter", "action"], platforms: ["pc", "console", "mobile"], era: "2010s", indie: false },
+    tags: {
+      genres: [
+        "platformer",
+        "shooter",
+        "action"
+      ],
+      platforms: [
+        "pc",
+        "console",
+        "mobile"
+      ],
+      era: "2010s",
+      indie: false
+    },
     sources: [
-      { url: "https://www.ea.com/games/it-takes-two/about/friends-pass", note: "It Takes Two: Friend's Pass, one owner plus one guest" },
-      { url: "https://pubg.com/en/game-info", note: "PUBG: Battlegrounds: up to 100 players, shrinking Blue Zone" }
+      {
+        url: "https://www.ea.com/games/it-takes-two/about/friends-pass",
+        note: "It Takes Two: Friend's Pass, one owner plus one guest"
+      },
+      {
+        url: "https://pubg.com/en/game-info",
+        note: "PUBG: Battlegrounds: up to 100 players, shrinking Blue Zone"
+      }
     ],
-    verification: { status: "verified", checkedAt: "2026-11-23", by: "seed" }
+    verification: {
+      status: "verified",
+      checkedAt: "2026-11-23",
+      by: "seed"
+    }
   },
   {
     id: "cmp.mp.size.streetfighter2-tetris99",
     axis: "mp.size",
     options: [
-      { pole: "two", game: "Street Fighter II: The World Warrior", year: 1991, how: "Strictly one on one; a second player can interrupt a CPU run with Here Comes a New Challenger and the winner keeps playing." },
-      { pole: "hundred", game: "Tetris 99", year: 2019, how: "99 players play Tetris at once; line clears send garbage to a target you pick or let the game choose, and knockouts boost attacks." }
+      {
+        pole: "two",
+        game: "Street Fighter II: The World Warrior",
+        year: 1991,
+        how: "Strictly one on one; a second player can interrupt a CPU run with Here Comes a New Challenger and the winner keeps playing."
+      },
+      {
+        pole: "hundred",
+        game: "Tetris 99",
+        year: 2019,
+        how: "99 players play Tetris at once; line clears send garbage to a target you pick or let the game choose, and knockouts boost attacks."
+      }
     ],
-    tags: { genres: ["fighting", "puzzle"], platforms: ["console"], era: "pre2000", indie: false },
+    tags: {
+      genres: [
+        "fighting",
+        "puzzle"
+      ],
+      platforms: [
+        "console"
+      ],
+      era: "pre2000",
+      indie: false
+    },
     sources: [
-      { url: "https://streetfighter.fandom.com/wiki/Street_Fighter_II:_The_World_Warrior", note: "Street Fighter II: one-on-one versus, challenger interrupts" },
-      { url: "https://www.mariowiki.com/Tetris_99", note: "Tetris 99: 99-player battle royale with targeted garbage" }
+      {
+        url: "https://streetfighter.fandom.com/wiki/Street_Fighter_II:_The_World_Warrior",
+        note: "Street Fighter II: one-on-one versus, challenger interrupts"
+      },
+      {
+        url: "https://www.mariowiki.com/Tetris_99",
+        note: "Tetris 99: 99-player battle royale with targeted garbage"
+      }
     ],
-    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
+    verification: {
+      status: "verified",
+      checkedAt: "2026-11-23",
+      by: "claude-code"
+    }
   },
   {
     id: "cmp.mp.size.portal2-planetside2",
     axis: "mp.size",
     options: [
-      { pole: "two", game: "Portal 2", year: 2011, how: "A separate co-op campaign for two robots, Atlas and P-Body, each with a portal gun; chambers need four portals to solve." },
-      { pole: "hundred", game: "PlanetSide 2", year: 2012, how: "Thousands of players fight across persistent continents; a record battle logged 1,158 players in one fight." }
+      {
+        pole: "two",
+        game: "Portal 2",
+        year: 2011,
+        how: "A separate co-op campaign for two robots, Atlas and P-Body, each with a portal gun; chambers need four portals to solve."
+      },
+      {
+        pole: "hundred",
+        game: "PlanetSide 2",
+        year: 2012,
+        how: "Thousands of players fight across persistent continents; a record battle logged 1,158 players in one fight."
+      }
     ],
-    tags: { genres: ["puzzle", "shooter"], platforms: ["pc", "console"], era: "2010s", indie: false },
+    tags: {
+      genres: [
+        "puzzle",
+        "shooter"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2010s",
+      indie: false
+    },
     sources: [
-      { url: "https://theportalwiki.com/wiki/Coop", note: "Portal 2: two-player co-op campaign with Atlas and P-Body" },
-      { url: "https://store.steampowered.com/app/218230/PlanetSide_2/", note: "PlanetSide 2: battles of thousands of players" }
+      {
+        url: "https://theportalwiki.com/wiki/Coop",
+        note: "Portal 2: two-player co-op campaign with Atlas and P-Body"
+      },
+      {
+        url: "https://store.steampowered.com/app/218230/PlanetSide_2/",
+        note: "PlanetSide 2: battles of thousands of players"
+      }
     ],
-    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
+    verification: {
+      status: "verified",
+      checkedAt: "2026-11-23",
+      by: "claude-code"
+    }
   },
   {
     id: "cmp.mp.size.marvelsnap-warzone",
     axis: "mp.size",
     options: [
-      { pole: "two", game: "Marvel Snap", year: 2022, how: "One versus one over three locations and six simultaneous turns; either player can Snap to double the cube stakes." },
-      { pole: "hundred", game: "Call of Duty: Warzone", year: 2020, how: "Up to 150 players per match; your first death sends you to the Gulag for a 1v1 duel to earn a redeploy." }
+      {
+        pole: "two",
+        game: "Marvel Snap",
+        year: 2022,
+        how: "One versus one over three locations and six simultaneous turns; either player can Snap to double the cube stakes."
+      },
+      {
+        pole: "hundred",
+        game: "Call of Duty: Warzone",
+        year: 2020,
+        how: "Up to 150 players per match; your first death sends you to the Gulag for a 1v1 duel to earn a redeploy."
+      }
     ],
-    tags: { genres: ["card", "shooter"], platforms: ["pc", "console", "mobile"], era: "2020s", indie: false },
+    tags: {
+      genres: [
+        "card",
+        "shooter"
+      ],
+      platforms: [
+        "pc",
+        "console",
+        "mobile"
+      ],
+      era: "2020s",
+      indie: false
+    },
     sources: [
-      { url: "https://www.gamespot.com/reviews/marvel-snap-review-mccgu/1900-6417991/", note: "Marvel Snap: 1v1, three locations, six turns, Snap doubles cubes" },
-      { url: "https://www.pcgamer.com/cod-warzone-gulag-redeploy-respawn-revive", note: "Call of Duty: Warzone: Gulag 1v1 redeploy" }
+      {
+        url: "https://www.gamespot.com/reviews/marvel-snap-review-mccgu/1900-6417991/",
+        note: "Marvel Snap: 1v1, three locations, six turns, Snap doubles cubes"
+      },
+      {
+        url: "https://www.pcgamer.com/cod-warzone-gulag-redeploy-respawn-revive",
+        note: "Call of Duty: Warzone: Gulag 1v1 redeploy"
+      }
     ],
-    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
+    verification: {
+      status: "verified",
+      checkedAt: "2026-11-23",
+      by: "claude-code"
+    }
   },
   {
     id: "cmp.mp.size.unraveltwo-foxhole",
     axis: "mp.size",
     options: [
-      { pole: "two", game: "Unravel Two", year: 2018, how: "Two Yarnys tied by one thread; puzzles need one to anchor or pulley while the other climbs. Local co-op only." },
-      { pole: "hundred", game: "Foxhole", year: 2017, how: "Thousands of players split into two factions on one war map; each shard holds up to 4,000 and logistics are all player-run." }
+      {
+        pole: "two",
+        game: "Unravel Two",
+        year: 2018,
+        how: "Two Yarnys tied by one thread; puzzles need one to anchor or pulley while the other climbs. Local co-op only."
+      },
+      {
+        pole: "hundred",
+        game: "Foxhole",
+        year: 2017,
+        how: "Thousands of players split into two factions on one war map; each shard holds up to 4,000 and logistics are all player-run."
+      }
     ],
-    tags: { genres: ["platformer", "puzzle", "strategy", "shooter"], platforms: ["pc", "console"], era: "2010s", indie: true },
+    tags: {
+      genres: [
+        "platformer",
+        "puzzle",
+        "strategy",
+        "shooter"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2010s",
+      indie: true
+    },
     sources: [
-      { url: "https://www.ea.com/games/unravel/unravel-two/gameplay", note: "Unravel Two: two tethered Yarnys, thread bridges and pulleys" },
-      { url: "https://foxhole.wiki.gg/wiki/War", note: "Foxhole: persistent war between Colonials and Wardens" }
+      {
+        url: "https://www.ea.com/games/unravel/unravel-two/gameplay",
+        note: "Unravel Two: two tethered Yarnys, thread bridges and pulleys"
+      },
+      {
+        url: "https://foxhole.wiki.gg/wiki/War",
+        note: "Foxhole: persistent war between Colonials and Wardens"
+      }
     ],
-    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
+    verification: {
+      status: "verified",
+      checkedAt: "2026-11-23",
+      by: "claude-code"
+    }
   },
   {
     id: "cmp.mp.structure.eveonline-rocketleague",
     axis: "mp.structure",
     options: [
-      { pole: "persistent", game: "EVE Online", year: 2003, how: "One persistent universe on a single shard (Tranquility); every player shares the same economy, space and history." },
-      { pole: "sessions", game: "Rocket League", year: 2015, how: "Short matches with a five-minute clock; ranked playlists of up to 3v3 reset the field every match." }
+      {
+        pole: "persistent",
+        game: "EVE Online",
+        year: 2003,
+        how: "One persistent universe on a single shard (Tranquility); every player shares the same economy, space and history."
+      },
+      {
+        pole: "sessions",
+        game: "Rocket League",
+        year: 2015,
+        how: "Short matches with a five-minute clock; ranked playlists of up to 3v3 reset the field every match."
+      }
     ],
-    tags: { genres: ["simulation", "sports", "racing"], platforms: ["pc", "console"], era: "2000s", indie: false },
+    tags: {
+      genres: [
+        "simulation",
+        "sports",
+        "racing"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2000s",
+      indie: false
+    },
     sources: [
-      { url: "https://www.pcgamer.com/eve-online-1/", note: "EVE Online: Tranquility single-shard cluster" },
-      { url: "https://www.epicgames.com/help/c-37599050/a12805879?lang=en-US", note: "Rocket League: ranked matchmaking and playlists" }
+      {
+        url: "https://www.pcgamer.com/eve-online-1/",
+        note: "EVE Online: Tranquility single-shard cluster"
+      },
+      {
+        url: "https://www.epicgames.com/help/c-37599050/a12805879?lang=en-US",
+        note: "Rocket League: ranked matchmaking and playlists"
+      }
     ],
-    verification: { status: "verified", checkedAt: "2026-11-23", by: "seed" }
+    verification: {
+      status: "verified",
+      checkedAt: "2026-11-23",
+      by: "seed"
+    }
   },
   {
     id: "cmp.mp.structure.ultimaonline-quake3",
     axis: "mp.structure",
     options: [
-      { pole: "persistent", game: "Ultima Online", year: 1997, how: "Each shard is a persistent world where player houses stay put, so one server's landscape differs from another's." },
-      { pole: "sessions", game: "Quake III Arena", year: 1999, how: "A match ends at the frag limit or time limit, then the next map starts clean with everyone at zero." }
+      {
+        pole: "persistent",
+        game: "Ultima Online",
+        year: 1997,
+        how: "Each shard is a persistent world where player houses stay put, so one server's landscape differs from another's."
+      },
+      {
+        pole: "sessions",
+        game: "Quake III Arena",
+        year: 1999,
+        how: "A match ends at the frag limit or time limit, then the next map starts clean with everyone at zero."
+      }
     ],
-    tags: { genres: ["rpg", "shooter"], platforms: ["pc", "console"], era: "pre2000", indie: false },
+    tags: {
+      genres: [
+        "rpg",
+        "shooter"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "pre2000",
+      indie: false
+    },
     sources: [
-      { url: "https://www.gamedeveloper.com/design/has-origin-created-the-first-true-online-game-world-", note: "Ultima Online: persistent online world with player housing" },
-      { url: "https://quake.fandom.com/wiki/Quake_III_Arena", note: "Quake III Arena: frag and time limits end a match" }
+      {
+        url: "https://www.gamedeveloper.com/design/has-origin-created-the-first-true-online-game-world-",
+        note: "Ultima Online: persistent online world with player housing"
+      },
+      {
+        url: "https://quake.fandom.com/wiki/Quake_III_Arena",
+        note: "Quake III Arena: frag and time limits end a match"
+      }
     ],
-    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
+    verification: {
+      status: "verified",
+      checkedAt: "2026-11-23",
+      by: "claude-code"
+    }
   },
   {
     id: "cmp.mp.structure.albiononline-clashroyale",
     axis: "mp.structure",
     options: [
-      { pole: "persistent", game: "Albion Online", year: 2017, how: "One shared world per region; zone colors set PvP risk, and territory, markets and gear persist between sessions." },
-      { pole: "sessions", game: "Clash Royale", year: 2016, how: "Brief 1v1 battles matched by trophy count; each one ends and only trophies and rewards carry forward." }
+      {
+        pole: "persistent",
+        game: "Albion Online",
+        year: 2017,
+        how: "One shared world per region; zone colors set PvP risk, and territory, markets and gear persist between sessions."
+      },
+      {
+        pole: "sessions",
+        game: "Clash Royale",
+        year: 2016,
+        how: "Brief 1v1 battles matched by trophy count; each one ends and only trophies and rewards carry forward."
+      }
     ],
-    tags: { genres: ["rpg", "strategy", "card"], platforms: ["pc", "mobile"], era: "2010s", indie: false },
+    tags: {
+      genres: [
+        "rpg",
+        "strategy",
+        "card"
+      ],
+      platforms: [
+        "pc",
+        "mobile"
+      ],
+      era: "2010s",
+      indie: false
+    },
     sources: [
-      { url: "https://albiononline.com/en/home", note: "Albion Online: one-world sandbox MMO with zone-based PvP" },
-      { url: "https://support.clashroyale.com/hc/en-us/articles/49484914645915-Trophy-Road", note: "Clash Royale: matches by similar trophy count" }
+      {
+        url: "https://albiononline.com/en/home",
+        note: "Albion Online: one-world sandbox MMO with zone-based PvP"
+      },
+      {
+        url: "https://support.clashroyale.com/hc/en-us/articles/49484914645915-Trophy-Road",
+        note: "Clash Royale: matches by similar trophy count"
+      }
     ],
-    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
+    verification: {
+      status: "verified",
+      checkedAt: "2026-11-23",
+      by: "claude-code"
+    }
   },
   {
     id: "cmp.mp.structure.neverwinternights-halo2",
     axis: "mp.structure",
     options: [
-      { pole: "persistent", game: "Neverwinter Nights", year: 2002, how: "Community-built persistent worlds run around the clock on player servers, with human DMs steering NPCs live." },
-      { pole: "sessions", game: "Halo 2", year: 2004, how: "Playlists drop parties into one-off matches; when the game ends the party returns to the lobby for the next." }
+      {
+        pole: "persistent",
+        game: "Neverwinter Nights",
+        year: 2002,
+        how: "Community-built persistent worlds run around the clock on player servers, with human DMs steering NPCs live."
+      },
+      {
+        pole: "sessions",
+        game: "Halo 2",
+        year: 2004,
+        how: "Playlists drop parties into one-off matches; when the game ends the party returns to the lobby for the next."
+      }
     ],
-    tags: { genres: ["rpg", "shooter"], platforms: ["pc", "console"], era: "2000s", indie: false },
+    tags: {
+      genres: [
+        "rpg",
+        "shooter"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2000s",
+      indie: false
+    },
     sources: [
-      { url: "https://www.pcgamer.com/how-devs-and-fans-are-coming-together-to-rebuild-neverwinter-nights", note: "Neverwinter Nights: persistent worlds and community modules" },
-      { url: "https://www.halopedia.org/Rank_(Halo_2)", note: "Halo 2: matchmaking playlists and parties" }
+      {
+        url: "https://www.pcgamer.com/how-devs-and-fans-are-coming-together-to-rebuild-neverwinter-nights",
+        note: "Neverwinter Nights: persistent worlds and community modules"
+      },
+      {
+        url: "https://www.halopedia.org/Rank_(Halo_2)",
+        note: "Halo 2: matchmaking playlists and parties"
+      }
     ],
-    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
+    verification: {
+      status: "verified",
+      checkedAt: "2026-11-23",
+      by: "claude-code"
+    }
   },
   {
     id: "cmp.mp.structure.runescape-mariokart8deluxe",
     axis: "mp.structure",
     options: [
-      { pole: "persistent", game: "RuneScape", year: 2001, how: "Your character, skills and bank persist in a shared world; the Wilderness is a standing PvP zone you can walk into." },
-      { pole: "sessions", game: "Mario Kart 8 Deluxe", year: 2017, how: "Online races of up to 12 players; each Grand Prix or race ends and a new lobby forms." }
+      {
+        pole: "persistent",
+        game: "RuneScape",
+        year: 2001,
+        how: "Your character, skills and bank persist in a shared world; the Wilderness is a standing PvP zone you can walk into."
+      },
+      {
+        pole: "sessions",
+        game: "Mario Kart 8 Deluxe",
+        year: 2017,
+        how: "Online races of up to 12 players; each Grand Prix or race ends and a new lobby forms."
+      }
     ],
-    tags: { genres: ["rpg", "racing", "party"], platforms: ["pc", "mobile", "console"], era: "2000s", indie: false },
+    tags: {
+      genres: [
+        "rpg",
+        "racing",
+        "party"
+      ],
+      platforms: [
+        "pc",
+        "mobile",
+        "console"
+      ],
+      era: "2000s",
+      indie: false
+    },
     sources: [
-      { url: "https://runescape.wiki/w/Items_kept_on_death", note: "RuneScape: persistent characters and Wilderness PvP" },
-      { url: "https://www.mariowiki.com/Mario_Kart_8_Deluxe", note: "Mario Kart 8 Deluxe: online races of up to 12 players" }
+      {
+        url: "https://runescape.wiki/w/Items_kept_on_death",
+        note: "RuneScape: persistent characters and Wilderness PvP"
+      },
+      {
+        url: "https://www.mariowiki.com/Mario_Kart_8_Deluxe",
+        note: "Mario Kart 8 Deluxe: online races of up to 12 players"
+      }
     ],
-    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
+    verification: {
+      status: "verified",
+      checkedAt: "2026-11-23",
+      by: "claude-code"
+    }
   },
   {
     id: "cmp.mp.matching.jackbox-starcraft2",
     axis: "mp.matching",
     options: [
-      { pole: "friends", game: "The Jackbox Party Pack", year: 2014, how: "The host screen shows a room code; friends join from any phone browser at jackbox.tv. No matchmaking with strangers." },
-      { pole: "ranked", game: "StarCraft II", year: 2010, how: "Ladder matchmaking by MMR places players in leagues from Bronze to Grandmaster." }
+      {
+        pole: "friends",
+        game: "The Jackbox Party Pack",
+        year: 2014,
+        how: "The host screen shows a room code; friends join from any phone browser at jackbox.tv. No matchmaking with strangers."
+      },
+      {
+        pole: "ranked",
+        game: "StarCraft II",
+        year: 2010,
+        how: "Ladder matchmaking by MMR places players in leagues from Bronze to Grandmaster."
+      }
     ],
-    tags: { genres: ["party", "strategy"], platforms: ["pc", "console", "mobile"], era: "2010s", indie: true },
+    tags: {
+      genres: [
+        "party",
+        "strategy"
+      ],
+      platforms: [
+        "pc",
+        "console",
+        "mobile"
+      ],
+      era: "2010s",
+      indie: true
+    },
     sources: [
-      { url: "https://www.jackboxgames.com/how-to-play", note: "The Jackbox Party Pack: join with a room code at jackbox.tv" },
-      { url: "https://liquipedia.net/starcraft2/Battle.net_Leagues", note: "StarCraft II: ladder leagues Bronze to Grandmaster" }
+      {
+        url: "https://www.jackboxgames.com/how-to-play",
+        note: "The Jackbox Party Pack: join with a room code at jackbox.tv"
+      },
+      {
+        url: "https://liquipedia.net/starcraft2/Battle.net_Leagues",
+        note: "StarCraft II: ladder leagues Bronze to Grandmaster"
+      }
     ],
-    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
+    verification: {
+      status: "verified",
+      checkedAt: "2026-11-23",
+      by: "claude-code"
+    }
   },
   {
     id: "cmp.mp.matching.doom-halo2",
     axis: "mp.matching",
     options: [
-      { pole: "friends", game: "Doom", year: 1993, how: "Deathmatch over IPX for up to four or by modem or serial cable for two: you set it up with the people you knew." },
-      { pole: "ranked", game: "Halo 2", year: 2004, how: "Xbox Live playlists matched parties automatically and gave each player a 1 to 50 skill level per ranked playlist." }
+      {
+        pole: "friends",
+        game: "Doom",
+        year: 1993,
+        how: "Deathmatch over IPX for up to four or by modem or serial cable for two: you set it up with the people you knew."
+      },
+      {
+        pole: "ranked",
+        game: "Halo 2",
+        year: 2004,
+        how: "Xbox Live playlists matched parties automatically and gave each player a 1 to 50 skill level per ranked playlist."
+      }
     ],
-    tags: { genres: ["shooter", "action"], platforms: ["pc", "console"], era: "pre2000", indie: false },
+    tags: {
+      genres: [
+        "shooter",
+        "action"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "pre2000",
+      indie: false
+    },
     sources: [
-      { url: "https://doomwiki.org/wiki/Multiplayer", note: "Doom: IPX four-player and serial or modem two-player games" },
-      { url: "https://www.halopedia.org/Rank_(Halo_2)", note: "Halo 2: 1 to 50 skill level per ranked playlist" }
+      {
+        url: "https://doomwiki.org/wiki/Multiplayer",
+        note: "Doom: IPX four-player and serial or modem two-player games"
+      },
+      {
+        url: "https://www.halopedia.org/Rank_(Halo_2)",
+        note: "Halo 2: 1 to 50 skill level per ranked playlist"
+      }
     ],
-    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
+    verification: {
+      status: "verified",
+      checkedAt: "2026-11-23",
+      by: "claude-code"
+    }
   },
   {
     id: "cmp.mp.matching.lethalcompany-streetfighter6",
     axis: "mp.matching",
     options: [
-      { pole: "friends", game: "Lethal Company", year: 2023, how: "No matchmaking: one player hosts and invites a crew of up to four through Steam friends before landing." },
-      { pole: "ranked", game: "Street Fighter 6", year: 2023, how: "Ranked uses per-character League Points to pair similar players; at Master rank, Master Rate decides matches and standing." }
+      {
+        pole: "friends",
+        game: "Lethal Company",
+        year: 2023,
+        how: "No matchmaking: one player hosts and invites a crew of up to four through Steam friends before landing."
+      },
+      {
+        pole: "ranked",
+        game: "Street Fighter 6",
+        year: 2023,
+        how: "Ranked uses per-character League Points to pair similar players; at Master rank, Master Rate decides matches and standing."
+      }
     ],
-    tags: { genres: ["horror", "fighting"], platforms: ["pc", "console"], era: "2020s", indie: true },
+    tags: {
+      genres: [
+        "horror",
+        "fighting"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2020s",
+      indie: true
+    },
     sources: [
-      { url: "https://store.steampowered.com/app/1966720/Lethal_Company/", note: "Lethal Company: host-and-invite co-op for up to four" },
-      { url: "https://wiki.supercombo.gg/w/Street_Fighter_6", note: "Street Fighter 6: League Points and Master Rate ranked play" }
+      {
+        url: "https://store.steampowered.com/app/1966720/Lethal_Company/",
+        note: "Lethal Company: host-and-invite co-op for up to four"
+      },
+      {
+        url: "https://wiki.supercombo.gg/w/Street_Fighter_6",
+        note: "Street Fighter 6: League Points and Master Rate ranked play"
+      }
     ],
-    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
+    verification: {
+      status: "verified",
+      checkedAt: "2026-11-23",
+      by: "claude-code"
+    }
   },
   {
     id: "cmp.mp.matching.amongus-clashroyale",
     axis: "mp.matching",
     options: [
-      { pole: "friends", game: "Among Us", year: 2018, how: "The host makes a private lobby for 4 to 15 and shares a code; social deduction works best among people who know each other." },
-      { pole: "ranked", game: "Clash Royale", year: 2016, how: "You are matched against opponents with a similar trophy count; card levels are ignored by matchmaking." }
+      {
+        pole: "friends",
+        game: "Among Us",
+        year: 2018,
+        how: "The host makes a private lobby for 4 to 15 and shares a code; social deduction works best among people who know each other."
+      },
+      {
+        pole: "ranked",
+        game: "Clash Royale",
+        year: 2016,
+        how: "You are matched against opponents with a similar trophy count; card levels are ignored by matchmaking."
+      }
     ],
-    tags: { genres: ["party", "strategy", "card"], platforms: ["pc", "console", "mobile"], era: "2010s", indie: true },
+    tags: {
+      genres: [
+        "party",
+        "strategy",
+        "card"
+      ],
+      platforms: [
+        "pc",
+        "console",
+        "mobile"
+      ],
+      era: "2010s",
+      indie: true
+    },
     sources: [
-      { url: "https://among-us.fandom.com/wiki/Host", note: "Among Us: private lobby with a code, 4 to 15 players" },
-      { url: "https://support.clashroyale.com/hc/en-us/articles/49484914645915-Trophy-Road", note: "Clash Royale: matchmaking by trophy count" }
+      {
+        url: "https://among-us.fandom.com/wiki/Host",
+        note: "Among Us: private lobby with a code, 4 to 15 players"
+      },
+      {
+        url: "https://support.clashroyale.com/hc/en-us/articles/49484914645915-Trophy-Road",
+        note: "Clash Royale: matchmaking by trophy count"
+      }
     ],
-    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
+    verification: {
+      status: "verified",
+      checkedAt: "2026-11-23",
+      by: "claude-code"
+    }
   },
   {
     id: "cmp.mp.matching.diablo2-lol",
     axis: "mp.matching",
     options: [
-      { pole: "friends", game: "Diablo II", year: 2e3, how: "On Battle.net you create a named game, optionally with a password, and friends join it by name from the game list." },
-      { pole: "ranked", game: "League of Legends", year: 2009, how: "Ranked Solo/Duo uses placements and LP to move you through tiers; duo queuing is limited at the top tiers." }
+      {
+        pole: "friends",
+        game: "Diablo II",
+        year: 2e3,
+        how: "On Battle.net you create a named game, optionally with a password, and friends join it by name from the game list."
+      },
+      {
+        pole: "ranked",
+        game: "League of Legends",
+        year: 2009,
+        how: "Ranked Solo/Duo uses placements and LP to move you through tiers; duo queuing is limited at the top tiers."
+      }
     ],
-    tags: { genres: ["rpg", "action", "strategy"], platforms: ["pc"], era: "2000s", indie: false },
+    tags: {
+      genres: [
+        "rpg",
+        "action",
+        "strategy"
+      ],
+      platforms: [
+        "pc"
+      ],
+      era: "2000s",
+      indie: false
+    },
     sources: [
-      { url: "https://diablo2.diablowiki.net/B.net", note: "Diablo II: Battle.net game creation with name and password" },
-      { url: "https://support.riotgames.com/en-us/league-of-legends/gameplay/ranked-tiers-divisions-and-queues", note: "League of Legends: ranked tiers, divisions and queues" }
+      {
+        url: "https://diablo2.diablowiki.net/B.net",
+        note: "Diablo II: Battle.net game creation with name and password"
+      },
+      {
+        url: "https://support.riotgames.com/en-us/league-of-legends/gameplay/ranked-tiers-divisions-and-queues",
+        note: "League of Legends: ranked tiers, divisions and queues"
+      }
     ],
-    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
+    verification: {
+      status: "verified",
+      checkedAt: "2026-11-23",
+      by: "claude-code"
+    }
   },
   {
     id: "cmp.mp.matching.portal2-starcraft",
     axis: "mp.matching",
     options: [
-      { pole: "friends", game: "Portal 2", year: 2011, how: "Co-op is hosted by one player who invites a partner; the host plays Atlas, the guest P-Body, and the host's progress drives the hub." },
-      { pole: "ranked", game: "StarCraft", year: 1998, how: "Battle.net offered ranked ladder games next to unranked melee, so players could see how they stacked up." }
+      {
+        pole: "friends",
+        game: "Portal 2",
+        year: 2011,
+        how: "Co-op is hosted by one player who invites a partner; the host plays Atlas, the guest P-Body, and the host's progress drives the hub."
+      },
+      {
+        pole: "ranked",
+        game: "StarCraft",
+        year: 1998,
+        how: "Battle.net offered ranked ladder games next to unranked melee, so players could see how they stacked up."
+      }
     ],
-    tags: { genres: ["puzzle", "strategy"], platforms: ["pc", "console"], era: "pre2000", indie: false },
+    tags: {
+      genres: [
+        "puzzle",
+        "strategy"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "pre2000",
+      indie: false
+    },
     sources: [
-      { url: "https://theportalwiki.com/wiki/Coop", note: "Portal 2: host plays Atlas, guest plays P-Body" },
-      { url: "https://starcraft.fandom.com/wiki/Battle.net", note: "StarCraft: Battle.net ladder ranking" }
+      {
+        url: "https://theportalwiki.com/wiki/Coop",
+        note: "Portal 2: host plays Atlas, guest plays P-Body"
+      },
+      {
+        url: "https://starcraft.fandom.com/wiki/Battle.net",
+        note: "StarCraft: Battle.net ladder ranking"
+      }
     ],
-    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
+    verification: {
+      status: "verified",
+      checkedAt: "2026-11-23",
+      by: "claude-code"
+    }
   },
   {
     id: "cmp.mp.loss.apex-tarkov-hunt",
     axis: "mp.loss",
     options: [
-      { pole: "nothing", game: "Apex Legends", year: 2019, how: "Every match starts with the same basic kit and loot found on the map; nothing you pick up carries to the next match." },
-      { pole: "loot", game: "Escape from Tarkov", year: 2017, how: "Die in a raid and you lose everything you brought except melee, armband and secure container; insurance may return items." },
-      { pole: "loot", game: "Hunt: Showdown", year: 2018, how: "Past early Bloodline ranks a hired hunter who dies is gone for good with their gear; only Bloodline progress is safe." }
+      {
+        pole: "nothing",
+        game: "Apex Legends",
+        year: 2019,
+        how: "Every match starts with the same basic kit and loot found on the map; nothing you pick up carries to the next match."
+      },
+      {
+        pole: "loot",
+        game: "Escape from Tarkov",
+        year: 2017,
+        how: "Die in a raid and you lose everything you brought except melee, armband and secure container; insurance may return items."
+      },
+      {
+        pole: "loot",
+        game: "Hunt: Showdown",
+        year: 2018,
+        how: "Past early Bloodline ranks a hired hunter who dies is gone for good with their gear; only Bloodline progress is safe."
+      }
     ],
-    tags: { genres: ["shooter", "survival", "horror"], platforms: ["pc", "console", "mobile"], era: "2010s", indie: true },
+    tags: {
+      genres: [
+        "shooter",
+        "survival",
+        "horror"
+      ],
+      platforms: [
+        "pc",
+        "console",
+        "mobile"
+      ],
+      era: "2010s",
+      indie: true
+    },
     sources: [
-      { url: "https://titanfall.fandom.com/wiki/Apex_Legends", note: "Apex Legends: fixed starting kit, random loot each match" },
-      { url: "https://escapefromtarkov.fandom.com/wiki/Gameplay_modes", note: "Escape from Tarkov: items lost on death except secure container" },
-      { url: "https://huntshowdown.fandom.com/wiki/Hunters", note: "Hunt: Showdown: hunter and equipment lost on death" }
+      {
+        url: "https://titanfall.fandom.com/wiki/Apex_Legends",
+        note: "Apex Legends: fixed starting kit, random loot each match"
+      },
+      {
+        url: "https://escapefromtarkov.fandom.com/wiki/Gameplay_modes",
+        note: "Escape from Tarkov: items lost on death except secure container"
+      },
+      {
+        url: "https://huntshowdown.fandom.com/wiki/Hunters",
+        note: "Hunt: Showdown: hunter and equipment lost on death"
+      }
     ],
-    verification: { status: "verified", checkedAt: "2026-11-23", by: "seed" }
+    verification: {
+      status: "verified",
+      checkedAt: "2026-11-23",
+      by: "seed"
+    }
   },
   {
     id: "cmp.mp.loss.albiononline-guildwars",
     axis: "mp.loss",
     options: [
-      { pole: "loot", game: "Albion Online", year: 2017, how: "In red and black zones a killed player drops all equipped and carried gear for others to loot; yellow zones only knock down." },
-      { pole: "nothing", game: "Guild Wars", year: 2005, how: "Dying adds a stacking health and energy penalty up to 60% that clears in town; no items or experience are lost." }
+      {
+        pole: "loot",
+        game: "Albion Online",
+        year: 2017,
+        how: "In red and black zones a killed player drops all equipped and carried gear for others to loot; yellow zones only knock down."
+      },
+      {
+        pole: "nothing",
+        game: "Guild Wars",
+        year: 2005,
+        how: "Dying adds a stacking health and energy penalty up to 60% that clears in town; no items or experience are lost."
+      }
     ],
-    tags: { genres: ["rpg"], platforms: ["pc", "mobile"], era: "2000s", indie: false },
+    tags: {
+      genres: [
+        "rpg"
+      ],
+      platforms: [
+        "pc",
+        "mobile"
+      ],
+      era: "2000s",
+      indie: false
+    },
     sources: [
-      { url: "https://albiononline.com/en/home", note: "Albion Online: full-loot red and black zones" },
-      { url: "https://wiki-en.guildwars.com/wiki/Death_Penalty", note: "Guild Wars: death penalty capped at 60%, no item loss" }
+      {
+        url: "https://albiononline.com/en/home",
+        note: "Albion Online: full-loot red and black zones"
+      },
+      {
+        url: "https://wiki-en.guildwars.com/wiki/Death_Penalty",
+        note: "Guild Wars: death penalty capped at 60%, no item loss"
+      }
     ],
-    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
+    verification: {
+      status: "verified",
+      checkedAt: "2026-11-23",
+      by: "claude-code"
+    }
   },
   {
     id: "cmp.mp.loss.rust-tf2",
     axis: "mp.loss",
     options: [
-      { pole: "loot", game: "Rust", year: 2013, how: "Your corpse drops a backpack holding everything you carried; anyone can take it before it despawns." },
-      { pole: "nothing", game: "Team Fortress 2", year: 2007, how: "Dead players respawn in timed waves at their spawn room with their loadout; nothing is dropped or lost." }
+      {
+        pole: "loot",
+        game: "Rust",
+        year: 2013,
+        how: "Your corpse drops a backpack holding everything you carried; anyone can take it before it despawns."
+      },
+      {
+        pole: "nothing",
+        game: "Team Fortress 2",
+        year: 2007,
+        how: "Dead players respawn in timed waves at their spawn room with their loadout; nothing is dropped or lost."
+      }
     ],
-    tags: { genres: ["survival", "shooter"], platforms: ["pc", "console"], era: "2000s", indie: true },
+    tags: {
+      genres: [
+        "survival",
+        "shooter"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2000s",
+      indie: true
+    },
     sources: [
-      { url: "https://rust.facepunch.com/news/devblog-166", note: "Rust: corpses drop a backpack with all their items" },
-      { url: "https://wiki.teamfortress.com/wiki/Respawn", note: "Team Fortress 2: wave respawn system" }
+      {
+        url: "https://rust.facepunch.com/news/devblog-166",
+        note: "Rust: corpses drop a backpack with all their items"
+      },
+      {
+        url: "https://wiki.teamfortress.com/wiki/Respawn",
+        note: "Team Fortress 2: wave respawn system"
+      }
     ],
-    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
+    verification: {
+      status: "verified",
+      checkedAt: "2026-11-23",
+      by: "claude-code"
+    }
   },
   {
     id: "cmp.mp.loss.runescape-rocketleague",
     axis: "mp.loss",
     options: [
-      { pole: "loot", game: "RuneScape", year: 2001, how: "Die in the Wilderness and you keep only your most valuable items; a skulled player drops everything unprotected." },
-      { pole: "nothing", game: "Rocket League", year: 2015, how: "There is no inventory at stake in a match: you only win or lose the game and your rank." }
+      {
+        pole: "loot",
+        game: "RuneScape",
+        year: 2001,
+        how: "Die in the Wilderness and you keep only your most valuable items; a skulled player drops everything unprotected."
+      },
+      {
+        pole: "nothing",
+        game: "Rocket League",
+        year: 2015,
+        how: "There is no inventory at stake in a match: you only win or lose the game and your rank."
+      }
     ],
-    tags: { genres: ["rpg", "sports"], platforms: ["pc", "mobile", "console"], era: "2000s", indie: false },
+    tags: {
+      genres: [
+        "rpg",
+        "sports"
+      ],
+      platforms: [
+        "pc",
+        "mobile",
+        "console"
+      ],
+      era: "2000s",
+      indie: false
+    },
     sources: [
-      { url: "https://runescape.wiki/w/Items_kept_on_death", note: "RuneScape: items kept on death and skull rules" },
-      { url: "https://www.epicgames.com/help/c-37599050/a12805879?lang=en-US", note: "Rocket League: rank and matchmaking per playlist" }
+      {
+        url: "https://runescape.wiki/w/Items_kept_on_death",
+        note: "RuneScape: items kept on death and skull rules"
+      },
+      {
+        url: "https://www.epicgames.com/help/c-37599050/a12805879?lang=en-US",
+        note: "Rocket League: rank and matchmaking per playlist"
+      }
     ],
-    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
+    verification: {
+      status: "verified",
+      checkedAt: "2026-11-23",
+      by: "claude-code"
+    }
   },
   {
     id: "cmp.mp.loss.darkanddarker-mhworld",
     axis: "mp.loss",
     options: [
-      { pole: "loot", game: "Dark and Darker", year: 2023, how: "Gear taken into a dungeon is lost on death unless you reach an escape portal; other players can loot your body." },
-      { pole: "nothing", game: "Monster Hunter: World", year: 2018, how: "Fainting carts you back to camp; three faints fail the quest, but no gear or items are taken from you." }
+      {
+        pole: "loot",
+        game: "Dark and Darker",
+        year: 2023,
+        how: "Die in the dungeon and everything you carried is gone, reset to free Squire starter gear; only escaping alive lets you keep and sell the loot."
+      },
+      {
+        pole: "nothing",
+        game: "Monster Hunter: World",
+        year: 2018,
+        how: "Fainting carts you back to camp; hitting the faint limit fails the quest, but no gear or items are taken from you."
+      }
     ],
-    tags: { genres: ["rpg", "action"], platforms: ["pc", "console"], era: "2010s", indie: true },
+    tags: {
+      genres: [
+        "rpg",
+        "action"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2010s",
+      indie: true
+    },
     sources: [
-      { url: "https://store.steampowered.com/app/2016590/Dark_and_Darker/", note: "Dark and Darker: extraction dungeon crawler" },
-      { url: "https://store.steampowered.com/app/582010/Monster_Hunter_World/", note: "Monster Hunter: World: co-op hunts" }
+      {
+        url: "https://darkanddarker.wiki.spellsandguns.com/Beginners_Guide",
+        note: "Dark and Darker: on death inventory resets to Squire default gear; escape to keep loot"
+      },
+      {
+        url: "https://store.steampowered.com/app/2016590/Dark_and_Darker/",
+        note: "Dark and Darker: hardcore extraction dungeon, getting out alive with riches"
+      },
+      {
+        url: "https://monsterhunterworld.wiki.fextralife.com/Faint",
+        note: "Monster Hunter: World: hunters faint instead of dying; quests fail at the faint limit"
+      }
     ],
-    verification: { status: "unverified", checkedAt: "2026-11-23", by: "claude-code" }
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
   },
   {
     id: "cmp.mp.async.darksouls-left4dead",
     axis: "mp.async",
     options: [
-      { pole: "async", game: "Dark Souls", year: 2011, how: "Other players' messages, bloodstains replaying their deaths, and passing phantoms appear in your world without a live session." },
-      { pole: "none", game: "Left 4 Dead", year: 2008, how: "All interaction is live: four players in one session, with bots filling empty slots. Nothing persists between groups." }
+      {
+        pole: "async",
+        game: "Dark Souls",
+        year: 2011,
+        how: "Other players' messages, bloodstains replaying their deaths, and passing phantoms appear in your world without a live session."
+      },
+      {
+        pole: "none",
+        game: "Left 4 Dead",
+        year: 2008,
+        how: "All interaction is live: four players in one session, with bots filling empty slots. Nothing persists between groups."
+      }
     ],
-    tags: { genres: ["rpg", "action", "shooter", "horror"], platforms: ["pc", "console"], era: "2000s", indie: false },
+    tags: {
+      genres: [
+        "rpg",
+        "action",
+        "shooter",
+        "horror"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2000s",
+      indie: false
+    },
     sources: [
-      { url: "https://darksouls.wiki.fextralife.com/Online", note: "Dark Souls: messages, bloodstains and phantoms" },
-      { url: "https://developer.valvesoftware.com/wiki/Left_4_Dead", note: "Left 4 Dead: live four-player sessions with bots" }
+      {
+        url: "https://darksouls.wiki.fextralife.com/Online",
+        note: "Dark Souls: messages, bloodstains and phantoms"
+      },
+      {
+        url: "https://developer.valvesoftware.com/wiki/Left_4_Dead",
+        note: "Left 4 Dead: live four-player sessions with bots"
+      }
     ],
-    verification: { status: "verified", checkedAt: "2026-11-23", by: "seed" }
+    verification: {
+      status: "verified",
+      checkedAt: "2026-11-23",
+      by: "seed"
+    }
   },
   {
     id: "cmp.mp.async.deathstranding-journey",
     axis: "mp.async",
     options: [
-      { pole: "async", game: "Death Stranding", year: 2019, how: "Roads, bridges, signs and cargo other players built appear in your world once an area joins the network; you never meet them." },
-      { pole: "none", game: "Journey", year: 2012, how: "Another online player may join you live as a fellow traveler; nothing they do persists after they leave." }
+      {
+        pole: "async",
+        game: "Death Stranding",
+        year: 2019,
+        how: "Roads, bridges, signs and cargo other players built appear in your world once an area joins the network; you never meet them."
+      },
+      {
+        pole: "none",
+        game: "Journey",
+        year: 2012,
+        how: "Another online player may join you live as a fellow traveler; nothing they do persists after they leave."
+      }
     ],
-    tags: { genres: ["narrative", "action"], platforms: ["pc", "console", "mobile"], era: "2010s", indie: true },
+    tags: {
+      genres: [
+        "narrative",
+        "action"
+      ],
+      platforms: [
+        "pc",
+        "console",
+        "mobile"
+      ],
+      era: "2010s",
+      indie: true
+    },
     sources: [
-      { url: "https://www.gamedeveloper.com/game-platforms/kojima-details-the-subtly-social-gameplay-of-i-death-stranding-i-", note: "Death Stranding: other players' structures appear in your world" },
-      { url: "https://store.steampowered.com/app/638230/Journey/", note: "Journey: play in the company of a fellow traveler online" }
+      {
+        url: "https://www.gamedeveloper.com/game-platforms/kojima-details-the-subtly-social-gameplay-of-i-death-stranding-i-",
+        note: "Death Stranding: other players' structures appear in your world"
+      },
+      {
+        url: "https://store.steampowered.com/app/638230/Journey/",
+        note: "Journey: play in the company of a fellow traveler online"
+      }
     ],
-    verification: { status: "verified", checkedAt: "2026-11-23", by: "seed" }
+    verification: {
+      status: "verified",
+      checkedAt: "2026-11-23",
+      by: "seed"
+    }
   },
   {
     id: "cmp.mp.async.supermariomaker2-tetris99",
     axis: "mp.async",
     options: [
-      { pole: "async", game: "Super Mario Maker 2", year: 2019, how: "Players upload courses to Course World; others play, like and leave comments on them long after they were made." },
-      { pole: "none", game: "Tetris 99", year: 2019, how: "Every attack is live: garbage goes to opponents in the same 99-player match, and nothing carries outside it." }
+      {
+        pole: "async",
+        game: "Super Mario Maker 2",
+        year: 2019,
+        how: "Players upload courses to Course World; others play, like and leave comments on them long after they were made."
+      },
+      {
+        pole: "none",
+        game: "Tetris 99",
+        year: 2019,
+        how: "Every attack is live: garbage goes to opponents in the same 99-player match, and nothing carries outside it."
+      }
     ],
-    tags: { genres: ["platformer", "puzzle"], platforms: ["console"], era: "2010s", indie: false },
+    tags: {
+      genres: [
+        "platformer",
+        "puzzle"
+      ],
+      platforms: [
+        "console"
+      ],
+      era: "2010s",
+      indie: false
+    },
     sources: [
-      { url: "https://www.mariowiki.com/Super_Mario_Maker_2", note: "Super Mario Maker 2: Course World uploads and feedback" },
-      { url: "https://www.mariowiki.com/Tetris_99", note: "Tetris 99: live 99-player matches" }
+      {
+        url: "https://www.mariowiki.com/Super_Mario_Maker_2",
+        note: "Super Mario Maker 2: Course World uploads and feedback"
+      },
+      {
+        url: "https://www.mariowiki.com/Tetris_99",
+        note: "Tetris 99: live 99-player matches"
+      }
     ],
-    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
+    verification: {
+      status: "verified",
+      checkedAt: "2026-11-23",
+      by: "claude-code"
+    }
   },
   {
     id: "cmp.mp.async.clashofclans-hearthstone",
     axis: "mp.async",
     options: [
-      { pole: "async", game: "Clash of Clans", year: 2012, how: "You raid other players' villages while they are offline; their base layout and defenses fight back on their behalf." },
-      { pole: "none", game: "Hearthstone", year: 2014, how: "Both players are online and take turns live; there is no way to affect an opponent outside the match." }
+      {
+        pole: "async",
+        game: "Clash of Clans",
+        year: 2012,
+        how: "You raid other players' villages while they are offline; their base layout and defenses fight back on their behalf."
+      },
+      {
+        pole: "none",
+        game: "Hearthstone",
+        year: 2014,
+        how: "Both players are online and take turns live; there is no way to affect an opponent outside the match."
+      }
     ],
-    tags: { genres: ["strategy", "card"], platforms: ["mobile", "pc"], era: "2010s", indie: false },
+    tags: {
+      genres: [
+        "strategy",
+        "card"
+      ],
+      platforms: [
+        "mobile",
+        "pc"
+      ],
+      era: "2010s",
+      indie: false
+    },
     sources: [
-      { url: "https://supercell.com/en/games/clashofclans/", note: "Clash of Clans: build a village and army, attack opponents" },
-      { url: "https://hearthstone.wiki.gg/wiki/Matchmaking", note: "Hearthstone: live one-on-one matches" }
+      {
+        url: "https://supercell.com/en/games/clashofclans/blog/news/faq-legend-league-redesign/",
+        note: "Clash of Clans: villages take defenses while their owner is offline"
+      },
+      {
+        url: "https://clashofclans.fandom.com/wiki/Resource_Buildings",
+        note: "Clash of Clans: attack other villages for resources"
+      },
+      {
+        url: "https://hearthstone.wiki.gg/wiki/Matchmaking",
+        note: "Hearthstone: queued players are entered into a match with each other"
+      }
     ],
-    verification: { status: "unverified", checkedAt: "2026-11-23", by: "claude-code" }
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
   },
   {
     id: "cmp.mp.symmetry.deadbydaylight-cs2",
     axis: "mp.symmetry",
     options: [
-      { pole: "asymmetric", game: "Dead by Daylight", year: 2016, how: "One player is the Killer hunting the others; four Survivors try to escape before being hooked and sacrificed. Each side has its own rules." },
-      { pole: "symmetric", game: "Counter-Strike 2", year: 2023, how: "Two teams of five; after 12 rounds the sides swap, so both teams play attack and defense on the same map." }
+      {
+        pole: "asymmetric",
+        game: "Dead by Daylight",
+        year: 2016,
+        how: "One player is the Killer hunting the others; four Survivors try to escape before being hooked and sacrificed. Each side has its own rules."
+      },
+      {
+        pole: "symmetric",
+        game: "Counter-Strike 2",
+        year: 2023,
+        how: "Two teams of five; after 12 rounds the sides swap, so both teams play attack and defense on the same map."
+      }
     ],
-    tags: { genres: ["horror", "shooter"], platforms: ["pc", "console", "mobile"], era: "2010s", indie: true },
+    tags: {
+      genres: [
+        "horror",
+        "shooter"
+      ],
+      platforms: [
+        "pc",
+        "console",
+        "mobile"
+      ],
+      era: "2010s",
+      indie: true
+    },
     sources: [
-      { url: "https://store.epicgames.com/en/p/dead-by-daylight", note: "Dead by Daylight: 4 vs 1, one killer and four survivors" },
-      { url: "https://www.counter-strike.net/cs2", note: "Counter-Strike 2: teams switch sides after the first half" }
+      {
+        url: "https://store.epicgames.com/en/p/dead-by-daylight",
+        note: "Dead by Daylight: 4 vs 1, one killer and four survivors"
+      },
+      {
+        url: "https://www.counter-strike.net/cs2",
+        note: "Counter-Strike 2: teams switch sides after the first half"
+      }
     ],
-    verification: { status: "verified", checkedAt: "2026-11-23", by: "seed" }
+    verification: {
+      status: "verified",
+      checkedAt: "2026-11-23",
+      by: "seed"
+    }
   },
   {
     id: "cmp.mp.symmetry.nintendoland-quake3",
     axis: "mp.symmetry",
     options: [
-      { pole: "asymmetric", game: "Nintendo Land", year: 2012, how: "Luigi's Ghost Mansion: the GamePad player is an invisible ghost; up to four flashlight holders hunt it and revive fainted friends." },
-      { pole: "symmetric", game: "Quake III Arena", year: 1999, how: "Everyone spawns with the same tools and fights for the same map pickups; only aim and movement separate players." }
+      {
+        pole: "asymmetric",
+        game: "Nintendo Land",
+        year: 2012,
+        how: "Luigi's Ghost Mansion: the GamePad player is an invisible ghost; up to four flashlight holders hunt it and revive fainted friends."
+      },
+      {
+        pole: "symmetric",
+        game: "Quake III Arena",
+        year: 1999,
+        how: "Everyone spawns with the same tools and fights for the same map pickups; only aim and movement separate players."
+      }
     ],
-    tags: { genres: ["party", "shooter"], platforms: ["console", "pc"], era: "pre2000", indie: false },
+    tags: {
+      genres: [
+        "party",
+        "shooter"
+      ],
+      platforms: [
+        "console",
+        "pc"
+      ],
+      era: "pre2000",
+      indie: false
+    },
     sources: [
-      { url: "https://www.mariowiki.com/Luigi%27s_Ghost_Mansion", note: "Nintendo Land: invisible ghost versus flashlight trackers" },
-      { url: "https://quake.fandom.com/wiki/Quake_III_Arena", note: "Quake III Arena: deathmatch with shared weapon pickups" }
+      {
+        url: "https://www.mariowiki.com/Luigi%27s_Ghost_Mansion",
+        note: "Nintendo Land: invisible ghost versus flashlight trackers"
+      },
+      {
+        url: "https://quake.fandom.com/wiki/Quake_III_Arena",
+        note: "Quake III Arena: deathmatch with shared weapon pickups"
+      }
     ],
-    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
+    verification: {
+      status: "verified",
+      checkedAt: "2026-11-23",
+      by: "claude-code"
+    }
   },
   {
     id: "cmp.mp.symmetry.amongus-rocketleague",
     axis: "mp.symmetry",
     options: [
-      { pole: "asymmetric", game: "Among Us", year: 2018, how: "Crewmates do tasks and vote; hidden Impostors kill, sabotage, fake tasks and travel through vents." },
-      { pole: "symmetric", game: "Rocket League", year: 2015, how: "Teams of up to three drive cars with the same boost, jump and flip; only the goal you defend differs." }
+      {
+        pole: "asymmetric",
+        game: "Among Us",
+        year: 2018,
+        how: "Crewmates do tasks and vote; hidden Impostors kill, sabotage, fake tasks and travel through vents."
+      },
+      {
+        pole: "symmetric",
+        game: "Rocket League",
+        year: 2015,
+        how: "Teams of up to three drive cars with the same boost, jump and flip; only the goal you defend differs."
+      }
     ],
-    tags: { genres: ["party", "sports"], platforms: ["pc", "console", "mobile"], era: "2010s", indie: true },
+    tags: {
+      genres: [
+        "party",
+        "sports"
+      ],
+      platforms: [
+        "pc",
+        "console",
+        "mobile"
+      ],
+      era: "2010s",
+      indie: true
+    },
     sources: [
-      { url: "https://www.innersloth.com/games/among-us/", note: "Among Us: Crewmate and Impostor roles" },
-      { url: "https://www.epicgames.com/help/c-37599050/a12805879?lang=en-US", note: "Rocket League: 3v3 maximum in ranked" }
+      {
+        url: "https://www.innersloth.com/games/among-us/",
+        note: "Among Us: Crewmate and Impostor roles"
+      },
+      {
+        url: "https://www.epicgames.com/help/c-37599050/a12805879?lang=en-US",
+        note: "Rocket League: 3v3 maximum in ranked"
+      }
     ],
-    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
+    verification: {
+      status: "verified",
+      checkedAt: "2026-11-23",
+      by: "claude-code"
+    }
   },
   {
-    id: "cmp.mp.symmetry.splintercellpt-hellletloose",
+    id: "cmp.mp.symmetry.naturalselection2-hellletloose",
     axis: "mp.symmetry",
     options: [
-      { pole: "asymmetric", game: "Tom Clancy's Splinter Cell: Pandora Tomorrow", year: 2004, how: "Spies play in third person with stealth gadgets; mercenaries play in first person with guns and flashlights." },
-      { pole: "symmetric", game: "Hell Let Loose", year: 2019, how: "50 vs 50 where both armies pick from the same 14 roles across command, infantry, recon and armour." }
+      {
+        pole: "asymmetric",
+        game: "Natural Selection 2",
+        year: 2012,
+        how: "Marines fight with guns while their commander builds and researches; aliens evolve into lifeforms like wall-running Skulks and blinking Fades."
+      },
+      {
+        pole: "symmetric",
+        game: "Hell Let Loose",
+        year: 2019,
+        how: "50 vs 50 where both armies pick from the same 14 roles across command, infantry, recon and armour; mainly the weapons differ."
+      }
     ],
-    tags: { genres: ["action", "shooter"], platforms: ["pc", "console"], era: "2000s", indie: true },
+    tags: {
+      genres: [
+        "action",
+        "shooter",
+        "strategy"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2010s",
+      indie: true
+    },
     sources: [
-      { url: "https://splintercell.fandom.com/wiki/Tom_Clancy%27s_Splinter_Cell:_Pandora_Tomorrow", note: "Splinter Cell: Pandora Tomorrow: Spies versus Mercenaries" },
-      { url: "https://store.steampowered.com/app/686810/Hell_Let_Loose/", note: "Hell Let Loose: 50 vs 50, 14 roles" }
+      {
+        url: "https://store.steampowered.com/app/4920/Natural_Selection_2/",
+        note: "Natural Selection 2: aliens versus marines, two unique sides each with a commander"
+      },
+      {
+        url: "https://store.steampowered.com/app/686810/Hell_Let_Loose/",
+        note: "Hell Let Loose: 50 vs 50, 14 roles in Command, Infantry, Recon and Armour"
+      },
+      {
+        url: "https://gamingbolt.com/hell-let-loose-vietnam-vs-hell-let-loose-whats-actually-different",
+        note: "Hell Let Loose: largely mirrored roles for both armies"
+      }
     ],
-    verification: { status: "unverified", checkedAt: "2026-11-23", by: "claude-code" }
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
   },
   {
     id: "cmp.mp.comm.apex-phasmophobia",
     axis: "mp.comm",
     options: [
-      { pole: "ping", game: "Apex Legends", year: 2019, how: "One button marks where you aim; context turns it into enemy, item or location callouts with voice lines, so no mic is needed." },
-      { pole: "voice", game: "Phasmophobia", year: 2020, how: "Speech recognition lets the ghost, Spirit Box and Ouija Board hear what you say aloud; talking is play and a risk." }
+      {
+        pole: "ping",
+        game: "Apex Legends",
+        year: 2019,
+        how: "One button marks where you aim; context turns it into enemy, item or location callouts with voice lines, so no mic is needed."
+      },
+      {
+        pole: "voice",
+        game: "Phasmophobia",
+        year: 2020,
+        how: "Speech recognition lets the ghost, Spirit Box and Ouija Board hear what you say aloud; talking is play and a risk."
+      }
     ],
-    tags: { genres: ["shooter", "horror"], platforms: ["pc", "console", "vr"], era: "2010s", indie: true },
+    tags: {
+      genres: [
+        "shooter",
+        "horror"
+      ],
+      platforms: [
+        "pc",
+        "console",
+        "vr"
+      ],
+      era: "2010s",
+      indie: true
+    },
     sources: [
-      { url: "https://www.pcgamer.com/apex-legends-ping-system-is-a-tiny-miracle-for-fps-teamwork-and-communication", note: "Apex Legends: contextual ping system" },
-      { url: "https://store.steampowered.com/app/739630/Phasmophobia/", note: "Phasmophobia: voice recognition for ghost interaction" }
+      {
+        url: "https://www.pcgamer.com/apex-legends-ping-system-is-a-tiny-miracle-for-fps-teamwork-and-communication",
+        note: "Apex Legends: contextual ping system"
+      },
+      {
+        url: "https://store.steampowered.com/app/739630/Phasmophobia/",
+        note: "Phasmophobia: voice recognition for ghost interaction"
+      }
     ],
-    verification: { status: "verified", checkedAt: "2026-11-23", by: "seed" }
+    verification: {
+      status: "verified",
+      checkedAt: "2026-11-23",
+      by: "seed"
+    }
   },
   {
     id: "cmp.mp.comm.lethalcompany-deeprockgalactic",
     axis: "mp.comm",
     options: [
-      { pole: "voice", game: "Lethal Company", year: 2023, how: "Proximity voice only carries nearby; walkie-talkies reach the rest of the crew, so who can hear you matters." },
-      { pole: "ping", game: "Deep Rock Galactic", year: 2020, how: "The laser pointer marks enemies, ore and objects so every teammate sees the marker through walls." }
+      {
+        pole: "voice",
+        game: "Lethal Company",
+        year: 2023,
+        how: "Proximity voice only carries nearby; walkie-talkies reach the rest of the crew, so who can hear you matters."
+      },
+      {
+        pole: "ping",
+        game: "Deep Rock Galactic",
+        year: 2020,
+        how: "The laser pointer marks enemies, ore and objects so every teammate sees the marker through walls."
+      }
     ],
-    tags: { genres: ["horror", "shooter"], platforms: ["pc", "console"], era: "2020s", indie: true },
+    tags: {
+      genres: [
+        "horror",
+        "shooter"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2020s",
+      indie: true
+    },
     sources: [
-      { url: "https://store.steampowered.com/app/1966720/Lethal_Company/", note: "Lethal Company: proximity voice and walkie-talkies" },
-      { url: "https://deeprockgalactic.wiki.gg/wiki/Laser_Pointer", note: "Deep Rock Galactic: marked targets visible through walls" }
+      {
+        url: "https://store.steampowered.com/app/1966720/Lethal_Company/",
+        note: "Lethal Company: proximity voice and walkie-talkies"
+      },
+      {
+        url: "https://deeprockgalactic.wiki.gg/wiki/Laser_Pointer",
+        note: "Deep Rock Galactic: marked targets visible through walls"
+      }
     ],
-    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
+    verification: {
+      status: "verified",
+      checkedAt: "2026-11-23",
+      by: "claude-code"
+    }
   },
   {
     id: "cmp.mp.comm.wewerehere-journey",
     axis: "mp.comm",
     options: [
-      { pole: "voice", game: "We Were Here", year: 2017, how: "Two players are split up in a castle; only walkie-talkie voice lets one describe what the other needs to solve." },
-      { pole: "ping", game: "Journey", year: 2012, how: "No text or voice chat: companions can only chirp a musical call, which also recharges each other's scarves." }
+      {
+        pole: "voice",
+        game: "We Were Here",
+        year: 2017,
+        how: "Two players are split up in a castle; only walkie-talkie voice lets one describe what the other needs to solve."
+      },
+      {
+        pole: "ping",
+        game: "Journey",
+        year: 2012,
+        how: "No text or voice chat: companions can only chirp a musical call, which also recharges each other's scarves."
+      }
     ],
-    tags: { genres: ["puzzle", "narrative"], platforms: ["pc", "console", "mobile"], era: "2010s", indie: true },
+    tags: {
+      genres: [
+        "puzzle",
+        "narrative"
+      ],
+      platforms: [
+        "pc",
+        "console",
+        "mobile"
+      ],
+      era: "2010s",
+      indie: true
+    },
     sources: [
-      { url: "https://store.steampowered.com/app/677160/We_Were_Here/", note: "We Were Here: separated players communicate by walkie-talkie" },
-      { url: "https://store.steampowered.com/app/638230/Journey/", note: "Journey: wordless online companion" }
+      {
+        url: "https://store.steampowered.com/app/582500/We_Were_Here/",
+        note: "We Were Here: separated players communicate only by voice over walkie-talkie"
+      },
+      {
+        url: "https://www.gamedeveloper.com/design/how-i-journey-i-eliminated-online-toxicity-with-a-simple-ping",
+        note: "Journey: no text or voice chat, only a chirp"
+      },
+      {
+        url: "https://www.gamedeveloper.com/programming/reimagining-co-op-a-case-study-of-journey-s-multiplayer-gameplay",
+        note: "Journey: chirps recharge the companion's scarf"
+      }
     ],
-    verification: { status: "unverified", checkedAt: "2026-11-23", by: "claude-code" }
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
   },
   {
     id: "cmp.mp.comm.hellletloose-riskofrain2",
     axis: "mp.comm",
     options: [
-      { pole: "voice", game: "Hell Let Loose", year: 2019, how: "Proximity, unit and command VoIP channels link squads, officers and the commander; the game says communication is essential." },
-      { pole: "ping", game: "Risk of Rain 2", year: 2020, how: "Pinging marks enemies and interactables for the squad and posts an item's name and cost to chat, so runs coordinate without voice." }
+      {
+        pole: "voice",
+        game: "Hell Let Loose",
+        year: 2019,
+        how: "Proximity, unit and command VoIP channels link squads, officers and the commander; the game says communication is essential."
+      },
+      {
+        pole: "ping",
+        game: "Risk of Rain 2",
+        year: 2020,
+        how: "Pinging marks enemies and interactables for the squad and posts an item's name and cost to chat, so runs coordinate without voice."
+      }
     ],
-    tags: { genres: ["shooter", "action"], platforms: ["pc", "console"], era: "2010s", indie: true },
+    tags: {
+      genres: [
+        "shooter",
+        "action"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2010s",
+      indie: true
+    },
     sources: [
-      { url: "https://store.steampowered.com/app/686810/Hell_Let_Loose/", note: "Hell Let Loose: in-game proximity, command and unit VoIP; communication is essential" },
-      { url: "https://riskofrain2.wiki.gg/wiki/Early_Access_'Skills_2.0'_Content_Update", note: "Risk of Rain 2: cost of purchasables added to their chat message when pinged; enemies and interactables can be pinged" }
+      {
+        url: "https://store.steampowered.com/app/686810/Hell_Let_Loose/",
+        note: "Hell Let Loose: in-game proximity, command and unit VoIP; communication is essential"
+      },
+      {
+        url: "https://riskofrain2.wiki.gg/wiki/Early_Access_'Skills_2.0'_Content_Update",
+        note: "Risk of Rain 2: cost of purchasables added to their chat message when pinged; enemies and interactables can be pinged"
+      }
     ],
-    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
+    verification: {
+      status: "verified",
+      checkedAt: "2026-11-23",
+      by: "claude-code"
+    }
   },
   {
     id: "cmp.mp.comm.keeptalking-deeprockgalactic",
     axis: "mp.comm",
     options: [
-      { pole: "voice", game: "Keep Talking and Nobody Explodes", year: 2015, how: "The whole game is spoken description: the defuser explains the bomb aloud, experts read the manual and answer." },
-      { pole: "ping", game: "Deep Rock Galactic", year: 2020, how: "A laser pointer marks enemies and resources that every teammate sees through walls, so warnings land without anyone speaking." }
+      {
+        pole: "voice",
+        game: "Keep Talking and Nobody Explodes",
+        year: 2015,
+        how: "The whole game is spoken description: the defuser explains the bomb aloud, experts read the manual and answer."
+      },
+      {
+        pole: "ping",
+        game: "Deep Rock Galactic",
+        year: 2020,
+        how: "A laser pointer marks enemies and resources that every teammate sees through walls, so warnings land without anyone speaking."
+      }
     ],
-    tags: { genres: ["puzzle", "party", "shooter"], platforms: ["pc", "console", "vr"], era: "2010s", indie: true },
+    tags: {
+      genres: [
+        "puzzle",
+        "party",
+        "shooter"
+      ],
+      platforms: [
+        "pc",
+        "console",
+        "vr"
+      ],
+      era: "2010s",
+      indie: true
+    },
     sources: [
-      { url: "https://keeptalkinggame.com/how-to-play-remotely/", note: "Keep Talking and Nobody Explodes: the defuser sees the bomb, experts have the manual, so players must talk" },
-      { url: "https://deeprockgalactic.wiki.gg/wiki/Laser_Pointer", note: "Deep Rock Galactic: marked enemies and objects can be seen through walls by all players" }
+      {
+        url: "https://keeptalkinggame.com/how-to-play-remotely/",
+        note: "Keep Talking and Nobody Explodes: the defuser sees the bomb, experts have the manual, so players must talk"
+      },
+      {
+        url: "https://deeprockgalactic.wiki.gg/wiki/Laser_Pointer",
+        note: "Deep Rock Galactic: marked enemies and objects can be seen through walls by all players"
+      }
     ],
-    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
+    verification: {
+      status: "verified",
+      checkedAt: "2026-11-23",
+      by: "claude-code"
+    }
   },
   {
     id: "cmp.mp.hosting.valheim-destiny2",
     axis: "mp.hosting",
     options: [
-      { pole: "player", game: "Valheim", year: 2021, how: "A player hosts the world from the game or runs the free dedicated server; up to 10 Vikings share a world file the host owns." },
-      { pole: "dedicated", game: "Destiny 2", year: 2017, how: "Bungie runs mission and physics hosts in its data centers and matchmakes players into shared spaces (hybrid with peer links)." }
+      {
+        pole: "player",
+        game: "Valheim",
+        year: 2021,
+        how: "A player hosts the world from the game or runs the free dedicated server; up to 10 Vikings share a world file the host owns."
+      },
+      {
+        pole: "dedicated",
+        game: "Destiny 2",
+        year: 2017,
+        how: "Bungie runs mission and physics hosts in its data centers and matchmakes players into shared spaces (hybrid with peer links)."
+      }
     ],
-    tags: { genres: ["survival", "shooter", "rpg"], platforms: ["pc", "console"], era: "2010s", indie: true },
+    tags: {
+      genres: [
+        "survival",
+        "shooter",
+        "rpg"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2010s",
+      indie: true
+    },
     sources: [
-      { url: "https://www.pcgamer.com/valheim-multiplayer-dedicated-server", note: "Valheim: local hosting or dedicated server, 10-player cap" },
-      { url: "https://www.pcgamer.com/bungie-explains-the-lack-of-destiny-2-dedicated-servers-addresses-pc-cheating", note: "Destiny 2: mission and physics hosts in Bungie data centers" }
+      {
+        url: "https://www.pcgamer.com/valheim-multiplayer-dedicated-server",
+        note: "Valheim: local hosting or dedicated server, 10-player cap"
+      },
+      {
+        url: "https://www.pcgamer.com/bungie-explains-the-lack-of-destiny-2-dedicated-servers-addresses-pc-cheating",
+        note: "Destiny 2: mission and physics hosts in Bungie data centers"
+      }
     ],
-    verification: { status: "verified", checkedAt: "2026-11-23", by: "seed" }
+    verification: {
+      status: "verified",
+      checkedAt: "2026-11-23",
+      by: "seed"
+    }
   },
   {
     id: "cmp.mp.hosting.neverwinternights-ultimaonline",
     axis: "mp.hosting",
     options: [
-      { pole: "player", game: "Neverwinter Nights", year: 2002, how: "Players run their own servers with modules built in the Aurora toolset, from four-friend campaigns to free persistent worlds." },
-      { pole: "dedicated", game: "Ultima Online", year: 1997, how: "The developer runs every shard; players pick a server and the world lives there whether they log in or not." }
+      {
+        pole: "player",
+        game: "Neverwinter Nights",
+        year: 2002,
+        how: "Players run their own servers with modules built in the Aurora toolset, from four-friend campaigns to free persistent worlds."
+      },
+      {
+        pole: "dedicated",
+        game: "Ultima Online",
+        year: 1997,
+        how: "The developer runs every shard; players pick a server and the world lives there whether they log in or not."
+      }
     ],
-    tags: { genres: ["rpg"], platforms: ["pc"], era: "pre2000", indie: false },
+    tags: {
+      genres: [
+        "rpg"
+      ],
+      platforms: [
+        "pc"
+      ],
+      era: "pre2000",
+      indie: false
+    },
     sources: [
-      { url: "https://www.pcgamer.com/how-devs-and-fans-are-coming-together-to-rebuild-neverwinter-nights", note: "Neverwinter Nights: community servers and persistent worlds" },
-      { url: "https://www.gamedeveloper.com/design/has-origin-created-the-first-true-online-game-world-", note: "Ultima Online: Origin-run online world" }
+      {
+        url: "https://www.pcgamer.com/how-devs-and-fans-are-coming-together-to-rebuild-neverwinter-nights",
+        note: "Neverwinter Nights: community servers and persistent worlds"
+      },
+      {
+        url: "https://www.gamedeveloper.com/design/has-origin-created-the-first-true-online-game-world-",
+        note: "Ultima Online: Origin-run online world"
+      }
     ],
-    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
+    verification: {
+      status: "verified",
+      checkedAt: "2026-11-23",
+      by: "claude-code"
+    }
   },
   {
     id: "cmp.mp.hosting.doom-planetside2",
     axis: "mp.hosting",
     options: [
-      { pole: "player", game: "Doom", year: 1993, how: "Peer-to-peer: the players' own PCs run the game in lockstep over IPX or a modem, with no server at all." },
-      { pole: "dedicated", game: "PlanetSide 2", year: 2012, how: "The developer's servers hold each continent's war for thousands of players at once; nobody can host it themselves." }
+      {
+        pole: "player",
+        game: "Doom",
+        year: 1993,
+        how: "Peer-to-peer: the players' own PCs run the game in lockstep over IPX or a modem, with no server at all."
+      },
+      {
+        pole: "dedicated",
+        game: "PlanetSide 2",
+        year: 2012,
+        how: "The developer's servers hold each continent's war for thousands of players at once; nobody can host it themselves."
+      }
     ],
-    tags: { genres: ["shooter"], platforms: ["pc", "console"], era: "pre2000", indie: false },
+    tags: {
+      genres: [
+        "shooter"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "pre2000",
+      indie: false
+    },
     sources: [
-      { url: "https://doomwiki.org/wiki/Doom_networking_component", note: "Doom: peer-to-peer IPX and serial networking" },
-      { url: "https://store.steampowered.com/app/218230/PlanetSide_2/", note: "PlanetSide 2: massive battles on developer-run servers" }
+      {
+        url: "https://doomwiki.org/wiki/Doom_networking_component",
+        note: "Doom: peer-to-peer IPX and serial networking"
+      },
+      {
+        url: "https://store.steampowered.com/app/218230/PlanetSide_2/",
+        note: "PlanetSide 2: massive battles on developer-run servers"
+      }
     ],
-    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
+    verification: {
+      status: "verified",
+      checkedAt: "2026-11-23",
+      by: "claude-code"
+    }
   },
   {
     id: "cmp.mp.hosting.terraria-foxhole",
     axis: "mp.hosting",
     options: [
-      { pole: "player", game: "Terraria", year: 2011, how: "Host and Play runs the world on your own device and ends when you leave; or run TerrariaServer.exe so it stays up." },
-      { pole: "dedicated", game: "Foxhole", year: 2017, how: "The developer runs the war shards, up to 4,000 players each; the war continues whether you are logged in or not." }
+      {
+        pole: "player",
+        game: "Terraria",
+        year: 2011,
+        how: "Host and Play runs the world on your own device and ends when you leave; or run TerrariaServer.exe so it stays up."
+      },
+      {
+        pole: "dedicated",
+        game: "Foxhole",
+        year: 2017,
+        how: "The developer runs the war shards, up to 4,000 players each; the war continues whether you are logged in or not."
+      }
     ],
-    tags: { genres: ["sandbox", "survival", "strategy"], platforms: ["pc", "console", "mobile", "handheld"], era: "2010s", indie: true },
+    tags: {
+      genres: [
+        "sandbox",
+        "survival",
+        "strategy"
+      ],
+      platforms: [
+        "pc",
+        "console",
+        "mobile",
+        "handheld"
+      ],
+      era: "2010s",
+      indie: true
+    },
     sources: [
-      { url: "https://terraria.wiki.gg/wiki/Multiplayer", note: "Terraria: Host and Play or dedicated server software" },
-      { url: "https://foxhole.wiki.gg/wiki/War", note: "Foxhole: persistent war on developer shards" }
+      {
+        url: "https://terraria.wiki.gg/wiki/Multiplayer",
+        note: "Terraria: Host and Play or dedicated server software"
+      },
+      {
+        url: "https://foxhole.wiki.gg/wiki/War",
+        note: "Foxhole: persistent war on developer shards"
+      }
     ],
-    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
+    verification: {
+      status: "verified",
+      checkedAt: "2026-11-23",
+      by: "claude-code"
+    }
   },
   {
     id: "cmp.mp.hosting.counterstrike16-rainbowsixsiege",
     axis: "mp.hosting",
     options: [
-      { pole: "player", game: "Counter-Strike 1.6", year: 2003, how: "Communities rent or run their own servers with custom maps, rules and admins; players browse and join them." },
-      { pole: "dedicated", game: "Tom Clancy's Rainbow Six Siege", year: 2015, how: "Ubisoft hosts every ranked and casual match on its own servers; players cannot run official servers." }
+      {
+        pole: "player",
+        game: "Counter-Strike 1.6",
+        year: 2003,
+        how: "Communities rent or run their own servers with custom maps, rules and admins; players browse and join them."
+      },
+      {
+        pole: "dedicated",
+        game: "Tom Clancy's Rainbow Six Siege",
+        year: 2015,
+        how: "Ubisoft hosts every ranked and casual match on its own servers; players cannot run official servers."
+      }
     ],
-    tags: { genres: ["shooter"], platforms: ["pc", "console"], era: "2000s", indie: false },
+    tags: {
+      genres: [
+        "shooter"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2000s",
+      indie: false
+    },
     sources: [
-      { url: "https://store.steampowered.com/app/10/CounterStrike/", note: "Counter-Strike 1.6: community-run servers" },
-      { url: "https://www.ubisoft.com/en-us/game/rainbow-six/siege", note: "Rainbow Six Siege: Ubisoft-hosted matches" }
+      {
+        url: "https://counterstrike.fandom.com/wiki/Server_Browser",
+        note: "Counter-Strike 1.6: server browser lists community servers"
+      },
+      {
+        url: "https://developer.valvesoftware.com/wiki/Counter-Strike",
+        note: "Counter-Strike 1.6: dedicated server software for community hosts"
+      },
+      {
+        url: "https://www.gamespot.com/articles/rainbow-six-siege-patch-adds-custom-games-to-dedic/1100-6434717/",
+        note: "Tom Clancy's Rainbow Six Siege: Ubisoft dedicated servers"
+      }
     ],
-    verification: { status: "unverified", checkedAt: "2026-11-23", by: "claude-code" }
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
   },
   {
     id: "cmp.mp.async.deathstranding2-ittakestwo",
     axis: "mp.async",
     options: [
-      { pole: "async", game: "Death Stranding 2: On the Beach", year: 2025, how: "Roads and structures other players built appear in your world once areas connect; you like their bridges and donate to shared projects." },
-      { pole: "none", game: "It Takes Two", year: 2021, how: "Built purely for two players in live couch or online co-op; partners only affect each other while playing together." }
+      {
+        pole: "async",
+        game: "Death Stranding 2: On the Beach",
+        year: 2025,
+        how: "Roads and structures other players built appear in your world once areas connect; you like their bridges and donate to shared projects."
+      },
+      {
+        pole: "none",
+        game: "It Takes Two",
+        year: 2021,
+        how: "Built purely for two players in live couch or online co-op; partners only affect each other while playing together."
+      }
     ],
-    tags: { genres: ["action", "platformer"], platforms: ["console", "pc"], era: "2020s", indie: true },
+    tags: {
+      genres: [
+        "action",
+        "platformer"
+      ],
+      platforms: [
+        "console",
+        "pc"
+      ],
+      era: "2020s",
+      indie: true
+    },
     sources: [
-      { url: "https://www.playstation.com/en-us/games/death-stranding-2-on-the-beach/", note: "Death Stranding 2: Social Strand System for asynchronous connection; other players' roads and structures become usable" },
-      { url: "https://store.steampowered.com/app/1426210/It_Takes_Two/", note: "It Takes Two: built purely for two, couch or online co-op" }
+      {
+        url: "https://www.playstation.com/en-us/games/death-stranding-2-on-the-beach/",
+        note: "Death Stranding 2: Social Strand System for asynchronous connection; other players' roads and structures become usable"
+      },
+      {
+        url: "https://store.steampowered.com/app/1426210/It_Takes_Two/",
+        note: "It Takes Two: built purely for two, couch or online co-op"
+      }
     ],
-    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
+    verification: {
+      status: "verified",
+      checkedAt: "2026-11-23",
+      by: "claude-code"
+    }
   },
   {
     id: "cmp.mp.symmetry.texaschainsawmassacre-rematch",
     axis: "mp.symmetry",
     options: [
-      { pole: "asymmetric", game: "The Texas Chain Saw Massacre", year: 2023, how: "Victims rely on stealth to find tools and escape, while Family players track them down and stop them; each side has different goals." },
-      { pole: "symmetric", game: "Rematch", year: 2025, how: "Each player controls one footballer in teams of 3, 4 or 5; both sides have identical abilities, so skill and teamwork decide matches." }
+      {
+        pole: "asymmetric",
+        game: "The Texas Chain Saw Massacre",
+        year: 2023,
+        how: "Victims rely on stealth to find tools and escape, while Family players track them down and stop them; each side has different goals."
+      },
+      {
+        pole: "symmetric",
+        game: "Rematch",
+        year: 2025,
+        how: "Each player controls one footballer in teams of 3, 4 or 5; both sides have identical abilities, so skill and teamwork decide matches."
+      }
     ],
-    tags: { genres: ["horror", "sports"], platforms: ["pc", "console"], era: "2020s", indie: true },
+    tags: {
+      genres: [
+        "horror",
+        "sports"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2020s",
+      indie: true
+    },
     sources: [
-      { url: "https://store.steampowered.com/app/1433140/The_Texas_Chain_Saw_Massacre/", note: "The Texas Chain Saw Massacre: victims use stealth to escape, Family players track them down" },
-      { url: "https://store.steampowered.com/app/2138720/REMATCH/", note: "Rematch: control one player in online football, teams of 3, 4 or 5" }
+      {
+        url: "https://store.steampowered.com/app/1433140/The_Texas_Chain_Saw_Massacre/",
+        note: "The Texas Chain Saw Massacre: victims use stealth to escape, Family players track them down"
+      },
+      {
+        url: "https://store.steampowered.com/app/2138720/REMATCH/",
+        note: "Rematch: control one player in online football, teams of 3, 4 or 5"
+      }
     ],
-    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
+    verification: {
+      status: "verified",
+      checkedAt: "2026-11-23",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.mp.size.splitfiction-squad",
+    axis: "mp.size",
+    options: [
+      {
+        pole: "two",
+        game: "Split Fiction",
+        year: 2025,
+        how: "Co-op only, for exactly two: partners master different abilities and must rely on each other to get through every level."
+      },
+      {
+        pole: "hundred",
+        game: "Squad",
+        year: 2020,
+        how: "50 vs 50 battles: each side splits into nine-person squads under a commander, with in-game voice for local, squad and leader channels."
+      }
+    ],
+    tags: {
+      genres: [
+        "action",
+        "platformer",
+        "shooter"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2020s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://store.steampowered.com/app/2001120/Split_Fiction/",
+        note: "Split Fiction: co-op adventure for two partners who rely on each other"
+      },
+      {
+        url: "https://store.steampowered.com/app/393380/Squad/",
+        note: "Squad: 50 vs 50 battles, nine-person squads, layered VoIP"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.mp.structure.guildwars2-guiltygearstrive",
+    axis: "mp.structure",
+    options: [
+      {
+        pole: "persistent",
+        game: "Guild Wars 2",
+        year: 2012,
+        how: "One shared open world: strangers join world bosses and events without grouping, and Living World seasons keep changing the map."
+      },
+      {
+        pole: "sessions",
+        game: "Guilty Gear -Strive-",
+        year: 2021,
+        how: "Every online fight is a self-contained match; when the set ends, nothing in a shared world has changed."
+      }
+    ],
+    tags: {
+      genres: [
+        "rpg",
+        "fighting"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2010s",
+      indie: false
+    },
+    sources: [
+      {
+        url: "https://store.steampowered.com/app/1284210/Guild_Wars_2/",
+        note: "Guild Wars 2: open world, help other players without joining a party, Living World"
+      },
+      {
+        url: "https://store.steampowered.com/app/1384160/GUILTY_GEAR_STRIVE/",
+        note: "Guilty Gear -Strive-: fighting game played as discrete matches"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.mp.loss.arcraiders-brawlhalla",
+    axis: "mp.loss",
+    options: [
+      {
+        pole: "loot",
+        game: "ARC Raiders",
+        year: 2025,
+        how: "Go down topside and you lose everything carried, loot and loadout, except what sits in safe pockets."
+      },
+      {
+        pole: "nothing",
+        game: "Brawlhalla",
+        year: 2017,
+        how: "A KO only costs one of your stock lives and you respawn; there is no inventory, so losing costs nothing beyond the match."
+      }
+    ],
+    tags: {
+      genres: [
+        "shooter",
+        "fighting",
+        "action"
+      ],
+      platforms: [
+        "pc",
+        "console",
+        "mobile"
+      ],
+      era: "2010s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://arcraiders.wiki/wiki/Getting_Started",
+        note: "ARC Raiders: on death lose loot and loadout except safe pocket items"
+      },
+      {
+        url: "https://brawlhalla.wiki.gg/wiki/Strikeout",
+        note: "Brawlhalla: Stock mode with a set number of lives"
+      },
+      {
+        url: "https://store.steampowered.com/app/291550/Brawlhalla/",
+        note: "Brawlhalla: free platform fighter with ranked 1v1, 2v2 and 3v3"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.mp.async.superautopets-mechabellum",
+    axis: "mp.async",
+    options: [
+      {
+        pole: "async",
+        game: "Super Auto Pets",
+        year: 2021,
+        how: "Arena mode is asynchronous: you build a pet team at your own pace with no timers, then it battles teams other players built."
+      },
+      {
+        pole: "none",
+        game: "Mechabellum",
+        year: 2024,
+        how: "Ranked 1v1 and 2v2 against live opponents: each round you deploy and upgrade units to counter what they just fielded."
+      }
+    ],
+    tags: {
+      genres: [
+        "strategy"
+      ],
+      platforms: [
+        "pc",
+        "mobile"
+      ],
+      era: "2020s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://store.steampowered.com/app/1714040/Super_Auto_Pets/",
+        note: "Super Auto Pets: chill asynchronous multiplayer without timers"
+      },
+      {
+        url: "https://store.steampowered.com/app/669330/Mechabellum/",
+        note: "Mechabellum: ranked 1v1 and 2v2, counter enemy moves"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.mp.symmetry.predatorhuntinggrounds-windjammers2",
+    axis: "mp.symmetry",
+    options: [
+      {
+        pole: "asymmetric",
+        game: "Predator: Hunting Grounds",
+        year: 2020,
+        how: "One player is the Predator with alien tech like the Plasma Caster; four others form a Fireteam that completes missions and tries to escape."
+      },
+      {
+        pole: "symmetric",
+        game: "Windjammers 2",
+        year: 2022,
+        how: "Two players on mirrored courts throw a disc with the same move set (slapshots, dropshots, supers), picking from one shared roster."
+      }
+    ],
+    tags: {
+      genres: [
+        "shooter",
+        "action",
+        "sports"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2020s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://store.steampowered.com/app/1556200/Predator_Hunting_Grounds/",
+        note: "Predator: Hunting Grounds: asymmetrical, Predator versus a four-person Fireteam"
+      },
+      {
+        url: "https://store.steampowered.com/app/1114290/Windjammers_2/",
+        note: "Windjammers 2: disc-throwing versus with slapshot, dropshot and super moves"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.mp.comm.repo-helldivers2",
+    axis: "mp.comm",
+    options: [
+      {
+        pole: "voice",
+        game: "R.E.P.O.",
+        year: 2025,
+        how: "Built on proximity voice chat: crews talk each other through lifting and hauling fragile, physics-driven valuables past monsters."
+      },
+      {
+        pole: "ping",
+        game: "Helldivers 2",
+        year: 2024,
+        how: "A ping button marks enemies, objectives and spots for the squad with name and distance; teammates can confirm a ping by pinging it."
+      }
+    ],
+    tags: {
+      genres: [
+        "horror",
+        "shooter",
+        "action"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2020s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://store.steampowered.com/app/3241660/REPO/",
+        note: "R.E.P.O.: online co-op horror with physics and proximity voice chat"
+      },
+      {
+        url: "https://helldivers.wiki.gg/wiki/Combat",
+        note: "Helldivers 2: pinging marks enemies and objectives without text or voice chat"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.mp.hosting.corekeeper-valorant",
+    axis: "mp.hosting",
+    options: [
+      {
+        pole: "player",
+        game: "Core Keeper",
+        year: 2022,
+        how: "A player hosts the 2 to 8 player drop-in co-op world, or the group runs its own dedicated server for it."
+      },
+      {
+        pole: "dedicated",
+        game: "Valorant",
+        year: 2020,
+        how: "Riot hosts every match on its own 128-tick game servers in the cloud; players never host."
+      }
+    ],
+    tags: {
+      genres: [
+        "survival",
+        "sandbox",
+        "shooter"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2020s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://store.steampowered.com/app/1621690/Core_Keeper/",
+        note: "Core Keeper: 2-8 player online co-op, host your own dedicated server"
+      },
+      {
+        url: "https://www.riotgames.com/en/news/valorants-128-tick-servers",
+        note: "Valorant: Riot hosts game servers at scale"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
   }
 ];
 
@@ -74590,6 +79049,376 @@ var narrative_default = [
       checkedAt: "2026-11-23",
       by: "claude-code"
     }
+  },
+  {
+    id: "cmp.narr.source.pentiment-shadowsofdoubt",
+    axis: "narr.source",
+    options: [
+      {
+        pole: "authored",
+        game: "Pentiment",
+        year: 2022,
+        how: "Obsidian writes a choice-driven murder story in 16th century Bavaria whose scripted consequences play out over generations."
+      },
+      {
+        pole: "emergent",
+        game: "Shadows of Doubt",
+        year: 2023,
+        how: "Each procedurally generated city simulates citizens with jobs and routines, so every case has different culprits and clues."
+      }
+    ],
+    tags: {
+      genres: [
+        "narrative",
+        "rpg",
+        "simulation"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2020s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://store.steampowered.com/app/1205520/",
+        note: "Pentiment: choice-driven storytelling, consequences play out over generations"
+      },
+      {
+        url: "https://store.steampowered.com/app/986130/",
+        note: "Shadows of Doubt: procedurally generated cities, citizens with routines, cases with different culprits"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.narr.source.psychonauts2-dwarffortress",
+    axis: "narr.source",
+    options: [
+      {
+        pole: "authored",
+        game: "Psychonauts 2",
+        year: 2021,
+        how: "Tim Schafer's team writes a cinematic story about Raz, a psychic acrobat who dives into minds to uncover hidden memories."
+      },
+      {
+        pole: "emergent",
+        game: "Dwarf Fortress",
+        year: 2006,
+        how: "Worlds generate their own rise and fall of civilizations, creatures and personalities, so stories come from the simulation, not a script."
+      }
+    ],
+    tags: {
+      genres: [
+        "platformer",
+        "action",
+        "simulation",
+        "strategy"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2000s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://store.steampowered.com/app/607080/",
+        note: "Psychonauts 2: cinematic story from Tim Schafer, Raz the psychic acrobat"
+      },
+      {
+        url: "https://store.steampowered.com/app/975370/",
+        note: "Dwarf Fortress: generated rise and fall of civilizations, personalities, creatures and cultures"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.narr.delivery.thequarry-unpacking",
+    axis: "narr.delivery",
+    options: [
+      {
+        pole: "cinematic",
+        game: "The Quarry",
+        year: 2022,
+        how: "A cinematic tale performed by a Hollywood cast, with a Movie Mode to just watch it; decisions steer who lives."
+      },
+      {
+        pole: "environmental",
+        game: "Unpacking",
+        year: 2021,
+        how: "No one narrates: the life of a woman you never see is told through the items she unpacks in each new home."
+      }
+    ],
+    tags: {
+      genres: [
+        "narrative",
+        "horror",
+        "puzzle"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2020s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://store.steampowered.com/app/1577120/",
+        note: "The Quarry: thrilling cinematic tale, ensemble Hollywood cast, Movie Mode"
+      },
+      {
+        url: "https://store.steampowered.com/app/1135690/",
+        note: "Unpacking: a character you never see and a story you're never told, told through items"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.narr.protagonist.finalfantasyxvi-hogwartslegacy",
+    axis: "narr.protagonist",
+    options: [
+      {
+        pole: "defined",
+        game: "Final Fantasy XVI",
+        year: 2023,
+        how: "You play Clive Rosfield, First Shield of Rosaria, a written character whose tale the game tells; only his abilities are yours to pick."
+      },
+      {
+        pole: "blank",
+        game: "Hogwarts Legacy",
+        year: 2023,
+        how: "You customize your own student, a new arrival at 1800s Hogwarts, rather than playing a named hero."
+      }
+    ],
+    tags: {
+      genres: [
+        "action",
+        "rpg"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2020s",
+      indie: false
+    },
+    sources: [
+      {
+        url: "https://store.steampowered.com/app/2515020/",
+        note: "Final Fantasy XVI: the tale of Clive Rosfield, First Shield of Rosaria; choose abilities to learn"
+      },
+      {
+        url: "https://store.steampowered.com/app/990080/",
+        note: "Hogwarts Legacy: customize your character, a student at Hogwarts in the 1800s"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.narr.dialogue.divinityoriginalsin2-hifirush",
+    axis: "narr.dialogue",
+    options: [
+      {
+        pole: "deep",
+        game: "Divinity: Original Sin 2",
+        year: 2017,
+        how: "Persuasion options need enough Persuasion points to beat a threshold, which drops when your attribute beats the NPC's."
+      },
+      {
+        pole: "none",
+        game: "Hi-Fi Rush",
+        year: 2023,
+        how: "Chai and his crew trade lines in scripted scenes while you fight to the music; you never choose what anyone says."
+      }
+    ],
+    tags: {
+      genres: [
+        "rpg",
+        "action",
+        "rhythm"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2010s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://divinityoriginalsin2.wiki.fextralife.com/Persuasion",
+        note: "Divinity: Original Sin 2: persuasion threshold, attribute difference lowers it"
+      },
+      {
+        url: "https://store.steampowered.com/app/1817230/",
+        note: "Hi-Fi Rush: Chai and his team fight a megacorp in a world synced to music"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.narr.dialogue.starfield-ratchetclankriftapart",
+    axis: "narr.dialogue",
+    options: [
+      {
+        pole: "deep",
+        game: "Starfield",
+        year: 2023,
+        how: "Speech challenges in conversation succeed by chance, and each Persuasion skill rank adds a flat bonus to winning them."
+      },
+      {
+        pole: "none",
+        game: "Ratchet & Clank: Rift Apart",
+        year: 2021,
+        how: "Ratchet, Clank and Rivet's story plays out in scripted scenes between worlds; the player never picks a line."
+      }
+    ],
+    tags: {
+      genres: [
+        "rpg",
+        "action",
+        "platformer",
+        "shooter"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2020s",
+      indie: false
+    },
+    sources: [
+      {
+        url: "https://starfield.wiki.fextralife.com/Persuasion",
+        note: "Starfield: Persuasion ranks raise the chance of success in speech challenges"
+      },
+      {
+        url: "https://store.steampowered.com/app/1895880/",
+        note: "Ratchet & Clank: Rift Apart: Ratchet, Clank and Rivet against an evil emperor"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.narr.endings.theforgottencity-ittakestwo",
+    axis: "narr.endings",
+    options: [
+      {
+        pole: "multiple",
+        game: "The Forgotten City",
+        year: 2021,
+        how: "A non-linear mystery with multiple endings, reached by questioning residents, exploiting the time loop and making moral choices."
+      },
+      {
+        pole: "single",
+        game: "It Takes Two",
+        year: 2021,
+        how: "Cody and May's bid to save their fractured relationship runs level by level to one conclusion for both players."
+      }
+    ],
+    tags: {
+      genres: [
+        "narrative",
+        "puzzle",
+        "platformer",
+        "action"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2020s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://store.steampowered.com/app/874260/",
+        note: "The Forgotten City: non-linear mystery with multiple endings"
+      },
+      {
+        url: "https://store.steampowered.com/app/1426210/",
+        note: "It Takes Two: Cody and May save their fractured relationship, level by level"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.narr.endings.slaytheprincess-psychonauts2",
+    axis: "narr.endings",
+    options: [
+      {
+        pole: "multiple",
+        game: "Slay the Princess",
+        year: 2023,
+        how: "A branching story where what you say and believe picks the route, such as The Den or The Fury, and which ending you reach."
+      },
+      {
+        pole: "single",
+        game: "Psychonauts 2",
+        year: 2021,
+        how: "Raz's cinematic story runs through a fixed sequence of minds to one conclusion; no choice changes how it ends."
+      }
+    ],
+    tags: {
+      genres: [
+        "narrative",
+        "horror",
+        "platformer"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2020s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://store.steampowered.com/app/1989270/",
+        note: "Slay the Princess: branching narrative, routes such as The Den and The Fury, a new ending"
+      },
+      {
+        url: "https://store.steampowered.com/app/607080/",
+        note: "Psychonauts 2: cinematic story by Tim Schafer"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
   }
 ];
 
@@ -74861,6 +79690,90 @@ var party_default = [
       { url: "https://www.nintendo.com/us/store/products/pico-park-2-switch/", note: "Pico Park 2: co-op action-puzzle for 2 to 8 players where working together is key" }
     ],
     verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
+  },
+  {
+    id: "cmp.party.length.warioware-marioparty2",
+    axis: "party.length",
+    options: [
+      { pole: "micro", game: "WarioWare, Inc.: Mega Microgame$!", year: 2003, how: "Over 200 microgames lasting a few seconds each, many about four seconds at base speed, fired off back to back." },
+      { pole: "board", game: "Mario Party 2", year: 1999, how: "Boards run 20, 35 or 50 turns; you gather coins, buy Stars for 20 coins and fight over Battle Space jackpots until the end." }
+    ],
+    tags: { genres: ["party"], platforms: ["handheld", "console"], era: "pre2000", indie: false },
+    sources: [
+      { url: "https://www.mariowiki.com/WarioWare,_Inc.:_Mega_Microgame$!", note: "WarioWare, Inc.: very short and simple minigames that last a few seconds each, 213 microgames" },
+      { url: "https://www.mariowiki.com/Mario_Party_2", note: "Mario Party 2: boards played in 20, 35 or 50 turns, Stars bought for 20 Coins" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.party.length.moveordie-100orangejuice",
+    axis: "party.length",
+    options: [
+      { pole: "micro", game: "Move or Die", year: 2016, how: "Four players, and the rules change every 20 seconds across 35-plus modes; the one constant is that standing still kills you." },
+      { pole: "board", game: "100% Orange Juice!", year: 2014, how: "A digital board game: roll dice, play cards, collect stars and fight battles across a full match, with single-player campaigns." }
+    ],
+    tags: { genres: ["party", "card"], platforms: ["pc"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/323850/", note: "Move or Die: 4-player party game where the rules change every 20 seconds" },
+      { url: "https://store.steampowered.com/app/282800/", note: "100% Orange Juice: digital multiplayer board game with dice, cards, stars and battles" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.party.length.boomerangfu-supermarioparty",
+    axis: "party.length",
+    options: [
+      { pole: "micro", game: "Boomerang Fu", year: 2020, how: "Lightning-fast rounds of physics boomerang combat for up to 6 players across 30-plus arenas, with power-ups you can toggle." },
+      { pole: "board", game: "Super Mario Party", year: 2018, how: "Dice moves four players around a board; a minigame is picked at the end of each turn, and the most Stars at the end wins." }
+    ],
+    tags: { genres: ["party", "action"], platforms: ["pc", "console"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/965680/", note: "Boomerang Fu: lightning-fast rounds of cute physics combat for up to 6 players" },
+      { url: "https://www.mariowiki.com/Super_Mario_Party", note: "Super Mario Party: board game played with dice, minigame by roulette at the end of each turn, most stars wins" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.party.length.warioware-touched-fortunestreet",
+    axis: "party.length",
+    options: [
+      { pole: "micro", game: "WarioWare: Touched!", year: 2004, how: "Touch-screen microgames of about five seconds each: touch the screen with the stylus or blow into the mic, then on to the next." },
+      { pole: "board", game: "Fortune Street", year: 2011, how: "Monopoly-style: buy shops, invest and trade district stocks until someone reaches the target net worth and returns to the bank." }
+    ],
+    tags: { genres: ["party"], platforms: ["handheld", "console"], era: "2000s", indie: false },
+    sources: [
+      { url: "https://www.mariowiki.com/WarioWare:_Touched!", note: "WarioWare: Touched!: stylus and microphone microgames, quick five-second shots" },
+      { url: "https://www.mariowiki.com/Fortune_Street", note: "Fortune Street: buy shops, stocks, win by reaching target net worth and returning to the Bank" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.party.length.samuraigunn2-dokaponkingdomconnect",
+    axis: "party.length",
+    options: [
+      { pole: "micro", game: "Samurai Gunn 2", year: 2021, how: "A brutally fast platform fighter built for short rounds, played 1v1 or free-for-all on the couch or online." },
+      { pole: "board", game: "Dokapon Kingdom: Connect", year: 2023, how: "A hybrid RPG board game: spin the roulette and battle friends across a massive seven-continent board in a long race for the throne." }
+    ],
+    tags: { genres: ["party", "fighting", "rpg"], platforms: ["pc", "console"], era: "2020s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/1397790/", note: "Samurai Gunn 2: brutally fast platform fighter for players who like short rounds" },
+      { url: "https://store.steampowered.com/app/2338140/", note: "Dokapon Kingdom: Connect: hybrid RPG party board game, spin the roulette, massive board" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.party.length.warioware-gold-marioparty4",
+    axis: "party.length",
+    options: [
+      { pole: "micro", game: "WarioWare Gold", year: 2018, how: "316 microgames, each a single action you get only seconds to complete before the next one starts." },
+      { pole: "board", game: "Mario Party 4", year: 2002, how: "Pick 10 to 50 turns; four players roll a Dice Block, buy Stars for 20 coins and play a random minigame after every round." }
+    ],
+    tags: { genres: ["party"], platforms: ["handheld", "console"], era: "2000s", indie: false },
+    sources: [
+      { url: "https://www.mariowiki.com/WarioWare_Gold", note: "WarioWare Gold: 316 microgames, single actions in a short amount of time, seconds to complete" },
+      { url: "https://www.mariowiki.com/Mario_Party_4", note: "Mario Party 4: 10 to 50 turns, Dice Block, Stars for 20 coins, random mini-game after everyone moves" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
   }
 ];
 
@@ -75281,13 +80194,13 @@ var presentation_default = [
         pole: "low",
         game: "Dusk",
         year: 2018,
-        how: "Deliberately low-poly 1990s-style models with crunchy textures and a pixelation option."
+        how: "Deliberately recreates late-'90s corridor shooters: sharp low-polygon enemies and simple retro textures in a modern game."
       },
       {
         pole: "high",
         game: "Doom Eternal",
         year: 2020,
-        how: "High-detail id Tech 7 demons and arenas with detailed gore and destructible demon armor rendering."
+        how: "Densely detailed demons that a gore system strips apart piece by piece, exposing muscle and bone, in arenas full of them."
       }
     ],
     tags: {
@@ -75303,17 +80216,21 @@ var presentation_default = [
     },
     sources: [
       {
-        url: "https://store.steampowered.com/app/519860/DUSK/",
-        note: "Dusk: Steam: retro FPS inspired by 90s legends, pixelated gore; released Dec 10 2018. Low-poly not explicitly stated"
+        url: "https://www.pcgamer.com/dusk-review/",
+        note: "Dusk: homage to late-'90s shooters with sharp polygon enemies"
       },
       {
-        url: "https://store.steampowered.com/app/782330/",
-        note: "Doom Eternal: official page"
+        url: "https://store.steampowered.com/app/519860/DUSK/",
+        note: "Dusk: inspired by Doom, Quake and '90s shooters"
+      },
+      {
+        url: "https://www.pcgamer.com/doom-eternal-review/",
+        note: "Doom Eternal: detailed demons broken apart by the gore system"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -75643,13 +80560,13 @@ var presentation_default = [
         pole: "muted",
         game: "Amnesia: The Dark Descent",
         year: 2010,
-        how: "Dark, desaturated castle interiors lit by a dim lantern, so darkness itself is the dominant color."
+        how: "Graveyard-dim castle interiors where the only light comes from candles lit with scarce tinderboxes and a lamp that burns oil."
       },
       {
         pole: "saturated",
         game: "Firewatch",
         year: 2016,
-        how: "Bold painterly orange, pink and teal forest skies that shift with the time of day."
+        how: "A rich, colourful illustrated art style (environments by illustrator Olly Moss) paints the wilderness in bold, vivid color."
       }
     ],
     tags: {
@@ -75666,17 +80583,21 @@ var presentation_default = [
     },
     sources: [
       {
-        url: "https://store.steampowered.com/app/57300/",
-        note: "Amnesia: The Dark Descent: official page"
+        url: "https://www.pcgamer.com/amnesia-the-dark-descent-review/",
+        note: "Amnesia: The Dark Descent: graveyard-dim castle lit by tinderbox candles and lamp oil"
+      },
+      {
+        url: "https://www.pcgamer.com/firewatch-review/",
+        note: "Firewatch: rich, colourful art style and vivid sense of place"
       },
       {
         url: "https://store.steampowered.com/app/383870/",
-        note: "Firewatch: Steam tag Colorful"
+        note: "Firewatch: wilderness environment by illustrator Olly Moss"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -75818,25 +80739,26 @@ var presentation_default = [
     }
   },
   {
-    id: "cmp.ui.diegesis.farcry2-cod4",
+    id: "cmp.ui.diegesis.farcry2-codmw2019",
     axis: "ui.diegesis",
     options: [
       {
         pole: "diegetic",
         game: "Far Cry 2",
         year: 2008,
-        how: "The player holds up a physical map and GPS in hand to navigate; the game keeps running while you look."
+        how: "To navigate you raise a paper map in one hand and a GPS in the other; it replaces your weapon and the game does not pause."
       },
       {
         pole: "hud",
-        game: "Call of Duty 4: Modern Warfare",
-        year: 2007,
-        how: "Minimap, compass, ammo counter and hit markers all overlay the screen."
+        game: "Call of Duty: Modern Warfare",
+        year: 2019,
+        how: "Standard multiplayer modes overlay a full HUD; only the optional Realism ruleset strips all of it away."
       }
     ],
     tags: {
       genres: [
-        "shooter"
+        "shooter",
+        "action"
       ],
       platforms: [
         "pc",
@@ -75847,17 +80769,21 @@ var presentation_default = [
     },
     sources: [
       {
-        url: "https://store.steampowered.com/app/19900/",
-        note: "Far Cry 2: official page"
+        url: "https://www.giantbomb.com/first-person-map-reading/3015-5494/",
+        note: "Far Cry 2: the held map replaces the equipped weapon and the game does not pause"
       },
       {
-        url: "https://store.steampowered.com/app/7940/",
-        note: "Call of Duty 4: Modern Warfare: official page"
+        url: "https://store.steampowered.com/app/19900/",
+        note: "Far Cry 2: open world shooter store page"
+      },
+      {
+        url: "https://www.pcgamer.com/call-of-duty-modern-warfare-review/",
+        note: "Call of Duty: Modern Warfare: Realism ruleset strips away all HUD"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -76094,13 +81020,13 @@ var presentation_default = [
         pole: "hidden",
         game: "Animal Crossing: New Horizons",
         year: 2020,
-        how: "Villager friendship is a hidden point value; players read it only through gifts and dialogue."
+        how: "Villager friendship runs on point values earned from gifts, chats and favors; players infer it from dialogue and the chance of a photo."
       },
       {
         pole: "spreadsheet",
         game: "Europa Universalis IV",
         year: 2013,
-        how: "Nested tooltips break down every modifier behind a value, with ledgers comparing nations."
+        how: "Every value is laid out in panels with tooltips explaining its sources, so the full simulation is presented cleanly to the player."
       }
     ],
     tags: {
@@ -76119,16 +81045,16 @@ var presentation_default = [
     sources: [
       {
         url: "https://nookipedia.com/wiki/Friendship",
-        note: "Animal Crossing: New Horizons: friendship is hidden 0-255 value inferred from gifts, dialogue, photos and Katrina"
+        note: "Animal Crossing: New Horizons: friendship point values from gifts and favors"
       },
       {
-        url: "https://store.steampowered.com/app/236850/",
-        note: "Europa Universalis IV: official page"
+        url: "https://www.pcgamer.com/europa-universalis-iv-review/",
+        note: "Europa Universalis IV: information presented cleanly with tooltips"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -76784,20 +81710,20 @@ var presentation_default = [
     }
   },
   {
-    id: "cmp.audio.sync.hifirush-dmc5",
+    id: "cmp.audio.sync.hifirush-hotlinemiami",
     axis: "audio.sync",
     options: [
       {
         pole: "synced",
         game: "Hi-Fi Rush",
         year: 2023,
-        how: "The world and enemies move to the beat; hitting on the beat deals more damage."
+        how: "Cel-shaded rhythm action: you smash killer robots to the beat of a licensed rock soundtrack, timing attacks to the music."
       },
       {
         pole: "independent",
-        game: "Devil May Cry 5",
-        year: 2019,
-        how: "Combos are graded by style rank; music intensifies with rank but timing ignores the beat."
+        game: "Hotline Miami",
+        year: 2012,
+        how: "A driving soundtrack plays over top-down one-hit-kill rampages, but movement, attacks and enemies ignore the beat entirely."
       }
     ],
     tags: {
@@ -76807,24 +81733,29 @@ var presentation_default = [
       ],
       platforms: [
         "pc",
-        "console"
+        "console",
+        "handheld"
       ],
       era: "2010s",
-      indie: false
+      indie: true
     },
     sources: [
       {
-        url: "https://hifirush.com/",
-        note: "Hi-Fi Rush: the whole world moves to the beat, from Chai to the environment and enemy attacks"
+        url: "https://www.pcgamer.com/hi-fi-rush-review/",
+        note: "Hi-Fi Rush: rhythm action, smashing robots to the beat"
       },
       {
-        url: "https://store.steampowered.com/app/601150/",
-        note: "Devil May Cry 5: official page"
+        url: "https://hifirush.com/",
+        note: "Hi-Fi Rush: official site"
+      },
+      {
+        url: "https://store.steampowered.com/app/219150/Hotline_Miami/",
+        note: "Hotline Miami: driving soundtrack over brutal action"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     },
     note: "Hi-Fi Rush confirmed on the official site; Devil May Cry 5 side still unconfirmed (no reachable source in the gap-fill round)."
@@ -77055,6 +81986,103 @@ var presentation_default = [
     verification: {
       status: "verified",
       checkedAt: "2026-11-23",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.audio.sync.bpm-dusk",
+    axis: "audio.sync",
+    options: [
+      {
+        pole: "synced",
+        game: "BPM: Bullets Per Minute",
+        year: 2020,
+        how: "Every shot, reload, jump and dodge must land on the beat of the rock-opera soundtrack, and enemies attack in rhythm too."
+      },
+      {
+        pole: "independent",
+        game: "Dusk",
+        year: 2018,
+        how: "Andrew Hulshult's metal score drives the mood, but shooting, movement and enemies run on their own timing, never the beat."
+      }
+    ],
+    tags: {
+      genres: [
+        "shooter",
+        "rhythm",
+        "action"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2010s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://store.steampowered.com/app/1286350/BPM_BULLETS_PER_MINUTE/",
+        note: "BPM: Bullets Per Minute: all actions of player and enemies tied to the beat"
+      },
+      {
+        url: "https://store.steampowered.com/app/519860/DUSK/",
+        note: "Dusk: soundtrack by Andrew Hulshult"
+      },
+      {
+        url: "https://www.pcgamer.com/dusk-review/",
+        note: "Dusk: speed-driven '90s-style shooter"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.audio.sync.pistolwhip-superhotvr",
+    axis: "audio.sync",
+    options: [
+      {
+        pole: "synced",
+        game: "Pistol Whip",
+        year: 2019,
+        how: "Physical VR shooter: you take aim and fire on the beat of synthwave tracks, chasing leaderboard scores scene by scene."
+      },
+      {
+        pole: "independent",
+        game: "SUPERHOT VR",
+        year: 2016,
+        how: "Time moves only when you move, so the pace of every fight follows your body, not any beat or soundtrack."
+      }
+    ],
+    tags: {
+      genres: [
+        "shooter",
+        "rhythm",
+        "action"
+      ],
+      platforms: [
+        "pc",
+        "console",
+        "vr"
+      ],
+      era: "2010s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://store.steampowered.com/app/1079800/Pistol_Whip/",
+        note: "Pistol Whip: action-rhythm, take aim and fire on the beat"
+      },
+      {
+        url: "https://store.steampowered.com/app/617830/SUPERHOT_VR/",
+        note: "SUPERHOT VR: time moves only when you move"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   }
@@ -78796,6 +83824,283 @@ var progression_default = [
       checkedAt: "2026-11-23",
       by: "claude-code"
     }
+  },
+  {
+    id: "cmp.prog.build.riskofrain2-enshrouded",
+    axis: "prog.build",
+    options: [
+      {
+        pole: "fixed",
+        game: "Risk of Rain 2",
+        year: 2020,
+        how: "Each of eleven survivors has a set kit and combat style; alternate skills tweak it, but you switch survivors rather than mixing kits."
+      },
+      {
+        pole: "freeform",
+        game: "Enshrouded",
+        year: 2024,
+        how: "One deep skill tree lets you specialize or blend juggernaut, ranger and battlemage nodes into a playstyle of your own."
+      }
+    ],
+    tags: {
+      genres: [
+        "action",
+        "shooter",
+        "rpg",
+        "survival"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2020s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://store.steampowered.com/app/632360/",
+        note: "Risk of Rain 2: eleven survivors, each with their own combat style and alternate skills"
+      },
+      {
+        url: "https://store.steampowered.com/app/1203620/",
+        note: "Enshrouded: deep skill tree, specialize or mix archetypes into your own playstyle"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.prog.build.diceydungeons-arcanum",
+    axis: "prog.build",
+    options: [
+      {
+        pole: "fixed",
+        game: "Dicey Dungeons",
+        year: 2019,
+        how: "Six classes such as Warrior, Thief and Robot each bring their own abilities, like the Thief stealing enemy equipment every turn."
+      },
+      {
+        pole: "freeform",
+        game: "Arcanum: Of Steamworks and Magick Obscura",
+        year: 2001,
+        how: "A classless, point-based attribute system lets one character mix magick and technology however the player spends points."
+      }
+    ],
+    tags: {
+      genres: [
+        "rpg",
+        "strategy"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2000s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://store.steampowered.com/app/861540/",
+        note: "Dicey Dungeons: six classes with unique play styles and abilities"
+      },
+      {
+        url: "https://store.steampowered.com/app/500810/",
+        note: "Arcanum: classless, point-based attribute system, magick or technology"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.prog.scaling.kenshi-finalfantasyviii",
+    axis: "prog.scaling",
+    options: [
+      {
+        pole: "fixed",
+        game: "Kenshi",
+        year: 2018,
+        how: "Absolutely no level scaling: the world does not level up with you, so early on almost everyone you meet is stronger than you."
+      },
+      {
+        pole: "scaled",
+        game: "Final Fantasy VIII",
+        year: 1999,
+        how: "Enemies raise their level to the party's average, plus or minus a random modifier, so fights track the party's strength."
+      }
+    ],
+    tags: {
+      genres: [
+        "rpg",
+        "sandbox"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "pre2000",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://store.steampowered.com/app/233860/",
+        note: "Kenshi: absolutely no level-scaling, the world does not level up with you"
+      },
+      {
+        url: "https://jegged.com/Games/Final-Fantasy-VIII/Tips-and-Tricks/Character-Enemy-Leveling.html",
+        note: "Final Fantasy VIII: enemies match the party's average level with a random modifier"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.prog.cap.grimdawn-antimatterdimensions",
+    axis: "prog.cap",
+    options: [
+      {
+        pole: "cap",
+        game: "Grim Dawn",
+        year: 2016,
+        how: "Character level stops at a hard cap, raised to 100 by the Ashes of Malmouth expansion, with Devotion capped at 55."
+      },
+      {
+        pole: "endless",
+        game: "Antimatter Dimensions",
+        year: 2016,
+        how: "Reaching Infinity unlocks a currency and further prestige layers; past Infinity, the game says, it has only just begun."
+      }
+    ],
+    tags: {
+      genres: [
+        "rpg",
+        "action",
+        "idle"
+      ],
+      platforms: [
+        "pc",
+        "console",
+        "web",
+        "mobile"
+      ],
+      era: "2010s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://store.steampowered.com/app/642280/",
+        note: "Grim Dawn: Ashes of Malmouth raises the level cap to 100 and Devotion cap to 55"
+      },
+      {
+        url: "https://store.steampowered.com/app/1399720/",
+        note: "Antimatter Dimensions: layers of prestige, after Infinity the game has just begun"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.prog.cap.papermario-realmgrinder",
+    axis: "prog.cap",
+    options: [
+      {
+        pole: "cap",
+        game: "Paper Mario",
+        year: 2e3,
+        how: "Mario's level stops at 27, and weak enemies give fewer Star Points as he levels until they give none."
+      },
+      {
+        pole: "endless",
+        game: "Realm Grinder",
+        year: 2017,
+        how: "The realm earns gold even offline, and reincarnations restart it with new systems unlocked, so growth runs for months."
+      }
+    ],
+    tags: {
+      genres: [
+        "rpg",
+        "idle"
+      ],
+      platforms: [
+        "console",
+        "pc",
+        "mobile"
+      ],
+      era: "2000s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://www.mariowiki.com/Level_up",
+        note: "Paper Mario: maximum level 27; Star Points from enemies decrease as Mario levels"
+      },
+      {
+        url: "https://store.steampowered.com/app/610080/",
+        note: "Realm Grinder: earns wealth while offline, reincarnations and months of content"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.prog.respec.vampiresurvivors-papermariottyd",
+    axis: "prog.respec",
+    options: [
+      {
+        pole: "free",
+        game: "Vampire Survivors",
+        year: 2022,
+        how: "PowerUps bought with gold can all be refunded for the gold spent, then bought again in a new mix before the next run."
+      },
+      {
+        pole: "permanent",
+        game: "Paper Mario: The Thousand-Year Door",
+        year: 2004,
+        how: "At each level-up Mario must boost HP, FP or BP, and there is no way to take the pick back, so badge-heavy or tanky builds stick."
+      }
+    ],
+    tags: {
+      genres: [
+        "action",
+        "rpg"
+      ],
+      platforms: [
+        "pc",
+        "console",
+        "mobile"
+      ],
+      era: "2000s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://vampire.survivors.wiki/w/PowerUps",
+        note: "Vampire Survivors: refunding PowerUps returns the gold to reset them"
+      },
+      {
+        url: "https://www.mariowiki.com/Level_up",
+        note: "Paper Mario: The Thousand-Year Door: at each level up Mario must choose HP, FP or BP to boost"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
   }
 ];
 
@@ -78805,632 +84110,288 @@ var puzzle_default = [
     id: "cmp.puzzle.teaching.thewitness-portal2-babaisyou",
     axis: "puzzle.teaching",
     options: [
-      {
-        pole: "wordless",
-        game: "The Witness",
-        year: 2016,
-        how: "No text: simple panel sequences teach each line-puzzle rule before combining them."
-      },
-      {
-        pole: "explicit",
-        game: "Portal 2",
-        year: 2011,
-        how: "GLaDOS and Wheatley narrate test chambers, and early rooms introduce each tool step by step."
-      },
-      {
-        pole: "wordless",
-        game: "Baba Is You",
-        year: 2019,
-        how: "Rules are pushable word blocks; levels teach by letting players rearrange them, with no tutorial."
-      }
+      { pole: "wordless", game: "The Witness", year: 2016, how: "No text: simple panel sequences teach each line-puzzle rule before combining them." },
+      { pole: "explicit", game: "Portal 2", year: 2011, how: "GLaDOS and Wheatley narrate test chambers, and early rooms introduce each tool step by step." },
+      { pole: "wordless", game: "Baba Is You", year: 2019, how: "Rules are pushable word blocks; levels teach by letting players rearrange them, with no tutorial." }
     ],
-    tags: {
-      genres: [
-        "puzzle"
-      ],
-      platforms: [
-        "pc",
-        "console",
-        "mobile"
-      ],
-      era: "2010s",
-      indie: true
-    },
+    tags: { genres: ["puzzle"], platforms: ["pc", "console", "mobile"], era: "2010s", indie: true },
     sources: [
-      {
-        url: "https://pcgamer.com/the-witness-review",
-        note: "The Witness: review: no exposition; panels wordlessly teach each rule"
-      },
-      {
-        url: "https://store.steampowered.com/app/620/",
-        note: "Portal 2: Steam: April 2011; GLaDOS guides the player through test chambers with new puzzle elements; Wheatley and step-by-step intro not stated"
-      },
-      {
-        url: "https://store.steampowered.com/app/736260/",
-        note: "Baba Is You: Steam: March 2019; rules are present as blocks you can interact with; no-tutorial point not stated"
-      }
+      { url: "https://pcgamer.com/the-witness-review", note: "The Witness: review: no exposition; panels wordlessly teach each rule" },
+      { url: "https://store.steampowered.com/app/620/", note: "Portal 2: Steam: April 2011; GLaDOS guides the player through test chambers with new puzzle elements; Wheatley and step-by-step intro not stated" },
+      { url: "https://store.steampowered.com/app/736260/", note: "Baba Is You: Steam: March 2019; rules are present as blocks you can interact with; no-tutorial point not stated" }
     ],
-    verification: {
-      status: "verified",
-      checkedAt: "2026-11-23",
-      by: "seed"
-    }
+    verification: { status: "verified", checkedAt: "2026-11-23", by: "seed" }
   },
   {
     id: "cmp.puzzle.teaching.spacechem-stephenssausageroll",
     axis: "puzzle.teaching",
     options: [
-      {
-        pole: "explicit",
-        game: "SpaceChem",
-        year: 2011,
-        how: "Early reactors come with written instructions that introduce each new command before later puzzles combine them."
-      },
-      {
-        pole: "wordless",
-        game: "Stephen's Sausage Roll",
-        year: 2016,
-        how: "No tutorial or text; the rules of rolling sausages are learned by trying."
-      }
+      { pole: "explicit", game: "SpaceChem", year: 2011, how: "An in-game tutorial walks through each new instruction or reactor type when it first appears, before later puzzles combine them." },
+      { pole: "wordless", game: "Stephen's Sausage Roll", year: 2016, how: "Beyond a short note on movement controls nothing explains the rules; each area's levels teach them through small twists." }
     ],
-    tags: {
-      genres: [
-        "puzzle"
-      ],
-      platforms: [
-        "pc"
-      ],
-      era: "2010s",
-      indie: true
-    },
+    tags: { genres: ["puzzle"], platforms: ["pc"], era: "2010s", indie: true },
     sources: [
-      {
-        url: "https://store.steampowered.com/app/92800/",
-        note: "SpaceChem: official page"
-      },
-      {
-        url: "https://store.steampowered.com/app/353540/",
-        note: "Stephen's Sausage Roll: official page"
-      }
+      { url: "https://jayisgames.com/review/spacechem.php", note: "SpaceChem: in-game tutorial walks you through new gameplay elements as they arise" },
+      { url: "https://www.destructoid.com/reviews/review-stephens-sausage-roll/", note: "Stephen's Sausage Roll: only brief tutorial text covering movement controls, nothing else explains how it works" },
+      { url: "https://www.pcgamer.com/stephens-sausage-roll-is-a-breakfast-that-will-break-you", note: "Stephen's Sausage Roll: unlike most puzzlers it does not start by teaching the rules" }
     ],
-    verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
   },
   {
     id: "cmp.puzzle.teaching.humanresourcemachine-gorogoa",
     axis: "puzzle.teaching",
     options: [
-      {
-        pole: "explicit",
-        game: "Human Resource Machine",
-        year: 2015,
-        how: "The boss explains each new command and the task in text before each level."
-      },
-      {
-        pole: "wordless",
-        game: "Gorogoa",
-        year: 2017,
-        how: "No words; panel-combining rules are discovered by moving illustrated tiles."
-      }
+      { pole: "explicit", game: "Human Resource Machine", year: 2015, how: "The boss explains each new command and the task in text before each level." },
+      { pole: "wordless", game: "Gorogoa", year: 2017, how: "No words; panel-combining rules are discovered by moving illustrated tiles." }
     ],
-    tags: {
-      genres: [
-        "puzzle"
-      ],
-      platforms: [
-        "pc",
-        "mobile",
-        "console"
-      ],
-      era: "2010s",
-      indie: true
-    },
+    tags: { genres: ["puzzle"], platforms: ["pc", "mobile", "console"], era: "2010s", indie: true },
     sources: [
-      {
-        url: "https://store.steampowered.com/app/375820/",
-        note: "Human Resource Machine: Steam: Oct 2015; in each level your boss gives you a job to automate; per-command explanation not stated"
-      },
-      {
-        url: "https://store.steampowered.com/app/557600/",
-        note: "Gorogoa: Steam: Dec 2017; illustrated panels arranged and combined to solve puzzles; wordlessness not stated"
-      }
+      { url: "https://store.steampowered.com/app/375820/", note: "Human Resource Machine: Steam: Oct 2015; in each level your boss gives you a job to automate; per-command explanation not stated" },
+      { url: "https://store.steampowered.com/app/557600/", note: "Gorogoa: Steam: Dec 2017; illustrated panels arranged and combined to solve puzzles; wordlessness not stated" }
     ],
-    verification: {
-      status: "verified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
   },
   {
-    id: "cmp.puzzle.teaching.monumentvalley-cuttherope",
+    id: "cmp.puzzle.teaching.monumentvalley-layton",
     axis: "puzzle.teaching",
     options: [
-      {
-        pole: "wordless",
-        game: "Monument Valley",
-        year: 2014,
-        how: "Minimal words; rotating and sliding architecture is learned by touching it."
-      },
-      {
-        pole: "explicit",
-        game: "Cut the Rope",
-        year: 2010,
-        how: "Drawn hints and early levels show exactly how each new object works."
-      }
+      { pole: "wordless", game: "Monument Valley", year: 2014, how: "No tutorial text: you learn that turning cranks and sliding architecture joins impossible paths by touching it in the first level." },
+      { pole: "explicit", game: "Professor Layton and the Curious Village", year: 2007, how: "Every puzzle opens with written rules and a question; up to three hints per puzzle can be bought with hint coins found in the town." }
     ],
-    tags: {
-      genres: [
-        "puzzle"
-      ],
-      platforms: [
-        "mobile"
-      ],
-      era: "2010s",
-      indie: true
-    },
+    tags: { genres: ["puzzle", "narrative"], platforms: ["mobile", "handheld", "pc"], era: "2000s", indie: true },
     sources: [
-      {
-        url: "https://www.monumentvalleygame.com/",
-        note: "Monument Valley: official page"
-      },
-      {
-        url: "https://www.cuttherope.net/",
-        note: "Cut the Rope: official page"
-      }
+      { url: "https://www.macstories.net/reviews/monument-valley-review/", note: "Monument Valley: implements perspective concepts without needing a tutorial" },
+      { url: "https://www.gamezebo.com/reviews/monument-valley-review/", note: "Monument Valley: turning cranks or sliding pieces of the architecture directly" },
+      { url: "https://www.gamespot.com/reviews/professor-layton-and-the-curious-village-review/1900-6186070/", note: "Professor Layton and the Curious Village: up to three hints per puzzle bought with hint coins" },
+      { url: "https://www.gamesradar.com/professor-layton-and-the-curious-village-review/", note: "Professor Layton and the Curious Village: self-contained written puzzles and hint coin system" }
     ],
-    verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
   },
   {
     id: "cmp.puzzle.teaching.patricksparabox-worldofgoo",
     axis: "puzzle.teaching",
     options: [
-      {
-        pole: "wordless",
-        game: "Patrick's Parabox",
-        year: 2022,
-        how: "Over 350 hand-crafted puzzles each add one new idea, so the recursion rules are taught by level design rather than text."
-      },
-      {
-        pole: "explicit",
-        game: "World of Goo",
-        year: 2008,
-        how: "Signs left by the Sign Painter in levels introduce new goo types and drop hints."
-      }
+      { pole: "wordless", game: "Patrick's Parabox", year: 2022, how: "Over 350 hand-crafted puzzles each add one new idea, so the recursion rules are taught by level design rather than text." },
+      { pole: "explicit", game: "World of Goo", year: 2008, how: "Signs left by the Sign Painter in levels introduce new goo types and drop hints." }
     ],
-    tags: {
-      genres: [
-        "puzzle"
-      ],
-      platforms: [
-        "pc",
-        "console",
-        "mobile"
-      ],
-      era: "2000s",
-      indie: true
-    },
+    tags: { genres: ["puzzle"], platforms: ["pc", "console", "mobile"], era: "2000s", indie: true },
     sources: [
-      {
-        url: "https://www.nintendo.com/us/store/products/patricks-parabox-switch/",
-        note: "Patrick's Parabox: each puzzle contains a new idea; hand-crafted puzzles designed to guide you"
-      },
-      {
-        url: "https://www.gog.com/en/game/world_of_goo",
-        note: "World of Goo: The Sign Painter feature"
-      }
+      { url: "https://www.nintendo.com/us/store/products/patricks-parabox-switch/", note: "Patrick's Parabox: each puzzle contains a new idea; hand-crafted puzzles designed to guide you" },
+      { url: "https://www.gog.com/en/game/world_of_goo", note: "World of Goo: The Sign Painter feature" }
     ],
-    verification: {
-      status: "verified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
   },
   {
-    id: "cmp.puzzle.solutions.opusmagnum-snakebird",
+    id: "cmp.puzzle.solutions.opusmagnum-theroom",
     axis: "puzzle.solutions",
     options: [
-      {
-        pole: "open",
-        game: "Opus Magnum",
-        year: 2017,
-        how: "Any machine that produces the product counts; histograms compare cost, cycles and area."
-      },
-      {
-        pole: "single",
-        game: "Snakebird",
-        year: 2015,
-        how: "Tight levels with one intended route for the snakes to reach the exit."
-      }
+      { pole: "open", game: "Opus Magnum", year: 2017, how: "Any machine that makes the product is accepted; histograms then compare its cost, cycles and area against other players' machines." },
+      { pole: "single", game: "The Room", year: 2012, how: "Each puzzle box opens by undoing a set series of locks, one box at a time, revealing the next box inside." }
     ],
-    tags: {
-      genres: [
-        "puzzle"
-      ],
-      platforms: [
-        "pc",
-        "mobile"
-      ],
-      era: "2010s",
-      indie: true
-    },
+    tags: { genres: ["puzzle"], platforms: ["pc", "mobile", "console"], era: "2010s", indie: true },
     sources: [
-      {
-        url: "https://www.gog.com/en/game/opus_magnum",
-        note: "Opus Magnum: GOG: 2017; compete to build simplest, fastest, most compact solutions; review names cost, cycles and area"
-      },
-      {
-        url: "https://store.steampowered.com/app/357300/",
-        note: "Snakebird: official page"
-      }
+      { url: "https://www.gog.com/en/game/opus_magnum", note: "Opus Magnum: build the simplest, fastest or most compact solutions; cost, cycles and area" },
+      { url: "https://www.pcgamer.com/perfectly-solving-opus-magnums-puzzles-is-impossible-but-thats-ok", note: "Opus Magnum: the game never demands an efficient solution; optimization is up to the player" },
+      { url: "https://www.trustedreviews.com/reviews/the-room-switch", note: "The Room: one puzzle box at a time, each opened by undoing a series of locks" }
     ],
-    verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
   },
   {
-    id: "cmp.puzzle.solutions.spacechem-stephenssausageroll",
+    id: "cmp.puzzle.solutions.spacechem-layton",
     axis: "puzzle.solutions",
     options: [
-      {
-        pole: "open",
-        game: "SpaceChem",
-        year: 2011,
-        how: "Players design reactors any way that works, then compare cycles and symbols."
-      },
-      {
-        pole: "single",
-        game: "Stephen's Sausage Roll",
-        year: 2016,
-        how: "Each level has a precise answer with little room for alternatives."
-      }
+      { pole: "open", game: "SpaceChem", year: 2011, how: "Reactors can be laid out any way that works; afterwards histograms rank your cycles, reactors and symbols against everyone else's." },
+      { pole: "single", game: "Professor Layton and the Curious Village", year: 2007, how: "Each puzzle is a riddle with one correct answer to enter; wrong answers lower the picarats it is worth." }
     ],
-    tags: {
-      genres: [
-        "puzzle"
-      ],
-      platforms: [
-        "pc"
-      ],
-      era: "2010s",
-      indie: true
-    },
+    tags: { genres: ["puzzle", "narrative"], platforms: ["pc", "handheld", "mobile"], era: "2000s", indie: true },
     sources: [
-      {
-        url: "https://store.steampowered.com/app/92800/",
-        note: "SpaceChem: Steam: March 2011; construct factories and streamline designs to meet quotas; cycle/symbol stats not stated"
-      },
-      {
-        url: "https://store.steampowered.com/app/353540/",
-        note: "Stephen's Sausage Roll: official page"
-      }
+      { url: "https://www.pcgamer.com/spacechem-review/", note: "SpaceChem: review of the reactor-design puzzler and its optimization replay value" },
+      { url: "https://store.steampowered.com/app/92800/", note: "SpaceChem: construct factories and streamline designs" },
+      { url: "https://www.gamespot.com/reviews/professor-layton-and-the-curious-village-review/1900-6186070/", note: "Professor Layton and the Curious Village: answer-based puzzles with picarat rewards and hint coins" }
     ],
-    verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
   },
   {
     id: "cmp.puzzle.solutions.scribblenautsunlimited-talosprinciple",
     axis: "puzzle.solutions",
     options: [
-      {
-        pole: "open",
-        game: "Scribblenauts Unlimited",
-        year: 2012,
-        how: "Summon any object you can think of by typing it; any object that meets the goal solves the puzzle."
-      },
-      {
-        pole: "single",
-        game: "The Talos Principle",
-        year: 2014,
-        how: "Each sigil room is built around one intended combination of jammers, connectors and boxes."
-      }
+      { pole: "open", game: "Scribblenauts Unlimited", year: 2012, how: "Summon any object you can think of by typing it; any object that meets the goal solves the puzzle." },
+      { pole: "single", game: "The Talos Principle", year: 2014, how: "Each sigil room is built around one intended combination of jammers, connectors and boxes." }
     ],
-    tags: {
-      genres: [
-        "puzzle"
-      ],
-      platforms: [
-        "pc",
-        "handheld",
-        "console"
-      ],
-      era: "2010s",
-      indie: false
-    },
+    tags: { genres: ["puzzle"], platforms: ["pc", "handheld", "console"], era: "2010s", indie: false },
     sources: [
-      {
-        url: "https://store.steampowered.com/app/218680/",
-        note: "Scribblenauts Unlimited: solve puzzles by summoning any object you can think of"
-      },
-      {
-        url: "https://store.steampowered.com/app/257510/",
-        note: "The Talos Principle: official page"
-      }
+      { url: "https://store.steampowered.com/app/218680/", note: "Scribblenauts Unlimited: solve puzzles by summoning any object you can think of" },
+      { url: "https://store.steampowered.com/app/257510/", note: "The Talos Principle: official page" }
     ],
-    verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "unverified", checkedAt: "2026-11-23", by: "claude-code" }
   },
   {
     id: "cmp.puzzle.solutions.polybridge-talosprinciple",
     axis: "puzzle.solutions",
     options: [
-      {
-        pole: "open",
-        game: "Poly Bridge",
-        year: 2016,
-        how: "Build any bridge within budget that survives the vehicles crossing."
-      },
-      {
-        pole: "single",
-        game: "The Talos Principle",
-        year: 2014,
-        how: "Rooms are designed around one intended solution to earn each sigil."
-      }
+      { pole: "open", game: "Poly Bridge", year: 2016, how: "Build any bridge within budget that survives the vehicles crossing." },
+      { pole: "single", game: "The Talos Principle", year: 2014, how: "Rooms are designed around one intended solution to earn each sigil." }
     ],
-    tags: {
-      genres: [
-        "puzzle",
-        "simulation"
-      ],
-      platforms: [
-        "pc",
-        "mobile",
-        "console"
-      ],
-      era: "2010s",
-      indie: true
-    },
+    tags: { genres: ["puzzle", "simulation"], platforms: ["pc", "mobile", "console"], era: "2010s", indie: true },
     sources: [
-      {
-        url: "https://store.steampowered.com/app/367450/",
-        note: "Poly Bridge: Steam: July 2016; physics bridge-building puzzles with restricted resources, cars to jumps; open solutions implied not stated"
-      },
-      {
-        url: "https://store.steampowered.com/app/257510/",
-        note: "The Talos Principle: official page"
-      }
+      { url: "https://store.steampowered.com/app/367450/", note: "Poly Bridge: Steam: July 2016; physics bridge-building puzzles with restricted resources, cars to jumps; open solutions implied not stated" },
+      { url: "https://store.steampowered.com/app/257510/", note: "The Talos Principle: official page" }
     ],
-    verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "unverified", checkedAt: "2026-11-23", by: "claude-code" }
   },
   {
     id: "cmp.puzzle.solutions.humanresourcemachine-gorogoa",
     axis: "puzzle.solutions",
     options: [
-      {
-        pole: "open",
-        game: "Human Resource Machine",
-        year: 2015,
-        how: "Any program that produces the right output passes; extra size and speed challenges reward optimizing."
-      },
-      {
-        pole: "single",
-        game: "Gorogoa",
-        year: 2017,
-        how: "Puzzles are solved by arranging and combining illustrated panels in the one way their images connect."
-      }
+      { pole: "open", game: "Human Resource Machine", year: 2015, how: "Any program that produces the right output passes; extra size and speed challenges reward optimizing." },
+      { pole: "single", game: "Gorogoa", year: 2017, how: "Puzzles are solved by arranging and combining illustrated panels in the one way their images connect." }
     ],
-    tags: {
-      genres: [
-        "puzzle"
-      ],
-      platforms: [
-        "pc",
-        "mobile",
-        "console"
-      ],
-      era: "2010s",
-      indie: true
-    },
+    tags: { genres: ["puzzle"], platforms: ["pc", "mobile", "console"], era: "2010s", indie: true },
     sources: [
-      {
-        url: "https://www.gog.com/en/game/human_resource_machine",
-        note: "Human Resource Machine: optional optimization challenges for program size and execution speed"
-      },
-      {
-        url: "https://www.gog.com/en/game/gorogoa",
-        note: "Gorogoa: illustrated panels that players arrange and combine to solve puzzles"
-      }
+      { url: "https://www.gog.com/en/game/human_resource_machine", note: "Human Resource Machine: optional optimization challenges for program size and execution speed" },
+      { url: "https://www.gog.com/en/game/gorogoa", note: "Gorogoa: illustrated panels that players arrange and combine to solve puzzles" }
     ],
-    verification: {
-      status: "verified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
   },
   {
     id: "cmp.puzzle.solutions.opusmagnum-7thguest",
     axis: "puzzle.solutions",
     options: [
-      {
-        pole: "open",
-        game: "Opus Magnum",
-        year: 2017,
-        how: "Any machine that makes the product counts, and players compare cost, cycles and area against everyone else."
-      },
-      {
-        pole: "single",
-        game: "The 7th Guest",
-        year: 1993,
-        how: "Logic puzzles in a haunted house, each with a fixed answer."
-      }
+      { pole: "open", game: "Opus Magnum", year: 2017, how: "Any machine that makes the product counts, and players compare cost, cycles and area against everyone else." },
+      { pole: "single", game: "The 7th Guest", year: 1993, how: "Logic puzzles in a haunted house, each with a fixed answer." }
     ],
-    tags: {
-      genres: [
-        "puzzle"
-      ],
-      platforms: [
-        "pc"
-      ],
-      era: "pre2000",
-      indie: true
-    },
+    tags: { genres: ["puzzle"], platforms: ["pc"], era: "pre2000", indie: true },
     sources: [
-      {
-        url: "https://www.gog.com/en/game/opus_magnum",
-        note: "Opus Magnum: build the simplest, fastest or most compact solution; cost, cycles and area"
-      },
-      {
-        url: "https://www.gog.com/en/game/the_7th_guest",
-        note: "The 7th Guest: GOG: puzzles in a fully explorable haunted mansion; original early 1990s (1993 quote, 1994 award); fixed answers not explicit"
-      }
+      { url: "https://www.gog.com/en/game/opus_magnum", note: "Opus Magnum: build the simplest, fastest or most compact solution; cost, cycles and area" },
+      { url: "https://www.gog.com/en/game/the_7th_guest", note: "The 7th Guest: GOG: puzzles in a fully explorable haunted mansion; original early 1990s (1993 quote, 1994 award); fixed answers not explicit" }
     ],
-    verification: {
-      status: "verified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
   },
   {
     id: "cmp.puzzle.solutions.crayonphysics-cuttherope",
     axis: "puzzle.solutions",
     options: [
-      {
-        pole: "open",
-        game: "Crayon Physics Deluxe",
-        year: 2009,
-        how: "Drawings turn into real physics objects, so any shape you draw that pushes the ball to the star solves the level."
-      },
-      {
-        pole: "single",
-        game: "Cut the Rope",
-        year: 2010,
-        how: "Each level's ropes, bubbles and air cushions are placed by design; you solve it by working out how to use those fixed objects."
-      }
+      { pole: "open", game: "Crayon Physics Deluxe", year: 2009, how: "Drawings turn into real physics objects, so any shape you draw that pushes the ball to the star solves the level." },
+      { pole: "single", game: "Cut the Rope", year: 2010, how: "Each level's ropes, bubbles and air cushions are placed by design; you solve it by working out how to use those fixed objects." }
     ],
-    tags: {
-      genres: [
-        "puzzle"
-      ],
-      platforms: [
-        "pc",
-        "mobile"
-      ],
-      era: "2000s",
-      indie: true
-    },
+    tags: { genres: ["puzzle"], platforms: ["pc", "mobile"], era: "2000s", indie: true },
     sources: [
-      {
-        url: "http://www.crayonphysics.com/",
-        note: "Crayon Physics Deluxe: drawings become physical objects; solve puzzles with creative use of physics"
-      },
-      {
-        url: "https://www.cuttherope.net/",
-        note: "Cut the Rope: cut the ropes and use the objects in each level (bubbles, air cushions, spikes) to shape the path"
-      }
+      { url: "http://www.crayonphysics.com/", note: "Crayon Physics Deluxe: drawings become physical objects; solve puzzles with creative use of physics" },
+      { url: "https://www.cuttherope.net/", note: "Cut the Rope: cut the ropes and use the objects in each level (bubbles, air cushions, spikes) to shape the path" }
     ],
-    verification: {
-      status: "verified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
   },
   {
     id: "cmp.puzzle.teaching.shenzhenio-thewitness",
     axis: "puzzle.teaching",
     options: [
-      {
-        pole: "explicit",
-        game: "Shenzhen I/O",
-        year: 2016,
-        how: "An included manual of over 30 pages of datasheets and reference guides explains every component and instruction."
-      },
-      {
-        pole: "wordless",
-        game: "The Witness",
-        year: 2016,
-        how: "Beyond a few control prompts there is no text; sequences of panels teach each symbol's rule."
-      }
+      { pole: "explicit", game: "Shenzhen I/O", year: 2016, how: "An included manual of over 30 pages of datasheets and reference guides explains every component and instruction." },
+      { pole: "wordless", game: "The Witness", year: 2016, how: "Beyond a few control prompts there is no text; sequences of panels teach each symbol's rule." }
     ],
-    tags: {
-      genres: [
-        "puzzle"
-      ],
-      platforms: [
-        "pc",
-        "console",
-        "mobile"
-      ],
-      era: "2010s",
-      indie: true
-    },
+    tags: { genres: ["puzzle"], platforms: ["pc", "console", "mobile"], era: "2010s", indie: true },
     sources: [
-      {
-        url: "https://www.gog.com/en/game/shenzhen_io",
-        note: "Shenzhen I/O: included manual with over 30 pages of datasheets, reference guides and diagrams"
-      },
-      {
-        url: "https://www.pcgamer.com/the-witness-review/",
-        note: "The Witness: beyond a couple of text prompts for controls there is no exposition; the game teaches through puzzles"
-      }
+      { url: "https://www.gog.com/en/game/shenzhen_io", note: "Shenzhen I/O: included manual with over 30 pages of datasheets, reference guides and diagrams" },
+      { url: "https://www.pcgamer.com/the-witness-review/", note: "The Witness: beyond a couple of text prompts for controls there is no exposition; the game teaches through puzzles" }
     ],
-    verification: {
-      status: "verified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
   },
   {
     id: "cmp.puzzle.solutions.infinifactory-7thguest",
     axis: "puzzle.solutions",
     options: [
-      {
-        pole: "open",
-        game: "Infinifactory",
-        year: 2015,
-        how: "Build factories from blocks in any layout that assembles the product, then compare your solution on histograms."
-      },
-      {
-        pole: "single",
-        game: "The 7th Guest",
-        year: 1993,
-        how: "Each room holds a fixed logic puzzle, such as the bishops chess puzzle, with one answer to find."
-      }
+      { pole: "open", game: "Infinifactory", year: 2015, how: "Build factories from blocks in any layout that assembles the product, then compare your solution on histograms." },
+      { pole: "single", game: "The 7th Guest", year: 1993, how: "Each room holds a fixed logic puzzle, such as the bishops chess puzzle, with one answer to find." }
     ],
-    tags: {
-      genres: [
-        "puzzle",
-        "horror"
-      ],
-      platforms: [
-        "pc",
-        "mobile"
-      ],
-      era: "pre2000",
-      indie: true
-    },
+    tags: { genres: ["puzzle", "horror"], platforms: ["pc", "mobile"], era: "pre2000", indie: true },
     sources: [
-      {
-        url: "https://www.zachtronics.com/infinifactory/",
-        note: "Infinifactory: optimize your solutions and compare them on histograms"
-      },
-      {
-        url: "https://www.gog.com/en/game/the_7th_guest",
-        note: "The 7th Guest: Stauf's mansion of puzzles to solve, including the Bishops puzzle"
-      }
+      { url: "https://www.zachtronics.com/infinifactory/", note: "Infinifactory: optimize your solutions and compare them on histograms" },
+      { url: "https://www.gog.com/en/game/the_7th_guest", note: "The 7th Guest: Stauf's mansion of puzzles to solve, including the Bishops puzzle" }
     ],
-    verification: {
-      status: "verified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
+  },
+  {
+    id: "cmp.puzzle.structure.animalwell-patricksparabox",
+    axis: "puzzle.structure",
+    options: [
+      { pole: "world", game: "Animal Well", year: 2024, how: "One dense, interconnected labyrinth explored in any order, with puzzles and secrets hidden throughout its rooms." },
+      { pole: "levels", game: "Patrick's Parabox", year: 2022, how: "Over 350 hand-crafted puzzles taken one at a time, each built around a single new idea with no filler." }
+    ],
+    tags: { genres: ["puzzle", "platformer"], platforms: ["pc", "console", "mobile"], era: "2020s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/813230/", note: "Animal Well: dense interconnected labyrinth, nonlinear, puzzle box world with secrets" },
+      { url: "https://store.steampowered.com/app/1260520/", note: "Patrick's Parabox: over 350 hand-crafted puzzles, each contains a new idea" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.puzzle.structure.tunic-cosmicexpress",
+    axis: "puzzle.structure",
+    options: [
+      { pole: "world", game: "Tunic", year: 2022, how: "Secret puzzles sit in an intricately connected world, and the manual pages you find there are the hints." },
+      { pole: "levels", game: "Cosmic Express", year: 2017, how: "Hundreds of levels, each a tiny space station where you lay one train track route and then move on." }
+    ],
+    tags: { genres: ["puzzle", "action"], platforms: ["pc", "console", "mobile"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/553420/", note: "Tunic: intricately connected world, secret puzzles, collect missing manual pages with hints" },
+      { url: "https://store.steampowered.com/app/583270/", note: "Cosmic Express: hundreds of levels laying track across tiny space stations" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.puzzle.structure.amonstersexpedition-unpacking",
+    axis: "puzzle.structure",
+    options: [
+      { pole: "world", game: "A Monster's Expedition", year: 2020, how: "An open world of hundreds of islands; pushing logs over builds the paths between them, and stuck players just walk elsewhere." },
+      { pole: "levels", game: "Unpacking", year: 2021, how: "Eight separate house moves, each a self-contained space to fill, from a single bedroom to a whole house." }
+    ],
+    tags: { genres: ["puzzle", "narrative"], platforms: ["pc", "console", "mobile"], era: "2020s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/1052990/", note: "A Monster's Expedition: open world puzzle adventure, hundreds of islands, push trees to make paths" },
+      { url: "https://store.steampowered.com/app/1135690/", note: "Unpacking: eight house moves, from a single bedroom to an entire house" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.puzzle.structure.fez-babaisyou",
+    axis: "puzzle.structure",
+    options: [
+      { pole: "world", game: "Fez", year: 2012, how: "An open-ended world full of secrets and puzzles, explored by rotating 3D structures between four 2D views." },
+      { pole: "levels", game: "Baba Is You", year: 2019, how: "Over 200 levels, each a separate screen whose rules are blocks you push to rewrite." }
+    ],
+    tags: { genres: ["puzzle", "platformer"], platforms: ["pc", "console", "mobile"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/224760/", note: "Fez: open-ended world full of secrets, puzzles; 4 distinct 2D perspectives" },
+      { url: "https://store.steampowered.com/app/736260/", note: "Baba Is You: over 200 levels; rules present as blocks in every level" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.puzzle.structure.myst-snakebird",
+    axis: "puzzle.structure",
+    options: [
+      { pole: "world", game: "Myst", year: 1993, how: "Puzzles are part of an island and the linked Ages you travel to, solved by exploring and noticing clues in the places." },
+      { pole: "levels", game: "Snakebird", year: 2015, how: "Over fifty separate levels picked from a world map, grouped into zones with their own themed puzzles." }
+    ],
+    tags: { genres: ["puzzle", "narrative"], platforms: ["pc", "console", "mobile", "vr"], era: "pre2000", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/1255560/", note: "Myst: explore an island and the Ages, unravel puzzles; original from 1993" },
+      { url: "https://store.steampowered.com/app/357300/", note: "Snakebird: over fifty levels, non-linear world map, zones with themed puzzles" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.puzzle.structure.outerwilds-superliminal",
+    axis: "puzzle.structure",
+    options: [
+      { pole: "world", game: "Outer Wilds", year: 2019, how: "A solar system to roam in a time loop: the puzzles are hidden locations and alien writing, solved by what you learn." },
+      { pole: "levels", game: "Superliminal", year: 2019, how: "A sequence of separate dream levels, each scored in Challenge Mode on time, grabs and jumps." }
+    ],
+    tags: { genres: ["puzzle", "narrative"], platforms: ["pc", "console"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/753640/", note: "Outer Wilds: hidden locations that change with time, decipher alien writing, time loop" },
+      { url: "https://store.steampowered.com/app/1049410/", note: "Superliminal: Challenge Mode scores per level on time, grabs and jumps" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
   }
 ];
 
@@ -79583,11 +84544,768 @@ var racing_default = [
       { url: "https://www.playstation.com/en-us/games/gran-turismo-7/", note: "Gran Turismo 7: the Real Driving Simulator, 420+ cars to buy, tune and race" }
     ],
     verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
+  },
+  {
+    id: "cmp.race.format.forzahorizon5-gtsport",
+    axis: "race.format",
+    options: [
+      { pole: "open", game: "Forza Horizon 5", year: 2021, how: "Races start from festival outposts across an open Mexico map; driving between events is half the game." },
+      { pole: "circuit", game: "Gran Turismo Sport", year: 2017, how: "Every race is laps on a closed track, from real circuits to GT originals, mostly in ranked Sport mode." }
+    ],
+    tags: { genres: ["racing"], platforms: ["pc", "console"], era: "2010s", indie: false },
+    sources: [
+      { url: "https://www.pcgamer.com/forza-horizon-5-review/", note: "Forza Horizon 5: open world Mexico, circuit and point-to-point races, festival outposts" },
+      { url: "https://www.gran-turismo.com/au/products/gtsport/tracklist/", note: "Gran Turismo Sport: official track list of real and original circuits" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.race.format.burnoutparadise-wreckfest",
+    axis: "race.format",
+    options: [
+      { pole: "open", game: "Burnout Paradise", year: 2008, how: "Stop at any traffic light to start a race to one of eight finish points, by any route through the city." },
+      { pole: "circuit", game: "Wreckfest", year: 2018, how: "Laps on closed tracks, some with crossovers and oncoming traffic, plus derby arenas." }
+    ],
+    tags: { genres: ["racing"], platforms: ["pc", "console"], era: "2000s", indie: false },
+    sources: [
+      { url: "https://www.gamespot.com/reviews/burnout-paradise-review/1900-6185049/", note: "Burnout Paradise: open city races to fixed finish points by any route" },
+      { url: "https://www.trustedreviews.com/Burnout-Paradise-review", note: "Burnout Paradise: race to one of eight finish points using any route" },
+      { url: "https://store.steampowered.com/app/228380/", note: "Wreckfest: circuits, courses with intersections and oncoming traffic, derby arenas" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.race.format.outrun-daytonausa",
+    axis: "race.format",
+    options: [
+      { pole: "open", game: "Out Run", year: 1986, how: "A point-to-point road trip: the road forks at the end of each stage, giving five possible final destinations." },
+      { pole: "circuit", game: "Daytona USA", year: 1993, how: "Three courses, Beginner, Advanced and Expert, each raced for a fixed number of laps." }
+    ],
+    tags: { genres: ["racing"], platforms: ["console"], era: "pre2000", indie: false },
+    sources: [
+      { url: "https://www.giantbomb.com/games/3030-11260/", note: "Out Run: forking stages, 25 route variants across five stages" },
+      { url: "https://www.giantbomb.com/games/3030-22135/", note: "Daytona USA: Beginner, Advanced and Expert courses raced over laps" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.race.format.artofrally-acc",
+    axis: "race.format",
+    options: [
+      { pole: "open", game: "art of rally", year: 2020, how: "Point-to-point rally stages across Finland, Sardinia, Norway, Japan and more; one run, against the clock." },
+      { pole: "circuit", game: "Assetto Corsa Competizione", year: 2019, how: "Laser-scanned official GT World Challenge circuits, raced as sprints, endurance races and the Spa 24 Hours." }
+    ],
+    tags: { genres: ["racing"], platforms: ["pc", "console"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/550320/", note: "art of rally: rally stages from Finland to Sardinia, Norway, Japan, Germany, Kenya and Indonesia" },
+      { url: "https://store.steampowered.com/app/805550/", note: "Assetto Corsa Competizione: laser-scanned official circuits; Sprint, Endurance and Spa 24 Hours" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.race.format.slipstream-circuitsuperstars",
+    axis: "race.format",
+    options: [
+      { pole: "open", game: "Slipstream", year: 2018, how: "Grand Tour is a road trip where forks decide the next stage, with rivals to beat along the way." },
+      { pole: "circuit", game: "Circuit Superstars", year: 2021, how: "32 top-down tracks raced in laps, where tyre wear, fuel and pit strategy decide results." }
+    ],
+    tags: { genres: ["racing"], platforms: ["pc", "console"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://www.gog.com/en/game/slipstream", note: "Slipstream: Grand Tour road trip with branching paths and rivals" },
+      { url: "https://store.steampowered.com/app/1097130/", note: "Circuit Superstars: 32 tracks, lap times, tire degradation and pit stop strategy" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.race.format.midnightclub2-granturismo7",
+    axis: "race.format",
+    options: [
+      { pole: "open", game: "Midnight Club II", year: 2003, how: "Checkpoints across Los Angeles, Paris and Tokyo; any street, alley or shortcut that reaches them counts." },
+      { pole: "circuit", game: "Gran Turismo 7", year: 2022, how: "37 tracks with 110 layouts, real circuits and GT originals, all raced as laps on closed courses." }
+    ],
+    tags: { genres: ["racing"], platforms: ["pc", "console"], era: "2000s", indie: false },
+    sources: [
+      { url: "https://store.steampowered.com/app/12160/", note: "Midnight Club II: drive anywhere; use whatever routes and shortcuts to hit checkpoints" },
+      { url: "https://www.playstation.com/en-us/games/gran-turismo-7/", note: "Gran Turismo 7: 37 tracks with 110 layouts" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.race.tuning.nfsu2-burnout3",
+    axis: "race.tuning",
+    options: [
+      { pole: "garage", game: "Need for Speed: Underground 2", year: 2004, how: "Buy performance parts, then fine-tune on the dyno, which reports 0-60, power, torque and top speed." },
+      { pole: "drive", game: "Burnout 3: Takedown", year: 2004, how: "New, faster cars arrive by earning World Tour medals; you pick one and race, no garage." }
+    ],
+    tags: { genres: ["racing"], platforms: ["console", "pc"], era: "2000s", indie: false },
+    sources: [
+      { url: "https://nfs.fandom.com/wiki/Need_for_Speed:_Underground_2/Performance_Tuning", note: "Need for Speed: Underground 2: performance shops, fine-tuning and dyno runs" },
+      { url: "https://giantbomb.com/wiki/Games/Burnout_3_Takedown", note: "Burnout 3: Takedown: new and faster cars unlocked by earning World Tour medals" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.race.tuning.granturismo7-outrun2",
+    axis: "race.tuning",
+    options: [
+      { pole: "garage", game: "Gran Turismo 7", year: 2022, how: "A buy, tune and race campaign: hundreds of cars to collect, upgrade and set up in your own garage." },
+      { pole: "drive", game: "OutRun 2", year: 2003, how: "Pick one of eight licensed Ferraris and go; the cars differ mainly in speed." }
+    ],
+    tags: { genres: ["racing"], platforms: ["console", "pc"], era: "2000s", indie: false },
+    sources: [
+      { url: "https://www.playstation.com/en-us/games/gran-turismo-7/", note: "Gran Turismo 7: collect, tune, race and customize hundreds of cars" },
+      { url: "https://segaretro.org/OutRun_2", note: "OutRun 2: 8 selectable Ferrari vehicles" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.race.tuning.dirtrally2-artofrally",
+    axis: "race.tuning",
+    options: [
+      { pole: "garage", game: "DiRT Rally 2.0", year: 2019, how: "Tune each car to the conditions and your style, buy upgrade parts, and set it up to limit wear." },
+      { pole: "drive", game: "art of rally", year: 2020, how: "Choose a car by era, from 60s classics to Group B and Group S; the skill is driving it, not setting it up." }
+    ],
+    tags: { genres: ["racing"], platforms: ["pc", "console"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/690790/", note: "DiRT Rally 2.0: tune your vehicle, upgrade parts, wear and tear" },
+      { url: "https://store.steampowered.com/app/550320/", note: "art of rally: cars from the 60s to the 80s, Group B, Group S and Group A" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.race.tuning.forzahorizon5-trackmania",
+    axis: "race.tuning",
+    options: [
+      { pole: "garage", game: "Forza Horizon 5", year: 2021, how: "Upgrade parts to a target PI class, then tune nine slider categories from tyres to gearing." },
+      { pole: "drive", game: "Trackmania (2020)", year: 2020, how: "Launched with one Stadium car for everyone; track surfaces, not upgrades, change how it handles." }
+    ],
+    tags: { genres: ["racing"], platforms: ["pc", "console"], era: "2020s", indie: false },
+    sources: [
+      { url: "https://www.windowscentral.com/forza-horizon-5-tuning-guide", note: "Forza Horizon 5: Upgrades and Tuning, nine tuning categories, PI classes" },
+      { url: "https://nadeo.fandom.com/wiki/Stadium_Car", note: "Trackmania (2020): the Stadium car; later cars added from 2023" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.race.tuning.wreckfest-inertialdrift",
+    axis: "race.tuning",
+    options: [
+      { pole: "garage", game: "Wreckfest", year: 2018, how: "Bolt on armor that adds weight or engine parts like camshafts, building a tank or a fragile rocket." },
+      { pole: "drive", game: "Inertial Drift", year: 2020, how: "16 cars, each a totally different beast to master with twin-stick drift controls." }
+    ],
+    tags: { genres: ["racing"], platforms: ["pc", "console"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/228380/", note: "Wreckfest: armor that adds weight, engine performance parts" },
+      { url: "https://store.steampowered.com/app/1184480/", note: "Inertial Drift: 16 cars with unique characteristics, twin-stick handling" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.race.tuning.tokyoxtremeracer-circuitsuperstars",
+    axis: "race.tuning",
+    options: [
+      { pole: "garage", game: "Tokyo Xtreme Racer", year: 2025, how: "Licensed parts and detailed settings build your machine before expressway battles." },
+      { pole: "drive", game: "Circuit Superstars", year: 2021, how: "12 vehicles with their own handling; unlocks are liveries and helmets, so racecraft and pit calls decide." }
+    ],
+    tags: { genres: ["racing"], platforms: ["pc", "console"], era: "2020s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/2634950/", note: "Tokyo Xtreme Racer: performance tuning, detailed settings, licensed aero parts" },
+      { url: "https://store.steampowered.com/app/1097130/", note: "Circuit Superstars: 12 vehicles with own handling; cosmetic customization" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
   }
 ];
 
 // src/data/comparisons/relationships.json
-var relationships_default = [];
+var relationships_default = [
+  {
+    id: "cmp.social.model.coralisland-masseffect2",
+    axis: "social.model",
+    options: [
+      {
+        pole: "meters",
+        game: "Coral Island",
+        year: 2023,
+        how: "Gifts and good items fill a heart meter with each villager; dating opens at 8 hearts with a Locket, marriage at 10 with a ring."
+      },
+      {
+        pole: "arcs",
+        game: "Mass Effect 2",
+        year: 2010,
+        how: "Each squadmate has an authored loyalty mission; finishing it, and the choices inside it, decides whether they are loyal."
+      }
+    ],
+    tags: { genres: ["simulation", "rpg", "shooter"], platforms: ["pc", "console"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://primagames.com/gaming/how-to-get-married-in-coral-island", note: "Coral Island: hearts from gifts, 8 hearts and Locket to date, 10 hearts to propose" },
+      { url: "https://www.gamespot.com/articles/coral-island-romance-options-and-their-favorite-gifts/1100-6519216/", note: "Coral Island: romance candidates and favorite gifts" },
+      { url: "https://www.gamesradar.com/mass-effect-2-loyalty-guide", note: "Mass Effect 2: loyalty missions, some can be failed by choices" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.social.model.sims2-witcher3",
+    axis: "social.model",
+    options: [
+      {
+        pole: "meters",
+        game: "The Sims 2",
+        year: 2004,
+        how: "Every interaction moves a daily and a lifetime relationship score; daily scores decay, and romance needs a high lifetime score."
+      },
+      {
+        pole: "arcs",
+        game: "The Witcher 3: Wild Hunt",
+        year: 2015,
+        how: "Romance with Yennefer or Triss runs through authored quest scenes and a few key dialogue choices; courting both leaves Geralt alone."
+      }
+    ],
+    tags: { genres: ["simulation", "rpg"], platforms: ["pc", "console"], era: "2000s", indie: false },
+    sources: [
+      { url: "https://strategywiki.org/wiki/The_Sims_2/Social_Interactions", note: "The Sims 2: daily and lifetime relationship scores, daily decay" },
+      { url: "https://www.pcgamer.com/the-witcher-3-romances/", note: "The Witcher 3: romance options and how they are unlocked" },
+      { url: "https://www.gamesradar.com/witcher-3-romance-yennefer-triss-keira-shani-syanna", note: "The Witcher 3: committing to one partner, both leads to ending alone" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.social.model.portia-citizensleeper",
+    axis: "social.model",
+    options: [
+      {
+        pole: "meters",
+        game: "My Time at Portia",
+        year: 2019,
+        how: "Chatting, requests, gifts and dates raise a relationship level with each townsperson, from stranger up to friend and partner."
+      },
+      {
+        pole: "arcs",
+        game: "Citizen Sleeper",
+        year: 2022,
+        how: "People like Sabine and Lem have written arcs that advance through the drives you choose to follow, not a friendship score."
+      }
+    ],
+    tags: { genres: ["simulation", "rpg", "narrative"], platforms: ["pc", "console"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/666140/", note: "My Time at Portia: make friends, complete requests, exchange gifts, go on dates" },
+      { url: "https://store.steampowered.com/app/1578650/", note: "Citizen Sleeper: follow drives not quests, characters with their own histories" },
+      { url: "https://www.destructoid.com/reviews/citizen-sleeper-review-pc-steam-game-pass/", note: "Citizen Sleeper: Sabine, Lem and Ankhita arcs across stories" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.social.model.animalcrossing-dreamdaddy",
+    axis: "social.model",
+    options: [
+      {
+        pole: "meters",
+        game: "Animal Crossing",
+        year: 2001,
+        how: "Each villager keeps a hidden friendship number that letters and attached gifts raise, with wrapped gifts counting extra."
+      },
+      {
+        pole: "arcs",
+        game: "Dream Daddy: A Dad Dating Simulator",
+        year: 2017,
+        how: "Each of seven dads has an authored date path with choices, mini games and several endings of its own."
+      }
+    ],
+    tags: { genres: ["simulation", "narrative"], platforms: ["console", "pc"], era: "2000s", indie: true },
+    sources: [
+      { url: "https://nookipedia.com/wiki/Friendship", note: "Animal Crossing: hidden friendship scale, letters and wrapped gifts raise it" },
+      { url: "https://store.steampowered.com/app/654880/", note: "Dream Daddy: date paths, multiple endings per Dad" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.social.model.sunhaven-coffeetalk",
+    axis: "social.model",
+    options: [
+      {
+        pole: "meters",
+        game: "Sun Haven",
+        year: 2023,
+        how: "Gifts, dialogue, quests and dates build relationships with 23 marriage candidates, and the spouse bond must be kept up after."
+      },
+      {
+        pole: "arcs",
+        game: "Coffee Talk",
+        year: 2020,
+        how: "Each regular's story is written in advance and branches by the drinks you serve, not by dialogue picks; no affinity score."
+      }
+    ],
+    tags: { genres: ["simulation", "rpg", "narrative"], platforms: ["pc", "console"], era: "2020s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/1432860/", note: "Sun Haven: marriage candidates through gifts, dialogue, events, quests, dates" },
+      { url: "https://store.steampowered.com/app/914800/", note: "Coffee Talk: branches determined by how you serve customers, not dialogue options" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.social.model.baldursgate3-hatofulboyfriend",
+    axis: "social.model",
+    options: [
+      {
+        pole: "meters",
+        game: "Baldur's Gate 3",
+        year: 2023,
+        how: "Each companion holds an approval number that choices nudge by 1, 5 or 10; romance needs enough of it, and -50 makes them leave."
+      },
+      {
+        pole: "arcs",
+        game: "Hatoful Boyfriend",
+        year: 2011,
+        how: "A visual novel: who you spend time with between classes picks a suitor's written route and its ending."
+      }
+    ],
+    tags: { genres: ["rpg", "narrative"], platforms: ["pc", "console"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://bg3.wiki/wiki/Approval", note: "Baldur's Gate 3: approval values, romance thresholds, leaving at -50" },
+      { url: "https://store.steampowered.com/app/310080/", note: "Hatoful Boyfriend: visual novel dating sim, spend time with suitors between classes, endings" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.social.romance.acnh-coralisland",
+    axis: "social.romance",
+    options: [
+      {
+        pole: "none",
+        game: "Animal Crossing: New Horizons",
+        year: 2020,
+        how: "Friendship points from daily talks, gifts and favors unlock catchphrase requests and framed photos; villagers never date you."
+      },
+      {
+        pole: "romance",
+        game: "Coral Island",
+        year: 2023,
+        how: "Marriage candidates can be dated with a Locket at 8 hearts and wed with a ring at 10, after their final heart events."
+      }
+    ],
+    tags: { genres: ["simulation"], platforms: ["console", "pc"], era: "2020s", indie: true },
+    sources: [
+      { url: "https://nookipedia.com/wiki/Friendship", note: "Animal Crossing: New Horizons: friendship points and their unlocks, no romance" },
+      { url: "https://primagames.com/gaming/how-to-get-married-in-coral-island", note: "Coral Island: Locket to date, ring to marry" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.social.romance.xenoblade-feawakening",
+    axis: "social.romance",
+    options: [
+      {
+        pole: "none",
+        game: "Xenoblade Chronicles",
+        year: 2010,
+        how: "Affinity between party members rises in battle and with gifts, unlocking Heart-to-Hearts and skill links, all as friendship."
+      },
+      {
+        pole: "romance",
+        game: "Fire Emblem Awakening",
+        year: 2012,
+        how: "Pairs that fight together raise supports up to S rank, where they marry and some later bring a child unit into the army."
+      }
+    ],
+    tags: { genres: ["rpg", "strategy"], platforms: ["console", "handheld"], era: "2010s", indie: false },
+    sources: [
+      { url: "https://www.imore.com/xenoblade-chronicles-definitive-edition-affinity-guide", note: "Xenoblade Chronicles: affinity, Heart-to-Hearts and skill links" },
+      { url: "https://fireemblemwiki.org/wiki/Support", note: "Fire Emblem Awakening: S supports lead to child units" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.social.romance.ooblets-portia",
+    axis: "social.romance",
+    options: [
+      {
+        pole: "none",
+        game: "Ooblets",
+        year: 2022,
+        how: "Friendship with townies grows by talking daily and filling their item requests; the developers left romance out on purpose."
+      },
+      {
+        pole: "romance",
+        game: "My Time at Portia",
+        year: 2019,
+        how: "Gifts and dates raise relationships until a townsperson can become your partner, so romance runs on top of friendship."
+      }
+    ],
+    tags: { genres: ["simulation"], platforms: ["pc", "console"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://www.gamepressure.com/newsroom/can-you-romance-in-ooblets-answered/ze60ce", note: "Ooblets: no romance, friendship from requests and daily talks" },
+      { url: "https://www.siliconera.com/ooblets-friendships-can-happen-rather-easily/", note: "Ooblets: friendship mechanics" },
+      { url: "https://store.steampowered.com/app/666140/", note: "My Time at Portia: exchange gifts, go on dates, romance" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.social.romance.dreamlightvalley-runefactory4",
+    axis: "social.romance",
+    options: [
+      {
+        pole: "none",
+        game: "Disney Dreamlight Valley",
+        year: 2023,
+        how: "Each character has ten friendship levels raised by talks, three favorite gifts a day and hangouts; nobody can be dated."
+      },
+      {
+        pole: "romance",
+        game: "Rune Factory 4",
+        year: 2012,
+        how: "Townsfolk become friends or more than friends; marriage candidates can be courted and wed alongside farming and dungeons."
+      }
+    ],
+    tags: { genres: ["simulation", "rpg"], platforms: ["console", "pc", "handheld"], era: "2010s", indie: false },
+    sources: [
+      { url: "https://www.gamespot.com/articles/disney-dreamlight-valley-friendship-guide-how-to-level-up-quickly/1100-6508169/", note: "Disney Dreamlight Valley: friendship levels, favorite gifts" },
+      { url: "https://twinfinite.net/guides/is-there-romance-in-disney-dreamlight-valley-answered/", note: "Disney Dreamlight Valley: no romance with NPCs" },
+      { url: "https://store.steampowered.com/app/1580240/", note: "Rune Factory 4 Special: friends or more than friends, marriage candidates" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.social.romance.animalcrossing-sims2",
+    axis: "social.romance",
+    options: [
+      {
+        pole: "none",
+        game: "Animal Crossing",
+        year: 2001,
+        how: "Villagers like or dislike you on a hidden scale fed by letters and gifts, and may move away; there is no dating at all."
+      },
+      {
+        pole: "romance",
+        game: "The Sims 2",
+        year: 2004,
+        how: "Romantic interactions need a high lifetime relationship score, and most actions that raise lifetime score are romantic ones."
+      }
+    ],
+    tags: { genres: ["simulation"], platforms: ["console", "pc"], era: "2000s", indie: false },
+    sources: [
+      { url: "https://nookipedia.com/wiki/Friendship", note: "Animal Crossing: hidden friendship scale, positive is friendship, negative dislike" },
+      { url: "https://nookipedia.com/wiki/Moving", note: "Animal Crossing: villagers move in and out" },
+      { url: "https://strategywiki.org/wiki/The_Sims_2/Social_Interactions", note: "The Sims 2: lifetime score and romantic interactions" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.social.romance.cozygrove-faefarm",
+    axis: "social.romance",
+    options: [
+      {
+        pole: "none",
+        game: "Cozy Grove",
+        year: 2021,
+        how: "You befriend ghost bears through daily quests, and rising friendship reveals each bear's past; the bonds are purely friendly."
+      },
+      {
+        pole: "romance",
+        game: "Fae Farm",
+        year: 2023,
+        how: "Friendships with Azoria's residents can turn into romance through dates, ending in a wedding at Town Hall."
+      }
+    ],
+    tags: { genres: ["simulation"], platforms: ["pc", "console", "mobile"], era: "2020s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/1458100/", note: "Cozy Grove: befriend spirits, synced to real world time" },
+      { url: "https://www.cubed3.com/games/reviews/nintendo-switch/cozy-grove", note: "Cozy Grove: friendship levels reveal each bear's past" },
+      { url: "https://store.steampowered.com/app/2230110/", note: "Fae Farm: romance through dates, marriage at Town Hall" }
+    ],
+    verification: { status: "unverified", checkedAt: "2026-12-13", by: "claude-code" },
+    note: "Cozy Grove lacking romance was not confirmed by a source this session."
+  },
+  {
+    id: "cmp.social.payoff.witcher3-feawakening",
+    axis: "social.payoff",
+    options: [
+      {
+        pole: "story",
+        game: "The Witcher 3: Wild Hunt",
+        year: 2015,
+        how: "The romance pays off in the epilogue: commit to Yennefer and you retire together, commit to Triss and you settle in Kovir."
+      },
+      {
+        pole: "mechanical",
+        game: "Fire Emblem Awakening",
+        year: 2012,
+        how: "Support rank with paired and adjacent allies adds hit, avoid, crit and crit avoid, so friendships are a combat stat."
+      }
+    ],
+    tags: { genres: ["rpg", "strategy"], platforms: ["pc", "console", "handheld"], era: "2010s", indie: false },
+    sources: [
+      { url: "https://www.gamesradar.com/witcher-3-romance-yennefer-triss-keira-shani-syanna", note: "The Witcher 3: romance decides the epilogue partner" },
+      { url: "https://fireemblemwiki.org/wiki/Support", note: "Fire Emblem Awakening: supports boost hit, avoid, crit and crit avoid" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.social.payoff.dreamdaddy-blazingblade",
+    axis: "social.payoff",
+    options: [
+      {
+        pole: "story",
+        game: "Dream Daddy: A Dad Dating Simulator",
+        year: 2017,
+        how: "Dates pay off in story only: your choices on each dad's path decide which of his endings you see."
+      },
+      {
+        pole: "mechanical",
+        game: "Fire Emblem: The Blazing Blade",
+        year: 2003,
+        how: "Ranked supports between two units take effect within three spaces in battle, so who you pair up changes the fight."
+      }
+    ],
+    tags: { genres: ["narrative", "strategy", "rpg"], platforms: ["pc", "console", "handheld"], era: "2000s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/654880/", note: "Dream Daddy: multiple endings per Dad" },
+      { url: "https://fireemblemwiki.org/wiki/Support", note: "Fire Emblem: The Blazing Blade: ranked two-way supports active within three spaces" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.social.payoff.monsterprom-xenoblade",
+    axis: "social.payoff",
+    options: [
+      {
+        pole: "story",
+        game: "Monster Prom",
+        year: 2018,
+        how: "Every choice serves one question: does your crush say yes before prom, which picks the ending scene you get."
+      },
+      {
+        pole: "mechanical",
+        game: "Xenoblade Chronicles",
+        year: 2010,
+        how: "Higher affinity between two party members opens more Skill Links, letting them share skills with each other."
+      }
+    ],
+    tags: { genres: ["narrative", "party", "rpg"], platforms: ["pc", "console", "handheld"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/743450/", note: "Monster Prom: 3 weeks to get a date to prom, lovers and losers" },
+      { url: "https://www.imore.com/xenoblade-chronicles-definitive-edition-affinity-guide", note: "Xenoblade Chronicles: affinity unlocks Skill Links" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.social.payoff.coffeetalk-feengage",
+    axis: "social.payoff",
+    options: [
+      {
+        pole: "story",
+        game: "Coffee Talk",
+        year: 2020,
+        how: "Serving the right drinks pays off only in how each customer's story turns out, such as the elf and succubus love story."
+      },
+      {
+        pole: "mechanical",
+        game: "Fire Emblem Engage",
+        year: 2023,
+        how: "Bond level with an Emblem raises stat bonuses and sync skills and lets the unit spend SP to inherit that Emblem's skills."
+      }
+    ],
+    tags: { genres: ["narrative", "strategy", "rpg"], platforms: ["pc", "console"], era: "2020s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/914800/", note: "Coffee Talk: branching stories decided by how you serve customers" },
+      { url: "https://fireemblemwiki.org/wiki/Bond_level", note: "Fire Emblem Engage: bond level gives stat bonuses, sync skills, skill inheritance" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.social.payoff.masseffect2-arknights",
+    axis: "social.payoff",
+    options: [
+      {
+        pole: "story",
+        game: "Mass Effect 2",
+        year: 2010,
+        how: "Earning a squadmate's loyalty pays off in the suicide mission: loyal crew are far likelier to survive the finale."
+      },
+      {
+        pole: "mechanical",
+        game: "Arknights",
+        year: 2019,
+        how: "Each operator's Trust meter rises from clears and base duty and grants HP and ATK bonuses, maxing out at 100 percent."
+      }
+    ],
+    tags: { genres: ["rpg", "shooter", "strategy"], platforms: ["pc", "console", "mobile"], era: "2010s", indie: false },
+    sources: [
+      { url: "https://www.gamesradar.com/mass-effect-2-loyalty-guide", note: "Mass Effect 2: loyalty raises survival odds in the Suicide Mission" },
+      { url: "https://www.rpgsite.net/feature/11118-mass-effect-2-suicide-mission-choices-how-to-make-sure-everyone-lives-to-get-the-best-ending", note: "Mass Effect 2: non-loyal squadmates die first" },
+      { url: "https://arknights.wiki.gg/wiki/Trust", note: "Arknights: Trust raised by operations and RIIC, gives attribute bonuses" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.social.payoff.baldursgate3-ooblets",
+    axis: "social.payoff",
+    options: [
+      {
+        pole: "story",
+        game: "Baldur's Gate 3",
+        year: 2023,
+        how: "High approval opens romance and some personal quest outcomes, while very low approval makes a companion walk out."
+      },
+      {
+        pole: "mechanical",
+        game: "Ooblets",
+        year: 2022,
+        how: "Friendship ranks pay out stickers, seeds, clothing, furniture and ooblet accessories instead of romance or story scenes."
+      }
+    ],
+    tags: { genres: ["rpg", "simulation"], platforms: ["pc", "console"], era: "2020s", indie: true },
+    sources: [
+      { url: "https://bg3.wiki/wiki/Approval", note: "Baldur's Gate 3: approval gates romance and personal quest outcomes" },
+      { url: "https://www.gamepressure.com/newsroom/can-you-romance-in-ooblets-answered/ze60ce", note: "Ooblets: friendship rank rewards, no romance" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.social.time.dreamlightvalley-persona3reload",
+    axis: "social.time",
+    options: [
+      {
+        pole: "free",
+        game: "Disney Dreamlight Valley",
+        year: 2023,
+        how: "Any villager can be chatted with, gifted or taken along any day, so you raise every friendship at your own pace."
+      },
+      {
+        pole: "scarce",
+        game: "Persona 3 Reload",
+        year: 2024,
+        how: "Each day is a slot you spend on one activity, so forging a bond with one character means not seeing the others that day."
+      }
+    ],
+    tags: { genres: ["simulation", "rpg"], platforms: ["pc", "console", "handheld"], era: "2020s", indie: false },
+    sources: [
+      { url: "https://www.gamespot.com/articles/disney-dreamlight-valley-friendship-guide-how-to-level-up-quickly/1100-6508169/", note: "Disney Dreamlight Valley: daily talks, gifts and hangouts raise friendship" },
+      { url: "https://store.steampowered.com/app/2161700/", note: "Persona 3 Reload: choose how to spend each day, forging bonds" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.social.time.acnh-monsterprom",
+    axis: "social.time",
+    options: [
+      {
+        pole: "free",
+        game: "Animal Crossing: New Horizons",
+        year: 2020,
+        how: "Every villager can be greeted and gifted each day with no deadline; friendship just accrues while you play."
+      },
+      {
+        pole: "scarce",
+        game: "Monster Prom",
+        year: 2018,
+        how: "Only 3 weeks of turns before prom, shared with rival players, so every hangout spent on one crush is lost for the others."
+      }
+    ],
+    tags: { genres: ["simulation", "narrative", "party"], platforms: ["console", "pc"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://nookipedia.com/wiki/Friendship", note: "Animal Crossing: New Horizons: daily talk and gifts raise friendship" },
+      { url: "https://store.steampowered.com/app/743450/", note: "Monster Prom: 3 weeks before prom, one to four competing players" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.social.time.fieldsofmistria-threehouses",
+    axis: "social.time",
+    options: [
+      {
+        pole: "free",
+        game: "Fields of Mistria",
+        year: 2024,
+        how: "Twelve marriage candidates live in town alongside your farming, mining and fishing; you court whoever you like whenever."
+      },
+      {
+        pole: "scarce",
+        game: "Fire Emblem: Three Houses",
+        year: 2019,
+        how: "Each chapter is a calendar month of teaching weekdays; only weekends let you roam, share meals and talk to students."
+      }
+    ],
+    tags: { genres: ["simulation", "strategy", "rpg"], platforms: ["pc", "console"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/2142790/", note: "Fields of Mistria: 12 marriage candidates, farm, fish, mine and craft" },
+      { url: "https://fireemblemwiki.org/wiki/Fire_Emblem:_Three_Houses", note: "Fire Emblem: Three Houses: monthly calendar, weekdays teaching, weekends free time" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.social.time.sunhaven-citizensleeper",
+    axis: "social.time",
+    options: [
+      {
+        pole: "free",
+        game: "Sun Haven",
+        year: 2023,
+        how: "Candidates across four towns can be gifted, talked to and dated as you please; nothing on a clock closes a relationship."
+      },
+      {
+        pole: "scarce",
+        game: "Citizen Sleeper",
+        year: 2022,
+        how: "Each cycle gives a few dice to spend; helping one person means another's clock ticks on, and some clocks run out."
+      }
+    ],
+    tags: { genres: ["simulation", "rpg", "narrative"], platforms: ["pc", "console"], era: "2020s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/1432860/", note: "Sun Haven: 23 marriage candidates across four towns, gifts, dialogue, dates" },
+      { url: "https://store.steampowered.com/app/1578650/", note: "Citizen Sleeper: dice assigned each cycle, clocks tick toward danger" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.social.time.faefarm-persona4golden",
+    axis: "social.time",
+    options: [
+      {
+        pole: "free",
+        game: "Fae Farm",
+        year: 2023,
+        how: "Residents of Azoria can be befriended and dated any day alongside farming; no calendar forces a choice of who to see."
+      },
+      {
+        pole: "scarce",
+        game: "Persona 4 Golden",
+        year: 2012,
+        how: "After school and evening slots on a fixed calendar limit how many Social Links you can rank up before the year ends."
+      }
+    ],
+    tags: { genres: ["simulation", "rpg"], platforms: ["pc", "console", "handheld"], era: "2010s", indie: false },
+    sources: [
+      { url: "https://store.steampowered.com/app/2230110/", note: "Fae Farm: friendships, dates and marriage" },
+      { url: "https://store.steampowered.com/app/1113000/", note: "Persona 4 Golden: bonds with friends over the school year" }
+    ],
+    verification: { status: "unverified", checkedAt: "2026-12-13", by: "claude-code" },
+    note: "Persona 4 Golden time slots were not confirmed by a reachable source this session."
+  },
+  {
+    id: "cmp.social.time.spirittea-danganronpa",
+    axis: "social.time",
+    options: [
+      {
+        pole: "free",
+        game: "Spirittea",
+        year: 2023,
+        how: "Townspeople keep their own schedules and hobbies, and you can befriend any of them on any day around bathhouse work."
+      },
+      {
+        pole: "scarce",
+        game: "Danganronpa: Trigger Happy Havoc",
+        year: 2010,
+        how: "Free Time periods between cases allow only a few hangouts, so you choose which classmates to learn about before trials."
+      }
+    ],
+    tags: { genres: ["simulation", "narrative"], platforms: ["pc", "console", "handheld"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/1931010/", note: "Spirittea: making friends with townspeople who keep their own schedules" },
+      { url: "https://store.steampowered.com/app/413410/", note: "Danganronpa: talk to classmates between cases" }
+    ],
+    verification: { status: "unverified", checkedAt: "2026-12-13", by: "claude-code" },
+    note: "Danganronpa Free Time limits were not confirmed by a reachable source this session."
+  }
+];
 
 // src/data/comparisons/rhythm.json
 var rhythm_default = [
@@ -79814,6 +85532,174 @@ var rhythm_default = [
       { url: "https://www.nintendo.com/us/store/products/no-straight-roads-switch/", note: "No Straight Roads: action adventure with rhythm-infused third-person combat against musical megastars" }
     ],
     verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
+  },
+  {
+    id: "cmp.rhythm.input.donkeykonga-groovecoaster",
+    axis: "rhythm.input",
+    options: [
+      { pole: "body", game: "Donkey Konga", year: 2003, how: "Played on the DK Bongos: hit the left or right drum and clap, which the bongos detect, to match each note." },
+      { pole: "standard", game: "Groove Coaster", year: 2018, how: "Time inputs on keyboard or gamepad, with a single-handed Casual mode and a two-handed Arcade mode." }
+    ],
+    tags: { genres: ["rhythm"], platforms: ["pc", "console"], era: "2000s", indie: false },
+    sources: [
+      { url: "https://www.mariowiki.com/Donkey_Konga", note: "Donkey Konga: DK Bongos left and right pads plus clapping, or a standard controller" },
+      { url: "https://store.steampowered.com/app/744060/", note: "Groove Coaster: keyboard and controller compatible, single-handed Casual or two-handed Arcade mode" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.rhythm.input.ddrmariomix-djmaxrespectv",
+    axis: "rhythm.input",
+    options: [
+      { pole: "body", game: "Dance Dance Revolution: Mario Mix", year: 2005, how: "A dance mat plugs into the GameCube; you step on the arrows as they reach the step zone." },
+      { pole: "standard", game: "DJMAX RESPECT V", year: 2020, how: "Notes fall down lanes that you hit on a keyboard or controller across more than 150 tracks." }
+    ],
+    tags: { genres: ["rhythm"], platforms: ["pc", "console"], era: "2000s", indie: false },
+    sources: [
+      { url: "https://www.mariowiki.com/Dance_Dance_Revolution:_Mario_Mix", note: "Dance Dance Revolution: Mario Mix: dance mat plugs into a controller socket, step on arrows" },
+      { url: "https://store.steampowered.com/app/960170/", note: "DJMAX RESPECT V: keyboard and controller support, more than 150 unique tracks" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.rhythm.input.synthriders-adanceoffireandice",
+    axis: "rhythm.input",
+    options: [
+      { pole: "body", game: "Synth Riders", year: 2019, how: "Standing VR with motion controllers: catch notes, ride rails and dodge obstacles while freestyle dancing." },
+      { pole: "standard", game: "A Dance of Fire and Ice", year: 2019, how: "One button: press on every beat to swing two orbiting planets along a winding path." }
+    ],
+    tags: { genres: ["rhythm"], platforms: ["pc", "vr", "mobile"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/885000/", note: "Synth Riders: catch notes, ride rails and dodge obstacles, motion controllers, played standing" },
+      { url: "https://store.steampowered.com/app/977950/", note: "A Dance of Fire and Ice: press on every beat to move two orbiting planets in a line" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.rhythm.input.ragnarock-sixtargate",
+    axis: "rhythm.input",
+    options: [
+      { pole: "body", game: "Ragnarock", year: 2021, how: "In VR you grab two hammers and pound drums in time to the music to drive your viking ship." },
+      { pole: "standard", game: "Sixtar Gate: STARTRAIL", year: 2024, how: "A keyboard rhythm game where gates open and close with the song, changing how many lanes you watch." }
+    ],
+    tags: { genres: ["rhythm"], platforms: ["pc", "vr"], era: "2020s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/1345820/", note: "Ragnarock: grab your hammers and pound the drums, VR, lead your viking ship" },
+      { url: "https://store.steampowered.com/app/1802720/", note: "Sixtar Gate: STARTRAIL: a rhythm game for keyboard, gates change the amount of lanes" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.rhythm.input.rocksmith2014-melodysescape2",
+    axis: "rhythm.input",
+    options: [
+      { pole: "body", game: "Rocksmith 2014 Edition", year: 2013, how: "Plug a real guitar or bass into your PC with a Real Tone Cable and play actual songs; the game adapts to your skill." },
+      { pole: "standard", game: "Melody's Escape 2", year: 2026, how: "Jump and slide on the beat with button inputs: one button on Relaxing, four on Medium, eight on Intense." }
+    ],
+    tags: { genres: ["rhythm"], platforms: ["pc", "console"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/221680/", note: "Rocksmith 2014: plug any real guitar or bass in with a Real Tone Cable, adapts to your skill" },
+      { url: "https://store.steampowered.com/app/1829470/", note: "Melody's Escape 2: jump on the beat, one, four or eight buttons by difficulty" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.rhythm.input.ohshape-geometrydash",
+    axis: "rhythm.input",
+    options: [
+      { pole: "body", game: "OhShape", year: 2019, how: "VR with your full body: strike poses to pass through wall shapes, punch and dodge on the beat." },
+      { pole: "standard", game: "Geometry Dash", year: 2013, how: "A rhythm-based platformer: tap to jump, fly and flip past spikes in time with the soundtrack." }
+    ],
+    tags: { genres: ["rhythm", "platformer"], platforms: ["vr", "pc", "mobile"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/1098100/", note: "OhShape: dance with your full body to go through, punch and dodge walls following the beat" },
+      { url: "https://store.steampowered.com/app/322170/", note: "Geometry Dash: rhythm-based action platformer, jump, fly and flip through danger" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.rhythm.charts.audiosurf-donkeykonga",
+    axis: "rhythm.charts",
+    options: [
+      { pole: "open", game: "Audiosurf", year: 2008, how: "Ride your music: the shape, speed and mood of each track are generated from whatever song you choose." },
+      { pole: "authored", game: "Donkey Konga", year: 2003, how: "Around thirty covered songs, each with a fixed bongo chart at set difficulties, unlocked in Jungle Jams." }
+    ],
+    tags: { genres: ["rhythm", "racing"], platforms: ["pc", "console"], era: "2000s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/12900/", note: "Audiosurf: ride your music, each ride determined by the song you choose" },
+      { url: "https://www.mariowiki.com/Donkey_Konga", note: "Donkey Konga: around thirty songs with difficulty ratings and unlock costs" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.rhythm.charts.beathazard-djmaxrespectv",
+    axis: "rhythm.charts",
+    options: [
+      { pole: "open", game: "Beat Hazard", year: 2010, how: "A shooter driven by your own music collection: each song's build-ups and lulls set the action and firepower." },
+      { pole: "authored", game: "DJMAX RESPECT V", year: 2020, how: "A curated list of more than 150 tracks, each with its own prepared note charts and paid packs adding more." }
+    ],
+    tags: { genres: ["rhythm", "shooter"], platforms: ["pc", "console"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/49600/", note: "Beat Hazard: music driven shooter using your music collection, mp3 and other formats" },
+      { url: "https://store.steampowered.com/app/960170/", note: "DJMAX RESPECT V: more than 150 unique tracks" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.rhythm.charts.melodysescape2-groovecoaster",
+    axis: "rhythm.charts",
+    options: [
+      { pole: "open", game: "Melody's Escape 2", year: 2026, how: "Works with any music file on your drive: audio analysis turns the song's energy into an obstacle course on its beat." },
+      { pole: "authored", game: "Groove Coaster", year: 2018, how: "A fixed set of 58 songs by game music composers to time inputs to; queue up to 10 favorites in non-stop mode." }
+    ],
+    tags: { genres: ["rhythm"], platforms: ["pc", "console"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/1829470/", note: "Melody's Escape 2: works with any digital music file, levels from audio analysis" },
+      { url: "https://store.steampowered.com/app/744060/", note: "Groove Coaster: 58 songs from game music composers, non-stop mode of up to 10 songs" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.rhythm.charts.stepmania-ddrmariomix",
+    axis: "rhythm.charts",
+    options: [
+      { pole: "open", game: "StepMania", year: 2001, how: "Free open-source dance game whose editor lets players build their own step charts for their own music." },
+      { pole: "authored", game: "Dance Dance Revolution: Mario Mix", year: 2005, how: "Mario remixes and classical arrangements, each with fixed step charts from Easy to Super Hard." }
+    ],
+    tags: { genres: ["rhythm"], platforms: ["pc", "console"], era: "2000s", indie: true },
+    sources: [
+      { url: "https://www.stepmania.com/", note: "StepMania: free open source dance and rhythm game, editor for custom charts for your own music" },
+      { url: "https://www.mariowiki.com/Dance_Dance_Revolution:_Mario_Mix", note: "Dance Dance Revolution: Mario Mix: fixed step chart per song at each difficulty" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.rhythm.charts.audiosurf2-sixtargate",
+    axis: "rhythm.charts",
+    options: [
+      { pole: "open", game: "Audiosurf 2", year: 2015, how: "Use your own music: each ride is built from the song you pick, and the Workshop adds 500-plus player-made modes and skins." },
+      { pole: "authored", game: "Sixtar Gate: STARTRAIL", year: 2024, how: "A fixed list of songs from known artists plus originals, with gates in each chart that open and close with the music." }
+    ],
+    tags: { genres: ["rhythm"], platforms: ["pc"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/235800/", note: "Audiosurf 2: use your own music, ride determined by the song you choose, Workshop mods" },
+      { url: "https://store.steampowered.com/app/1802720/", note: "Sixtar Gate: STARTRAIL: songs from named artists and originals, gates open and close with the song" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.rhythm.charts.beathazard3-deemoreborn",
+    axis: "rhythm.charts",
+    options: [
+      { pole: "open", game: "Beat Hazard 3", year: 2024, how: "Maps your music collection into a galaxy, and its Open Mic mode listens to any source, even streaming services." },
+      { pole: "authored", game: "DEEMO -Reborn-", year: 2020, how: "A story told through a fixed set of 60-plus classic songs that grow a mysterious tree as you play them." }
+    ],
+    tags: { genres: ["rhythm", "shooter", "narrative"], platforms: ["pc", "console", "vr"], era: "2020s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/1493520/", note: "Beat Hazard 3: map your music collection, Open Mic listens to any music source" },
+      { url: "https://store.steampowered.com/app/1282210/", note: "DEEMO -Reborn-: over 60 classic songs, tree that grows when melody is in the air" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
   }
 ];
 
@@ -80015,6 +85901,174 @@ var sports_default = [
       { url: "https://www.nintendo.com/us/store/products/mario-strikers-battle-league-switch/", note: "Mario Strikers: Battle League: 5-on-5 soccer-like sport with no rules, items and Hyper Strikes" }
     ],
     verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
+  },
+  {
+    id: "cmp.sport.control.olliolliworld-supermariostrikers",
+    axis: "sport.control",
+    options: [
+      { pole: "athlete", game: "OlliOlli World", year: 2022, how: "You are one customizable skater: flip, grind and trick your way through Radlandia with tight controls; the run is yours alone." },
+      { pole: "team", game: "Super Mario Strikers", year: 2005, how: "A captain, three sidekicks and a keeper per side; control jumps to whoever receives each pass, and you can swap to any teammate." }
+    ],
+    tags: { genres: ["sports", "platformer"], platforms: ["pc", "console"], era: "2000s", indie: false },
+    sources: [
+      { url: "https://store.steampowered.com/app/1190170/", note: "OlliOlli World: customize your character's looks, tricks and style; super tight controls" },
+      { url: "https://www.mariowiki.com/Super_Mario_Strikers", note: "Super Mario Strikers: the game switches control automatically to the next player when the ball is passed" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.sport.control.lonelymountainsdownhill-mariosportsmix",
+    axis: "sport.control",
+    options: [
+      { pole: "athlete", game: "Lonely Mountains: Downhill", year: 2019, how: "Just you and your bike: one rider picks lines down the mountain, hunting secret shortcuts with tight, responsive controls." },
+      { pole: "team", game: "Mario Sports Mix", year: 2010, how: "Basketball, hockey, volleyball and dodgeball with up to three per side; a button swaps you to whichever CPU teammate the play needs." }
+    ],
+    tags: { genres: ["sports", "racing"], platforms: ["pc", "console"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/711540/", note: "Lonely Mountains: Downhill: just you and your bike, tight and responsive controls, secret shortcuts" },
+      { url: "https://www.mariowiki.com/Mario_Sports_Mix", note: "Mario Sports Mix: swap characters with B or C when teammates are CPU players; max 3 players a team" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.sport.control.sessionskatesim-mariosportssuperstars",
+    axis: "sport.control",
+    options: [
+      { pole: "athlete", game: "Session: Skate Sim", year: 2022, how: "Each stick is one of your skater's feet; you shift weight like on a real board, and challenges earn money for your own gear." },
+      { pole: "team", game: "Mario Sports Superstars", year: 2017, how: "11-a-side soccer and 9-man baseball where a Change Player button hands you the fielder or teammate nearest the action." }
+    ],
+    tags: { genres: ["sports", "simulation"], platforms: ["pc", "console", "handheld"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/861650/", note: "Session: Skate Sim: dual stick controls, each stick represents one of your feet" },
+      { url: "https://www.mariowiki.com/Mario_Sports_Superstars", note: "Mario Sports Superstars: 11 vs 11 soccer with Change Player; baseball defense Choose Player to Control" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.sport.control.undisputed-mariohoops3on3",
+    axis: "sport.control",
+    options: [
+      { pole: "athlete", game: "Undisputed", year: 2024, how: "One boxer from amateur tournaments to undisputed champion: footwork, 60-plus punches and stamina that flattens your feet." },
+      { pole: "team", game: "Mario Hoops 3-on-3", year: 2006, how: "Three per side; press L to take over the teammate closest to the ball, or flick the stylus to pass and switch in that direction." }
+    ],
+    tags: { genres: ["sports", "fighting"], platforms: ["pc", "console", "handheld"], era: "2000s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/1451190/", note: "Undisputed: Career Mode from amateur tournaments to undisputed champion, footwork mechanics, 60+ punches" },
+      { url: "https://www.mariowiki.com/Mario_Hoops_3-on-3", note: "Mario Hoops 3-on-3: pressing L changes control to the player closest to the ball" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.sport.control.descenders-mariostrikersbattleleague",
+    axis: "sport.control",
+    options: [
+      { pole: "athlete", game: "Descenders", year: 2019, how: "You steer every subtle movement of one rider with freestyle bike physics; rep earned on runs unlocks new bikes and gear." },
+      { pole: "team", game: "Mario Strikers: Battle League", year: 2022, how: "Four outfielders plus an automatic goalie; press L or ZL to switch which teammate you control as the play moves." }
+    ],
+    tags: { genres: ["sports", "racing"], platforms: ["pc", "console"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/681280/", note: "Descenders: control every subtle movement of your rider, in-depth physics system, Rep unlocks bikes" },
+      { url: "https://www.mariowiki.com/Mario_Strikers:_Battle_League", note: "Mario Strikers: Battle League: switch characters with L or ZL; four players plus a goalie" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.sport.control.skaterxl-mariostrikerscharged",
+    axis: "sport.control",
+    options: [
+      { pole: "athlete", game: "Skater XL", year: 2020, how: "Each thumbstick drives one foot of your skater; physics-based, with no pre-programmed tricks beyond what your sticks do." },
+      { pole: "team", game: "Mario Strikers Charged", year: 2007, how: "You control whoever has the ball and change player by passing; on defense press A to switch to any of your sidekicks at will." }
+    ],
+    tags: { genres: ["sports", "simulation"], platforms: ["pc", "console"], era: "2000s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/962730/", note: "Skater XL: each thumbstick connected to the corresponding foot, no pre-programmed tricks" },
+      { url: "https://www.mariowiki.com/Mario_Strikers_Charged", note: "Mario Strikers Charged: ball carrier is under your control; without the ball switch characters with A" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.sport.role.footballmanager2024-supermariostrikers",
+    axis: "sport.role",
+    options: [
+      { pole: "manage", game: "Football Manager 2024", year: 2023, how: "You craft tactics, work the transfer market and train players, then watch your plan play out on Matchdays in the match engine." },
+      { pole: "play", game: "Super Mario Strikers", year: 2005, how: "You are on the pitch: pass, tackle and shoot with the captain and sidekicks yourself, charging Super Strikes in real time." }
+    ],
+    tags: { genres: ["sports", "simulation"], platforms: ["pc", "console"], era: "2000s", indie: false },
+    sources: [
+      { url: "https://store.steampowered.com/app/2252570/", note: "Football Manager 2024: craft tactics, master the transfer market, see your tactical vision on Matchdays" },
+      { url: "https://www.mariowiki.com/Super_Mario_Strikers", note: "Super Mario Strikers: passing, captains perform Super Strikes, control follows the ball" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.sport.role.ootp26-mariosuperstarbaseball",
+    axis: "sport.role",
+    options: [
+      { pole: "manage", game: "Out of the Park Baseball 26", year: 2025, how: "You set lineups and pitching staffs, trade and draft, then call the shots from the dugout play by play or sim the season." },
+      { pole: "play", game: "Mario Superstar Baseball", year: 2005, how: "You time charged swings and Star Pitches, steer the pitch path and make diving catches and throws as the fielder." }
+    ],
+    tags: { genres: ["sports", "simulation"], platforms: ["pc", "console"], era: "2000s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/3116890/", note: "Out of the Park Baseball 26: set lineups, pitching staffs, call the shots from the dugout, trade talks" },
+      { url: "https://www.mariowiki.com/Mario_Superstar_Baseball", note: "Mario Superstar Baseball: charged pitches and swings, Star Pitch, diving catch, fielder throws" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.sport.role.franchisehockeymanager10-mariosportsmix",
+    axis: "sport.role",
+    options: [
+      { pole: "manage", game: "Franchise Hockey Manager 10", year: 2023, how: "You run an NHL club's finances, strategy and staff, make trades, sign free agents and draft, building toward a dynasty." },
+      { pole: "play", game: "Mario Sports Mix", year: 2010, how: "3-on-3 hockey on the ice: you skate, pass and shoot yourself, swapping to a CPU teammate with a button press." }
+    ],
+    tags: { genres: ["sports", "simulation"], platforms: ["pc", "console"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/2384610/", note: "Franchise Hockey Manager 10: oversee finances, select strategies, hire staff, make trades, draft" },
+      { url: "https://www.mariowiki.com/Mario_Sports_Mix", note: "Mario Sports Mix: hockey matches 3-on-3, swap characters with B or C" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.sport.role.frontofficefootball8-mutantfootballleague",
+    axis: "sport.role",
+    options: [
+      { pole: "manage", game: "Front Office Football Eight", year: 2016, how: "A text-based sim: as general manager you trade, negotiate contracts and draft, set game plans and depth charts, even call plays." },
+      { pole: "play", game: "Mutant Football League", year: 2017, how: "You take the field in 7-on-7 arcade football with skeletal and ghoulish teams, controlling All-Stars through the Mayhem Bowl." }
+    ],
+    tags: { genres: ["sports", "simulation"], platforms: ["pc", "console"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/547900/", note: "Front Office Football Eight: text-based sim, you play general manager, trades, contracts, draft, call plays" },
+      { url: "https://store.steampowered.com/app/529520/", note: "Mutant Football League: deep strategic 7-on-7 gameplay, 18 teams, season to the Mayhem Bowl" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.sport.role.procyclingmanager2024-descenders",
+    axis: "sport.role",
+    options: [
+      { pole: "manage", game: "Pro Cycling Manager 2024", year: 2024, how: "As sports director you land sponsors, recruit riders to their demands, buy equipment and set race objectives season by season." },
+      { pole: "play", game: "Descenders", year: 2019, how: "You ride the downhill yourself, controlling every subtle movement of the rider with freestyle bike physics." }
+    ],
+    tags: { genres: ["sports", "simulation", "racing"], platforms: ["pc", "console"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/2494350/", note: "Pro Cycling Manager 2024: sports director, sponsors, recruiting riders, equipment, race objectives" },
+      { url: "https://store.steampowered.com/app/681280/", note: "Descenders: control every subtle movement of your rider, freestyle bike controls" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.sport.role.probasketballmanager2027-basketballclassics",
+    axis: "sport.role",
+    options: [
+      { pole: "manage", game: "Pro Basketball Manager 2027", year: 2026, how: "You take charge of a club: scouting, contract talks, tactics, rotations and game plans, while games are simulated." },
+      { pole: "play", game: "Basketball Classics", year: 2019, how: "Side-scrolling 5-on-5 with simplified 3-button controls; you dribble and shoot while calling plays on the fly." }
+    ],
+    tags: { genres: ["sports", "simulation"], platforms: ["pc"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/4411720/", note: "Pro Basketball Manager 2027: take charge of a club, scouting, contracts, tactics, rotations, simulation" },
+      { url: "https://store.steampowered.com/app/819630/", note: "Basketball Classics: side-scrolling 5 on 5, simplified 3-button gameplay, seamless play calling" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
   }
 ];
 
@@ -80024,1329 +86078,546 @@ var strategy_default = [
     id: "cmp.strat.scale.crusaderkings3-companyofheroes",
     axis: "strat.scale",
     options: [
-      {
-        pole: "grand",
-        game: "Crusader Kings III",
-        year: 2020,
-        how: "You play a dynasty across centuries, managing a realm, vassals and heirs on a map of medieval Europe and beyond."
-      },
-      {
-        pole: "tactical",
-        game: "Company of Heroes",
-        year: 2006,
-        how: "Command a few squads on one battlefield, using cover and capturing territory points."
-      }
+      { pole: "grand", game: "Crusader Kings III", year: 2020, how: "You play a dynasty across centuries, managing a realm, vassals and heirs on a map of medieval Europe and beyond." },
+      { pole: "tactical", game: "Company of Heroes", year: 2006, how: "Command a few squads on one battlefield, using cover and capturing territory points." }
     ],
-    tags: {
-      genres: [
-        "strategy"
-      ],
-      platforms: [
-        "pc",
-        "console"
-      ],
-      era: "2000s",
-      indie: false
-    },
+    tags: { genres: ["strategy"], platforms: ["pc", "console"], era: "2000s", indie: false },
     sources: [
-      {
-        url: "https://store.steampowered.com/app/1158310/",
-        note: "Crusader Kings III: Steam: released Sep 1 2020; bloodline continues through heirs, vassals and titles, map from Nordic lands/Africa to China and Japan"
-      },
-      {
-        url: "https://gamespot.com/reviews/company-of-heroes-review/1900-6157430/",
-        note: "Company of Heroes: review: squads as units, fighting from cover"
-      }
+      { url: "https://store.steampowered.com/app/1158310/", note: "Crusader Kings III: Steam: released Sep 1 2020; bloodline continues through heirs, vassals and titles, map from Nordic lands/Africa to China and Japan" },
+      { url: "https://gamespot.com/reviews/company-of-heroes-review/1900-6157430/", note: "Company of Heroes: review: squads as units, fighting from cover" }
     ],
-    verification: {
-      status: "verified",
-      checkedAt: "2026-11-23",
-      by: "seed"
-    }
+    verification: { status: "verified", checkedAt: "2026-11-23", by: "seed" }
   },
   {
     id: "cmp.strat.scale.intothebreach-eu4",
     axis: "strat.scale",
     options: [
-      {
-        pole: "tactical",
-        game: "Into the Breach",
-        year: 2018,
-        how: "Three mechs on an 8x8 grid; every enemy attack is telegraphed for one turn."
-      },
-      {
-        pole: "grand",
-        game: "Europa Universalis IV",
-        year: 2013,
-        how: "Run a nation from 1444 to 1821 on a world map of provinces, trade and colonization."
-      }
+      { pole: "tactical", game: "Into the Breach", year: 2018, how: "Three mechs on an 8x8 grid; every enemy attack is telegraphed for one turn." },
+      { pole: "grand", game: "Europa Universalis IV", year: 2013, how: "Run a nation from 1444 to 1821 on a world map of provinces, trade and colonization." }
     ],
-    tags: {
-      genres: [
-        "strategy"
-      ],
-      platforms: [
-        "pc",
-        "console",
-        "mobile"
-      ],
-      era: "2010s",
-      indie: true
-    },
+    tags: { genres: ["strategy"], platforms: ["pc", "console", "mobile"], era: "2010s", indie: true },
     sources: [
-      {
-        url: "https://store.steampowered.com/app/590380/",
-        note: "Into the Breach: Steam: released Feb 27 2018; 'All enemy attacks are telegraphed'; 3 mechs and 8x8 grid not stated on page"
-      },
-      {
-        url: "https://store.steampowered.com/app/236850/",
-        note: "Europa Universalis IV: Steam: released Aug 13 2013; four centuries from late Middle Ages to Napoleonic era, trade power in provinces, colonize New World"
-      }
+      { url: "https://store.steampowered.com/app/590380/", note: "Into the Breach: Steam: released Feb 27 2018; 'All enemy attacks are telegraphed'; 3 mechs and 8x8 grid not stated on page" },
+      { url: "https://store.steampowered.com/app/236850/", note: "Europa Universalis IV: Steam: released Aug 13 2013; four centuries from late Middle Ages to Napoleonic era, trade power in provinces, colonize New World" }
     ],
-    verification: {
-      status: "verified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
   },
   {
     id: "cmp.strat.scale.advancewars-masteroforion2",
     axis: "strat.scale",
     options: [
-      {
-        pole: "tactical",
-        game: "Advance Wars",
-        year: 2001,
-        how: "Each mission is one battle on a single grid map, building units from captured factories, with no empire layer."
-      },
-      {
-        pole: "grand",
-        game: "Master of Orion II: Battle at Antares",
-        year: 1996,
-        how: "Colonize and govern a galaxy of star systems, research tech and wage interstellar war."
-      }
+      { pole: "tactical", game: "Advance Wars", year: 2001, how: "Each mission is one battle on one grid map: captured cities pay funds that buy units at factories, with no empire layer between maps." },
+      { pole: "grand", game: "Master of Orion II: Battle at Antares", year: 1996, how: "Colonize and govern a galaxy of star systems, research tech and wage interstellar war." }
     ],
-    tags: {
-      genres: [
-        "strategy"
-      ],
-      platforms: [
-        "handheld",
-        "pc"
-      ],
-      era: "pre2000",
-      indie: false
-    },
+    tags: { genres: ["strategy"], platforms: ["handheld", "pc"], era: "pre2000", indie: false },
     sources: [
-      {
-        url: "https://www.nintendo.com/us/store/products/advance-wars-1-plus-2-re-boot-camp-switch/",
-        note: "Advance Wars: official page"
-      },
-      {
-        url: "https://www.gog.com/en/game/master_of_orion_1_2",
-        note: "Master of Orion II: Battle at Antares: GOG: 1996 release; colonize planets, 60 technology fields, take over alien star systems, tactical ship combat"
-      }
+      { url: "https://www.gamespot.com/gba/strategy/advancewars/review.html", note: "Advance Wars: map-based battles, cities give funds, factories deploy units" },
+      { url: "https://www.giantbomb.com/advance-wars/3030-12719/", note: "Advance Wars: captured properties add funds per turn, bases build new units" },
+      { url: "https://www.gog.com/en/game/master_of_orion_1_2", note: "Master of Orion II: Battle at Antares: colonize planets, research, take over alien star systems" }
     ],
-    verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
   },
   {
     id: "cmp.strat.scale.frozensynapse-heartsofiron4",
     axis: "strat.scale",
     options: [
-      {
-        pole: "tactical",
-        game: "Frozen Synapse",
-        year: 2011,
-        how: "Plan a few soldiers' moves simultaneously in a small procedural building, then watch the turn resolve."
-      },
-      {
-        pole: "grand",
-        game: "Hearts of Iron IV",
-        year: 2016,
-        how: "Control a nation's industry, divisions and fronts across WWII."
-      }
+      { pole: "tactical", game: "Frozen Synapse", year: 2011, how: "Plan a few soldiers' moves simultaneously in a small procedural building, then watch the turn resolve." },
+      { pole: "grand", game: "Hearts of Iron IV", year: 2016, how: "Control a nation's industry, divisions and fronts across WWII." }
     ],
-    tags: {
-      genres: [
-        "strategy"
-      ],
-      platforms: [
-        "pc"
-      ],
-      era: "2010s",
-      indie: true
-    },
+    tags: { genres: ["strategy"], platforms: ["pc"], era: "2010s", indie: true },
     sources: [
-      {
-        url: "https://store.steampowered.com/app/98200/",
-        note: "Frozen Synapse: Steam: released May 26 2011; plan squad actions, both sides' turns execute simultaneously; random generation plus hand-crafted levels"
-      },
-      {
-        url: "https://store.steampowered.com/app/394360/",
-        note: "Hearts of Iron IV: Steam: released Jun 6 2016; guide a nation through WWII, manage industry/factories, design division templates"
-      }
+      { url: "https://store.steampowered.com/app/98200/", note: "Frozen Synapse: Steam: released May 26 2011; plan squad actions, both sides' turns execute simultaneously; random generation plus hand-crafted levels" },
+      { url: "https://store.steampowered.com/app/394360/", note: "Hearts of Iron IV: Steam: released Jun 6 2016; guide a nation through WWII, manage industry/factories, design division templates" }
     ],
-    verification: {
-      status: "verified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
   },
   {
     id: "cmp.strat.scale.intothebreach-alphacentauri",
     axis: "strat.scale",
     options: [
-      {
-        pole: "tactical",
-        game: "Into the Breach",
-        year: 2018,
-        how: "Each battle is a small map with a few mechs, and every enemy attack is telegraphed a turn ahead."
-      },
-      {
-        pole: "grand",
-        game: "Sid Meier's Alpha Centauri",
-        year: 1999,
-        how: "Found and grow a faction across an alien planet with bases, research and diplomacy."
-      }
+      { pole: "tactical", game: "Into the Breach", year: 2018, how: "Each battle is a small map with a few mechs, and every enemy attack is telegraphed a turn ahead." },
+      { pole: "grand", game: "Sid Meier's Alpha Centauri", year: 1999, how: "Found and grow a faction across an alien planet with bases, research and diplomacy." }
     ],
-    tags: {
-      genres: [
-        "strategy"
-      ],
-      platforms: [
-        "pc",
-        "console",
-        "mobile"
-      ],
-      era: "pre2000",
-      indie: true
-    },
+    tags: { genres: ["strategy"], platforms: ["pc", "console", "mobile"], era: "pre2000", indie: true },
     sources: [
-      {
-        url: "https://store.steampowered.com/app/590380/",
-        note: "Into the Breach: mechs on small maps; all enemy attacks are telegraphed"
-      },
-      {
-        url: "https://www.gog.com/en/game/sid_meiers_alpha_centauri",
-        note: "Sid Meier's Alpha Centauri: GOG: original 1999; seven factions on planet Chiron, exhaustive tech tree, complex diplomacy, colonies"
-      }
+      { url: "https://store.steampowered.com/app/590380/", note: "Into the Breach: mechs on small maps; all enemy attacks are telegraphed" },
+      { url: "https://www.gog.com/en/game/sid_meiers_alpha_centauri", note: "Sid Meier's Alpha Centauri: GOG: original 1999; seven factions on planet Chiron, exhaustive tech tree, complex diplomacy, colonies" }
     ],
-    verification: {
-      status: "verified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
   },
   {
     id: "cmp.strat.scale.mariorabbids-civilization4",
     axis: "strat.scale",
     options: [
-      {
-        pole: "tactical",
-        game: "Mario + Rabbids Kingdom Battle",
-        year: 2017,
-        how: "A three-hero team fights turn-based on small maps with cover and team moves."
-      },
-      {
-        pole: "grand",
-        game: "Civilization IV",
-        year: 2005,
-        how: "Guide a civilization from ancient times to the space age across a world map."
-      }
+      { pole: "tactical", game: "Mario + Rabbids Kingdom Battle", year: 2017, how: "A three-hero team fights turn-based on small maps with cover and team moves." },
+      { pole: "grand", game: "Civilization IV", year: 2005, how: "Guide a civilization from ancient times to the space age across a world map." }
     ],
-    tags: {
-      genres: [
-        "strategy"
-      ],
-      platforms: [
-        "console",
-        "pc"
-      ],
-      era: "2000s",
-      indie: false
-    },
+    tags: { genres: ["strategy"], platforms: ["console", "pc"], era: "2000s", indie: false },
     sources: [
-      {
-        url: "https://www.nintendo.com/us/store/products/mario-plus-rabbids-kingdom-battle-switch/",
-        note: "Mario + Rabbids Kingdom Battle: official page"
-      },
-      {
-        url: "https://store.steampowered.com/app/3900/",
-        note: "Civilization IV: Steam: released Oct 25 2005; turn-based 4X civilization building on a 3D world (ancient-to-space span not explicit on page)"
-      }
+      { url: "https://www.nintendo.com/us/store/products/mario-plus-rabbids-kingdom-battle-switch/", note: "Mario + Rabbids Kingdom Battle: official page" },
+      { url: "https://store.steampowered.com/app/3900/", note: "Civilization IV: Steam: released Oct 25 2005; turn-based 4X civilization building on a 3D world (ancient-to-space span not explicit on page)" }
     ],
-    verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "unverified", checkedAt: "2026-11-23", by: "claude-code" }
   },
   {
     id: "cmp.strat.scale.shadowtactics-victoria2",
     axis: "strat.scale",
     options: [
-      {
-        pole: "tactical",
-        game: "Shadow Tactics: Blades of the Shogun",
-        year: 2016,
-        how: "Five assassins with unique skills sneak through one map, watching guard view cones."
-      },
-      {
-        pole: "grand",
-        game: "Victoria II",
-        year: 2010,
-        how: "Manage a nation's population, economy and politics from 1836 into the 20th century."
-      }
+      { pole: "tactical", game: "Shadow Tactics: Blades of the Shogun", year: 2016, how: "Five assassins with unique skills sneak through one map, watching guard view cones." },
+      { pole: "grand", game: "Victoria II", year: 2010, how: "Manage a nation's population, economy and politics from 1836 into the 20th century." }
     ],
-    tags: {
-      genres: [
-        "strategy"
-      ],
-      platforms: [
-        "pc",
-        "console"
-      ],
-      era: "2010s",
-      indie: true
-    },
+    tags: { genres: ["strategy"], platforms: ["pc", "console"], era: "2010s", indie: true },
     sources: [
-      {
-        url: "https://store.steampowered.com/app/418240/",
-        note: "Shadow Tactics: Blades of the Shogun: Steam: released Dec 6 2016; five specialists (Hayato, Mugen, Aiko, Yuki, Takuma) with unique skills (view cones not stated)"
-      },
-      {
-        url: "https://store.steampowered.com/app/42960/",
-        note: "Victoria II: Steam: released Aug 30 2010; pops, 50+ goods economy, dozens of government types; spans 1835 to the onset of WWII"
-      }
+      { url: "https://store.steampowered.com/app/418240/", note: "Shadow Tactics: Blades of the Shogun: Steam: released Dec 6 2016; five specialists (Hayato, Mugen, Aiko, Yuki, Takuma) with unique skills (view cones not stated)" },
+      { url: "https://store.steampowered.com/app/42960/", note: "Victoria II: Steam: released Aug 30 2010; pops, 50+ goods economy, dozens of government types; spans 1835 to the onset of WWII" }
     ],
-    verification: {
-      status: "verified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
   },
   {
     id: "cmp.strat.micro.starcraft2-stellaris",
     axis: "strat.micro",
     options: [
-      {
-        pole: "micro",
-        game: "StarCraft II: Wings of Liberty",
-        year: 2010,
-        how: "Fast unit control (splitting, focus fire, kiting) decides fights alongside intense macro."
-      },
-      {
-        pole: "macro",
-        game: "Stellaris",
-        year: 2016,
-        how: "Real time with pause: fleets fight automatically, and the decisions are economy, research and empire."
-      }
+      { pole: "micro", game: "StarCraft II: Wings of Liberty", year: 2010, how: "Fast unit control (splitting, focus fire, kiting) decides fights alongside intense macro." },
+      { pole: "macro", game: "Stellaris", year: 2016, how: "Real time with pause: fleets fight on their own by stance and battles come down to fleet strength, so the decisions are economy, research and empire." }
     ],
-    tags: {
-      genres: [
-        "strategy"
-      ],
-      platforms: [
-        "pc",
-        "console"
-      ],
-      era: "2010s",
-      indie: false
-    },
+    tags: { genres: ["strategy"], platforms: ["pc", "console"], era: "2010s", indie: false },
     sources: [
-      {
-        url: "https://starcraft2.blizzard.com/en-us/",
-        note: "StarCraft II: Wings of Liberty: official page"
-      },
-      {
-        url: "https://store.steampowered.com/app/281990/",
-        note: "Stellaris: Steam: released May 9 2016; tagged Real-Time with Pause; empire building, research, customizable war fleets (auto-resolved fights not stated)"
-      }
+      { url: "https://news.blizzard.com/en-us/article/4552957/game-guide-unit-control", note: "StarCraft II: Wings of Liberty: official guide to unit control, focus fire and kiting" },
+      { url: "https://gameinformer.com/games/stellaris/b/pc/archive/2016/05/20/stellaris-game-informer-review", note: "Stellaris: combat boils down to comparing fleet strength" },
+      { url: "https://store.steampowered.com/app/281990/", note: "Stellaris: real-time with pause empire building" }
     ],
-    verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
-      by: "seed"
-    }
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
   },
   {
     id: "cmp.strat.micro.warcraft3-anno1800",
     axis: "strat.micro",
     options: [
-      {
-        pole: "micro",
-        game: "Warcraft III: Reign of Chaos",
-        year: 2002,
-        how: "Up to three heroes with growing special abilities, plus upkeep that punishes big armies, put the emphasis on micromanagement."
-      },
-      {
-        pole: "macro",
-        game: "Anno 1800",
-        year: 2019,
-        how: "Production chains, population needs and trade networks are the core decisions; fights are not where the game is won."
-      }
+      { pole: "micro", game: "Warcraft III: Reign of Chaos", year: 2002, how: "Up to three heroes with growing special abilities, plus upkeep that punishes big armies, put the emphasis on micromanagement." },
+      { pole: "macro", game: "Anno 1800", year: 2019, how: "Production chains, population needs and trade networks are the core decisions; fights are not where the game is won." }
     ],
-    tags: {
-      genres: [
-        "strategy"
-      ],
-      platforms: [
-        "pc",
-        "console"
-      ],
-      era: "2000s",
-      indie: false
-    },
+    tags: { genres: ["strategy"], platforms: ["pc", "console"], era: "2000s", indie: false },
     sources: [
-      {
-        url: "https://warcraft.wiki.gg/wiki/Warcraft_III:_Reign_of_Chaos",
-        note: "Warcraft III: heroes with special abilities; upkeep makes winning by numbers hard, emphasizing micromanagement"
-      },
-      {
-        url: "https://store.steampowered.com/app/916440/",
-        note: "Anno 1800: complex production chains, population needs and trading networks"
-      }
+      { url: "https://warcraft.wiki.gg/wiki/Warcraft_III:_Reign_of_Chaos", note: "Warcraft III: heroes with special abilities; upkeep makes winning by numbers hard, emphasizing micromanagement" },
+      { url: "https://store.steampowered.com/app/916440/", note: "Anno 1800: complex production chains, population needs and trading networks" }
     ],
-    verification: {
-      status: "verified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
   },
   {
     id: "cmp.strat.micro.broodwar-supremecommander",
     axis: "strat.micro",
     options: [
-      {
-        pole: "micro",
-        game: "StarCraft: Brood War",
-        year: 1998,
-        how: "Small unit selection limits and fast units reward precise control like muta stacking."
-      },
-      {
-        pole: "macro",
-        game: "Supreme Commander",
-        year: 2007,
-        how: "Huge armies, strategic zoom and order queues shift focus to economy and production."
-      }
+      { pole: "micro", game: "StarCraft: Brood War", year: 1998, how: "A 12-unit selection cap and fast units reward precise control, such as stacking Mutalisks and shooting on the move." },
+      { pole: "macro", game: "Supreme Commander", year: 2007, how: "Strategic zoom shows the whole map and features cut micromanagement, so huge armies hinge on the mass and energy economy." }
     ],
-    tags: {
-      genres: [
-        "strategy"
-      ],
-      platforms: [
-        "pc",
-        "console"
-      ],
-      era: "pre2000",
-      indie: false
-    },
+    tags: { genres: ["strategy"], platforms: ["pc", "console"], era: "pre2000", indie: false },
     sources: [
-      {
-        url: "https://starcraft.blizzard.com/en-us/",
-        note: "StarCraft: Brood War: official page"
-      },
-      {
-        url: "https://store.steampowered.com/app/9350/",
-        note: "Supreme Commander: official page"
-      }
+      { url: "https://liquipedia.net/starcraft/Mutalisk_vs._Scourge_Control", note: "StarCraft: Brood War: Mutalisk stacking and move-shot micro" },
+      { url: "https://www.teamliquid.net/blogs/226031-bw-selection-cap-in-sc2", note: "StarCraft: Brood War: 12-unit selection cap" },
+      { url: "https://www.gamespot.com/articles/supreme-commander-single-player-hands-on-economy-base-building-and-warfare/1100-6163737/", note: "Supreme Commander: mass and energy economy, strategic zoom, massive scale" }
     ],
-    verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
   },
   {
     id: "cmp.strat.micro.dawnofwar2-totalannihilation",
     axis: "strat.micro",
     options: [
-      {
-        pole: "micro",
-        game: "Warhammer 40,000: Dawn of War II",
-        year: 2009,
-        how: "No base building; a few squads with cover, retreat and abilities need constant attention."
-      },
-      {
-        pole: "macro",
-        game: "Total Annihilation",
-        year: 1997,
-        how: "Streaming metal and energy economy, queued orders and large armies favor production."
-      }
+      { pole: "micro", game: "Warhammer 40,000: Dawn of War II", year: 2009, how: "The campaign has no base building: up to four squads use cover, suppression and special abilities that need constant attention." },
+      { pole: "macro", game: "Total Annihilation", year: 1997, how: "Metal and energy flow in continuously and battles involve hundreds of units, so production capacity outweighs clicking on units." }
     ],
-    tags: {
-      genres: [
-        "strategy"
-      ],
-      platforms: [
-        "pc"
-      ],
-      era: "pre2000",
-      indie: false
-    },
+    tags: { genres: ["strategy"], platforms: ["pc"], era: "pre2000", indie: false },
     sources: [
-      {
-        url: "https://store.steampowered.com/app/15620/",
-        note: "Warhammer 40,000: Dawn of War II: official page"
-      },
-      {
-        url: "https://www.gog.com/en/game/total_annihilation_commander_pack",
-        note: "Total Annihilation: Released Sep 30 1997; two resources metal and energy balanced as flow, factories queue unlimited complex build orders"
-      }
+      { url: "https://www.pcgamer.com/games/rts/dawn-of-war-2-review-2009", note: "Warhammer 40,000: Dawn of War II: six squads, take four into battle, no base building in the campaign" },
+      { url: "https://www.giantbomb.com/reviews/warhammer-40000-dawn-of-war-ii-review/", note: "Warhammer 40,000: Dawn of War II: emphasis on suppression, cover and destructible environments" },
+      { url: "https://www.gog.com/en/game/total_annihilation_commander_pack", note: "Total Annihilation: epic battles with hundreds of units; two resources, metal and energy" }
     ],
-    verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
   },
   {
     id: "cmp.strat.micro.companyofheroes-majesty",
     axis: "strat.micro",
     options: [
-      {
-        pole: "micro",
-        game: "Company of Heroes",
-        year: 2006,
-        how: "Squads must be moved into cover and pulled back by hand; positioning each squad decides whether it survives a fight."
-      },
-      {
-        pole: "macro",
-        game: "Majesty: The Fantasy Kingdom Sim",
-        year: 2e3,
-        how: "No direct unit control; you place bounties and buildings, and heroes act on their own."
-      }
+      { pole: "micro", game: "Company of Heroes", year: 2006, how: "Squads must be moved into cover and pulled back by hand; positioning each squad decides whether it survives a fight." },
+      { pole: "macro", game: "Majesty: The Fantasy Kingdom Sim", year: 2e3, how: "No direct unit control; you place bounties and buildings, and heroes act on their own." }
     ],
-    tags: {
-      genres: [
-        "strategy"
-      ],
-      platforms: [
-        "pc"
-      ],
-      era: "2000s",
-      indie: false
-    },
+    tags: { genres: ["strategy"], platforms: ["pc"], era: "2000s", indie: false },
     sources: [
-      {
-        url: "https://gamespot.com/reviews/company-of-heroes-review/1900-6157430/",
-        note: "Company of Heroes: review: squads last much longer attacking from behind cover"
-      },
-      {
-        url: "https://www.gog.com/en/game/majesty_gold_hd",
-        note: "Majesty: The Fantasy Kingdom Sim: GOG reviews: no direct control of heroes; bounties and flags direct them; guild buildings. GOG date field shows 2001-03-23, original US release was 2000"
-      }
+      { url: "https://gamespot.com/reviews/company-of-heroes-review/1900-6157430/", note: "Company of Heroes: review: squads last much longer attacking from behind cover" },
+      { url: "https://www.gog.com/en/game/majesty_gold_hd", note: "Majesty: The Fantasy Kingdom Sim: GOG reviews: no direct control of heroes; bounties and flags direct them; guild buildings. GOG date field shows 2001-03-23, original US release was 2000" }
     ],
-    verification: {
-      status: "verified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
   },
   {
     id: "cmp.strat.asymmetry.broodwar-ageofempires2",
     axis: "strat.asymmetry",
     options: [
-      {
-        pole: "asymmetric",
-        game: "StarCraft: Brood War",
-        year: 1998,
-        how: "Terran, Zerg and Protoss have different units, building and economy rules."
-      },
-      {
-        pole: "mirrored",
-        game: "Age of Empires II",
-        year: 1999,
-        how: "Civilizations share one core tech tree and unit roster, differing in bonuses and a unique unit."
-      }
+      { pole: "asymmetric", game: "StarCraft: Brood War", year: 1998, how: "Zerg hatch every unit from larvae and build on creep, Protoss units carry shields, and Terran buildings can lift off and fly." },
+      { pole: "mirrored", game: "Age of Empires II", year: 1999, how: "Civilizations share the same unit classes and tech tree, differing in bonuses, available upgrades and a unique unit and technologies." }
     ],
-    tags: {
-      genres: [
-        "strategy"
-      ],
-      platforms: [
-        "pc",
-        "console"
-      ],
-      era: "pre2000",
-      indie: false
-    },
+    tags: { genres: ["strategy"], platforms: ["pc", "console"], era: "pre2000", indie: false },
     sources: [
-      {
-        url: "https://starcraft.blizzard.com/en-us/",
-        note: "StarCraft: Brood War: official page"
-      },
-      {
-        url: "https://store.steampowered.com/app/813780/",
-        note: "Age of Empires II: official page"
-      }
+      { url: "https://www.giantbomb.com/starcraft/3030-13062/", note: "StarCraft: Brood War: larva and creep for Zerg, shields for Protoss, flying Terran buildings" },
+      { url: "https://www.ageofempires.com/learn-to-play/civilizations-game-modes-aoe2", note: "Age of Empires II: civilizations and their bonuses" },
+      { url: "https://liquipedia.net/ageofempires/Civilizations_classification", note: "Age of Empires II: same unit classes for every civilization, unique units and techs per civilization" }
     ],
-    verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
   },
   {
     id: "cmp.strat.asymmetry.advancewars-endlesslegend",
     axis: "strat.asymmetry",
     options: [
-      {
-        pole: "mirrored",
-        game: "Advance Wars",
-        year: 2001,
-        how: "All armies field the same land, air and naval units; each Commanding Officer only shifts unit strengths and adds a CO Power."
-      },
-      {
-        pole: "asymmetric",
-        game: "Endless Legend",
-        year: 2014,
-        how: "Factions break core rules: the Broken Lords cannot use Food at all and grow population and heal units by spending Dust."
-      }
+      { pole: "mirrored", game: "Advance Wars", year: 2001, how: "All armies field the same land, air and naval units; each Commanding Officer only shifts unit strengths and adds a CO Power." },
+      { pole: "asymmetric", game: "Endless Legend", year: 2014, how: "Factions break core rules: the Broken Lords cannot use Food at all and grow population and heal units by spending Dust." }
     ],
-    tags: {
-      genres: [
-        "strategy"
-      ],
-      platforms: [
-        "handheld",
-        "pc"
-      ],
-      era: "2000s",
-      indie: false
-    },
+    tags: { genres: ["strategy"], platforms: ["handheld", "pc"], era: "2000s", indie: false },
     sources: [
-      {
-        url: "https://www.nintendo.com/us/store/products/advance-wars-1-plus-2-re-boot-camp-switch/",
-        note: "Advance Wars: land, air and naval units; Commanding Officers have their own strengths, weaknesses and CO Powers"
-      },
-      {
-        url: "https://endlesslegend.wiki.gg/wiki/Broken_Lords",
-        note: "Endless Legend: Broken Lords cannot use Food and grow population by spending Dust; Dust Care healing"
-      }
+      { url: "https://www.nintendo.com/us/store/products/advance-wars-1-plus-2-re-boot-camp-switch/", note: "Advance Wars: land, air and naval units; Commanding Officers have their own strengths, weaknesses and CO Powers" },
+      { url: "https://endlesslegend.wiki.gg/wiki/Broken_Lords", note: "Endless Legend: Broken Lords cannot use Food and grow population by spending Dust; Dust Care healing" }
     ],
-    verification: {
-      status: "verified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
   },
   {
     id: "cmp.strat.asymmetry.naturalselection2-totalannihilation",
     axis: "strat.asymmetry",
     options: [
-      {
-        pole: "asymmetric",
-        game: "Natural Selection 2",
-        year: 2012,
-        how: "Marines and aliens play differently: each team has a Commander, but alien players evolve into lifeforms such as wall-running Skulks."
-      },
-      {
-        pole: "mirrored",
-        game: "Total Annihilation",
-        year: 1997,
-        how: "Arm and Core field near-equivalent unit sets that differ mostly in looks and small stat trade-offs."
-      }
+      { pole: "asymmetric", game: "Natural Selection 2", year: 2012, how: "Marines and aliens play differently: each team has a Commander, but alien players evolve into lifeforms such as wall-running Skulks." },
+      { pole: "mirrored", game: "Total Annihilation", year: 1997, how: "Arm and Core field near-equivalent unit sets that differ mostly in looks and small stat trade-offs." }
     ],
-    tags: {
-      genres: [
-        "strategy",
-        "shooter"
-      ],
-      platforms: [
-        "pc"
-      ],
-      era: "pre2000",
-      indie: true
-    },
+    tags: { genres: ["strategy", "shooter"], platforms: ["pc"], era: "pre2000", indie: true },
     sources: [
-      {
-        url: "https://store.steampowered.com/app/4920/",
-        note: "Natural Selection 2: two unique sides, a Commander per team, aliens evolve into five lifeforms"
-      },
-      {
-        url: "https://totalannihilation.fandom.com/wiki/Total_Annihilation",
-        note: "Total Annihilation: Arm and Core are aesthetically different with a similar set of units"
-      },
-      {
-        url: "https://store.steampowered.com/app/298030/",
-        note: "Total Annihilation: Arm versus Core store page"
-      }
+      { url: "https://store.steampowered.com/app/4920/", note: "Natural Selection 2: two unique sides, a Commander per team, aliens evolve into five lifeforms" },
+      { url: "https://totalannihilation.fandom.com/wiki/Total_Annihilation", note: "Total Annihilation: Arm and Core are aesthetically different with a similar set of units" },
+      { url: "https://store.steampowered.com/app/298030/", note: "Total Annihilation: Arm versus Core store page" }
     ],
-    verification: {
-      status: "verified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
   },
   {
     id: "cmp.strat.asymmetry.root-warzone2100",
     axis: "strat.asymmetry",
     options: [
-      {
-        pole: "asymmetric",
-        game: "Root",
-        year: 2020,
-        how: "Each faction has its own rules: the Vagabond plays solo and scores by aiding or fighting other factions while managing a pack of items."
-      },
-      {
-        pole: "mirrored",
-        game: "Warzone 2100",
-        year: 1999,
-        how: "No faction differences: every player draws on the same 400-plus technology tree and builds units with the same design system."
-      }
+      { pole: "asymmetric", game: "Root", year: 2020, how: "Each faction has its own rules: the Vagabond plays solo and scores by aiding or fighting other factions while managing a pack of items." },
+      { pole: "mirrored", game: "Warzone 2100", year: 1999, how: "No faction differences: every player draws on the same 400-plus technology tree and builds units with the same design system." }
     ],
-    tags: {
-      genres: [
-        "strategy",
-        "card"
-      ],
-      platforms: [
-        "pc",
-        "mobile",
-        "console"
-      ],
-      era: "pre2000",
-      indie: true
-    },
+    tags: { genres: ["strategy", "card"], platforms: ["pc", "mobile", "console"], era: "pre2000", indie: true },
     sources: [
-      {
-        url: "https://store.steampowered.com/app/965580/",
-        note: "Root: asymmetrical woodland warfare; the Vagabond scores by improving relations or removing hostile warriors"
-      },
-      {
-        url: "https://wz2100.net/",
-        note: "Warzone 2100: over 400 technologies and a flexible unit design system"
-      }
+      { url: "https://store.steampowered.com/app/965580/", note: "Root: asymmetrical woodland warfare; the Vagabond scores by improving relations or removing hostile warriors" },
+      { url: "https://wz2100.net/", note: "Warzone 2100: over 400 technologies and a flexible unit design system" }
     ],
-    verification: {
-      status: "verified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
   },
   {
     id: "cmp.strat.asymmetry.commandconquer-warzone2100",
     axis: "strat.asymmetry",
     options: [
-      {
-        pole: "asymmetric",
-        game: "Command & Conquer",
-        year: 1995,
-        how: "GDI relies on heavy armor and airstrikes, Nod on stealth, speed and cheap units."
-      },
-      {
-        pole: "mirrored",
-        game: "Warzone 2100",
-        year: 1999,
-        how: "All sides use the same research tree and design units from shared parts."
-      }
+      { pole: "asymmetric", game: "Command & Conquer", year: 1995, how: "GDI leans on heavy armor such as the Mammoth Tank; Nod on the invisible Stealth Tank, flame units and faster raiders." },
+      { pole: "mirrored", game: "Warzone 2100", year: 1999, how: "All sides draw on the same research tree and design units from shared bodies, propulsion and weapons." }
     ],
-    tags: {
-      genres: [
-        "strategy"
-      ],
-      platforms: [
-        "pc",
-        "console"
-      ],
-      era: "pre2000",
-      indie: false
-    },
+    tags: { genres: ["strategy"], platforms: ["pc", "console"], era: "pre2000", indie: false },
     sources: [
-      {
-        url: "https://store.steampowered.com/app/1213210/",
-        note: "Command & Conquer: official page"
-      },
-      {
-        url: "https://store.steampowered.com/app/1241950/",
-        note: "Warzone 2100: Released Apr 1999; 400+ technology research tree and vehicle design system"
-      }
+      { url: "https://strategywiki.org/wiki/Command_%26_Conquer/GDI_units", note: "Command & Conquer: GDI units including the Mammoth Tank" },
+      { url: "https://strategywiki.org/wiki/Command_%26_Conquer/Nod_units", note: "Command & Conquer: Nod Stealth Tank invisible until it attacks" },
+      { url: "https://wz2100.net/", note: "Warzone 2100: over 400 technologies and a flexible unit design system" }
     ],
-    verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
   },
   {
     id: "cmp.strat.asymmetry.heroes3-wargroove",
     axis: "strat.asymmetry",
     options: [
-      {
-        pole: "asymmetric",
-        game: "Heroes of Might and Magic III",
-        year: 1999,
-        how: "Each town type has its own unique buildings and creature line, so every faction builds and fights differently."
-      },
-      {
-        pole: "mirrored",
-        game: "Wargroove",
-        year: 2019,
-        how: "Every faction's units match in cost and stats behind different sprites; commanders differ only by their Groove power."
-      }
+      { pole: "asymmetric", game: "Heroes of Might and Magic III", year: 1999, how: "Each town type has its own unique buildings and creature line, so every faction builds and fights differently." },
+      { pole: "mirrored", game: "Wargroove", year: 2019, how: "Every faction's units match in cost and stats behind different sprites; commanders differ only by their Groove power." }
     ],
-    tags: {
-      genres: [
-        "strategy"
-      ],
-      platforms: [
-        "pc",
-        "console",
-        "handheld"
-      ],
-      era: "pre2000",
-      indie: true
-    },
+    tags: { genres: ["strategy"], platforms: ["pc", "console", "handheld"], era: "pre2000", indie: true },
     sources: [
-      {
-        url: "https://heroes.thelazy.net/index.php/Town",
-        note: "Heroes of Might and Magic III: buildings unique to each town type; each town has its own creatures"
-      },
-      {
-        url: "https://wargroovewiki.com/Faction",
-        note: "Wargroove: faction units match in cost and stats with distinct sprites; commanders carry a unique Groove"
-      },
-      {
-        url: "https://www.pcgamer.com/wargroove-review/",
-        note: "Wargroove: each commander has a unique special ability, the groove"
-      }
+      { url: "https://heroes.thelazy.net/index.php/Town", note: "Heroes of Might and Magic III: buildings unique to each town type; each town has its own creatures" },
+      { url: "https://wargroovewiki.com/Faction", note: "Wargroove: faction units match in cost and stats with distinct sprites; commanders carry a unique Groove" },
+      { url: "https://www.pcgamer.com/wargroove-review/", note: "Wargroove: each commander has a unique special ability, the groove" }
     ],
-    verification: {
-      status: "verified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
   },
   {
     id: "cmp.strat.victory.civilization4-redalert",
     axis: "strat.victory",
     options: [
-      {
-        pole: "multiple",
-        game: "Civilization IV",
-        year: 2005,
-        how: "Win by conquest, domination, space race, culture, diplomatic vote or score."
-      },
-      {
-        pole: "conquest",
-        game: "Command & Conquer: Red Alert",
-        year: 1996,
-        how: "Skirmish is won by destroying the enemy base and forces."
-      }
+      { pole: "multiple", game: "Civilization IV", year: 2005, how: "Win by conquest, domination, space race, culture, a diplomatic United Nations vote or score at the time limit." },
+      { pole: "conquest", game: "Command & Conquer: Red Alert", year: 1996, how: "Skirmish is won only by wiping the enemy off the map, structures and units alike." }
     ],
-    tags: {
-      genres: [
-        "strategy"
-      ],
-      platforms: [
-        "pc",
-        "console"
-      ],
-      era: "pre2000",
-      indie: false
-    },
+    tags: { genres: ["strategy"], platforms: ["pc", "console"], era: "pre2000", indie: false },
     sources: [
-      {
-        url: "https://civilization.2k.com/civ-iv/",
-        note: "Civilization IV: Official site: Conquest, Cultural, Diplomatic, Domination, Space Race victories, else points at 2050"
-      },
-      {
-        url: "https://store.steampowered.com/app/1213210/",
-        note: "Command & Conquer: Red Alert: official page"
-      }
+      { url: "https://civilization.2k.com/civ-iv/", note: "Civilization IV: Conquest, Cultural, Diplomatic, Domination, Space Race victories, else points at 2050" },
+      { url: "https://www.videogamer.com/news/sid-meiers-civilization-iv-victory-conditions", note: "Civilization IV: list of victory conditions" },
+      { url: "https://cncnet.org/red-alert", note: "Command & Conquer: Red Alert: skirmish and multiplayer won by destroying the opponent" }
     ],
-    verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
   },
   {
     id: "cmp.strat.victory.endlessspace2-shogun2",
     axis: "strat.victory",
     options: [
-      {
-        pole: "multiple",
-        game: "Endless Space 2",
-        year: 2017,
-        how: "Six victory types (science, economy, conquest, wonder, score and supremacy) can be toggled at setup, each suiting different factions."
-      },
-      {
-        pole: "conquest",
-        game: "Total War: Shogun 2",
-        year: 2011,
-        how: "Campaign victory means capturing and holding Kyoto to become shogun and holding 25, 40 or 60 provinces by a deadline."
-      }
+      { pole: "multiple", game: "Endless Space 2", year: 2017, how: "Six victory types (science, economy, conquest, wonder, score and supremacy) can be toggled at setup, each suiting different factions." },
+      { pole: "conquest", game: "Total War: Shogun 2", year: 2011, how: "Campaign victory means capturing and holding Kyoto to become shogun and holding 25, 40 or 60 provinces by a deadline." }
     ],
-    tags: {
-      genres: [
-        "strategy"
-      ],
-      platforms: [
-        "pc"
-      ],
-      era: "2010s",
-      indie: false
-    },
+    tags: { genres: ["strategy"], platforms: ["pc"], era: "2010s", indie: false },
     sources: [
-      {
-        url: "https://www.gamespot.com/reviews/endless-space-2-review/1900-6416687/",
-        note: "Endless Space 2: several victory paths suited to different factions"
-      },
-      {
-        url: "https://wiki.totalwar.com/w/Takeda_(TWS2_faction).html",
-        note: "Total War: Shogun 2: become Shogun by capturing and holding Kyoto; capture and hold 25, 40 or 60 provinces"
-      }
+      { url: "https://www.gamespot.com/reviews/endless-space-2-review/1900-6416687/", note: "Endless Space 2: several victory paths suited to different factions" },
+      { url: "https://wiki.totalwar.com/w/Takeda_(TWS2_faction).html", note: "Total War: Shogun 2: become Shogun by capturing and holding Kyoto; capture and hold 25, 40 or 60 provinces" }
     ],
-    verification: {
-      status: "verified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
   },
   {
     id: "cmp.strat.victory.northgard-warcraft3",
     axis: "strat.victory",
     options: [
-      {
-        pole: "multiple",
-        game: "Northgard",
-        year: 2018,
-        how: "Win by conquest, fame, lore (wisdom), trade or devotion to the gods, plus map-specific objectives."
-      },
-      {
-        pole: "conquest",
-        game: "Warcraft III: Reign of Chaos",
-        year: 2002,
-        how: "Melee games end when an opponent's buildings are destroyed."
-      }
+      { pole: "multiple", game: "Northgard", year: 2018, how: "Win by domination, fame, trade, wisdom (lore) or a map-specific objective, each suited to different clans." },
+      { pole: "conquest", game: "Warcraft III: Reign of Chaos", year: 2002, how: "Melee games end when a player's buildings are destroyed; there is no other victory type." }
     ],
-    tags: {
-      genres: [
-        "strategy"
-      ],
-      platforms: [
-        "pc",
-        "console"
-      ],
-      era: "2000s",
-      indie: true
-    },
+    tags: { genres: ["strategy"], platforms: ["pc", "console"], era: "2000s", indie: true },
     sources: [
-      {
-        url: "https://store.steampowered.com/app/466560/",
-        note: "Northgard: Steam lists conquest, fame, lore or trade victory plus devotion to the gods; names differ from claim"
-      },
-      {
-        url: "https://warcraft3.blizzard.com/en-us/",
-        note: "Warcraft III: Reign of Chaos: official page"
-      }
+      { url: "https://www.gamedeveloper.com/design/crafting-the-multiple-victory-states-of-the-rts-i-northgard-i-", note: "Northgard: Domination, Fame, Trade, Wisdom and Map Special victories" },
+      { url: "https://store.steampowered.com/app/466560/", note: "Northgard: several victory routes" },
+      { url: "https://liquipedia.net/warcraft/Definitions", note: "Warcraft III: Reign of Chaos: games won by destroying all enemy buildings" }
     ],
-    verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
   },
   {
     id: "cmp.strat.victory.galciv3-supremecommander",
     axis: "strat.victory",
     options: [
-      {
-        pole: "multiple",
-        game: "Galactic Civilizations III",
-        year: 2015,
-        how: "Victory by military conquest, cultural influence, technological ascension or political alliance."
-      },
-      {
-        pole: "conquest",
-        game: "Supreme Commander",
-        year: 2007,
-        how: "Skirmish is won by assassination of the enemy commander or annihilation."
-      }
+      { pole: "multiple", game: "Galactic Civilizations III", year: 2015, how: "Victory by military conquest, cultural domination, technological ascension or political alliance." },
+      { pole: "conquest", game: "Supreme Commander", year: 2007, how: "The commander works like a chess king: lose it and you lose, so skirmish is won by killing enemy commanders." }
     ],
-    tags: {
-      genres: [
-        "strategy"
-      ],
-      platforms: [
-        "pc"
-      ],
-      era: "2000s",
-      indie: true
-    },
+    tags: { genres: ["strategy"], platforms: ["pc"], era: "2000s", indie: true },
     sources: [
-      {
-        url: "https://store.steampowered.com/app/226860/",
-        note: "Galactic Civilizations III: Released May 2015; Steam lists military conquest, cultural domination, technological ascension and political alliance"
-      },
-      {
-        url: "https://store.steampowered.com/app/9350/",
-        note: "Supreme Commander: official page"
-      }
+      { url: "https://store.steampowered.com/app/226860/", note: "Galactic Civilizations III: military conquest, cultural domination, technological ascension or political alliances" },
+      { url: "https://www.gamedeveloper.com/design/what-are-we-fighting-for-winning-and-victory-conditions-in-rts", note: "Supreme Commander: the commander is a king piece; the player loses if it is lost" }
     ],
-    verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
   },
   {
     id: "cmp.strat.victory.ageofempires4-wargroove",
     axis: "strat.victory",
     options: [
-      {
-        pole: "multiple",
-        game: "Age of Empires IV",
-        year: 2021,
-        how: "Win by military conquest (destroy every enemy landmark) or by religion (hold all Sacred Sites for 10 minutes)."
-      },
-      {
-        pole: "conquest",
-        game: "Wargroove",
-        year: 2019,
-        how: "Win by defeating the enemy commander or capturing their stronghold."
-      }
+      { pole: "multiple", game: "Age of Empires IV", year: 2021, how: "Win by military conquest (destroy every enemy landmark) or by religion (hold all Sacred Sites for 10 minutes)." },
+      { pole: "conquest", game: "Wargroove", year: 2019, how: "Win by defeating the enemy commander or capturing their stronghold." }
     ],
-    tags: {
-      genres: [
-        "strategy"
-      ],
-      platforms: [
-        "pc",
-        "console",
-        "handheld"
-      ],
-      era: "2010s",
-      indie: true
-    },
+    tags: { genres: ["strategy"], platforms: ["pc", "console", "handheld"], era: "2010s", indie: true },
     sources: [
-      {
-        url: "https://www.pcgamer.com/age-of-empires-4-review/",
-        note: "Age of Empires IV: conquest by destroying landmarks; religious victory by holding all Sacred Sites for 10 minutes"
-      },
-      {
-        url: "https://www.pcgamer.com/wargroove-review/",
-        note: "Wargroove: goal is to defeat the opposing commander or take their fortress"
-      }
+      { url: "https://www.pcgamer.com/age-of-empires-4-review/", note: "Age of Empires IV: conquest by destroying landmarks; religious victory by holding all Sacred Sites for 10 minutes" },
+      { url: "https://www.pcgamer.com/wargroove-review/", note: "Wargroove: goal is to defeat the opposing commander or take their fortress" }
     ],
-    verification: {
-      status: "verified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
   },
   {
     id: "cmp.strat.victory.alphacentauri-halowars",
     axis: "strat.victory",
     options: [
-      {
-        pole: "multiple",
-        game: "Sid Meier's Alpha Centauri",
-        year: 1999,
-        how: "Several victory conditions beyond conquest (diplomatic, economic, Transcendence) backed by faction diplomacy."
-      },
-      {
-        pole: "conquest",
-        game: "Halo Wars",
-        year: 2009,
-        how: "Skirmish is won by destroying the enemy bases and army; there is no other route to victory."
-      }
+      { pole: "multiple", game: "Sid Meier's Alpha Centauri", year: 1999, how: "Four victory types (conquest, diplomatic, economic and Transcendence), pursued alone or with pact allies." },
+      { pole: "conquest", game: "Halo Wars", year: 2009, how: "Standard skirmish is won by destroying every enemy base; a player left without a base has sixty seconds to claim one." }
     ],
-    tags: {
-      genres: [
-        "strategy"
-      ],
-      platforms: [
-        "pc",
-        "console"
-      ],
-      era: "pre2000",
-      indie: false
-    },
+    tags: { genres: ["strategy"], platforms: ["pc", "console"], era: "pre2000", indie: false },
     sources: [
-      {
-        url: "https://www.gog.com/en/game/sid_meiers_alpha_centauri",
-        note: "Sid Meier's Alpha Centauri: store page notes multiple victory conditions and a diplomacy system"
-      },
-      {
-        url: "https://store.steampowered.com/app/459220/",
-        note: "Halo Wars: official page"
-      }
+      { url: "https://www.gog.com/en/game/sid_meiers_alpha_centauri", note: "Sid Meier's Alpha Centauri: multiple victory conditions and diplomacy" },
+      { url: "https://www.giantbomb.com/sid-meiers-alpha-centauri/3030-12379/", note: "Sid Meier's Alpha Centauri: four victory conditions" },
+      { url: "https://www.halopedia.org/Standard", note: "Halo Wars: destroy all enemy bases; sixty seconds to claim a new one" }
     ],
-    verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
   },
   {
     id: "cmp.strat.diplomacy.masteroforion2-theyarebillions",
     axis: "strat.diplomacy",
     options: [
-      {
-        pole: "deep",
-        game: "Master of Orion II: Battle at Antares",
-        year: 1996,
-        how: "Treaties, trade, alliances and a Galactic Council that votes for a leader."
-      },
-      {
-        pole: "none",
-        game: "They Are Billions",
-        year: 2019,
-        how: "Every other actor is the zombie horde; there is no one to negotiate with."
-      }
+      { pole: "deep", game: "Master of Orion II: Battle at Antares", year: 1996, how: "Treaties, trade, alliances and a Galactic Council that votes for a leader." },
+      { pole: "none", game: "They Are Billions", year: 2019, how: "Every other actor is the zombie horde; there is no one to negotiate with." }
     ],
-    tags: {
-      genres: [
-        "strategy",
-        "survival"
-      ],
-      platforms: [
-        "pc",
-        "console"
-      ],
-      era: "pre2000",
-      indie: true
-    },
+    tags: { genres: ["strategy", "survival"], platforms: ["pc", "console"], era: "pre2000", indie: true },
     sources: [
-      {
-        url: "https://www.gog.com/en/game/master_of_orion_1_2",
-        note: "Master of Orion II: Battle at Antares: GOG: 1996, advanced diplomacy, tributes, comprehensive diplomacy system (Galactic Council not stated on page)"
-      },
-      {
-        url: "https://store.steampowered.com/app/644930/",
-        note: "They Are Billions: Full release Jun 18 2019 (early access 2017); enemies are swarms of infected, no diplomacy mentioned"
-      }
+      { url: "https://www.gog.com/en/game/master_of_orion_1_2", note: "Master of Orion II: Battle at Antares: GOG: 1996, advanced diplomacy, tributes, comprehensive diplomacy system (Galactic Council not stated on page)" },
+      { url: "https://store.steampowered.com/app/644930/", note: "They Are Billions: Full release Jun 18 2019 (early access 2017); enemies are swarms of infected, no diplomacy mentioned" }
     ],
-    verification: {
-      status: "verified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
   },
   {
-    id: "cmp.strat.diplomacy.shogun2-redalert",
+    id: "cmp.strat.diplomacy.shogun2-diplomacyisnotanoption",
     axis: "strat.diplomacy",
     options: [
-      {
-        pole: "deep",
-        game: "Total War: Shogun 2",
-        year: 2011,
-        how: "Clans are handled through war, economics and diplomacy: alliances and trade agreements are tools to reunite Japan."
-      },
-      {
-        pole: "none",
-        game: "Command & Conquer: Red Alert",
-        year: 1996,
-        how: "Allies and Soviets fight with no diplomacy layer."
-      }
+      { pole: "deep", game: "Total War: Shogun 2", year: 2011, how: "Trade agreements, alliances, military passage and marriages shift clan relations, weighed by history, honor and expansion." },
+      { pole: "none", game: "Diplomacy is Not an Option", year: 2022, how: "Thousands of enemies storm your castle and there is no way to resolve it peacefully; walls and soldiers are the only answer." }
     ],
-    tags: {
-      genres: [
-        "strategy"
-      ],
-      platforms: [
-        "pc"
-      ],
-      era: "pre2000",
-      indie: false
-    },
+    tags: { genres: ["strategy"], platforms: ["pc"], era: "2010s", indie: true },
     sources: [
-      {
-        url: "https://store.steampowered.com/app/201270/",
-        note: "Total War: Shogun 2: use military engagements, economics and diplomacy to reunite Japan"
-      },
-      {
-        url: "https://store.steampowered.com/app/1213210/",
-        note: "Command & Conquer: Red Alert: official page"
-      }
+      { url: "https://www.pcgamer.com/total-war-shogun-2-review-224", note: "Total War: Shogun 2: trade agreements, alliances, military passage, marriages affect relations" },
+      { url: "https://store.steampowered.com/app/1272320/", note: "Diplomacy is Not an Option: no recourse to resolve this peacefully" }
     ],
-    verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
   },
   {
     id: "cmp.strat.diplomacy.galciv3-commandconquer",
     axis: "strat.diplomacy",
     options: [
-      {
-        pole: "deep",
-        game: "Galactic Civilizations III",
-        year: 2015,
-        how: "Trade tech, resources and treaties with AI civilizations that track their opinion of you."
-      },
-      {
-        pole: "none",
-        game: "Command & Conquer",
-        year: 1995,
-        how: "GDI and Nod fight with no negotiation layer; every other side is an enemy."
-      }
+      { pole: "deep", game: "Galactic Civilizations III", year: 2015, how: "Trade tech, resources and treaties with AI civilizations that track their opinion of you." },
+      { pole: "none", game: "Command & Conquer", year: 1995, how: "GDI and Nod fight with no negotiation layer; every other side is an enemy." }
     ],
-    tags: {
-      genres: [
-        "strategy"
-      ],
-      platforms: [
-        "pc",
-        "console"
-      ],
-      era: "pre2000",
-      indie: true
-    },
+    tags: { genres: ["strategy"], platforms: ["pc", "console"], era: "pre2000", indie: true },
     sources: [
-      {
-        url: "https://store.steampowered.com/app/226860/",
-        note: "Galactic Civilizations III: Steam: negotiate trade and treaties with rival civilizations (tech trading and opinion tracking not stated)"
-      },
-      {
-        url: "https://store.steampowered.com/app/1213210/",
-        note: "Command & Conquer: official page"
-      }
+      { url: "https://store.steampowered.com/app/226860/", note: "Galactic Civilizations III: Steam: negotiate trade and treaties with rival civilizations (tech trading and opinion tracking not stated)" },
+      { url: "https://store.steampowered.com/app/1213210/", note: "Command & Conquer: official page" }
     ],
-    verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "unverified", checkedAt: "2026-11-23", by: "claude-code" }
   },
   {
     id: "cmp.strat.diplomacy.oldworld-kingdomrush",
     axis: "strat.diplomacy",
     options: [
-      {
-        pole: "deep",
-        game: "Old World",
-        year: 2021,
-        how: "Diplomacy with nations and tribes, plus marriages and family opinions inside your court."
-      },
-      {
-        pole: "none",
-        game: "Kingdom Rush",
-        year: 2011,
-        how: "Waves of enemies attack your towers; there is no diplomacy at all."
-      }
+      { pole: "deep", game: "Old World", year: 2021, how: "Diplomacy with nations and tribes, plus marriages and family opinions inside your court." },
+      { pole: "none", game: "Kingdom Rush", year: 2011, how: "Waves of enemies attack your towers; there is no diplomacy at all." }
     ],
-    tags: {
-      genres: [
-        "strategy"
-      ],
-      platforms: [
-        "pc",
-        "mobile"
-      ],
-      era: "2010s",
-      indie: true
-    },
+    tags: { genres: ["strategy"], platforms: ["pc", "mobile"], era: "2010s", indie: true },
     sources: [
-      {
-        url: "https://store.steampowered.com/app/597180/",
-        note: "Old World: Steam (Steam release 2022, Epic 2021): ties with rival leaders and tribes, political marriages, four noble families whose opinion shifts"
-      },
-      {
-        url: "https://store.steampowered.com/app/246420/",
-        note: "Kingdom Rush: Steam: defend with towers and spells against hordes of enemies, no diplomacy mentioned; Steam date is 2014 PC port, 2011 original not stated on page"
-      }
+      { url: "https://store.steampowered.com/app/597180/", note: "Old World: Steam (Steam release 2022, Epic 2021): ties with rival leaders and tribes, political marriages, four noble families whose opinion shifts" },
+      { url: "https://store.steampowered.com/app/246420/", note: "Kingdom Rush: Steam: defend with towers and spells against hordes of enemies, no diplomacy mentioned; Steam date is 2014 PC port, 2011 original not stated on page" }
     ],
-    verification: {
-      status: "verified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
   },
   {
     id: "cmp.strat.diplomacy.ageofwonders4-halowars",
     axis: "strat.diplomacy",
     options: [
-      {
-        pole: "deep",
-        game: "Age of Wonders 4",
-        year: 2023,
-        how: "Rival rulers can be courted with cunning alliances instead of conquered; diplomacy is a full path to glory."
-      },
-      {
-        pole: "none",
-        game: "Halo Wars",
-        year: 2009,
-        how: "UNSC battles the Covenant; there is no diplomatic layer."
-      }
+      { pole: "deep", game: "Age of Wonders 4", year: 2023, how: "Rival rulers can be courted with cunning alliances instead of conquered; diplomacy is a full path to glory." },
+      { pole: "none", game: "Halo Wars", year: 2009, how: "UNSC battles the Covenant; there is no diplomatic layer." }
     ],
-    tags: {
-      genres: [
-        "strategy"
-      ],
-      platforms: [
-        "pc",
-        "console"
-      ],
-      era: "2000s",
-      indie: false
-    },
+    tags: { genres: ["strategy"], platforms: ["pc", "console"], era: "2000s", indie: false },
     sources: [
-      {
-        url: "https://store.steampowered.com/app/1669000/",
-        note: "Age of Wonders 4: glory through brutal domination or cunning alliances"
-      },
-      {
-        url: "https://store.steampowered.com/app/459220/",
-        note: "Halo Wars: Steam (Definitive Ed. 2017): RTS armies in the Covenant vs UNSC war, no diplomacy mentioned; 2009 original not stated on page"
-      }
+      { url: "https://store.steampowered.com/app/1669000/", note: "Age of Wonders 4: glory through brutal domination or cunning alliances" },
+      { url: "https://store.steampowered.com/app/459220/", note: "Halo Wars: Steam (Definitive Ed. 2017): RTS armies in the Covenant vs UNSC war, no diplomacy mentioned; 2009 original not stated on page" }
     ],
-    verification: {
-      status: "verified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
   },
   {
     id: "cmp.strat.diplomacy.endlesslegend-dawnofwar2",
     axis: "strat.diplomacy",
     options: [
-      {
-        pole: "deep",
-        game: "Endless Legend",
-        year: 2014,
-        how: "Marketplace trade, diplomacy with rival empires and assimilating minor factions sit alongside war."
-      },
-      {
-        pole: "none",
-        game: "Warhammer 40,000: Dawn of War II",
-        year: 2009,
-        how: "Battles are fought by a few upgradable squads against enemy forces; there is no diplomacy layer."
-      }
+      { pole: "deep", game: "Endless Legend", year: 2014, how: "Marketplace trade, diplomacy with rival empires and assimilating minor factions sit alongside war." },
+      { pole: "none", game: "Warhammer 40,000: Dawn of War II", year: 2009, how: "Battles are fought by a few upgradable squads against enemy forces; there is no diplomacy layer." }
     ],
-    tags: {
-      genres: [
-        "strategy"
-      ],
-      platforms: [
-        "pc"
-      ],
-      era: "2000s",
-      indie: false
-    },
+    tags: { genres: ["strategy"], platforms: ["pc"], era: "2000s", indie: false },
     sources: [
-      {
-        url: "https://store.steampowered.com/app/289130/",
-        note: "Endless Legend: trade and subtle diplomacy with other civilizations; assimilate minor factions"
-      },
-      {
-        url: "https://store.steampowered.com/app/15620/",
-        note: "Warhammer 40,000: Dawn of War II: lead and develop squads against the enemies of the Emperor"
-      }
+      { url: "https://store.steampowered.com/app/289130/", note: "Endless Legend: trade and subtle diplomacy with other civilizations; assimilate minor factions" },
+      { url: "https://store.steampowered.com/app/15620/", note: "Warhammer 40,000: Dawn of War II: lead and develop squads against the enemies of the Emperor" }
     ],
-    verification: {
-      status: "verified",
-      checkedAt: "2026-11-23",
-      by: "claude-code"
-    }
+    verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
+  },
+  {
+    id: "cmp.strat.diplomacy.stellaris-badnorth",
+    axis: "strat.diplomacy",
+    options: [
+      { pole: "deep", game: "Stellaris", year: 2016, how: "Envoys improve or harm relations, federations and pacts need good opinion, and a Galactic Community votes on binding resolutions." },
+      { pole: "none", game: "Bad North", year: 2018, how: "Viking raiders are the only other side; each island is defended by positioning troops, never by negotiating." }
+    ],
+    tags: { genres: ["strategy"], platforms: ["pc", "console", "mobile"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://forum.paradoxplaza.com/forum/threads/stellaris-dev-diary-162-new-diplomatic-features.1290338/", note: "Stellaris: envoys, federations and pacts require relation levels" },
+      { url: "https://forum.paradoxplaza.com/forum/threads/stellaris-dev-diary-159-galactic-community.1275057/", note: "Stellaris: Galactic Community votes on resolutions binding member empires" },
+      { url: "https://store.steampowered.com/app/688420/", note: "Bad North: position and relocate troops to fend off the Vikings" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.strat.economy.wesnoth-manorlords",
+    axis: "strat.economy",
+    options: [
+      { pole: "lean", game: "Battle for Wesnoth", year: 2005, how: "Gold is the only resource: each village pays two gold a turn, spent on recruiting units and their upkeep." },
+      { pole: "deep", game: "Manor Lords", year: 2024, how: "Materials move through production chains into finished goods, and every soldier lost in battle is a lost resident and worker." }
+    ],
+    tags: { genres: ["strategy", "simulation"], platforms: ["pc", "mobile"], era: "2000s", indie: true },
+    sources: [
+      { url: "https://wiki.wesnoth.org/GettingStarted", note: "Battle for Wesnoth: two gold per village per turn, money to recruit and maintain units" },
+      { url: "https://store.steampowered.com/app/1363080/", note: "Manor Lords: production chains; every soldier lost is a lost resident" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.strat.economy.badnorth-mindustry",
+    axis: "strat.economy",
+    options: [
+      { pole: "lean", game: "Bad North", year: 2018, how: "No buildings or production: defending islands well earns rewards that upgrade your few squads between fights." },
+      { pole: "deep", game: "Mindustry", year: 2019, how: "Conveyor supply chains feed ammo to turrets and materials to factories, and assembly lines build the armies." }
+    ],
+    tags: { genres: ["strategy"], platforms: ["pc", "console", "mobile"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/688420/", note: "Bad North: a stronger defense leads to greater rewards to develop your subjects" },
+      { url: "https://store.steampowered.com/app/1127400/", note: "Mindustry: conveyor supply chains feed turrets; assembly lines construct units" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.strat.economy.intothebreach-victoria3",
+    axis: "strat.economy",
+    options: [
+      { pole: "lean", game: "Into the Breach", year: 2018, how: "No resources to gather: civilian buildings power your mechs, so each turn is about protecting them on the battlefield." },
+      { pole: "deep", game: "Victoria 3", year: 2022, how: "Industry, imported raw materials, labor and markets for finished goods drive national strength as much as armies do." }
+    ],
+    tags: { genres: ["strategy"], platforms: ["pc", "mobile", "console"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/590380/", note: "Into the Breach: civilian buildings power your mechs" },
+      { url: "https://store.steampowered.com/app/529340/", note: "Victoria 3: expand industry, import raw materials, find markets, balance labor" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.strat.economy.kingdomtwocrowns-songsofsyx",
+    axis: "strat.economy",
+    options: [
+      { pole: "lean", game: "Kingdom Two Crowns", year: 2018, how: "Coins are the one currency: gather them to recruit villagers and build walls, then hold against the nightly Greed." },
+      { pole: "deep", game: "Songs of Syx", year: 2020, how: "Every soldier is simulated and needs supplies made by your industry, so armies of thousands rest on production." }
+    ],
+    tags: { genres: ["strategy", "simulation"], platforms: ["pc", "console", "mobile"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/701160/", note: "Kingdom Two Crowns: gather coins, build defenses, recruit villagers, hold against waves of Greed" },
+      { url: "https://store.steampowered.com/app/1162750/", note: "Songs of Syx: each soldier simulated and supplied by industrial production" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.strat.economy.warcraft3-stronghold",
+    axis: "strat.economy",
+    options: [
+      { pole: "lean", game: "Warcraft III: Reign of Chaos", year: 2002, how: "Upkeep taxes gold income as armies grow, keeping forces small so heroes and fighting stay central." },
+      { pole: "deep", game: "Stronghold: Definitive Edition", year: 2023, how: "A castle economy of gathered resources and gold has to be built up before armies can be raised and sieges broken." }
+    ],
+    tags: { genres: ["strategy"], platforms: ["pc", "console"], era: "2000s", indie: true },
+    sources: [
+      { url: "https://warcraft.wiki.gg/wiki/Upkeep", note: "Warcraft III: Reign of Chaos: upkeep cuts gold income to keep armies small and heroes strong" },
+      { url: "https://store.steampowered.com/app/2140020/", note: "Stronghold: Definitive Edition: build a castle economy, gather resources, manage gold, raise armies" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.strat.economy.halowars-theyarebillions",
+    axis: "strat.economy",
+    options: [
+      { pole: "lean", game: "Halo Wars", year: 2009, how: "Supply from pads and map crates is the one currency; reactors only raise tech level, so armies come fast." },
+      { pole: "deep", game: "They Are Billions", year: 2019, how: "Buildings collect resources and colonists need homes and food before the colony can hold off hordes of thousands." }
+    ],
+    tags: { genres: ["strategy", "survival"], platforms: ["pc", "console"], era: "2000s", indie: true },
+    sources: [
+      { url: "https://www.halopedia.org/Supplies", note: "Halo Wars: supply from supply pads and crates is the currency; reactors raise tech level" },
+      { url: "https://store.steampowered.com/app/644930/", note: "They Are Billions: collect resources with buildings, dwellings and food for colonists, hordes of infected" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.strat.micro.dawnofwar2-songsofsyx",
+    axis: "strat.micro",
+    options: [
+      { pole: "micro", game: "Warhammer 40,000: Dawn of War II", year: 2009, how: "Four squads at most: each must be sent into cover or buildings and use its special abilities, constantly." },
+      { pole: "macro", game: "Songs of Syx", year: 2020, how: "Battles of up to 50,000 simulated soldiers turn on formation and encirclement, and every soldier needs supplies from your industry." }
+    ],
+    tags: { genres: ["strategy", "simulation"], platforms: ["pc"], era: "2000s", indie: true },
+    sources: [
+      { url: "https://www.videogamer.com/reviews/warhammer-40000-dawn-of-war-ii-review", note: "Warhammer 40,000: Dawn of War II: send units into cover and buildings, use special abilities constantly" },
+      { url: "https://www.pcgamer.com/games/rts/dawn-of-war-2-review-2009", note: "Warhammer 40,000: Dawn of War II: take four squads into battle" },
+      { url: "https://store.steampowered.com/app/1162750/", note: "Songs of Syx: up to 50,000 individual units, encircle the enemy, soldiers need supplies from industry" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
   }
 ];
 
@@ -81484,16 +86755,15 @@ var world_default = [
     id: "cmp.world.authoring.diablo-baldursgate",
     axis: "world.authoring",
     options: [
-      { pole: "procedural", game: "Diablo", year: 1996, how: "The 16 dungeon levels under Tristram's cathedral are regenerated for each new game, so layouts, monsters and loot placement change." },
-      { pole: "handcrafted", game: "Baldur's Gate", year: 1998, how: "Every Sword Coast area is a fixed, hand-painted isometric map with placed NPCs, quests and encounters, identical on every playthrough." }
+      { pole: "procedural", game: "Diablo", year: 1996, how: "The labyrinth under Tristram is ever-changing: dungeon levels are generated anew, so layouts, monsters and loot placement shift between games." },
+      { pole: "handcrafted", game: "Baldur's Gate", year: 1998, how: "Every Sword Coast area is a fixed, painted isometric map with placed NPCs and quests, identical on every playthrough." }
     ],
     tags: { genres: ["rpg", "action"], platforms: ["pc", "console", "mobile"], era: "pre2000", indie: false },
     sources: [
       { url: "https://www.gog.com/en/game/diablo", note: "Diablo: ever-changing labyrinth, procedural generation" },
-      { url: "https://store.steampowered.com/app/228280/Baldurs_Gate_Enhanced_Edition/", note: "Baldur's Gate: isometric Sword Coast adventure" }
+      { url: "https://store.steampowered.com/app/228280/Baldurs_Gate_Enhanced_Edition/", note: "Baldur's Gate: 2D isometric Sword Coast with lush painted backgrounds" }
     ],
-    verification: { status: "unverified", checkedAt: "2026-11-23", by: "claude-code" },
-    note: "Baldur's Gate handcrafted areas not confirmed by a cited source in this session"
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
   },
   {
     id: "cmp.world.authoring.terraria-oriwillofthewisps",
@@ -81806,16 +87076,15 @@ var world_default = [
     id: "cmp.world.destruction.redfactionguerrilla-gearsofwar",
     axis: "world.destruction",
     options: [
-      { pole: "destructible", game: "Red Faction: Guerrilla", year: 2009, how: "Physics-based destruction of buildings: knock out a staircase to stop pursuers or drive through blown-out walls." },
-      { pole: "static", game: "Gears of War", year: 2006, how: "Fixed waist-high cover arranged by designers defines every fight; the arena layout is a known, stable puzzle of flanks and angles." }
+      { pole: "destructible", game: "Red Faction: Guerrilla", year: 2009, how: "Physics-based destruction of buildings: knock out a staircase to stop pursuers or blow a hole in a wall or floor for an ambush." },
+      { pole: "static", game: "Gears of War", year: 2006, how: "Arenas are built around designer-placed waist-high cover, so each fight is read as a known puzzle of flanks and angles." }
     ],
     tags: { genres: ["shooter", "action"], platforms: ["pc", "console"], era: "2000s", indie: false },
     sources: [
-      { url: "https://store.steampowered.com/app/667720/Red_Faction_Guerrilla_ReMarstered/", note: "Red Faction: Guerrilla: fully-dynamic physics-based destruction" },
-      { url: "https://www.gamespot.com/games/gears-of-war/", note: "Gears of War: cover-based shooter" }
+      { url: "https://store.steampowered.com/app/667720/Red_Faction_Guerrilla_ReMarstered/", note: "Red Faction: Guerrilla: true physics-based destruction, blow holes in walls, take out staircases" },
+      { url: "https://store.steampowered.com/app/2523720/", note: "Gears of War: the original third-person cover shooter" }
     ],
-    verification: { status: "unverified", checkedAt: "2026-11-23", by: "claude-code" },
-    note: "Gears of War static cover not confirmed by a cited source in this session"
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
   },
   {
     id: "cmp.world.destruction.noita-hotlinemiami",
@@ -81891,6 +87160,76 @@ var world_default = [
       { url: "https://www.mariowiki.com/Super_Mario_64", note: "Super Mario 64: no time limit within courses; Power Star missions reached through paintings" }
     ],
     verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
+  },
+  {
+    id: "cmp.world.destruction.broforce-katanazero",
+    axis: "world.destruction",
+    options: [
+      { pole: "destructible", game: "Broforce", year: 2015, how: "Fully destructible terrain: explosions and red barrels blow apart the level itself, opening new routes and dropping enemies." },
+      { pole: "static", game: "Katana ZERO", year: 2019, how: "Each hand-crafted level is a fixed layout of rooms and foes with instant-death combat, so players plan a route through set geometry." }
+    ],
+    tags: { genres: ["action", "platformer"], platforms: ["pc", "console"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/274190/", note: "Broforce: fully destructible everything, destructible terrain" },
+      { url: "https://store.steampowered.com/app/460950/", note: "Katana ZERO: hand-crafted sequences, instant-death combat" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.world.size.animalwell-starfield",
+    axis: "world.size",
+    options: [
+      { pole: "compact", game: "Animal Well", year: 2024, how: "A dense, interconnected labyrinth that the player maps room by room, packed with secrets and hidden puzzles." },
+      { pole: "vast", game: "Starfield", year: 2023, how: "More than 1000 planets across the vast expanse of space to travel between and explore." }
+    ],
+    tags: { genres: ["puzzle", "platformer", "rpg"], platforms: ["pc", "console"], era: "2020s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/813230/", note: "Animal Well: dense, interconnected labyrinth, fill out your map" },
+      { url: "https://store.steampowered.com/app/1716740/", note: "Starfield: explore more than 1000 planets" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.world.size.discoelysium-flightsimulator",
+    axis: "world.size",
+    options: [
+      { pole: "compact", game: "Disco Elysium", year: 2019, how: "The world is a single city block of Revachol, dense with real people to talk to rather than extras." },
+      { pole: "vast", game: "Microsoft Flight Simulator", year: 2020, how: "The whole planet with over 1.5 billion buildings; you can take off and fly anywhere on Earth." }
+    ],
+    tags: { genres: ["rpg", "narrative", "simulation"], platforms: ["pc", "console"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/632470/", note: "Disco Elysium: a whole city block to carve your path across, real people not extras" },
+      { url: "https://store.steampowered.com/app/1250410/", note: "Microsoft Flight Simulator: our planet with over 1.5 billion buildings" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.world.persistence.forgottencity-astroneer",
+    axis: "world.persistence",
+    options: [
+      { pole: "resets", game: "The Forgotten City", year: 2021, how: "If one person sins everyone dies, so you wind back time and exploit the loop, returning the Roman city to its start." },
+      { pole: "persistent", game: "Astroneer", year: 2019, how: "The Terrain Tool digs and reshapes planets like clay, and bases built across the solar system stay where you put them." }
+    ],
+    tags: { genres: ["narrative", "puzzle", "sandbox", "survival"], platforms: ["pc", "console"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/874260/", note: "The Forgotten City: exploit the time loop, wind back time" },
+      { url: "https://store.steampowered.com/app/361420/", note: "Astroneer: Terrain Tool shapes terrain, build bases throughout the solar system" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.world.persistence.twelveminutes-enshrouded",
+    axis: "world.persistence",
+    options: [
+      { pole: "resets", game: "Twelve Minutes", year: 2021, how: "Every loop returns the man to the moment he opened his front door; only his knowledge of what is coming carries over." },
+      { pole: "persistent", game: "Enshrouded", year: 2024, how: "The fully terraformable voxel world lets you carve homes into mountainsides and reshape terrain that stays changed." }
+    ],
+    tags: { genres: ["narrative", "puzzle", "survival", "sandbox"], platforms: ["pc", "console"], era: "2020s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/1097200/", note: "Twelve Minutes: returned to the exact moment you opened the front door" },
+      { url: "https://store.steampowered.com/app/1203620/", note: "Enshrouded: fully terraformable land, reshape the terrain, carve homes into mountainsides" }
+    ],
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
   }
 ];
 

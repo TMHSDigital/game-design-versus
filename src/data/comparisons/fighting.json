@@ -228,5 +228,175 @@
       { "url": "https://www.dustloop.com/w/P4U2R/Yu_Narukami", "note": "Persona 4 Arena Ultimax: Yu Narukami health 9,500" }
     ],
     "verification": { "status": "verified", "checkedAt": "2026-11-23", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.fight.roster.3rdstrike-mvc2",
+    "axis": "fight.roster",
+    "options": [
+      { "pole": "deep", "game": "Street Fighter III: 3rd Strike", "year": 1999, "how": "Only 19 fighters, all sharing the parry system, so players master one character and its matchups for years." },
+      { "pole": "wide", "game": "Marvel vs. Capcom 2: New Age of Heroes", "year": 2000, "how": "56 fighters from Marvel and Capcom; picking three from that pool makes team building the real game." }
+    ],
+    "tags": { "genres": ["fighting"], "platforms": ["console"], "era": "pre2000", "indie": false },
+    "sources": [
+      { "url": "https://streetfighter.fandom.com/wiki/3rd_Strike", "note": "Street Fighter III: 3rd Strike: roster extended to 19 characters" },
+      { "url": "https://www.gamesradar.com/the-56-characters-of-marvel-vs-capcom-2/", "note": "Marvel vs. Capcom 2: the 56-character roster" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.fight.roster.themsfightinherds-smashultimate",
+    "axis": "fight.roster",
+    "options": [
+      { "pole": "deep", "game": "Them's Fightin' Herds", "year": 2020, "how": "Launched with 7 four-legged fighters and grew slowly by DLC to about a dozen." },
+      { "pole": "wide", "game": "Super Smash Bros. Ultimate", "year": 2018, "how": "Every fighter in series history returns: 76 in the base game and 89 with DLC, counting echo fighters." }
+    ],
+    "tags": { "genres": ["fighting"], "platforms": ["pc", "console", "handheld"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/574980/", "note": "Them's Fightin' Herds: Mane6 indie fighter, seven characters at launch plus DLC" },
+      { "url": "https://www.ssbwiki.com/Super_Smash_Bros._Ultimate", "note": "Super Smash Bros. Ultimate: 74 (76) base, 86 (89) total playable characters" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.fight.roster.virtuafighter5-budokaitenkaichi3",
+    "axis": "fight.roster",
+    "options": [
+      { "pole": "deep", "game": "Virtua Fighter 5", "year": 2006, "how": "17 fighters plus the boss Dural, each with a long move list rooted in a real martial art." },
+      { "pole": "wide", "game": "Dragon Ball Z: Budokai Tenkaichi 3", "year": 2007, "how": "98 characters in 161 forms; the appeal is fielding almost anyone from the series." }
+    ],
+    "tags": { "genres": ["fighting"], "platforms": ["console"], "era": "2000s", "indie": false },
+    "sources": [
+      { "url": "https://www.giantbomb.com/games/3030-707/", "note": "Virtua Fighter 5: 17 playable characters plus the boss Dural" },
+      { "url": "https://www.giantbomb.com/games/3030-21195/", "note": "Dragon Ball Z: Budokai Tenkaichi 3: largest Dragon Ball roster of its time, about 161 playable forms" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.fight.roster.pocketrumble-brawlhalla",
+    "axis": "fight.roster",
+    "options": [
+      { "pole": "deep", "game": "Pocket Rumble", "year": 2018, "how": "8 fighters on two buttons with simple special inputs, in the mold of Neo Geo Pocket fighters." },
+      { "pole": "wide", "game": "Brawlhalla", "year": 2017, "how": "60+ Legends, grown from 34 at launch, with new Legends still being added years after launch." }
+    ],
+    "tags": { "genres": ["fighting"], "platforms": ["pc", "console", "handheld", "mobile"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/389050/", "note": "Pocket Rumble: 8 base characters, simple 2-button controls" },
+      { "url": "https://brawlhalla.wiki.gg/wiki/Legend", "note": "Brawlhalla: 62 Legends as of 2024, up from 34 at launch" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.fight.roster.samuraishodown2019-mkarmageddon",
+    "axis": "fight.roster",
+    "options": [
+      { "pole": "deep", "game": "Samurai Shodown (2019)", "year": 2019, "how": "16 base fighters, mostly series veterans; each sword style is distinct, with no repeats." },
+      { "pole": "wide", "game": "Mortal Kombat: Armageddon", "year": 2006, "how": "62 kombatants, nearly every character from earlier games, plus a create-a-fighter mode." }
+    ],
+    "tags": { "genres": ["fighting"], "platforms": ["console", "pc"], "era": "2000s", "indie": false },
+    "sources": [
+      { "url": "https://www.destructoid.com/reviews/review-samurai-shodown/", "note": "Samurai Shodown (2019): 16-character roster, every one unique, no repeats" },
+      { "url": "https://www.giantbomb.com/games/3030-11843/", "note": "Mortal Kombat: Armageddon: 62 playable characters and Kreate a Fighter" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.fight.roster.garou-cvs2",
+    "axis": "fight.roster",
+    "options": [
+      { "pole": "deep", "game": "Garou: Mark of the Wolves", "year": 1999, "how": "14 fighters, all new except Terry Bogard: a small cast for long study." },
+      { "pole": "wide", "game": "Capcom vs. SNK 2", "year": 2001, "how": "44 fighters from two companies, plus six Grooves and a Ratio budget to split across your team." }
+    ],
+    "tags": { "genres": ["fighting"], "platforms": ["console", "pc"], "era": "pre2000", "indie": false },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/366240/", "note": "Garou: Mark of the Wolves: 14 characters" },
+      { "url": "https://wiki.supercombo.gg/w/Capcom_vs_SNK_2", "note": "Capcom vs. SNK 2: 44 arcade characters, six Grooves, Ratio system" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.fight.format.mvc2-3rdstrike",
+    "axis": "fight.format",
+    "options": [
+      { "pole": "team", "game": "Marvel vs. Capcom 2: New Age of Heroes", "year": 2000, "how": "Pick three; tag partners in at any time or call them as assists; benched fighters take extra damage." },
+      { "pole": "duel", "game": "Street Fighter III: 3rd Strike", "year": 1999, "how": "One fighter each, round by round; depth comes from spacing, parries and footsies, not team building." }
+    ],
+    "tags": { "genres": ["fighting"], "platforms": ["console"], "era": "pre2000", "indie": false },
+    "sources": [
+      { "url": "https://www.giantbomb.com/games/3030-2612/", "note": "Marvel vs. Capcom 2: three-character teams with tag and assist" },
+      { "url": "https://streetfighter.fandom.com/wiki/3rd_Strike", "note": "Street Fighter III: 3rd Strike: one-on-one bouts with parrying and Super Art selection" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.fight.format.kof2002-virtuafighter5",
+    "axis": "fight.format",
+    "options": [
+      { "pole": "team", "game": "The King of Fighters 2002", "year": 2002, "how": "Three fighters per side in a set order; the round winner stays in with some health back until a team runs out." },
+      { "pole": "duel", "game": "Virtua Fighter 5", "year": 2006, "how": "Strict one-on-one 3D rounds with ring outs; no partners, assists or meter." }
+    ],
+    "tags": { "genres": ["fighting"], "platforms": ["console"], "era": "2000s", "indie": false },
+    "sources": [
+      { "url": "https://www.giantbomb.com/the-king-of-fighters-2002-challenge-to-ultimate-ba/3030-7581/", "note": "The King of Fighters 2002: 3-on-3 single-elimination team battles, winners regain some vitality" },
+      { "url": "https://www.giantbomb.com/games/3030-707/", "note": "Virtua Fighter 5: one-on-one 3D fighter" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.fight.format.ttt2-soulcalibur6",
+    "axis": "fight.format",
+    "options": [
+      { "pole": "team", "game": "Tekken Tag Tournament 2", "year": 2011, "how": "Two fighters per side; the benched one regains red health, and Tag Assaults put both in one combo." },
+      { "pole": "duel", "game": "Soulcalibur VI", "year": 2018, "how": "One weapon fighter each; the Reversal Edge counter stance turns exchanges into a one-on-one guess." }
+    ],
+    "tags": { "genres": ["fighting"], "platforms": ["console", "pc"], "era": "2010s", "indie": false },
+    "sources": [
+      { "url": "https://tekken.fandom.com/wiki/Tag_Throw", "note": "Tekken Tag Tournament 2: tag throws and team play with two characters" },
+      { "url": "https://www.gamespot.com/reviews/tekken-tag-tournament-2-review/1900-6396294/", "note": "Tekken Tag Tournament 2: Tag Assaults, recoverable red health on the bench" },
+      { "url": "https://www.gameinformer.com/review/soulcalibur-vi/burning-brighter-than-ever", "note": "Soulcalibur VI: Reversal Edge in one-on-one weapon combat" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.fight.format.skullgirls-themsfightinherds",
+    "axis": "fight.format",
+    "options": [
+      { "pole": "team", "game": "Skullgirls", "year": 2012, "how": "Choose 1, 2 or 3 fighters; solos get more health and damage, teams get assists and tag supers." },
+      { "pole": "duel", "game": "Them's Fightin' Herds", "year": 2020, "how": "One four-legged fighter each and no assists; depth lives inside each character." }
+    ],
+    "tags": { "genres": ["fighting"], "platforms": ["pc", "console"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://wiki.gbl.gg/w/Skullgirls/Team_Building", "note": "Skullgirls: ratio system of 1 to 3 characters, assists for teams" },
+      { "url": "https://store.steampowered.com/app/574980/", "note": "Them's Fightin' Herds: one-on-one 2D fighter by Mane6" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.fight.format.2xko-streetfighter6",
+    "axis": "fight.format",
+    "options": [
+      { "pole": "team", "game": "2XKO", "year": 2025, "how": "Two champions per side, both must be KO'd; Fuses change tag rules, and two friends can split one team." },
+      { "pole": "duel", "game": "Street Fighter 6", "year": 2023, "how": "One fighter each; a single Drive Gauge funds every system, and burnout punishes overuse." }
+    ],
+    "tags": { "genres": ["fighting"], "platforms": ["pc", "console"], "era": "2020s", "indie": false },
+    "sources": [
+      { "url": "https://2xko.riotgames.com/en-us/news/game-updates/new-duo-features-coming-to-2xko-next-week", "note": "2XKO: duo play, two players sharing a team" },
+      { "url": "https://www.escapistmagazine.com/2xko-fuses-guide/", "note": "2XKO: Fuses change how teams function" },
+      { "url": "https://www.gamesradar.com/street-fighter-6-review/", "note": "Street Fighter 6: Drive Gauge and burnout in one-on-one fights" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.fight.format.bbtag-killerinstinct",
+    "axis": "fight.format",
+    "options": [
+      { "pole": "team", "game": "BlazBlue: Cross Tag Battle", "year": 2018, "how": "Two per side; swap or call a partner mid-combo, and a lone survivor gets Resonance Blaze." },
+      { "pole": "duel", "game": "Killer Instinct (2013)", "year": 2013, "how": "One fighter each; the core is attacker versus defender, with combo breakers and counter breakers." }
+    ],
+    "tags": { "genres": ["fighting"], "platforms": ["console", "pc", "handheld"], "era": "2010s", "indie": false },
+    "sources": [
+      { "url": "https://www.destructoid.com/reviews/review-blazblue-cross-tag-battle/", "note": "BlazBlue: Cross Tag Battle: partner assists, tags and Resonance Blaze" },
+      { "url": "https://www.shacknews.com/article/82067/killer-instinct-review-combo-broken", "note": "Killer Instinct (2013): combo breakers and counter breakers" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
   }
 ]

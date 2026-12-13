@@ -131,16 +131,15 @@
     "id": "cmp.world.authoring.diablo-baldursgate",
     "axis": "world.authoring",
     "options": [
-      { "pole": "procedural", "game": "Diablo", "year": 1996, "how": "The 16 dungeon levels under Tristram's cathedral are regenerated for each new game, so layouts, monsters and loot placement change." },
-      { "pole": "handcrafted", "game": "Baldur's Gate", "year": 1998, "how": "Every Sword Coast area is a fixed, hand-painted isometric map with placed NPCs, quests and encounters, identical on every playthrough." }
+      { "pole": "procedural", "game": "Diablo", "year": 1996, "how": "The labyrinth under Tristram is ever-changing: dungeon levels are generated anew, so layouts, monsters and loot placement shift between games." },
+      { "pole": "handcrafted", "game": "Baldur's Gate", "year": 1998, "how": "Every Sword Coast area is a fixed, painted isometric map with placed NPCs and quests, identical on every playthrough." }
     ],
     "tags": { "genres": ["rpg", "action"], "platforms": ["pc", "console", "mobile"], "era": "pre2000", "indie": false },
     "sources": [
       { "url": "https://www.gog.com/en/game/diablo", "note": "Diablo: ever-changing labyrinth, procedural generation" },
-      { "url": "https://store.steampowered.com/app/228280/Baldurs_Gate_Enhanced_Edition/", "note": "Baldur's Gate: isometric Sword Coast adventure" }
+      { "url": "https://store.steampowered.com/app/228280/Baldurs_Gate_Enhanced_Edition/", "note": "Baldur's Gate: 2D isometric Sword Coast with lush painted backgrounds" }
     ],
-    "verification": { "status": "unverified", "checkedAt": "2026-11-23", "by": "claude-code" },
-    "note": "Baldur's Gate handcrafted areas not confirmed by a cited source in this session"
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
   },
   {
     "id": "cmp.world.authoring.terraria-oriwillofthewisps",
@@ -453,16 +452,15 @@
     "id": "cmp.world.destruction.redfactionguerrilla-gearsofwar",
     "axis": "world.destruction",
     "options": [
-      { "pole": "destructible", "game": "Red Faction: Guerrilla", "year": 2009, "how": "Physics-based destruction of buildings: knock out a staircase to stop pursuers or drive through blown-out walls." },
-      { "pole": "static", "game": "Gears of War", "year": 2006, "how": "Fixed waist-high cover arranged by designers defines every fight; the arena layout is a known, stable puzzle of flanks and angles." }
+      { "pole": "destructible", "game": "Red Faction: Guerrilla", "year": 2009, "how": "Physics-based destruction of buildings: knock out a staircase to stop pursuers or blow a hole in a wall or floor for an ambush." },
+      { "pole": "static", "game": "Gears of War", "year": 2006, "how": "Arenas are built around designer-placed waist-high cover, so each fight is read as a known puzzle of flanks and angles." }
     ],
     "tags": { "genres": ["shooter", "action"], "platforms": ["pc", "console"], "era": "2000s", "indie": false },
     "sources": [
-      { "url": "https://store.steampowered.com/app/667720/Red_Faction_Guerrilla_ReMarstered/", "note": "Red Faction: Guerrilla: fully-dynamic physics-based destruction" },
-      { "url": "https://www.gamespot.com/games/gears-of-war/", "note": "Gears of War: cover-based shooter" }
+      { "url": "https://store.steampowered.com/app/667720/Red_Faction_Guerrilla_ReMarstered/", "note": "Red Faction: Guerrilla: true physics-based destruction, blow holes in walls, take out staircases" },
+      { "url": "https://store.steampowered.com/app/2523720/", "note": "Gears of War: the original third-person cover shooter" }
     ],
-    "verification": { "status": "unverified", "checkedAt": "2026-11-23", "by": "claude-code" },
-    "note": "Gears of War static cover not confirmed by a cited source in this session"
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
   },
   {
     "id": "cmp.world.destruction.noita-hotlinemiami",
@@ -538,5 +536,75 @@
       { "url": "https://www.mariowiki.com/Super_Mario_64", "note": "Super Mario 64: no time limit within courses; Power Star missions reached through paintings" }
     ],
     "verification": { "status": "verified", "checkedAt": "2026-11-23", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.world.destruction.broforce-katanazero",
+    "axis": "world.destruction",
+    "options": [
+      { "pole": "destructible", "game": "Broforce", "year": 2015, "how": "Fully destructible terrain: explosions and red barrels blow apart the level itself, opening new routes and dropping enemies." },
+      { "pole": "static", "game": "Katana ZERO", "year": 2019, "how": "Each hand-crafted level is a fixed layout of rooms and foes with instant-death combat, so players plan a route through set geometry." }
+    ],
+    "tags": { "genres": ["action", "platformer"], "platforms": ["pc", "console"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/274190/", "note": "Broforce: fully destructible everything, destructible terrain" },
+      { "url": "https://store.steampowered.com/app/460950/", "note": "Katana ZERO: hand-crafted sequences, instant-death combat" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.world.size.animalwell-starfield",
+    "axis": "world.size",
+    "options": [
+      { "pole": "compact", "game": "Animal Well", "year": 2024, "how": "A dense, interconnected labyrinth that the player maps room by room, packed with secrets and hidden puzzles." },
+      { "pole": "vast", "game": "Starfield", "year": 2023, "how": "More than 1000 planets across the vast expanse of space to travel between and explore." }
+    ],
+    "tags": { "genres": ["puzzle", "platformer", "rpg"], "platforms": ["pc", "console"], "era": "2020s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/813230/", "note": "Animal Well: dense, interconnected labyrinth, fill out your map" },
+      { "url": "https://store.steampowered.com/app/1716740/", "note": "Starfield: explore more than 1000 planets" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.world.size.discoelysium-flightsimulator",
+    "axis": "world.size",
+    "options": [
+      { "pole": "compact", "game": "Disco Elysium", "year": 2019, "how": "The world is a single city block of Revachol, dense with real people to talk to rather than extras." },
+      { "pole": "vast", "game": "Microsoft Flight Simulator", "year": 2020, "how": "The whole planet with over 1.5 billion buildings; you can take off and fly anywhere on Earth." }
+    ],
+    "tags": { "genres": ["rpg", "narrative", "simulation"], "platforms": ["pc", "console"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/632470/", "note": "Disco Elysium: a whole city block to carve your path across, real people not extras" },
+      { "url": "https://store.steampowered.com/app/1250410/", "note": "Microsoft Flight Simulator: our planet with over 1.5 billion buildings" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.world.persistence.forgottencity-astroneer",
+    "axis": "world.persistence",
+    "options": [
+      { "pole": "resets", "game": "The Forgotten City", "year": 2021, "how": "If one person sins everyone dies, so you wind back time and exploit the loop, returning the Roman city to its start." },
+      { "pole": "persistent", "game": "Astroneer", "year": 2019, "how": "The Terrain Tool digs and reshapes planets like clay, and bases built across the solar system stay where you put them." }
+    ],
+    "tags": { "genres": ["narrative", "puzzle", "sandbox", "survival"], "platforms": ["pc", "console"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/874260/", "note": "The Forgotten City: exploit the time loop, wind back time" },
+      { "url": "https://store.steampowered.com/app/361420/", "note": "Astroneer: Terrain Tool shapes terrain, build bases throughout the solar system" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.world.persistence.twelveminutes-enshrouded",
+    "axis": "world.persistence",
+    "options": [
+      { "pole": "resets", "game": "Twelve Minutes", "year": 2021, "how": "Every loop returns the man to the moment he opened his front door; only his knowledge of what is coming carries over." },
+      { "pole": "persistent", "game": "Enshrouded", "year": 2024, "how": "The fully terraformable voxel world lets you carve homes into mountainsides and reshape terrain that stays changed." }
+    ],
+    "tags": { "genres": ["narrative", "puzzle", "survival", "sandbox"], "platforms": ["pc", "console"], "era": "2020s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/1097200/", "note": "Twelve Minutes: returned to the exact moment you opened the front door" },
+      { "url": "https://store.steampowered.com/app/1203620/", "note": "Enshrouded: fully terraformable land, reshape the terrain, carve homes into mountainsides" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
   }
 ]

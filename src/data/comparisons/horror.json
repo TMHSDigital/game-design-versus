@@ -222,5 +222,173 @@
       { "url": "https://store.steampowered.com/app/2178380/", "note": "SCP: Containment Breach: escaped entities roaming; SCP-173 frozen while watched" }
     ],
     "verification": { "status": "verified", "checkedAt": "2026-11-23", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.horror.source.dinocrisis-fatalframemaskofthelunareclipse",
+    "axis": "horror.source",
+    "options": [
+      { "pole": "grounded", "game": "Dino Crisis", "year": 1999, "how": "The threat is animal: dinosaurs loose in an island research facility chase you room to room and burst through doors and windows." },
+      { "pole": "supernatural", "game": "Fatal Frame: Mask of the Lunar Eclipse", "year": 2008, "how": "Vengeful ghosts haunt an island; the Camera Obscura repels and seals them, so you fight by photographing spirits." }
+    ],
+    "tags": { "genres": ["horror", "action"], "platforms": ["pc", "console"], "era": "pre2000", "indie": false },
+    "sources": [
+      { "url": "https://www.gog.com/en/game/dino_crisis", "note": "Dino Crisis: dinosaurs chase you from room to room bursting through doors and windows, 1999 original" },
+      { "url": "https://store.steampowered.com/app/2130460/", "note": "Fatal Frame: Mask of the Lunar Eclipse: Camera Obscura repels vengeful ghosts by photographing them, 2008 original" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.horror.source.texaschainsawmassacre-phasmophobia",
+    "axis": "horror.source",
+    "options": [
+      { "pole": "grounded", "game": "The Texas Chain Saw Massacre", "year": 2023, "how": "Human killers: players are the Slaughter family hunting victims, or victims using stealth and tools to escape them." },
+      { "pole": "supernatural", "game": "Phasmophobia", "year": 2020, "how": "Co-op paranormal investigators use EMF readers and spirit boxes to gather evidence and identify one of 20-plus ghost types." }
+    ],
+    "tags": { "genres": ["horror"], "platforms": ["pc", "console", "vr"], "era": "2020s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/1433140/", "note": "The Texas Chain Saw Massacre: play the Slaughter family or their victims, based on the 1974 film" },
+      { "url": "https://store.steampowered.com/app/739630/", "note": "Phasmophobia: over 20 ghost types, EMF readers and spirit boxes to gather paranormal evidence" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.horror.source.killerfrequency-mortuaryassistant",
+    "axis": "horror.source",
+    "options": [
+      { "pole": "grounded", "game": "Killer Frequency", "year": 2023, "how": "A 1987 slasher: as a late-night radio host you solve puzzles over the phone to save callers from a mysterious slasher killer." },
+      { "pole": "supernatural", "game": "The Mortuary Assistant", "year": 2022, "how": "While embalming bodies you hold demonic forces at bay and perform occult rituals to identify and banish the demon." }
+    ],
+    "tags": { "genres": ["horror", "puzzle"], "platforms": ["pc", "console"], "era": "2020s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/1903620/", "note": "Killer Frequency: radio host whose callers are stalked by a mysterious killer, 1987 slasher setting" },
+      { "url": "https://store.steampowered.com/app/1295920/", "note": "The Mortuary Assistant: embalming tasks, demonic forces, occult rituals to identify demonic entities" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.horror.source.dyinglight-songofhorror",
+    "axis": "horror.source",
+    "options": [
+      { "pole": "grounded", "game": "Dying Light", "year": 2015, "how": "A mysterious virus epidemic fills the city with infected; the hunter becomes the hunted at sundown." },
+      { "pole": "supernatural", "game": "Song of Horror", "year": 2019, "how": "The Presence, a nameless supernatural entity you cannot fight, haunts cursed places where unseen spirits linger." }
+    ],
+    "tags": { "genres": ["horror", "action", "survival"], "platforms": ["pc", "console"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/239140/", "note": "Dying Light: city beset by a zombie virus, hordes of the infected, hunter to hunted at sundown" },
+      { "url": "https://store.steampowered.com/app/1096570/", "note": "Song of Horror: the Presence, a supernatural entity you cannot fight; spirits and lost souls linger" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.horror.source.lastofuspart1-silenthill2remake",
+    "axis": "horror.source",
+    "options": [
+      { "pole": "grounded", "game": "The Last of Us Part I", "year": 2022, "how": "Post-apocalyptic America where the infected and hardened human survivors are the threats outside the quarantine zone." },
+      { "pole": "supernatural", "game": "Silent Hill 2 (2024)", "year": 2024, "how": "A letter from a dead wife draws James into a fog-cloaked ghost town prowled by disturbing monsters." }
+    ],
+    "tags": { "genres": ["horror", "action"], "platforms": ["pc", "console"], "era": "2020s", "indie": false },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/1888930/", "note": "The Last of Us Part I: infected and hardened survivors run rampant, military quarantine zone" },
+      { "url": "https://store.steampowered.com/app/2124490/", "note": "Silent Hill 2 (2024): ghost town prowled by disturbing monsters, cloaked in deep fog" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.horror.source.stayoutofthehouse-detention",
+    "axis": "horror.source",
+    "options": [
+      { "pole": "grounded", "game": "Stay Out of the House", "year": 2022, "how": "A realistic serial killer escape sim: kidnapped and held in a cannibal butcher's house, you sneak out before you become dinner." },
+      { "pole": "supernatural", "game": "Detention", "year": 2017, "how": "Taoist, Buddhist and Chinese myth shape a cursed 1960s Taiwanese school where you hide from rampaging otherworldly monsters." }
+    ],
+    "tags": { "genres": ["horror", "narrative"], "platforms": ["pc", "console"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/896520/", "note": "Stay Out of the House: realistic serial killer escape sim in a cannibal butcher's house" },
+      { "url": "https://store.steampowered.com/app/555220/", "note": "Detention: Taoism, Buddhism and Chinese mythology, hiding from rampaging monsters in a cursed school" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.horror.scares.clocktower-sense",
+    "axis": "horror.scares",
+    "options": [
+      { "pole": "jump", "game": "Clock Tower", "year": 1995, "how": "Scissorman can burst in at randomized moments while you run and hide; randomized elements are sold as more jump scares." },
+      { "pole": "dread", "game": "Sense: A Cyberpunk Ghost Story", "year": 2020, "how": "Built on the slow, fearful creep of dread instead of action or jump scares; ghosts are threats to avoid, not monsters to kill." }
+    ],
+    "tags": { "genres": ["horror"], "platforms": ["pc", "console"], "era": "pre2000", "indie": true },
+    "sources": [
+      { "url": "https://www.gog.com/en/game/clock_tower_rewind", "note": "Clock Tower: evade the psychotic Scissorman; randomized gameplay elements maximize replayability (and jump scares)" },
+      { "url": "https://www.gog.com/en/game/sense_a_cyberpunk_ghost_story", "note": "Sense: A Cyberpunk Ghost Story: slow, fearful creep of dread instead of jump scares" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.horror.scares.dinocrisis-scarlethollow",
+    "axis": "horror.scares",
+    "options": [
+      { "pole": "jump", "game": "Dino Crisis", "year": 1999, "how": "Dinosaurs burst through doors and windows as they chase you room to room, and the screen shakes as a T-Rex closes in." },
+      { "pole": "dread", "game": "Scarlet Hollow", "year": 2021, "how": "No jump scares: horror comes from dread, tension and disturbing imagery around cryptid-inspired monsters in a choice-driven story." }
+    ],
+    "tags": { "genres": ["horror", "narrative", "action"], "platforms": ["pc", "console"], "era": "pre2000", "indie": true },
+    "sources": [
+      { "url": "https://www.gog.com/en/game/dino_crisis", "note": "Dino Crisis: dinosaurs chase you room to room bursting through doors and windows" },
+      { "url": "https://www.gog.com/en/game/scarlet_hollow", "note": "Scarlet Hollow: no jumpscares, horror comes from dread, tension and disturbing imagery" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.horror.scares.witchshouse-firework",
+    "axis": "horror.scares",
+    "options": [
+      { "pole": "jump", "game": "The Witch's House", "year": 2012, "how": "A Japanese horror RPG with heavy emphasis on puzzle-solving and jump scares as the house turns on you." },
+      { "pole": "dread", "game": "Firework", "year": 2021, "how": "No jump scares and barely a visible ghost: horror comes from mood and implied threat as you investigate." }
+    ],
+    "tags": { "genres": ["horror", "puzzle", "rpg"], "platforms": ["pc"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://www.gog.com/en/game/the_witchs_house_mv", "note": "The Witch's House: heavy emphasis on puzzle-solving and jump scares, originally released in 2012" },
+      { "url": "https://www.gog.com/en/game/firework", "note": "Firework: no jump scares, you can barely see any ghosts but feel the horror" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.horror.scares.devour-ironlung",
+    "axis": "horror.scares",
+    "options": [
+      { "pole": "jump", "game": "DEVOUR", "year": 2021, "how": "Co-op runs where possessed cultists rush you in the dark, with a UV flashlight as your only defence and loud jump scares." },
+      { "pole": "dread", "game": "Iron Lung", "year": 2022, "how": "Dread and paranoia: you navigate a submarine blind, by map and proximity sensors, seeing out only through still photos." }
+    ],
+    "tags": { "genres": ["horror"], "platforms": ["pc"], "era": "2020s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/1274570/", "note": "DEVOUR: loud jump scares, possessed cultists, UV flashlight is your only defence" },
+      { "url": "https://store.steampowered.com/app/1846170/", "note": "Iron Lung: horror based around building dread and paranoia, blind navigation by map and sensors" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.horror.scares.spookysjumpscaremansion-songofhorror",
+    "axis": "horror.scares",
+    "options": [
+      { "pole": "jump", "game": "Spooky's Jump Scare Mansion", "year": 2015, "how": "1000 rooms of cute terror that sour into running for your life as hideous beings lunge out; the scares are the structure." },
+      { "pole": "dread", "game": "Song of Horror", "year": 2019, "how": "An adaptive AI entity hunts you unpredictably, so tension builds naturally instead of coming from scripted scare sequences." }
+    ],
+    "tags": { "genres": ["horror"], "platforms": ["pc", "console"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/356670/", "note": "Spooky's Jump Scare Mansion: 1000 rooms of cute terror, running from hideous beings" },
+      { "url": "https://store.steampowered.com/app/1096570/", "note": "Song of Horror: AI that adapts, tension builds naturally instead of from scripted sequences" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.horror.scares.trenches-kholat",
+    "axis": "horror.scares",
+    "options": [
+      { "pole": "jump", "game": "Trenches - World War 1 Horror Survival Game", "year": 2023, "how": "WW1 trenches where enemies hear your footsteps and breathing and come for you; it warns of jump scares and intense horror." },
+      { "pole": "dread", "game": "Kholat", "year": 2015, "how": "Open exploration of the Dyatlov Pass in the Urals, built on a chilling atmosphere and slow-building tension." }
+    ],
+    "tags": { "genres": ["horror"], "platforms": ["pc", "console"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://www.gog.com/en/game/trenches_world_war_1_horror_survival_game", "note": "Trenches: contains jump scares and intense horror; enemies hear your footsteps and breathing" },
+      { "url": "https://store.steampowered.com/app/343710/", "note": "Kholat: chilling atmosphere and tension, exploration inspired by the Dyatlov Pass incident" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
   }
 ]

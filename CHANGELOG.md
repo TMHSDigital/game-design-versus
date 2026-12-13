@@ -74,5 +74,9 @@
   checklist can settle presence gates, they are not also asked one by one. A gate whose module may not apply waits
   while a question that decides it can still be asked. With the larger ontology, simulated hybrid users settle the
   core more often (79 of 80, was 72) with fewer frame and gate questions (16 to 17, was 18 to 19), and none goes past 48.
+- Library: 962 verified comparisons (was 653) across 979 games, from 1009 written. Every axis of the new modules
+  and genre axes is covered, most of the 128 unverified candidates were checked (verified, corrected or swapped for a game whose
+  mechanic a source confirms), and 2020s games rose to 13.4%. Thin bipolar axes (under 4) fell from 10 to 2; 20 axes
+  are still under the new aim of 6.
 - The brief collapses whitespace and line breaks in the title and pitch, so a blank or multi-line title no longer breaks
   the Markdown heading; a blank pitch leaves out the "Original pitch" sentence.

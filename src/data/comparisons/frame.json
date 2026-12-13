@@ -670,5 +670,33 @@
       { "url": "https://store.steampowered.com/app/753640/", "note": "Outer Wilds: explore a solar system of planets" }
     ],
     "verification": { "status": "verified", "checkedAt": "2026-11-23", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.frame.session.marvelsnap-europauniversalis4",
+    "axis": "frame.session",
+    "options": [
+      { "pole": "short", "game": "Marvel Snap", "year": 2022, "how": "A match lasts six turns, then whoever holds two of three locations wins, so a session can be one fast game." },
+      { "pole": "long", "game": "Europa Universalis IV", "year": 2013, "how": "A campaign leads one nation through four centuries of history, a sprawling game played across many long sittings." }
+    ],
+    "tags": { "genres": ["card", "strategy"], "platforms": ["mobile", "pc"], "era": "2010s", "indie": false },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/1997040/", "note": "Marvel Snap: fast-paced, win by controlling two of three locations after six turns" },
+      { "url": "https://store.steampowered.com/app/236850/", "note": "Europa Universalis IV: lead a nation through four centuries" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.frame.session.minimetro-crusaderkings3",
+    "axis": "frame.session",
+    "options": [
+      { "pole": "short", "game": "Mini Metro", "year": 2015, "how": "Normal mode is built for quick scored games: lines grow until the network eventually fails and the round ends." },
+      { "pole": "long", "game": "Crusader Kings III", "year": 2020, "how": "A Middle Ages epic spanning generations: when your ruler dies, play goes on with an heir, so one campaign fills many sittings." }
+    ],
+    "tags": { "genres": ["puzzle", "strategy", "simulation"], "platforms": ["pc", "mobile", "console"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/287980/", "note": "Mini Metro: Normal mode for quick scored games, your network will eventually fail" },
+      { "url": "https://store.steampowered.com/app/1158310/", "note": "Crusader Kings III: an epic that spans generations, play continues with new heirs" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
   }
 ]

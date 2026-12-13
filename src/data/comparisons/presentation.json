@@ -414,13 +414,13 @@
         "pole": "low",
         "game": "Dusk",
         "year": 2018,
-        "how": "Deliberately low-poly 1990s-style models with crunchy textures and a pixelation option."
+        "how": "Deliberately recreates late-'90s corridor shooters: sharp low-polygon enemies and simple retro textures in a modern game."
       },
       {
         "pole": "high",
         "game": "Doom Eternal",
         "year": 2020,
-        "how": "High-detail id Tech 7 demons and arenas with detailed gore and destructible demon armor rendering."
+        "how": "Densely detailed demons that a gore system strips apart piece by piece, exposing muscle and bone, in arenas full of them."
       }
     ],
     "tags": {
@@ -436,17 +436,21 @@
     },
     "sources": [
       {
-        "url": "https://store.steampowered.com/app/519860/DUSK/",
-        "note": "Dusk: Steam: retro FPS inspired by 90s legends, pixelated gore; released Dec 10 2018. Low-poly not explicitly stated"
+        "url": "https://www.pcgamer.com/dusk-review/",
+        "note": "Dusk: homage to late-'90s shooters with sharp polygon enemies"
       },
       {
-        "url": "https://store.steampowered.com/app/782330/",
-        "note": "Doom Eternal: official page"
+        "url": "https://store.steampowered.com/app/519860/DUSK/",
+        "note": "Dusk: inspired by Doom, Quake and '90s shooters"
+      },
+      {
+        "url": "https://www.pcgamer.com/doom-eternal-review/",
+        "note": "Doom Eternal: detailed demons broken apart by the gore system"
       }
     ],
     "verification": {
-      "status": "unverified",
-      "checkedAt": "2026-11-23",
+      "status": "verified",
+      "checkedAt": "2026-12-13",
       "by": "claude-code"
     }
   },
@@ -776,13 +780,13 @@
         "pole": "muted",
         "game": "Amnesia: The Dark Descent",
         "year": 2010,
-        "how": "Dark, desaturated castle interiors lit by a dim lantern, so darkness itself is the dominant color."
+        "how": "Graveyard-dim castle interiors where the only light comes from candles lit with scarce tinderboxes and a lamp that burns oil."
       },
       {
         "pole": "saturated",
         "game": "Firewatch",
         "year": 2016,
-        "how": "Bold painterly orange, pink and teal forest skies that shift with the time of day."
+        "how": "A rich, colourful illustrated art style (environments by illustrator Olly Moss) paints the wilderness in bold, vivid color."
       }
     ],
     "tags": {
@@ -799,17 +803,21 @@
     },
     "sources": [
       {
-        "url": "https://store.steampowered.com/app/57300/",
-        "note": "Amnesia: The Dark Descent: official page"
+        "url": "https://www.pcgamer.com/amnesia-the-dark-descent-review/",
+        "note": "Amnesia: The Dark Descent: graveyard-dim castle lit by tinderbox candles and lamp oil"
+      },
+      {
+        "url": "https://www.pcgamer.com/firewatch-review/",
+        "note": "Firewatch: rich, colourful art style and vivid sense of place"
       },
       {
         "url": "https://store.steampowered.com/app/383870/",
-        "note": "Firewatch: Steam tag Colorful"
+        "note": "Firewatch: wilderness environment by illustrator Olly Moss"
       }
     ],
     "verification": {
-      "status": "unverified",
-      "checkedAt": "2026-11-23",
+      "status": "verified",
+      "checkedAt": "2026-12-13",
       "by": "claude-code"
     }
   },
@@ -951,25 +959,26 @@
     }
   },
   {
-    "id": "cmp.ui.diegesis.farcry2-cod4",
+    "id": "cmp.ui.diegesis.farcry2-codmw2019",
     "axis": "ui.diegesis",
     "options": [
       {
         "pole": "diegetic",
         "game": "Far Cry 2",
         "year": 2008,
-        "how": "The player holds up a physical map and GPS in hand to navigate; the game keeps running while you look."
+        "how": "To navigate you raise a paper map in one hand and a GPS in the other; it replaces your weapon and the game does not pause."
       },
       {
         "pole": "hud",
-        "game": "Call of Duty 4: Modern Warfare",
-        "year": 2007,
-        "how": "Minimap, compass, ammo counter and hit markers all overlay the screen."
+        "game": "Call of Duty: Modern Warfare",
+        "year": 2019,
+        "how": "Standard multiplayer modes overlay a full HUD; only the optional Realism ruleset strips all of it away."
       }
     ],
     "tags": {
       "genres": [
-        "shooter"
+        "shooter",
+        "action"
       ],
       "platforms": [
         "pc",
@@ -980,17 +989,21 @@
     },
     "sources": [
       {
-        "url": "https://store.steampowered.com/app/19900/",
-        "note": "Far Cry 2: official page"
+        "url": "https://www.giantbomb.com/first-person-map-reading/3015-5494/",
+        "note": "Far Cry 2: the held map replaces the equipped weapon and the game does not pause"
       },
       {
-        "url": "https://store.steampowered.com/app/7940/",
-        "note": "Call of Duty 4: Modern Warfare: official page"
+        "url": "https://store.steampowered.com/app/19900/",
+        "note": "Far Cry 2: open world shooter store page"
+      },
+      {
+        "url": "https://www.pcgamer.com/call-of-duty-modern-warfare-review/",
+        "note": "Call of Duty: Modern Warfare: Realism ruleset strips away all HUD"
       }
     ],
     "verification": {
-      "status": "unverified",
-      "checkedAt": "2026-11-23",
+      "status": "verified",
+      "checkedAt": "2026-12-13",
       "by": "claude-code"
     }
   },
@@ -1227,13 +1240,13 @@
         "pole": "hidden",
         "game": "Animal Crossing: New Horizons",
         "year": 2020,
-        "how": "Villager friendship is a hidden point value; players read it only through gifts and dialogue."
+        "how": "Villager friendship runs on point values earned from gifts, chats and favors; players infer it from dialogue and the chance of a photo."
       },
       {
         "pole": "spreadsheet",
         "game": "Europa Universalis IV",
         "year": 2013,
-        "how": "Nested tooltips break down every modifier behind a value, with ledgers comparing nations."
+        "how": "Every value is laid out in panels with tooltips explaining its sources, so the full simulation is presented cleanly to the player."
       }
     ],
     "tags": {
@@ -1252,16 +1265,16 @@
     "sources": [
       {
         "url": "https://nookipedia.com/wiki/Friendship",
-        "note": "Animal Crossing: New Horizons: friendship is hidden 0-255 value inferred from gifts, dialogue, photos and Katrina"
+        "note": "Animal Crossing: New Horizons: friendship point values from gifts and favors"
       },
       {
-        "url": "https://store.steampowered.com/app/236850/",
-        "note": "Europa Universalis IV: official page"
+        "url": "https://www.pcgamer.com/europa-universalis-iv-review/",
+        "note": "Europa Universalis IV: information presented cleanly with tooltips"
       }
     ],
     "verification": {
-      "status": "unverified",
-      "checkedAt": "2026-11-23",
+      "status": "verified",
+      "checkedAt": "2026-12-13",
       "by": "claude-code"
     }
   },
@@ -1917,20 +1930,20 @@
     }
   },
   {
-    "id": "cmp.audio.sync.hifirush-dmc5",
+    "id": "cmp.audio.sync.hifirush-hotlinemiami",
     "axis": "audio.sync",
     "options": [
       {
         "pole": "synced",
         "game": "Hi-Fi Rush",
         "year": 2023,
-        "how": "The world and enemies move to the beat; hitting on the beat deals more damage."
+        "how": "Cel-shaded rhythm action: you smash killer robots to the beat of a licensed rock soundtrack, timing attacks to the music."
       },
       {
         "pole": "independent",
-        "game": "Devil May Cry 5",
-        "year": 2019,
-        "how": "Combos are graded by style rank; music intensifies with rank but timing ignores the beat."
+        "game": "Hotline Miami",
+        "year": 2012,
+        "how": "A driving soundtrack plays over top-down one-hit-kill rampages, but movement, attacks and enemies ignore the beat entirely."
       }
     ],
     "tags": {
@@ -1940,24 +1953,29 @@
       ],
       "platforms": [
         "pc",
-        "console"
+        "console",
+        "handheld"
       ],
       "era": "2010s",
-      "indie": false
+      "indie": true
     },
     "sources": [
       {
-        "url": "https://hifirush.com/",
-        "note": "Hi-Fi Rush: the whole world moves to the beat, from Chai to the environment and enemy attacks"
+        "url": "https://www.pcgamer.com/hi-fi-rush-review/",
+        "note": "Hi-Fi Rush: rhythm action, smashing robots to the beat"
       },
       {
-        "url": "https://store.steampowered.com/app/601150/",
-        "note": "Devil May Cry 5: official page"
+        "url": "https://hifirush.com/",
+        "note": "Hi-Fi Rush: official site"
+      },
+      {
+        "url": "https://store.steampowered.com/app/219150/Hotline_Miami/",
+        "note": "Hotline Miami: driving soundtrack over brutal action"
       }
     ],
     "verification": {
-      "status": "unverified",
-      "checkedAt": "2026-11-23",
+      "status": "verified",
+      "checkedAt": "2026-12-13",
       "by": "claude-code"
     },
     "note": "Hi-Fi Rush confirmed on the official site; Devil May Cry 5 side still unconfirmed (no reachable source in the gap-fill round)."
@@ -2188,6 +2206,103 @@
     "verification": {
       "status": "verified",
       "checkedAt": "2026-11-23",
+      "by": "claude-code"
+    }
+  },
+  {
+    "id": "cmp.audio.sync.bpm-dusk",
+    "axis": "audio.sync",
+    "options": [
+      {
+        "pole": "synced",
+        "game": "BPM: Bullets Per Minute",
+        "year": 2020,
+        "how": "Every shot, reload, jump and dodge must land on the beat of the rock-opera soundtrack, and enemies attack in rhythm too."
+      },
+      {
+        "pole": "independent",
+        "game": "Dusk",
+        "year": 2018,
+        "how": "Andrew Hulshult's metal score drives the mood, but shooting, movement and enemies run on their own timing, never the beat."
+      }
+    ],
+    "tags": {
+      "genres": [
+        "shooter",
+        "rhythm",
+        "action"
+      ],
+      "platforms": [
+        "pc",
+        "console"
+      ],
+      "era": "2010s",
+      "indie": true
+    },
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/1286350/BPM_BULLETS_PER_MINUTE/",
+        "note": "BPM: Bullets Per Minute: all actions of player and enemies tied to the beat"
+      },
+      {
+        "url": "https://store.steampowered.com/app/519860/DUSK/",
+        "note": "Dusk: soundtrack by Andrew Hulshult"
+      },
+      {
+        "url": "https://www.pcgamer.com/dusk-review/",
+        "note": "Dusk: speed-driven '90s-style shooter"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-12-13",
+      "by": "claude-code"
+    }
+  },
+  {
+    "id": "cmp.audio.sync.pistolwhip-superhotvr",
+    "axis": "audio.sync",
+    "options": [
+      {
+        "pole": "synced",
+        "game": "Pistol Whip",
+        "year": 2019,
+        "how": "Physical VR shooter: you take aim and fire on the beat of synthwave tracks, chasing leaderboard scores scene by scene."
+      },
+      {
+        "pole": "independent",
+        "game": "SUPERHOT VR",
+        "year": 2016,
+        "how": "Time moves only when you move, so the pace of every fight follows your body, not any beat or soundtrack."
+      }
+    ],
+    "tags": {
+      "genres": [
+        "shooter",
+        "rhythm",
+        "action"
+      ],
+      "platforms": [
+        "pc",
+        "console",
+        "vr"
+      ],
+      "era": "2010s",
+      "indie": true
+    },
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/1079800/Pistol_Whip/",
+        "note": "Pistol Whip: action-rhythm, take aim and fire on the beat"
+      },
+      {
+        "url": "https://store.steampowered.com/app/617830/SUPERHOT_VR/",
+        "note": "SUPERHOT VR: time moves only when you move"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-12-13",
       "by": "claude-code"
     }
   }

@@ -146,5 +146,174 @@
       { "url": "https://www.playstation.com/en-us/games/gran-turismo-7/", "note": "Gran Turismo 7: the Real Driving Simulator, 420+ cars to buy, tune and race" }
     ],
     "verification": { "status": "verified", "checkedAt": "2026-11-23", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.race.format.forzahorizon5-gtsport",
+    "axis": "race.format",
+    "options": [
+      { "pole": "open", "game": "Forza Horizon 5", "year": 2021, "how": "Races start from festival outposts across an open Mexico map; driving between events is half the game." },
+      { "pole": "circuit", "game": "Gran Turismo Sport", "year": 2017, "how": "Every race is laps on a closed track, from real circuits to GT originals, mostly in ranked Sport mode." }
+    ],
+    "tags": { "genres": ["racing"], "platforms": ["pc", "console"], "era": "2010s", "indie": false },
+    "sources": [
+      { "url": "https://www.pcgamer.com/forza-horizon-5-review/", "note": "Forza Horizon 5: open world Mexico, circuit and point-to-point races, festival outposts" },
+      { "url": "https://www.gran-turismo.com/au/products/gtsport/tracklist/", "note": "Gran Turismo Sport: official track list of real and original circuits" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.race.format.burnoutparadise-wreckfest",
+    "axis": "race.format",
+    "options": [
+      { "pole": "open", "game": "Burnout Paradise", "year": 2008, "how": "Stop at any traffic light to start a race to one of eight finish points, by any route through the city." },
+      { "pole": "circuit", "game": "Wreckfest", "year": 2018, "how": "Laps on closed tracks, some with crossovers and oncoming traffic, plus derby arenas." }
+    ],
+    "tags": { "genres": ["racing"], "platforms": ["pc", "console"], "era": "2000s", "indie": false },
+    "sources": [
+      { "url": "https://www.gamespot.com/reviews/burnout-paradise-review/1900-6185049/", "note": "Burnout Paradise: open city races to fixed finish points by any route" },
+      { "url": "https://www.trustedreviews.com/Burnout-Paradise-review", "note": "Burnout Paradise: race to one of eight finish points using any route" },
+      { "url": "https://store.steampowered.com/app/228380/", "note": "Wreckfest: circuits, courses with intersections and oncoming traffic, derby arenas" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.race.format.outrun-daytonausa",
+    "axis": "race.format",
+    "options": [
+      { "pole": "open", "game": "Out Run", "year": 1986, "how": "A point-to-point road trip: the road forks at the end of each stage, giving five possible final destinations." },
+      { "pole": "circuit", "game": "Daytona USA", "year": 1993, "how": "Three courses, Beginner, Advanced and Expert, each raced for a fixed number of laps." }
+    ],
+    "tags": { "genres": ["racing"], "platforms": ["console"], "era": "pre2000", "indie": false },
+    "sources": [
+      { "url": "https://www.giantbomb.com/games/3030-11260/", "note": "Out Run: forking stages, 25 route variants across five stages" },
+      { "url": "https://www.giantbomb.com/games/3030-22135/", "note": "Daytona USA: Beginner, Advanced and Expert courses raced over laps" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.race.format.artofrally-acc",
+    "axis": "race.format",
+    "options": [
+      { "pole": "open", "game": "art of rally", "year": 2020, "how": "Point-to-point rally stages across Finland, Sardinia, Norway, Japan and more; one run, against the clock." },
+      { "pole": "circuit", "game": "Assetto Corsa Competizione", "year": 2019, "how": "Laser-scanned official GT World Challenge circuits, raced as sprints, endurance races and the Spa 24 Hours." }
+    ],
+    "tags": { "genres": ["racing"], "platforms": ["pc", "console"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/550320/", "note": "art of rally: rally stages from Finland to Sardinia, Norway, Japan, Germany, Kenya and Indonesia" },
+      { "url": "https://store.steampowered.com/app/805550/", "note": "Assetto Corsa Competizione: laser-scanned official circuits; Sprint, Endurance and Spa 24 Hours" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.race.format.slipstream-circuitsuperstars",
+    "axis": "race.format",
+    "options": [
+      { "pole": "open", "game": "Slipstream", "year": 2018, "how": "Grand Tour is a road trip where forks decide the next stage, with rivals to beat along the way." },
+      { "pole": "circuit", "game": "Circuit Superstars", "year": 2021, "how": "32 top-down tracks raced in laps, where tyre wear, fuel and pit strategy decide results." }
+    ],
+    "tags": { "genres": ["racing"], "platforms": ["pc", "console"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://www.gog.com/en/game/slipstream", "note": "Slipstream: Grand Tour road trip with branching paths and rivals" },
+      { "url": "https://store.steampowered.com/app/1097130/", "note": "Circuit Superstars: 32 tracks, lap times, tire degradation and pit stop strategy" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.race.format.midnightclub2-granturismo7",
+    "axis": "race.format",
+    "options": [
+      { "pole": "open", "game": "Midnight Club II", "year": 2003, "how": "Checkpoints across Los Angeles, Paris and Tokyo; any street, alley or shortcut that reaches them counts." },
+      { "pole": "circuit", "game": "Gran Turismo 7", "year": 2022, "how": "37 tracks with 110 layouts, real circuits and GT originals, all raced as laps on closed courses." }
+    ],
+    "tags": { "genres": ["racing"], "platforms": ["pc", "console"], "era": "2000s", "indie": false },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/12160/", "note": "Midnight Club II: drive anywhere; use whatever routes and shortcuts to hit checkpoints" },
+      { "url": "https://www.playstation.com/en-us/games/gran-turismo-7/", "note": "Gran Turismo 7: 37 tracks with 110 layouts" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.race.tuning.nfsu2-burnout3",
+    "axis": "race.tuning",
+    "options": [
+      { "pole": "garage", "game": "Need for Speed: Underground 2", "year": 2004, "how": "Buy performance parts, then fine-tune on the dyno, which reports 0-60, power, torque and top speed." },
+      { "pole": "drive", "game": "Burnout 3: Takedown", "year": 2004, "how": "New, faster cars arrive by earning World Tour medals; you pick one and race, no garage." }
+    ],
+    "tags": { "genres": ["racing"], "platforms": ["console", "pc"], "era": "2000s", "indie": false },
+    "sources": [
+      { "url": "https://nfs.fandom.com/wiki/Need_for_Speed:_Underground_2/Performance_Tuning", "note": "Need for Speed: Underground 2: performance shops, fine-tuning and dyno runs" },
+      { "url": "https://giantbomb.com/wiki/Games/Burnout_3_Takedown", "note": "Burnout 3: Takedown: new and faster cars unlocked by earning World Tour medals" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.race.tuning.granturismo7-outrun2",
+    "axis": "race.tuning",
+    "options": [
+      { "pole": "garage", "game": "Gran Turismo 7", "year": 2022, "how": "A buy, tune and race campaign: hundreds of cars to collect, upgrade and set up in your own garage." },
+      { "pole": "drive", "game": "OutRun 2", "year": 2003, "how": "Pick one of eight licensed Ferraris and go; the cars differ mainly in speed." }
+    ],
+    "tags": { "genres": ["racing"], "platforms": ["console", "pc"], "era": "2000s", "indie": false },
+    "sources": [
+      { "url": "https://www.playstation.com/en-us/games/gran-turismo-7/", "note": "Gran Turismo 7: collect, tune, race and customize hundreds of cars" },
+      { "url": "https://segaretro.org/OutRun_2", "note": "OutRun 2: 8 selectable Ferrari vehicles" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.race.tuning.dirtrally2-artofrally",
+    "axis": "race.tuning",
+    "options": [
+      { "pole": "garage", "game": "DiRT Rally 2.0", "year": 2019, "how": "Tune each car to the conditions and your style, buy upgrade parts, and set it up to limit wear." },
+      { "pole": "drive", "game": "art of rally", "year": 2020, "how": "Choose a car by era, from 60s classics to Group B and Group S; the skill is driving it, not setting it up." }
+    ],
+    "tags": { "genres": ["racing"], "platforms": ["pc", "console"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/690790/", "note": "DiRT Rally 2.0: tune your vehicle, upgrade parts, wear and tear" },
+      { "url": "https://store.steampowered.com/app/550320/", "note": "art of rally: cars from the 60s to the 80s, Group B, Group S and Group A" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.race.tuning.forzahorizon5-trackmania",
+    "axis": "race.tuning",
+    "options": [
+      { "pole": "garage", "game": "Forza Horizon 5", "year": 2021, "how": "Upgrade parts to a target PI class, then tune nine slider categories from tyres to gearing." },
+      { "pole": "drive", "game": "Trackmania (2020)", "year": 2020, "how": "Launched with one Stadium car for everyone; track surfaces, not upgrades, change how it handles." }
+    ],
+    "tags": { "genres": ["racing"], "platforms": ["pc", "console"], "era": "2020s", "indie": false },
+    "sources": [
+      { "url": "https://www.windowscentral.com/forza-horizon-5-tuning-guide", "note": "Forza Horizon 5: Upgrades and Tuning, nine tuning categories, PI classes" },
+      { "url": "https://nadeo.fandom.com/wiki/Stadium_Car", "note": "Trackmania (2020): the Stadium car; later cars added from 2023" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.race.tuning.wreckfest-inertialdrift",
+    "axis": "race.tuning",
+    "options": [
+      { "pole": "garage", "game": "Wreckfest", "year": 2018, "how": "Bolt on armor that adds weight or engine parts like camshafts, building a tank or a fragile rocket." },
+      { "pole": "drive", "game": "Inertial Drift", "year": 2020, "how": "16 cars, each a totally different beast to master with twin-stick drift controls." }
+    ],
+    "tags": { "genres": ["racing"], "platforms": ["pc", "console"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/228380/", "note": "Wreckfest: armor that adds weight, engine performance parts" },
+      { "url": "https://store.steampowered.com/app/1184480/", "note": "Inertial Drift: 16 cars with unique characteristics, twin-stick handling" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.race.tuning.tokyoxtremeracer-circuitsuperstars",
+    "axis": "race.tuning",
+    "options": [
+      { "pole": "garage", "game": "Tokyo Xtreme Racer", "year": 2025, "how": "Licensed parts and detailed settings build your machine before expressway battles." },
+      { "pole": "drive", "game": "Circuit Superstars", "year": 2021, "how": "12 vehicles with their own handling; unlocks are liveries and helmets, so racecraft and pit calls decide." }
+    ],
+    "tags": { "genres": ["racing"], "platforms": ["pc", "console"], "era": "2020s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/2634950/", "note": "Tokyo Xtreme Racer: performance tuning, detailed settings, licensed aero parts" },
+      { "url": "https://store.steampowered.com/app/1097130/", "note": "Circuit Superstars: 12 vehicles with own handling; cosmetic customization" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
   }
 ]

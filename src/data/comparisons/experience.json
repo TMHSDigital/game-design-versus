@@ -736,30 +736,30 @@
     }
   },
   {
-    "id": "cmp.exp.challenge.journey-gettingoverit",
+    "id": "cmp.exp.challenge.unpacking-gettingoverit",
     "axis": "exp.challenge",
     "options": [
       {
         "pole": "accessible",
-        "game": "Journey",
-        "year": 2012,
-        "how": "No death, no lives and no fail screen; the player can always walk on toward the mountain."
+        "game": "Unpacking",
+        "year": 2021,
+        "how": "Meditative play with no timers, meters or scores: there is nothing to fail, only each home to arrange at your own pace."
       },
       {
         "pole": "punishing",
         "game": "Getting Over It with Bennett Foddy",
         "year": 2017,
-        "how": "Climb with a hammer and no checkpoints; one slip can drop the player back to the very start."
+        "how": "Climb a mountain with only a hammer moved by the mouse; one slip can lose all your progress, over and over."
       }
     ],
     "tags": {
       "genres": [
-        "narrative",
+        "puzzle",
         "platformer"
       ],
       "platforms": [
-        "console",
         "pc",
+        "console",
         "mobile"
       ],
       "era": "2010s",
@@ -767,17 +767,17 @@
     },
     "sources": [
       {
-        "url": "https://en.wikipedia.org/wiki/Journey_(2012_video_game)",
-        "note": "Journey: No death, no lives and no fail screen; the player can always walk on toward the mountain"
+        "url": "https://store.steampowered.com/app/1135690/",
+        "note": "Unpacking: meditative gameplay with no timers, meters or scores"
       },
       {
-        "url": "https://en.wikipedia.org/wiki/Getting_Over_It_with_Bennett_Foddy",
-        "note": "Getting Over It with Bennett Foddy: Climb with a hammer and no checkpoints; one slip can drop the player back to the very"
+        "url": "https://store.steampowered.com/app/240720/",
+        "note": "Getting Over It with Bennett Foddy: climb with a hammer, lose all your progress over and over"
       }
     ],
     "verification": {
-      "status": "unverified",
-      "checkedAt": "2026-11-23",
+      "status": "verified",
+      "checkedAt": "2026-12-13",
       "by": "claude-code"
     }
   },

@@ -1,1 +1,339 @@
-[]
+[
+  {
+    "id": "cmp.ugc.tools.smm2-tabletopsimulator",
+    "axis": "ugc.tools",
+    "options": [
+      { "pole": "kit", "game": "Super Mario Maker 2", "year": 2019, "how": "Pick a style and theme, then drop ready-made parts on the grid and press a button to test; no code anywhere." },
+      { "pole": "editor", "game": "Tabletop Simulator", "year": 2015, "how": "Import your own images and 3D models to build boards and pieces, then automate the rules with Lua scripting." }
+    ],
+    "tags": { "genres": ["platformer", "sandbox", "card"], "platforms": ["console", "handheld", "pc"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://www.nintendo.com/us/store/products/super-mario-maker-2-switch/", "note": "Super Mario Maker 2: Course Maker with a wide range of parts and tools" },
+      { "url": "https://www.mariowiki.com/Super_Mario_Maker_2", "note": "Super Mario Maker 2: style, theme and time limit per course; switch between play and edit" },
+      { "url": "https://store.steampowered.com/app/286160/", "note": "Tabletop Simulator: custom boards from imported images and models; Lua scripting support" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.ugc.tools.tippingstars-rpgmakermz",
+    "axis": "ugc.tools",
+    "options": [
+      { "pole": "kit", "game": "Mario vs. Donkey Kong: Tipping Stars", "year": 2015, "how": "The Workshop Editor places puzzle pieces and Minis; more parts unlock by spending stars." },
+      { "pole": "editor", "game": "RPG Maker MZ", "year": 2020, "how": "A menu-driven event system scripts NPCs, chests and puzzles, and code plugins can change almost anything." }
+    ],
+    "tags": { "genres": ["puzzle", "platformer", "rpg"], "platforms": ["console", "handheld", "pc"], "era": "2010s", "indie": false },
+    "sources": [
+      { "url": "https://www.mariowiki.com/Mario_vs._Donkey_Kong:_Tipping_Stars", "note": "Mario vs. Donkey Kong: Tipping Stars: Workshop Editor, parts unlocked with stars" },
+      { "url": "https://store.steampowered.com/app/1096900/", "note": "RPG Maker MZ: event system and plugins that are bits of code" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.ugc.tools.halo3-warcraft3",
+    "axis": "ugc.tools",
+    "options": [
+      { "pole": "kit", "game": "Halo 3", "year": 2007, "how": "Forge places weapons, vehicles and props on existing maps under a budget; map geometry cannot change." },
+      { "pole": "editor", "game": "Warcraft III: Reign of Chaos", "year": 2002, "how": "The World Editor adds a trigger language and an Object Editor that rewrites every unit's stats and art." }
+    ],
+    "tags": { "genres": ["shooter", "strategy"], "platforms": ["console", "pc"], "era": "2000s", "indie": false },
+    "sources": [
+      { "url": "https://www.halopedia.org/Forge_(Halo_3)", "note": "Halo 3: Forge object budget; basic map geometry cannot be altered" },
+      { "url": "https://warcraft.wiki.gg/wiki/Warcraft_III_World_Editor", "note": "Warcraft III: Trigger Editor programming language and Object Editor" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.ugc.tools.portal2-teardown",
+    "axis": "ugc.tools",
+    "options": [
+      { "pole": "kit", "game": "Portal 2", "year": 2011, "how": "The Puzzle Maker places and links test elements with a few clicks; anything beyond its limits means exporting to Hammer." },
+      { "pole": "editor", "game": "Teardown", "year": 2022, "how": "Modders get the same editor the developers used for maps, tools, vehicles and modes, plus Lua scripting." }
+    ],
+    "tags": { "genres": ["puzzle", "sandbox", "action"], "platforms": ["pc", "console"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://theportalwiki.com/wiki/Puzzle_Maker", "note": "Portal 2: Puzzle Maker connects items; limitations can be overcome by exporting to Hammer" },
+      { "url": "https://store.steampowered.com/app/1167630/", "note": "Teardown: built-in mod support, Lua scripting, the developers' own editor" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.ugc.tools.supermariomaker-dreams",
+    "axis": "ugc.tools",
+    "options": [
+      { "pole": "kit", "game": "Super Mario Maker", "year": 2015, "how": "Draw courses on the GamePad touchscreen from Mario parts; shake an item to change it." },
+      { "pole": "editor", "game": "Dreams", "year": 2020, "how": "One toolset to sculpt, paint, animate, compose music and build whole games, taught by tutorials." }
+    ],
+    "tags": { "genres": ["platformer", "sandbox"], "platforms": ["console", "handheld"], "era": "2010s", "indie": false },
+    "sources": [
+      { "url": "https://www.mariowiki.com/Super_Mario_Maker", "note": "Super Mario Maker: courses designed on the GamePad touchscreen, items changed by shaking" },
+      { "url": "https://www.playstation.com/en-us/games/dreams/", "note": "Dreams: make games, music, paintings, animation, sculpture; Dream Shaping tutorials" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.ugc.tools.levelhead-core",
+    "axis": "ugc.tools",
+    "options": [
+      { "pole": "kit", "game": "Levelhead", "year": 2020, "how": "Hundreds of items, from enemies to paths and programmable switches, dropped into the Workshop editor." },
+      { "pole": "editor", "game": "Core", "year": 2021, "how": "An Unreal-powered editor with terrain sculpting, materials, VFX and Lua scripting." }
+    ],
+    "tags": { "genres": ["platformer", "sandbox"], "platforms": ["pc", "console", "mobile"], "era": "2020s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/792710/", "note": "Levelhead: Workshop level editor with hundreds of items and programmable switches" },
+      { "url": "https://docs.coregames.com/", "note": "Core: tools powered by Unreal Engine; Lua scripting" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.ugc.role.portal2-vrchat",
+    "axis": "ugc.role",
+    "options": [
+      { "pole": "side", "game": "Portal 2", "year": 2011, "how": "Full solo and co-op campaigns come first; the Perpetual Testing Initiative adds player-made chambers on top." },
+      { "pole": "platform", "game": "VRChat", "year": 2017, "how": "Hundreds of thousands of worlds and millions of avatars, all made by users with the SDK." }
+    ],
+    "tags": { "genres": ["puzzle", "sandbox"], "platforms": ["pc", "vr", "console", "mobile"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/620/", "note": "Portal 2: single-player and separate co-op campaigns; Perpetual Testing Initiative for player puzzles" },
+      { "url": "https://store.steampowered.com/app/438100/", "note": "VRChat: everything built by the community using the VRChat SDK" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.ugc.role.spore-smm2",
+    "axis": "ugc.role",
+    "options": [
+      { "pole": "side", "game": "Spore", "year": 2008, "how": "Creature, vehicle, building and ship editors feed a five-stage game from cell to space." },
+      { "pole": "platform", "game": "Super Mario Maker 2", "year": 2019, "how": "Story Mode has 100+ built-in courses, but online play draws on a near-endless supply made by others." }
+    ],
+    "tags": { "genres": ["simulation", "platformer"], "platforms": ["pc", "console", "handheld"], "era": "2000s", "indie": false },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/17390/", "note": "Spore: creation tools for creatures, vehicles, buildings and starships across five stages" },
+      { "url": "https://www.nintendo.com/us/store/products/super-mario-maker-2-switch/", "note": "Super Mario Maker 2: over 100 built-in courses and a near-endless supply made by others" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.ugc.role.brawl-garrysmod",
+    "axis": "ugc.role",
+    "options": [
+      { "pole": "side", "game": "Super Smash Bros. Brawl", "year": 2008, "how": "Stage Builder is one mode in a full fighting game; custom stages sit beside the official ones." },
+      { "pole": "platform", "game": "Garry's Mod", "year": 2006, "how": "No goals of its own; play happens in hundreds of community modes like Prop Hunt and Trouble in Terrorist Town." }
+    ],
+    "tags": { "genres": ["fighting", "sandbox"], "platforms": ["console", "pc"], "era": "2000s", "indie": true },
+    "sources": [
+      { "url": "https://www.ssbwiki.com/Stage_Builder", "note": "Super Smash Bros. Brawl: Stage Builder mode for custom stages" },
+      { "url": "https://store.steampowered.com/app/4000/", "note": "Garry's Mod: no predefined aims; hundreds of community-made modes" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.ugc.role.citiesskylines-core",
+    "axis": "ugc.role",
+    "options": [
+      { "pole": "side", "game": "Cities: Skylines", "year": 2015, "how": "A complete city builder; the map and asset editors and the Workshop extend it." },
+      { "pole": "platform", "game": "Core", "year": 2021, "how": "A launcher of community games: one-click publishing, and creators reuse each other's objects and scripts." }
+    ],
+    "tags": { "genres": ["simulation", "sandbox"], "platforms": ["pc", "console"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/255710/", "note": "Cities: Skylines: city simulation with an editor and Steam Workshop sharing" },
+      { "url": "https://docs.coregames.com/", "note": "Core: one-click publishing; objects, scripts and games shared by other creators" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.ugc.role.tf2-roblox",
+    "axis": "ugc.role",
+    "options": [
+      { "pole": "side", "game": "Team Fortress 2", "year": 2007, "how": "Valve's class shooter is the core; community maps, cosmetics and taunts are submitted and the best are added." },
+      { "pole": "platform", "game": "Roblox", "year": 2006, "how": "Roblox ships no game of its own; every experience is built by creators in Studio, who earn from its sales." }
+    ],
+    "tags": { "genres": ["shooter", "sandbox"], "platforms": ["pc", "console", "mobile"], "era": "2000s", "indie": false },
+    "sources": [
+      { "url": "https://wiki.teamfortress.com/wiki/Steam_Workshop", "note": "Team Fortress 2: community maps, weapons, cosmetics and taunts chosen by quality" },
+      { "url": "https://create.roblox.com/docs/production/earning-on-roblox", "note": "Roblox: creators earn from what they sell in their own experiences" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.ugc.role.warcraft3-dreams",
+    "axis": "ugc.role",
+    "options": [
+      { "pole": "side", "game": "Warcraft III: Reign of Chaos", "year": 2002, "how": "A full RTS campaign ships first; the World Editor lets players make custom maps and campaigns beside it." },
+      { "pole": "platform", "game": "Dreams", "year": 2020, "how": "Media Molecule's Art's Dream is a showcase; the main draw is browsing the Dreamiverse of player creations." }
+    ],
+    "tags": { "genres": ["strategy", "sandbox"], "platforms": ["pc", "console"], "era": "2000s", "indie": false },
+    "sources": [
+      { "url": "https://warcraft.wiki.gg/wiki/World_Editor", "note": "Warcraft III: World Editor creates custom maps and campaigns" },
+      { "url": "https://www.playstation.com/en-us/games/dreams/", "note": "Dreams: Art's Dream campaign by Media Molecule; browse creations uploaded by players" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.ugc.sharing.smm3ds-supermariomaker",
+    "axis": "ugc.sharing",
+    "options": [
+      { "pole": "friends", "game": "Super Mario Maker for Nintendo 3DS", "year": 2016, "how": "No online uploads: courses travel by local wireless and StreetPass, and friends can co-build them." },
+      { "pole": "public", "game": "Super Mario Maker", "year": 2015, "how": "Courses were uploaded one at a time to a public pool, with a most-starred list to browse." }
+    ],
+    "tags": { "genres": ["platformer"], "platforms": ["handheld", "console"], "era": "2010s", "indie": false },
+    "sources": [
+      { "url": "https://www.mariowiki.com/Super_Mario_Maker_for_Nintendo_3DS", "note": "Super Mario Maker for Nintendo 3DS: no uploading; sharing by local wireless and StreetPass" },
+      { "url": "https://www.mariowiki.com/Super_Mario_Maker", "note": "Super Mario Maker: single-course uploads and the most-starred courses list" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.ugc.sharing.warioware-diy-levelhead",
+    "axis": "ugc.sharing",
+    "options": [
+      { "pole": "friends", "game": "WarioWare: D.I.Y.", "year": 2009, "how": "Microgames were saved online for registered friends or swapped between DS units; only Nintendo picked games to distribute." },
+      { "pole": "public", "game": "Levelhead", "year": 2020, "how": "Publish to the whole world; search, curation and following systems surface levels." }
+    ],
+    "tags": { "genres": ["party", "platformer"], "platforms": ["handheld", "pc", "console", "mobile"], "era": "2000s", "indie": true },
+    "sources": [
+      { "url": "https://www.mariowiki.com/WarioWare:_D.I.Y.", "note": "WarioWare: D.I.Y.: save products online so registered friends can download them" },
+      { "url": "https://store.steampowered.com/app/792710/", "note": "Levelhead: publish levels to the world; curation and Following systems" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.ugc.sharing.brawl-osu",
+    "axis": "ugc.sharing",
+    "options": [
+      { "pole": "friends", "game": "Super Smash Bros. Brawl", "year": 2008, "how": "Send custom stages to friends; the only other route was one random player stage from Nintendo's service." },
+      { "pole": "public", "game": "osu!", "year": 2007, "how": "Beatmaps go public, and two Beatmap Nominators must approve one before it is Ranked with leaderboards." }
+    ],
+    "tags": { "genres": ["fighting", "rhythm"], "platforms": ["console", "pc"], "era": "2000s", "indie": true },
+    "sources": [
+      { "url": "https://www.ssbwiki.com/Stage_Builder", "note": "Super Smash Bros. Brawl: send stages to friends; receive a random uploaded stage" },
+      { "url": "https://osu.ppy.sh/wiki/en/Beatmap/Category", "note": "osu!: nomination by two Beatmap Nominators leads to Ranked status and leaderboards" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.ugc.sharing.mvdk2-citiesskylines",
+    "axis": "ugc.sharing",
+    "options": [
+      { "pole": "friends", "game": "Mario vs. Donkey Kong 2: March of the Minis", "year": 2006, "how": "Construction Zone levels pass DS to DS by Multi-Card or are sent and received over Nintendo Wi-Fi." },
+      { "pole": "public", "game": "Cities: Skylines", "year": 2015, "how": "Maps and assets go to the Steam Workshop, where anyone can browse and subscribe." }
+    ],
+    "tags": { "genres": ["puzzle", "simulation"], "platforms": ["handheld", "pc", "console"], "era": "2000s", "indie": false },
+    "sources": [
+      { "url": "https://www.mariowiki.com/Mario_vs._Donkey_Kong_2:_March_of_the_Minis", "note": "Mario vs. Donkey Kong 2: Multi-Card level exchange and Nintendo WFC send and receive" },
+      { "url": "https://store.steampowered.com/app/255710/", "note": "Cities: Skylines: share creations through the Steam Workshop" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.ugc.sharing.halo3-polybridge2",
+    "axis": "ugc.sharing",
+    "options": [
+      { "pole": "friends", "game": "Halo 3", "year": 2007, "how": "Map variants sit in your own File Share, tied to your gamertag, for others to download." },
+      { "pole": "public", "game": "Poly Bridge 2", "year": 2020, "how": "Submit levels to the in-game Workshop, browse others' levels and string them into Workshop Campaigns." }
+    ],
+    "tags": { "genres": ["shooter", "puzzle"], "platforms": ["console", "pc", "mobile"], "era": "2000s", "indie": true },
+    "sources": [
+      { "url": "https://www.halopedia.org/File_Share", "note": "Halo 3: File Share of map variants and films tied to the player's gamertag" },
+      { "url": "https://store.steampowered.com/app/1062160/", "note": "Poly Bridge 2: in-game Workshop browsing and Workshop Campaigns" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.ugc.sharing.smm3ds-geometrydash",
+    "axis": "ugc.sharing",
+    "options": [
+      { "pole": "friends", "game": "Super Mario Maker for Nintendo 3DS", "year": 2016, "how": "Finished or half-built courses are handed over in person by local wireless or StreetPass." },
+      { "pole": "public", "game": "Geometry Dash", "year": 2013, "how": "Build a level and share it online, where thousands of player levels sit beside the official ones." }
+    ],
+    "tags": { "genres": ["platformer", "rhythm"], "platforms": ["handheld", "pc", "mobile"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://www.mariowiki.com/Super_Mario_Maker_for_Nintendo_3DS", "note": "Super Mario Maker for Nintendo 3DS: local wireless and StreetPass sharing, collaborative courses" },
+      { "url": "https://store.steampowered.com/app/322170/", "note": "Geometry Dash: build and share levels; thousands of user generated levels" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.ugc.rewards.roblox-tippingstars",
+    "axis": "ugc.rewards",
+    "options": [
+      { "pole": "paid", "game": "Roblox", "year": 2006, "how": "Creators keep 70% of in-experience sales in Robux and can cash earned Robux out through DevEx." },
+      { "pole": "fame", "game": "Mario vs. Donkey Kong: Tipping Stars", "year": 2015, "how": "Players tip stars to creators of levels they like; stars unlock editor parts, never money." }
+    ],
+    "tags": { "genres": ["sandbox", "puzzle"], "platforms": ["pc", "mobile", "console", "handheld"], "era": "2000s", "indie": false },
+    "sources": [
+      { "url": "https://create.roblox.com/docs/production/earning-on-roblox", "note": "Roblox: 70% of sales and Developer Exchange cash-out" },
+      { "url": "https://www.mariowiki.com/Mario_vs._Donkey_Kong:_Tipping_Stars", "note": "Mario vs. Donkey Kong: Tipping Stars: tip creators with stars; stars unlock parts" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.ugc.rewards.tf2-osu",
+    "axis": "ugc.rewards",
+    "options": [
+      { "pole": "paid", "game": "Team Fortress 2", "year": 2007, "how": "Workshop items Valve accepts pay their creators 25% of direct store sales." },
+      { "pole": "fame", "game": "osu!", "year": 2007, "how": "Mappers work for Ranked status: approved maps get leaderboards and award performance points." }
+    ],
+    "tags": { "genres": ["shooter", "rhythm"], "platforms": ["pc", "console", "mobile"], "era": "2000s", "indie": true },
+    "sources": [
+      { "url": "https://steamcommunity.com/workshop/about/?appid=440", "note": "Team Fortress 2: 25% revenue share for accepted items" },
+      { "url": "https://osu.ppy.sh/wiki/en/Beatmap/Category", "note": "osu!: Ranked beatmaps are endorsed as official content with leaderboards and performance points" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.ugc.rewards.dota2-garrysmod",
+    "axis": "ugc.rewards",
+    "options": [
+      { "pole": "paid", "game": "Dota 2", "year": 2013, "how": "Creators of Workshop items chosen for the game receive a share of those items' store sales." },
+      { "pole": "fame", "game": "Garry's Mod", "year": 2006, "how": "Over 300,000 Workshop models, maps and contraptions, all free to download, so the payoff is popularity." }
+    ],
+    "tags": { "genres": ["strategy", "sandbox"], "platforms": ["pc"], "era": "2000s", "indie": true },
+    "sources": [
+      { "url": "https://www.dota2.com/workshop/", "note": "Dota 2: creators of chosen items receive a share of sales" },
+      { "url": "https://store.steampowered.com/app/4000/", "note": "Garry's Mod: over 300,000 free Workshop items" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.ugc.rewards.cs2-teardown",
+    "axis": "ugc.rewards",
+    "options": [
+      { "pole": "paid", "game": "Counter-Strike 2", "year": 2023, "how": "Accepted Workshop items pay their creators 25% of revenue from direct sales." },
+      { "pole": "fame", "game": "Teardown", "year": 2022, "how": "Thousands of free Workshop mods built with the developers' own editor and Lua." }
+    ],
+    "tags": { "genres": ["shooter", "sandbox"], "platforms": ["pc", "console"], "era": "2020s", "indie": true },
+    "sources": [
+      { "url": "https://steamcommunity.com/workshop/about/?appid=730", "note": "Counter-Strike 2: 25% revenue share for accepted items" },
+      { "url": "https://store.steampowered.com/app/1167630/", "note": "Teardown: thousands of community mods via Steam Workshop" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.ugc.rewards.vrchat-peopleplayground",
+    "axis": "ugc.rewards",
+    "options": [
+      { "pole": "paid", "game": "VRChat", "year": 2017, "how": "Creators sell listings that unlock avatars or world features for VRChat Credits, then pay out via PayPal or bank." },
+      { "pole": "fame", "game": "People Playground", "year": 2019, "how": "Modders share contraptions and add-ons through the Steam Workshop for free." }
+    ],
+    "tags": { "genres": ["sandbox", "simulation"], "platforms": ["pc", "vr"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://creators.vrchat.com/economy/", "note": "VRChat: sell listings for VRChat Credits; payouts via PayPal or bank transfer" },
+      { "url": "https://store.steampowered.com/app/1118200/", "note": "People Playground: Workshop mods and contraptions" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.ugc.rewards.unturned-polybridge2",
+    "axis": "ugc.rewards",
+    "options": [
+      { "pole": "paid", "game": "Unturned", "year": 2017, "how": "Curated Workshop items accepted for sale pay their creators 25% of direct sales." },
+      { "pole": "fame", "game": "Poly Bridge 2", "year": 2020, "how": "Levels go to the in-game Workshop for others to browse and play; recognition is the only reward." }
+    ],
+    "tags": { "genres": ["survival", "puzzle"], "platforms": ["pc", "console", "mobile"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://steamcommunity.com/workshop/about/?appid=304930", "note": "Unturned: 25% revenue share for accepted items" },
+      { "url": "https://store.steampowered.com/app/1062160/", "note": "Poly Bridge 2: in-game Workshop for player levels" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  }
+]

@@ -222,5 +222,173 @@
       { "url": "https://www.nintendo.com/us/store/products/no-straight-roads-switch/", "note": "No Straight Roads: action adventure with rhythm-infused third-person combat against musical megastars" }
     ],
     "verification": { "status": "verified", "checkedAt": "2026-11-23", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.rhythm.input.donkeykonga-groovecoaster",
+    "axis": "rhythm.input",
+    "options": [
+      { "pole": "body", "game": "Donkey Konga", "year": 2003, "how": "Played on the DK Bongos: hit the left or right drum and clap, which the bongos detect, to match each note." },
+      { "pole": "standard", "game": "Groove Coaster", "year": 2018, "how": "Time inputs on keyboard or gamepad, with a single-handed Casual mode and a two-handed Arcade mode." }
+    ],
+    "tags": { "genres": ["rhythm"], "platforms": ["pc", "console"], "era": "2000s", "indie": false },
+    "sources": [
+      { "url": "https://www.mariowiki.com/Donkey_Konga", "note": "Donkey Konga: DK Bongos left and right pads plus clapping, or a standard controller" },
+      { "url": "https://store.steampowered.com/app/744060/", "note": "Groove Coaster: keyboard and controller compatible, single-handed Casual or two-handed Arcade mode" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.rhythm.input.ddrmariomix-djmaxrespectv",
+    "axis": "rhythm.input",
+    "options": [
+      { "pole": "body", "game": "Dance Dance Revolution: Mario Mix", "year": 2005, "how": "A dance mat plugs into the GameCube; you step on the arrows as they reach the step zone." },
+      { "pole": "standard", "game": "DJMAX RESPECT V", "year": 2020, "how": "Notes fall down lanes that you hit on a keyboard or controller across more than 150 tracks." }
+    ],
+    "tags": { "genres": ["rhythm"], "platforms": ["pc", "console"], "era": "2000s", "indie": false },
+    "sources": [
+      { "url": "https://www.mariowiki.com/Dance_Dance_Revolution:_Mario_Mix", "note": "Dance Dance Revolution: Mario Mix: dance mat plugs into a controller socket, step on arrows" },
+      { "url": "https://store.steampowered.com/app/960170/", "note": "DJMAX RESPECT V: keyboard and controller support, more than 150 unique tracks" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.rhythm.input.synthriders-adanceoffireandice",
+    "axis": "rhythm.input",
+    "options": [
+      { "pole": "body", "game": "Synth Riders", "year": 2019, "how": "Standing VR with motion controllers: catch notes, ride rails and dodge obstacles while freestyle dancing." },
+      { "pole": "standard", "game": "A Dance of Fire and Ice", "year": 2019, "how": "One button: press on every beat to swing two orbiting planets along a winding path." }
+    ],
+    "tags": { "genres": ["rhythm"], "platforms": ["pc", "vr", "mobile"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/885000/", "note": "Synth Riders: catch notes, ride rails and dodge obstacles, motion controllers, played standing" },
+      { "url": "https://store.steampowered.com/app/977950/", "note": "A Dance of Fire and Ice: press on every beat to move two orbiting planets in a line" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.rhythm.input.ragnarock-sixtargate",
+    "axis": "rhythm.input",
+    "options": [
+      { "pole": "body", "game": "Ragnarock", "year": 2021, "how": "In VR you grab two hammers and pound drums in time to the music to drive your viking ship." },
+      { "pole": "standard", "game": "Sixtar Gate: STARTRAIL", "year": 2024, "how": "A keyboard rhythm game where gates open and close with the song, changing how many lanes you watch." }
+    ],
+    "tags": { "genres": ["rhythm"], "platforms": ["pc", "vr"], "era": "2020s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/1345820/", "note": "Ragnarock: grab your hammers and pound the drums, VR, lead your viking ship" },
+      { "url": "https://store.steampowered.com/app/1802720/", "note": "Sixtar Gate: STARTRAIL: a rhythm game for keyboard, gates change the amount of lanes" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.rhythm.input.rocksmith2014-melodysescape2",
+    "axis": "rhythm.input",
+    "options": [
+      { "pole": "body", "game": "Rocksmith 2014 Edition", "year": 2013, "how": "Plug a real guitar or bass into your PC with a Real Tone Cable and play actual songs; the game adapts to your skill." },
+      { "pole": "standard", "game": "Melody's Escape 2", "year": 2026, "how": "Jump and slide on the beat with button inputs: one button on Relaxing, four on Medium, eight on Intense." }
+    ],
+    "tags": { "genres": ["rhythm"], "platforms": ["pc", "console"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/221680/", "note": "Rocksmith 2014: plug any real guitar or bass in with a Real Tone Cable, adapts to your skill" },
+      { "url": "https://store.steampowered.com/app/1829470/", "note": "Melody's Escape 2: jump on the beat, one, four or eight buttons by difficulty" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.rhythm.input.ohshape-geometrydash",
+    "axis": "rhythm.input",
+    "options": [
+      { "pole": "body", "game": "OhShape", "year": 2019, "how": "VR with your full body: strike poses to pass through wall shapes, punch and dodge on the beat." },
+      { "pole": "standard", "game": "Geometry Dash", "year": 2013, "how": "A rhythm-based platformer: tap to jump, fly and flip past spikes in time with the soundtrack." }
+    ],
+    "tags": { "genres": ["rhythm", "platformer"], "platforms": ["vr", "pc", "mobile"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/1098100/", "note": "OhShape: dance with your full body to go through, punch and dodge walls following the beat" },
+      { "url": "https://store.steampowered.com/app/322170/", "note": "Geometry Dash: rhythm-based action platformer, jump, fly and flip through danger" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.rhythm.charts.audiosurf-donkeykonga",
+    "axis": "rhythm.charts",
+    "options": [
+      { "pole": "open", "game": "Audiosurf", "year": 2008, "how": "Ride your music: the shape, speed and mood of each track are generated from whatever song you choose." },
+      { "pole": "authored", "game": "Donkey Konga", "year": 2003, "how": "Around thirty covered songs, each with a fixed bongo chart at set difficulties, unlocked in Jungle Jams." }
+    ],
+    "tags": { "genres": ["rhythm", "racing"], "platforms": ["pc", "console"], "era": "2000s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/12900/", "note": "Audiosurf: ride your music, each ride determined by the song you choose" },
+      { "url": "https://www.mariowiki.com/Donkey_Konga", "note": "Donkey Konga: around thirty songs with difficulty ratings and unlock costs" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.rhythm.charts.beathazard-djmaxrespectv",
+    "axis": "rhythm.charts",
+    "options": [
+      { "pole": "open", "game": "Beat Hazard", "year": 2010, "how": "A shooter driven by your own music collection: each song's build-ups and lulls set the action and firepower." },
+      { "pole": "authored", "game": "DJMAX RESPECT V", "year": 2020, "how": "A curated list of more than 150 tracks, each with its own prepared note charts and paid packs adding more." }
+    ],
+    "tags": { "genres": ["rhythm", "shooter"], "platforms": ["pc", "console"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/49600/", "note": "Beat Hazard: music driven shooter using your music collection, mp3 and other formats" },
+      { "url": "https://store.steampowered.com/app/960170/", "note": "DJMAX RESPECT V: more than 150 unique tracks" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.rhythm.charts.melodysescape2-groovecoaster",
+    "axis": "rhythm.charts",
+    "options": [
+      { "pole": "open", "game": "Melody's Escape 2", "year": 2026, "how": "Works with any music file on your drive: audio analysis turns the song's energy into an obstacle course on its beat." },
+      { "pole": "authored", "game": "Groove Coaster", "year": 2018, "how": "A fixed set of 58 songs by game music composers to time inputs to; queue up to 10 favorites in non-stop mode." }
+    ],
+    "tags": { "genres": ["rhythm"], "platforms": ["pc", "console"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/1829470/", "note": "Melody's Escape 2: works with any digital music file, levels from audio analysis" },
+      { "url": "https://store.steampowered.com/app/744060/", "note": "Groove Coaster: 58 songs from game music composers, non-stop mode of up to 10 songs" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.rhythm.charts.stepmania-ddrmariomix",
+    "axis": "rhythm.charts",
+    "options": [
+      { "pole": "open", "game": "StepMania", "year": 2001, "how": "Free open-source dance game whose editor lets players build their own step charts for their own music." },
+      { "pole": "authored", "game": "Dance Dance Revolution: Mario Mix", "year": 2005, "how": "Mario remixes and classical arrangements, each with fixed step charts from Easy to Super Hard." }
+    ],
+    "tags": { "genres": ["rhythm"], "platforms": ["pc", "console"], "era": "2000s", "indie": true },
+    "sources": [
+      { "url": "https://www.stepmania.com/", "note": "StepMania: free open source dance and rhythm game, editor for custom charts for your own music" },
+      { "url": "https://www.mariowiki.com/Dance_Dance_Revolution:_Mario_Mix", "note": "Dance Dance Revolution: Mario Mix: fixed step chart per song at each difficulty" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.rhythm.charts.audiosurf2-sixtargate",
+    "axis": "rhythm.charts",
+    "options": [
+      { "pole": "open", "game": "Audiosurf 2", "year": 2015, "how": "Use your own music: each ride is built from the song you pick, and the Workshop adds 500-plus player-made modes and skins." },
+      { "pole": "authored", "game": "Sixtar Gate: STARTRAIL", "year": 2024, "how": "A fixed list of songs from known artists plus originals, with gates in each chart that open and close with the music." }
+    ],
+    "tags": { "genres": ["rhythm"], "platforms": ["pc"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/235800/", "note": "Audiosurf 2: use your own music, ride determined by the song you choose, Workshop mods" },
+      { "url": "https://store.steampowered.com/app/1802720/", "note": "Sixtar Gate: STARTRAIL: songs from named artists and originals, gates open and close with the song" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.rhythm.charts.beathazard3-deemoreborn",
+    "axis": "rhythm.charts",
+    "options": [
+      { "pole": "open", "game": "Beat Hazard 3", "year": 2024, "how": "Maps your music collection into a galaxy, and its Open Mic mode listens to any source, even streaming services." },
+      { "pole": "authored", "game": "DEEMO -Reborn-", "year": 2020, "how": "A story told through a fixed set of 60-plus classic songs that grow a mysterious tree as you play them." }
+    ],
+    "tags": { "genres": ["rhythm", "shooter", "narrative"], "platforms": ["pc", "console", "vr"], "era": "2020s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/1493520/", "note": "Beat Hazard 3: map your music collection, Open Mic listens to any music source" },
+      { "url": "https://store.steampowered.com/app/1282210/", "note": "DEEMO -Reborn-: over 60 classic songs, tree that grows when melody is in the air" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
   }
 ]

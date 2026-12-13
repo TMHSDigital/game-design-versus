@@ -1351,5 +1351,375 @@
       "checkedAt": "2026-11-23",
       "by": "claude-code"
     }
+  },
+  {
+    "id": "cmp.narr.source.pentiment-shadowsofdoubt",
+    "axis": "narr.source",
+    "options": [
+      {
+        "pole": "authored",
+        "game": "Pentiment",
+        "year": 2022,
+        "how": "Obsidian writes a choice-driven murder story in 16th century Bavaria whose scripted consequences play out over generations."
+      },
+      {
+        "pole": "emergent",
+        "game": "Shadows of Doubt",
+        "year": 2023,
+        "how": "Each procedurally generated city simulates citizens with jobs and routines, so every case has different culprits and clues."
+      }
+    ],
+    "tags": {
+      "genres": [
+        "narrative",
+        "rpg",
+        "simulation"
+      ],
+      "platforms": [
+        "pc",
+        "console"
+      ],
+      "era": "2020s",
+      "indie": true
+    },
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/1205520/",
+        "note": "Pentiment: choice-driven storytelling, consequences play out over generations"
+      },
+      {
+        "url": "https://store.steampowered.com/app/986130/",
+        "note": "Shadows of Doubt: procedurally generated cities, citizens with routines, cases with different culprits"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-12-13",
+      "by": "claude-code"
+    }
+  },
+  {
+    "id": "cmp.narr.source.psychonauts2-dwarffortress",
+    "axis": "narr.source",
+    "options": [
+      {
+        "pole": "authored",
+        "game": "Psychonauts 2",
+        "year": 2021,
+        "how": "Tim Schafer's team writes a cinematic story about Raz, a psychic acrobat who dives into minds to uncover hidden memories."
+      },
+      {
+        "pole": "emergent",
+        "game": "Dwarf Fortress",
+        "year": 2006,
+        "how": "Worlds generate their own rise and fall of civilizations, creatures and personalities, so stories come from the simulation, not a script."
+      }
+    ],
+    "tags": {
+      "genres": [
+        "platformer",
+        "action",
+        "simulation",
+        "strategy"
+      ],
+      "platforms": [
+        "pc",
+        "console"
+      ],
+      "era": "2000s",
+      "indie": true
+    },
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/607080/",
+        "note": "Psychonauts 2: cinematic story from Tim Schafer, Raz the psychic acrobat"
+      },
+      {
+        "url": "https://store.steampowered.com/app/975370/",
+        "note": "Dwarf Fortress: generated rise and fall of civilizations, personalities, creatures and cultures"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-12-13",
+      "by": "claude-code"
+    }
+  },
+  {
+    "id": "cmp.narr.delivery.thequarry-unpacking",
+    "axis": "narr.delivery",
+    "options": [
+      {
+        "pole": "cinematic",
+        "game": "The Quarry",
+        "year": 2022,
+        "how": "A cinematic tale performed by a Hollywood cast, with a Movie Mode to just watch it; decisions steer who lives."
+      },
+      {
+        "pole": "environmental",
+        "game": "Unpacking",
+        "year": 2021,
+        "how": "No one narrates: the life of a woman you never see is told through the items she unpacks in each new home."
+      }
+    ],
+    "tags": {
+      "genres": [
+        "narrative",
+        "horror",
+        "puzzle"
+      ],
+      "platforms": [
+        "pc",
+        "console"
+      ],
+      "era": "2020s",
+      "indie": true
+    },
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/1577120/",
+        "note": "The Quarry: thrilling cinematic tale, ensemble Hollywood cast, Movie Mode"
+      },
+      {
+        "url": "https://store.steampowered.com/app/1135690/",
+        "note": "Unpacking: a character you never see and a story you're never told, told through items"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-12-13",
+      "by": "claude-code"
+    }
+  },
+  {
+    "id": "cmp.narr.protagonist.finalfantasyxvi-hogwartslegacy",
+    "axis": "narr.protagonist",
+    "options": [
+      {
+        "pole": "defined",
+        "game": "Final Fantasy XVI",
+        "year": 2023,
+        "how": "You play Clive Rosfield, First Shield of Rosaria, a written character whose tale the game tells; only his abilities are yours to pick."
+      },
+      {
+        "pole": "blank",
+        "game": "Hogwarts Legacy",
+        "year": 2023,
+        "how": "You customize your own student, a new arrival at 1800s Hogwarts, rather than playing a named hero."
+      }
+    ],
+    "tags": {
+      "genres": [
+        "action",
+        "rpg"
+      ],
+      "platforms": [
+        "pc",
+        "console"
+      ],
+      "era": "2020s",
+      "indie": false
+    },
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/2515020/",
+        "note": "Final Fantasy XVI: the tale of Clive Rosfield, First Shield of Rosaria; choose abilities to learn"
+      },
+      {
+        "url": "https://store.steampowered.com/app/990080/",
+        "note": "Hogwarts Legacy: customize your character, a student at Hogwarts in the 1800s"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-12-13",
+      "by": "claude-code"
+    }
+  },
+  {
+    "id": "cmp.narr.dialogue.divinityoriginalsin2-hifirush",
+    "axis": "narr.dialogue",
+    "options": [
+      {
+        "pole": "deep",
+        "game": "Divinity: Original Sin 2",
+        "year": 2017,
+        "how": "Persuasion options need enough Persuasion points to beat a threshold, which drops when your attribute beats the NPC's."
+      },
+      {
+        "pole": "none",
+        "game": "Hi-Fi Rush",
+        "year": 2023,
+        "how": "Chai and his crew trade lines in scripted scenes while you fight to the music; you never choose what anyone says."
+      }
+    ],
+    "tags": {
+      "genres": [
+        "rpg",
+        "action",
+        "rhythm"
+      ],
+      "platforms": [
+        "pc",
+        "console"
+      ],
+      "era": "2010s",
+      "indie": true
+    },
+    "sources": [
+      {
+        "url": "https://divinityoriginalsin2.wiki.fextralife.com/Persuasion",
+        "note": "Divinity: Original Sin 2: persuasion threshold, attribute difference lowers it"
+      },
+      {
+        "url": "https://store.steampowered.com/app/1817230/",
+        "note": "Hi-Fi Rush: Chai and his team fight a megacorp in a world synced to music"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-12-13",
+      "by": "claude-code"
+    }
+  },
+  {
+    "id": "cmp.narr.dialogue.starfield-ratchetclankriftapart",
+    "axis": "narr.dialogue",
+    "options": [
+      {
+        "pole": "deep",
+        "game": "Starfield",
+        "year": 2023,
+        "how": "Speech challenges in conversation succeed by chance, and each Persuasion skill rank adds a flat bonus to winning them."
+      },
+      {
+        "pole": "none",
+        "game": "Ratchet & Clank: Rift Apart",
+        "year": 2021,
+        "how": "Ratchet, Clank and Rivet's story plays out in scripted scenes between worlds; the player never picks a line."
+      }
+    ],
+    "tags": {
+      "genres": [
+        "rpg",
+        "action",
+        "platformer",
+        "shooter"
+      ],
+      "platforms": [
+        "pc",
+        "console"
+      ],
+      "era": "2020s",
+      "indie": false
+    },
+    "sources": [
+      {
+        "url": "https://starfield.wiki.fextralife.com/Persuasion",
+        "note": "Starfield: Persuasion ranks raise the chance of success in speech challenges"
+      },
+      {
+        "url": "https://store.steampowered.com/app/1895880/",
+        "note": "Ratchet & Clank: Rift Apart: Ratchet, Clank and Rivet against an evil emperor"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-12-13",
+      "by": "claude-code"
+    }
+  },
+  {
+    "id": "cmp.narr.endings.theforgottencity-ittakestwo",
+    "axis": "narr.endings",
+    "options": [
+      {
+        "pole": "multiple",
+        "game": "The Forgotten City",
+        "year": 2021,
+        "how": "A non-linear mystery with multiple endings, reached by questioning residents, exploiting the time loop and making moral choices."
+      },
+      {
+        "pole": "single",
+        "game": "It Takes Two",
+        "year": 2021,
+        "how": "Cody and May's bid to save their fractured relationship runs level by level to one conclusion for both players."
+      }
+    ],
+    "tags": {
+      "genres": [
+        "narrative",
+        "puzzle",
+        "platformer",
+        "action"
+      ],
+      "platforms": [
+        "pc",
+        "console"
+      ],
+      "era": "2020s",
+      "indie": true
+    },
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/874260/",
+        "note": "The Forgotten City: non-linear mystery with multiple endings"
+      },
+      {
+        "url": "https://store.steampowered.com/app/1426210/",
+        "note": "It Takes Two: Cody and May save their fractured relationship, level by level"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-12-13",
+      "by": "claude-code"
+    }
+  },
+  {
+    "id": "cmp.narr.endings.slaytheprincess-psychonauts2",
+    "axis": "narr.endings",
+    "options": [
+      {
+        "pole": "multiple",
+        "game": "Slay the Princess",
+        "year": 2023,
+        "how": "A branching story where what you say and believe picks the route, such as The Den or The Fury, and which ending you reach."
+      },
+      {
+        "pole": "single",
+        "game": "Psychonauts 2",
+        "year": 2021,
+        "how": "Raz's cinematic story runs through a fixed sequence of minds to one conclusion; no choice changes how it ends."
+      }
+    ],
+    "tags": {
+      "genres": [
+        "narrative",
+        "horror",
+        "platformer"
+      ],
+      "platforms": [
+        "pc",
+        "console"
+      ],
+      "era": "2020s",
+      "indie": true
+    },
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/1989270/",
+        "note": "Slay the Princess: branching narrative, routes such as The Den and The Fury, a new ending"
+      },
+      {
+        "url": "https://store.steampowered.com/app/607080/",
+        "note": "Psychonauts 2: cinematic story by Tim Schafer"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-12-13",
+      "by": "claude-code"
+    }
   }
 ]

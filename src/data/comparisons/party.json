@@ -265,5 +265,89 @@
       { "url": "https://www.nintendo.com/us/store/products/pico-park-2-switch/", "note": "Pico Park 2: co-op action-puzzle for 2 to 8 players where working together is key" }
     ],
     "verification": { "status": "verified", "checkedAt": "2026-11-23", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.party.length.warioware-marioparty2",
+    "axis": "party.length",
+    "options": [
+      { "pole": "micro", "game": "WarioWare, Inc.: Mega Microgame$!", "year": 2003, "how": "Over 200 microgames lasting a few seconds each, many about four seconds at base speed, fired off back to back." },
+      { "pole": "board", "game": "Mario Party 2", "year": 1999, "how": "Boards run 20, 35 or 50 turns; you gather coins, buy Stars for 20 coins and fight over Battle Space jackpots until the end." }
+    ],
+    "tags": { "genres": ["party"], "platforms": ["handheld", "console"], "era": "pre2000", "indie": false },
+    "sources": [
+      { "url": "https://www.mariowiki.com/WarioWare,_Inc.:_Mega_Microgame$!", "note": "WarioWare, Inc.: very short and simple minigames that last a few seconds each, 213 microgames" },
+      { "url": "https://www.mariowiki.com/Mario_Party_2", "note": "Mario Party 2: boards played in 20, 35 or 50 turns, Stars bought for 20 Coins" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.party.length.moveordie-100orangejuice",
+    "axis": "party.length",
+    "options": [
+      { "pole": "micro", "game": "Move or Die", "year": 2016, "how": "Four players, and the rules change every 20 seconds across 35-plus modes; the one constant is that standing still kills you." },
+      { "pole": "board", "game": "100% Orange Juice!", "year": 2014, "how": "A digital board game: roll dice, play cards, collect stars and fight battles across a full match, with single-player campaigns." }
+    ],
+    "tags": { "genres": ["party", "card"], "platforms": ["pc"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/323850/", "note": "Move or Die: 4-player party game where the rules change every 20 seconds" },
+      { "url": "https://store.steampowered.com/app/282800/", "note": "100% Orange Juice: digital multiplayer board game with dice, cards, stars and battles" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.party.length.boomerangfu-supermarioparty",
+    "axis": "party.length",
+    "options": [
+      { "pole": "micro", "game": "Boomerang Fu", "year": 2020, "how": "Lightning-fast rounds of physics boomerang combat for up to 6 players across 30-plus arenas, with power-ups you can toggle." },
+      { "pole": "board", "game": "Super Mario Party", "year": 2018, "how": "Dice moves four players around a board; a minigame is picked at the end of each turn, and the most Stars at the end wins." }
+    ],
+    "tags": { "genres": ["party", "action"], "platforms": ["pc", "console"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/965680/", "note": "Boomerang Fu: lightning-fast rounds of cute physics combat for up to 6 players" },
+      { "url": "https://www.mariowiki.com/Super_Mario_Party", "note": "Super Mario Party: board game played with dice, minigame by roulette at the end of each turn, most stars wins" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.party.length.warioware-touched-fortunestreet",
+    "axis": "party.length",
+    "options": [
+      { "pole": "micro", "game": "WarioWare: Touched!", "year": 2004, "how": "Touch-screen microgames of about five seconds each: touch the screen with the stylus or blow into the mic, then on to the next." },
+      { "pole": "board", "game": "Fortune Street", "year": 2011, "how": "Monopoly-style: buy shops, invest and trade district stocks until someone reaches the target net worth and returns to the bank." }
+    ],
+    "tags": { "genres": ["party"], "platforms": ["handheld", "console"], "era": "2000s", "indie": false },
+    "sources": [
+      { "url": "https://www.mariowiki.com/WarioWare:_Touched!", "note": "WarioWare: Touched!: stylus and microphone microgames, quick five-second shots" },
+      { "url": "https://www.mariowiki.com/Fortune_Street", "note": "Fortune Street: buy shops, stocks, win by reaching target net worth and returning to the Bank" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.party.length.samuraigunn2-dokaponkingdomconnect",
+    "axis": "party.length",
+    "options": [
+      { "pole": "micro", "game": "Samurai Gunn 2", "year": 2021, "how": "A brutally fast platform fighter built for short rounds, played 1v1 or free-for-all on the couch or online." },
+      { "pole": "board", "game": "Dokapon Kingdom: Connect", "year": 2023, "how": "A hybrid RPG board game: spin the roulette and battle friends across a massive seven-continent board in a long race for the throne." }
+    ],
+    "tags": { "genres": ["party", "fighting", "rpg"], "platforms": ["pc", "console"], "era": "2020s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/1397790/", "note": "Samurai Gunn 2: brutally fast platform fighter for players who like short rounds" },
+      { "url": "https://store.steampowered.com/app/2338140/", "note": "Dokapon Kingdom: Connect: hybrid RPG party board game, spin the roulette, massive board" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.party.length.warioware-gold-marioparty4",
+    "axis": "party.length",
+    "options": [
+      { "pole": "micro", "game": "WarioWare Gold", "year": 2018, "how": "316 microgames, each a single action you get only seconds to complete before the next one starts." },
+      { "pole": "board", "game": "Mario Party 4", "year": 2002, "how": "Pick 10 to 50 turns; four players roll a Dice Block, buy Stars for 20 coins and play a random minigame after every round." }
+    ],
+    "tags": { "genres": ["party"], "platforms": ["handheld", "console"], "era": "2000s", "indie": false },
+    "sources": [
+      { "url": "https://www.mariowiki.com/WarioWare_Gold", "note": "WarioWare Gold: 316 microgames, single actions in a short amount of time, seconds to complete" },
+      { "url": "https://www.mariowiki.com/Mario_Party_4", "note": "Mario Party 4: 10 to 50 turns, Dice Block, Stars for 20 coins, random mini-game after everyone moves" }
+    ],
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
   }
 ]

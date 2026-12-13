@@ -63,13 +63,13 @@
         "pole": "peaceful",
         "game": "Game Dev Tycoon",
         "year": 2012,
-        "how": "No enemies: the pushback is market trends, review scores and cash flow as you choose topics and genres."
+        "how": "No enemies: success comes from researching technologies, inventing new game types and becoming the market leader."
       },
       {
         "pole": "threats",
         "game": "Dungeon Keeper",
         "year": 1997,
-        "how": "Heroes invade to loot your gold; your creatures and traps must repel them before they reach the Dungeon Heart."
+        "how": "You guard the dungeon with traps, spells and an army of demons, because heroes come for the gold your imps mine."
       }
     ],
     "tags": {
@@ -88,16 +88,16 @@
     "sources": [
       {
         "url": "https://store.steampowered.com/app/239820/Game_Dev_Tycoon/",
-        "note": "Game Dev Tycoon: run a game studio"
+        "note": "Game Dev Tycoon: research technologies, invent game types, lead the market"
       },
       {
         "url": "https://www.gog.com/en/game/dungeon_keeper",
-        "note": "Dungeon Keeper: heroes come for your gold; dig a dungeon with imps"
+        "note": "Dungeon Keeper: protect the dungeon with traps, spells and demons; heroes come for your gold"
       }
     ],
     "verification": {
-      "status": "unverified",
-      "checkedAt": "2026-11-23",
+      "status": "verified",
+      "checkedAt": "2026-12-13",
       "by": "claude-code"
     }
   },
@@ -424,20 +424,20 @@
     }
   },
   {
-    "id": "cmp.mgmt.control.themehospital-overcooked",
+    "id": "cmp.mgmt.control.twopointhospital-overcooked",
     "axis": "mgmt.control",
     "options": [
       {
         "pole": "indirect",
-        "game": "Theme Hospital",
-        "year": 1997,
-        "how": "You build rooms and hire staff; doctors, nurses and handymen walk to jobs and treat patients on their own."
+        "game": "Two Point Hospital",
+        "year": 2018,
+        "how": "You build rooms and hire and train staff with their own traits; doctors and nurses then treat patients without your direct input."
       },
       {
         "pole": "direct",
         "game": "Overcooked!",
         "year": 2016,
-        "how": "You run the kitchen with your own chef: chop, cook, plate and serve each order by hand, nothing happens unless you do it."
+        "how": "Chefs must prepare, cook and serve every order by hand; nothing in the kitchen happens unless a player does it."
       }
     ],
     "tags": {
@@ -449,22 +449,22 @@
         "pc",
         "console"
       ],
-      "era": "pre2000",
+      "era": "2010s",
       "indie": true
     },
     "sources": [
       {
-        "url": "https://www.gog.com/en/game/theme_hospital",
-        "note": "Theme Hospital: design and manage a hospital from an empty building"
+        "url": "https://store.steampowered.com/app/535930/",
+        "note": "Two Point Hospital: build rooms, hire and train staff with personality types and traits"
       },
       {
-        "url": "https://store.steampowered.com/app/448510/Overcooked/",
-        "note": "Overcooked!: co-op kitchen orders"
+        "url": "https://store.steampowered.com/app/448510/",
+        "note": "Overcooked!: prepare, cook and serve up a variety of orders"
       }
     ],
     "verification": {
-      "status": "unverified",
-      "checkedAt": "2026-11-23",
+      "status": "verified",
+      "checkedAt": "2026-12-13",
       "by": "claude-code"
     }
   },
@@ -476,13 +476,13 @@
         "pole": "indirect",
         "game": "Prison Architect",
         "year": 2015,
-        "how": "You lay blueprints and set regimes; hired workers build them and prisoners act on their own needs."
+        "how": "You design the compound and set labor schedules and reform programs; hired guards, doctors and psychologists run the prison day to day."
       },
       {
         "pole": "direct",
         "game": "Cook, Serve, Delicious!",
         "year": 2012,
-        "how": "You prepare every order yourself, pressing a key per ingredient and step, then serve it before the customer leaves."
+        "how": "You cook every order yourself to climb from a one-star eatery to five stars; in co-op one player sends orders while the other cooks."
       }
     ],
     "tags": {
@@ -500,16 +500,16 @@
     "sources": [
       {
         "url": "https://store.steampowered.com/app/233450/Prison_Architect/",
-        "note": "Prison Architect: build and manage a prison"
+        "note": "Prison Architect: design the penitentiary, staff it with guards, psychologists and doctors, labor schedules"
       },
       {
         "url": "https://store.steampowered.com/app/247020/Cook_Serve_Delicious/",
-        "note": "Cook, Serve, Delicious!: typing-driven restaurant cooking"
+        "note": "Cook, Serve, Delicious!: cook orders, from one-star eatery to five-star restaurant"
       }
     ],
     "verification": {
-      "status": "unverified",
-      "checkedAt": "2026-11-23",
+      "status": "verified",
+      "checkedAt": "2026-12-13",
       "by": "claude-code"
     }
   },
@@ -792,13 +792,13 @@
         "pole": "scenario",
         "game": "RollerCoaster Tycoon",
         "year": 1999,
-        "how": "Each scenario sets a target, such as a guest count and park rating, to reach by a deadline."
+        "how": "Progress through park scenarios, each a set challenge met by running marketing and finances to attract guests."
       },
       {
         "pole": "open",
         "game": "Planet Zoo",
         "year": 2019,
-        "how": "Sandbox mode drops career objectives, so you design and grow the zoo with no win condition."
+        "how": "Beside the campaign, Sandbox mode drops the goals so you design and grow the zoo freely."
       }
     ],
     "tags": {
@@ -815,16 +815,16 @@
     "sources": [
       {
         "url": "https://store.steampowered.com/app/683900/RollerCoaster_Tycoon_Classic/",
-        "note": "RollerCoaster Tycoon: scenario-based park building"
+        "note": "RollerCoaster Tycoon: 95 classic park scenarios with unique challenges"
       },
       {
         "url": "https://store.steampowered.com/app/703080/Planet_Zoo/",
-        "note": "Planet Zoo: animal welfare, habitats and a sandbox mode"
+        "note": "Planet Zoo: campaign or the freedom of Sandbox mode"
       }
     ],
     "verification": {
-      "status": "unverified",
-      "checkedAt": "2026-11-23",
+      "status": "verified",
+      "checkedAt": "2026-12-13",
       "by": "claude-code"
     }
   },
@@ -836,13 +836,13 @@
         "pole": "scenario",
         "game": "Caesar III",
         "year": 1998,
-        "how": "Each mission sets target ratings for culture, prosperity, peace and favor that you must reach to be promoted."
+        "how": "The campaign is a governor's career of city assignments, where you advance by pleasing the emperor."
       },
       {
         "pole": "open",
         "game": "SimCity 2000",
         "year": 1993,
-        "how": "The main mode has no win condition: you grow the city as large or as strange as you like."
+        "how": "There is no win condition: you design any city you can imagine and rule or ruin it as you please."
       }
     ],
     "tags": {
@@ -859,16 +859,16 @@
     "sources": [
       {
         "url": "https://www.gog.com/en/game/caesar_3",
-        "note": "Caesar III: a governor career of city missions pleasing the emperor"
+        "note": "Caesar III: make a career out of pleasing the emperor"
       },
       {
         "url": "https://www.gog.com/en/game/simcity_2000_special_edition",
-        "note": "SimCity 2000: design any city you can imagine"
+        "note": "SimCity 2000: design any city you can imagine, rule or ruin as you please"
       }
     ],
     "verification": {
-      "status": "unverified",
-      "checkedAt": "2026-11-23",
+      "status": "verified",
+      "checkedAt": "2026-12-13",
       "by": "claude-code"
     }
   },
@@ -1093,6 +1093,96 @@
     "verification": {
       "status": "verified",
       "checkedAt": "2026-11-23",
+      "by": "claude-code"
+    }
+  },
+  {
+    "id": "cmp.mgmt.agents.simcity4-goingmedieval",
+    "axis": "mgmt.agents",
+    "options": [
+      {
+        "pole": "abstract",
+        "game": "SimCity 4",
+        "year": 2003,
+        "how": "Population is a city total you grow by zoning; Sims show up as commuter traffic and crowds, not as named people with needs."
+      },
+      {
+        "pole": "individuals",
+        "game": "Going Medieval",
+        "year": 2021,
+        "how": "Each settler is a unique character with needs, a personality and talents, such as a Savage swineherd who makes a strong brawler."
+      }
+    ],
+    "tags": {
+      "genres": [
+        "simulation",
+        "strategy",
+        "survival"
+      ],
+      "platforms": [
+        "pc"
+      ],
+      "era": "2000s",
+      "indie": true
+    },
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/24780/",
+        "note": "SimCity 4: watch your population skyrocket, read the rhythm of commuters and crowds"
+      },
+      {
+        "url": "https://store.steampowered.com/app/1029780/",
+        "note": "Going Medieval: each settler is a unique character with needs, personality and talents"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-12-13",
+      "by": "claude-code"
+    }
+  },
+  {
+    "id": "cmp.mgmt.agents.pharaohanewera-prisonarchitect",
+    "axis": "mgmt.agents",
+    "options": [
+      {
+        "pole": "abstract",
+        "game": "Pharaoh: A New Era",
+        "year": 2023,
+        "how": "Workers come from a global labor pool at a fixed ratio, and the population's mood is read from city-wide indicators, not from people."
+      },
+      {
+        "pole": "individuals",
+        "game": "Prison Architect",
+        "year": 2015,
+        "how": "Each prisoner has a criminal history that calls for a custom mix of treatment programs, labor schedules and reform workshops."
+      }
+    ],
+    "tags": {
+      "genres": [
+        "simulation",
+        "strategy"
+      ],
+      "platforms": [
+        "pc",
+        "console"
+      ],
+      "era": "2010s",
+      "indie": true
+    },
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/1351080/",
+        "note": "Pharaoh: A New Era: Global Labor Pool, Fixed Worker Ratio, population mood tools"
+      },
+      {
+        "url": "https://store.steampowered.com/app/233450/Prison_Architect/",
+        "note": "Prison Architect: each prisoner's criminal history requires custom treatment programs"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-12-13",
       "by": "claude-code"
     }
   }

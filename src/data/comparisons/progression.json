@@ -1733,5 +1733,282 @@
       "checkedAt": "2026-11-23",
       "by": "claude-code"
     }
+  },
+  {
+    "id": "cmp.prog.build.riskofrain2-enshrouded",
+    "axis": "prog.build",
+    "options": [
+      {
+        "pole": "fixed",
+        "game": "Risk of Rain 2",
+        "year": 2020,
+        "how": "Each of eleven survivors has a set kit and combat style; alternate skills tweak it, but you switch survivors rather than mixing kits."
+      },
+      {
+        "pole": "freeform",
+        "game": "Enshrouded",
+        "year": 2024,
+        "how": "One deep skill tree lets you specialize or blend juggernaut, ranger and battlemage nodes into a playstyle of your own."
+      }
+    ],
+    "tags": {
+      "genres": [
+        "action",
+        "shooter",
+        "rpg",
+        "survival"
+      ],
+      "platforms": [
+        "pc",
+        "console"
+      ],
+      "era": "2020s",
+      "indie": true
+    },
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/632360/",
+        "note": "Risk of Rain 2: eleven survivors, each with their own combat style and alternate skills"
+      },
+      {
+        "url": "https://store.steampowered.com/app/1203620/",
+        "note": "Enshrouded: deep skill tree, specialize or mix archetypes into your own playstyle"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-12-13",
+      "by": "claude-code"
+    }
+  },
+  {
+    "id": "cmp.prog.build.diceydungeons-arcanum",
+    "axis": "prog.build",
+    "options": [
+      {
+        "pole": "fixed",
+        "game": "Dicey Dungeons",
+        "year": 2019,
+        "how": "Six classes such as Warrior, Thief and Robot each bring their own abilities, like the Thief stealing enemy equipment every turn."
+      },
+      {
+        "pole": "freeform",
+        "game": "Arcanum: Of Steamworks and Magick Obscura",
+        "year": 2001,
+        "how": "A classless, point-based attribute system lets one character mix magick and technology however the player spends points."
+      }
+    ],
+    "tags": {
+      "genres": [
+        "rpg",
+        "strategy"
+      ],
+      "platforms": [
+        "pc",
+        "console"
+      ],
+      "era": "2000s",
+      "indie": true
+    },
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/861540/",
+        "note": "Dicey Dungeons: six classes with unique play styles and abilities"
+      },
+      {
+        "url": "https://store.steampowered.com/app/500810/",
+        "note": "Arcanum: classless, point-based attribute system, magick or technology"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-12-13",
+      "by": "claude-code"
+    }
+  },
+  {
+    "id": "cmp.prog.scaling.kenshi-finalfantasyviii",
+    "axis": "prog.scaling",
+    "options": [
+      {
+        "pole": "fixed",
+        "game": "Kenshi",
+        "year": 2018,
+        "how": "Absolutely no level scaling: the world does not level up with you, so early on almost everyone you meet is stronger than you."
+      },
+      {
+        "pole": "scaled",
+        "game": "Final Fantasy VIII",
+        "year": 1999,
+        "how": "Enemies raise their level to the party's average, plus or minus a random modifier, so fights track the party's strength."
+      }
+    ],
+    "tags": {
+      "genres": [
+        "rpg",
+        "sandbox"
+      ],
+      "platforms": [
+        "pc",
+        "console"
+      ],
+      "era": "pre2000",
+      "indie": true
+    },
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/233860/",
+        "note": "Kenshi: absolutely no level-scaling, the world does not level up with you"
+      },
+      {
+        "url": "https://jegged.com/Games/Final-Fantasy-VIII/Tips-and-Tricks/Character-Enemy-Leveling.html",
+        "note": "Final Fantasy VIII: enemies match the party's average level with a random modifier"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-12-13",
+      "by": "claude-code"
+    }
+  },
+  {
+    "id": "cmp.prog.cap.grimdawn-antimatterdimensions",
+    "axis": "prog.cap",
+    "options": [
+      {
+        "pole": "cap",
+        "game": "Grim Dawn",
+        "year": 2016,
+        "how": "Character level stops at a hard cap, raised to 100 by the Ashes of Malmouth expansion, with Devotion capped at 55."
+      },
+      {
+        "pole": "endless",
+        "game": "Antimatter Dimensions",
+        "year": 2016,
+        "how": "Reaching Infinity unlocks a currency and further prestige layers; past Infinity, the game says, it has only just begun."
+      }
+    ],
+    "tags": {
+      "genres": [
+        "rpg",
+        "action",
+        "idle"
+      ],
+      "platforms": [
+        "pc",
+        "console",
+        "web",
+        "mobile"
+      ],
+      "era": "2010s",
+      "indie": true
+    },
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/642280/",
+        "note": "Grim Dawn: Ashes of Malmouth raises the level cap to 100 and Devotion cap to 55"
+      },
+      {
+        "url": "https://store.steampowered.com/app/1399720/",
+        "note": "Antimatter Dimensions: layers of prestige, after Infinity the game has just begun"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-12-13",
+      "by": "claude-code"
+    }
+  },
+  {
+    "id": "cmp.prog.cap.papermario-realmgrinder",
+    "axis": "prog.cap",
+    "options": [
+      {
+        "pole": "cap",
+        "game": "Paper Mario",
+        "year": 2000,
+        "how": "Mario's level stops at 27, and weak enemies give fewer Star Points as he levels until they give none."
+      },
+      {
+        "pole": "endless",
+        "game": "Realm Grinder",
+        "year": 2017,
+        "how": "The realm earns gold even offline, and reincarnations restart it with new systems unlocked, so growth runs for months."
+      }
+    ],
+    "tags": {
+      "genres": [
+        "rpg",
+        "idle"
+      ],
+      "platforms": [
+        "console",
+        "pc",
+        "mobile"
+      ],
+      "era": "2000s",
+      "indie": true
+    },
+    "sources": [
+      {
+        "url": "https://www.mariowiki.com/Level_up",
+        "note": "Paper Mario: maximum level 27; Star Points from enemies decrease as Mario levels"
+      },
+      {
+        "url": "https://store.steampowered.com/app/610080/",
+        "note": "Realm Grinder: earns wealth while offline, reincarnations and months of content"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-12-13",
+      "by": "claude-code"
+    }
+  },
+  {
+    "id": "cmp.prog.respec.vampiresurvivors-papermariottyd",
+    "axis": "prog.respec",
+    "options": [
+      {
+        "pole": "free",
+        "game": "Vampire Survivors",
+        "year": 2022,
+        "how": "PowerUps bought with gold can all be refunded for the gold spent, then bought again in a new mix before the next run."
+      },
+      {
+        "pole": "permanent",
+        "game": "Paper Mario: The Thousand-Year Door",
+        "year": 2004,
+        "how": "At each level-up Mario must boost HP, FP or BP, and there is no way to take the pick back, so badge-heavy or tanky builds stick."
+      }
+    ],
+    "tags": {
+      "genres": [
+        "action",
+        "rpg"
+      ],
+      "platforms": [
+        "pc",
+        "console",
+        "mobile"
+      ],
+      "era": "2000s",
+      "indie": true
+    },
+    "sources": [
+      {
+        "url": "https://vampire.survivors.wiki/w/PowerUps",
+        "note": "Vampire Survivors: refunding PowerUps returns the gold to reset them"
+      },
+      {
+        "url": "https://www.mariowiki.com/Level_up",
+        "note": "Paper Mario: The Thousand-Year Door: at each level up Mario must choose HP, FP or BP to boost"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-12-13",
+      "by": "claude-code"
+    }
   }
 ]

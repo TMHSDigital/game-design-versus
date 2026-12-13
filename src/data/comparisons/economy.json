@@ -265,17 +265,21 @@
     },
     "sources": [
       {
+        "url": "https://www.pcgamer.com/two-point-hospital-hands-on-theme-hospital-fans-are-getting-the-exact-game-they-want-with-a-few-twists/",
+        "note": "Theme Hospital: build rooms and hire individual doctors, nurses and handymen"
+      },
+      {
         "url": "https://strategywiki.org/wiki/Theme_Hospital",
-        "note": "Theme Hospital: rooms, staff hiring and charges"
+        "note": "Theme Hospital: rooms, staff hiring and treatment charges"
       },
       {
         "url": "https://strategywiki.org/wiki/SimCity",
-        "note": "SimCity: tax rate and yearly budget"
+        "note": "SimCity: zoning, tax rate and budget funding for police, fire and transit"
       }
     ],
     "verification": {
-      "status": "unverified",
-      "checkedAt": "2026-11-23",
+      "status": "verified",
+      "checkedAt": "2026-12-13",
       "by": "claude-code"
     }
   },
@@ -480,7 +484,7 @@
         "pole": "single",
         "game": "The Legend of Zelda: A Link to the Past",
         "year": 1991,
-        "how": "Rupees are the one currency, found in grass, pots and chests and spent at shops and minigames."
+        "how": "Rupees are the one currency, found in grass, pots and chests and spent at shops, minigames and the upgrade fairy pond."
       },
       {
         "pole": "many",
@@ -506,16 +510,20 @@
     "sources": [
       {
         "url": "https://zeldawiki.wiki/wiki/Rupee",
-        "note": "The Legend of Zelda: A Link to the Past: Rupees as currency"
+        "note": "The Legend of Zelda: A Link to the Past: green, blue and red rupees from grass, pots and chests"
       },
       {
-        "url": "https://clashofclans.fandom.com/wiki/Resources",
-        "note": "Clash of Clans: gold, elixir, dark elixir and gems"
+        "url": "https://clashofclans.fandom.com/wiki/Resource_Buildings",
+        "note": "Clash of Clans: Gold, Elixir and Dark Elixir from separate collectors"
+      },
+      {
+        "url": "https://clashofclans.fandom.com/wiki/Gems",
+        "note": "Clash of Clans: Gems as premium currency that speeds up upgrades"
       }
     ],
     "verification": {
-      "status": "unverified",
-      "checkedAt": "2026-11-23",
+      "status": "verified",
+      "checkedAt": "2026-12-13",
       "by": "claude-code"
     }
   },
@@ -551,16 +559,20 @@
     "sources": [
       {
         "url": "https://diablo.fandom.com/wiki/Gold",
-        "note": "Diablo: gold as the single currency"
+        "note": "Diablo: gold buys goods and repairs and occupies inventory slots"
       },
       {
         "url": "https://www.poewiki.net/wiki/Currency",
-        "note": "Path of Exile: currency items used for crafting and trade"
+        "note": "Path of Exile: orbs and scrolls as currency items"
+      },
+      {
+        "url": "https://www.gamedeveloper.com/design/path-of-exile-economy-currency-trading",
+        "note": "Path of Exile: currency items consumed in crafting, used as barter"
       }
     ],
     "verification": {
-      "status": "unverified",
-      "checkedAt": "2026-11-23",
+      "status": "verified",
+      "checkedAt": "2026-12-13",
       "by": "claude-code"
     }
   },
@@ -778,16 +790,16 @@
     "sources": [
       {
         "url": "https://counterstrike.fandom.com/wiki/Skins",
-        "note": "Counter-Strike: Global Offensive: skins traded on the Steam Community Market"
+        "note": "Counter-Strike: Global Offensive: skins traded and sold on the Steam Community Market"
       },
       {
-        "url": "https://valorant.fandom.com/wiki/Store",
-        "note": "Valorant: skins sold in the Riot store, no trading"
+        "url": "https://www.pcgamer.com/valorant-skin-pricing-the-type-of-content-that-we-make-isnt-meant-to-be-cheap/",
+        "note": "Valorant: skins sold at fixed store prices; Riot rules out trading"
       }
     ],
     "verification": {
-      "status": "unverified",
-      "checkedAt": "2026-11-23",
+      "status": "verified",
+      "checkedAt": "2026-12-13",
       "by": "claude-code"
     }
   },
@@ -822,16 +834,20 @@
     "sources": [
       {
         "url": "https://www.mtgo.com/",
-        "note": "Magic: The Gathering Online: official site, card trading"
+        "note": "Magic: The Gathering Online: official site, tradeable digital collection"
+      },
+      {
+        "url": "https://www.gamedeveloper.com/business/magic-arena-is-not-magic-the-gathering",
+        "note": "Magic: The Gathering Arena: no trading, wildcards instead"
       },
       {
         "url": "https://magic.wizards.com/en/mtgarena",
-        "note": "Magic: The Gathering Arena: official site, wildcard collection"
+        "note": "Magic: The Gathering Arena: official site"
       }
     ],
     "verification": {
-      "status": "unverified",
-      "checkedAt": "2026-11-23",
+      "status": "verified",
+      "checkedAt": "2026-12-13",
       "by": "claude-code"
     }
   },
@@ -988,7 +1004,7 @@
         "pole": "fixed",
         "game": "Warcraft III",
         "year": 2002,
-        "how": "Shops sell items and mercenaries at fixed gold prices; economic levers are mining, lumber and upkeep, not prices."
+        "how": "Goblin Merchants and shops sell items and mercenaries at set gold costs; economic levers are mining, lumber and upkeep, not prices."
       }
     ],
     "tags": {
@@ -1004,16 +1020,16 @@
     "sources": [
       {
         "url": "https://ageofempires.fandom.com/wiki/Market_(Age_of_Empires_II)",
-        "note": "Age of Empires II: market prices change with each trade"
+        "note": "Age of Empires II: Market prices are universal and move with every trade"
       },
       {
-        "url": "https://wowpedia.fandom.com/wiki/Warcraft_III_items",
-        "note": "Warcraft III: shop items at fixed gold costs"
+        "url": "https://warcraft.wiki.gg/wiki/Goblin_Merchant",
+        "note": "Warcraft III: Goblin Merchant sells items to heroes for gold"
       }
     ],
     "verification": {
-      "status": "unverified",
-      "checkedAt": "2026-11-23",
+      "status": "verified",
+      "checkedAt": "2026-12-13",
       "by": "claude-code"
     }
   },
@@ -1097,17 +1113,21 @@
     },
     "sources": [
       {
+        "url": "https://www.pcgamer.com/mount-and-blade-bannerlord-caravan-how-to-best-start/",
+        "note": "Mount & Blade II: Bannerlord: caravans profit from town price differences"
+      },
+      {
         "url": "https://store.steampowered.com/app/261550/",
-        "note": "Mount & Blade II: Bannerlord: trade and fiefdom economy"
+        "note": "Mount & Blade II: Bannerlord: dynamic town economies"
       },
       {
         "url": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9_Mart",
-        "note": "Pokemon Red and Blue: fixed Poke Mart prices, items sell for half"
+        "note": "Pokemon Red and Blue: Poke Mart items at fixed prices, sold back for half"
       }
     ],
     "verification": {
-      "status": "unverified",
-      "checkedAt": "2026-11-23",
+      "status": "verified",
+      "checkedAt": "2026-12-13",
       "by": "claude-code"
     }
   },
@@ -1309,7 +1329,7 @@
         "pole": "scarce",
         "game": "System Shock 2",
         "year": 1999,
-        "how": "Ammo is scarce and nanites, the currency, are limited, so every replicator purchase and fight is rationed."
+        "how": "Ammo is scarce and nanites, the currency, are limited, so replicator purchases, hacking choices and every fight are rationed."
       },
       {
         "pole": "abundant",
@@ -1335,17 +1355,21 @@
     },
     "sources": [
       {
+        "url": "https://www.pcgamer.com/reinstall-system-shock-2/",
+        "note": "System Shock 2: a game about fear and scarcity"
+      },
+      {
         "url": "https://shodan.fandom.com/wiki/Nanites",
-        "note": "System Shock 2: nanites currency and scarce supplies"
+        "note": "System Shock 2: nanites as currency for replicators"
       },
       {
         "url": "https://titanquest.fandom.com/wiki/Items",
-        "note": "Titan Quest: item rarity tiers"
+        "note": "Titan Quest: item rarity tiers by name color, frequent drops"
       }
     ],
     "verification": {
-      "status": "unverified",
-      "checkedAt": "2026-11-23",
+      "status": "verified",
+      "checkedAt": "2026-12-13",
       "by": "claude-code"
     }
   },
@@ -1382,17 +1406,21 @@
     },
     "sources": [
       {
-        "url": "https://metro.fandom.com/wiki/Military-grade_ammunition",
-        "note": "Metro 2033: military-grade ammunition as currency"
+        "url": "https://metrovideogame.fandom.com/wiki/Military-grade_ammunition",
+        "note": "Metro 2033: military-grade rounds are currency and stronger ammo"
       },
       {
-        "url": "https://nioh.fandom.com/wiki/Offering",
-        "note": "Nioh: offering surplus gear at shrines"
+        "url": "https://nioh.wiki.fextralife.com/Shrine",
+        "note": "Nioh: offer surplus gear at shrines for Amrita"
+      },
+      {
+        "url": "https://www.gamespot.com/gallery/nioh-beginners-guide/2900-1090/",
+        "note": "Nioh: large stash of looted weapons and armor to manage"
       }
     ],
     "verification": {
-      "status": "unverified",
-      "checkedAt": "2026-11-23",
+      "status": "verified",
+      "checkedAt": "2026-12-13",
       "by": "claude-code"
     }
   },
@@ -1427,18 +1455,22 @@
     },
     "sources": [
       {
+        "url": "https://www.gamedeveloper.com/design/path-of-exile-economy-currency-trading",
+        "note": "Path of Exile: currency items are consumed when used, draining supply"
+      },
+      {
         "url": "https://www.poewiki.net/wiki/Currency",
-        "note": "Path of Exile: currency items consumed in crafting and used to trade"
+        "note": "Path of Exile: currency items double as crafting consumables"
       },
       {
         "url": "https://diablo.fandom.com/wiki/Gold_(Diablo_II)",
-        "note": "Diablo II: gold uses and limits"
+        "note": "Diablo II: gold for repairs, potions and gambling; rarely used in trades"
       }
     ],
     "verification": {
-      "status": "unverified",
-      "checkedAt": "2026-11-23",
-      "by": "seed"
+      "status": "verified",
+      "checkedAt": "2026-12-13",
+      "by": "claude-code"
     },
     "note": "Path of Exile option from the seed list; Diablo II counterpart added and not yet verified"
   },
@@ -1568,17 +1600,17 @@
     },
     "sources": [
       {
-        "url": "https://sims.fandom.com/wiki/Bills",
-        "note": "The Sims: bills and repossession"
+        "url": "https://www.thesimswiki.com/wiki/Bills",
+        "note": "The Sims: bills every three days based on lot value; unpaid bills bring the repo-man"
       },
       {
-        "url": "https://spelunky.fandom.com/wiki/Money",
-        "note": "Spelunky: money as score and shop currency"
+        "url": "https://spelunky.fandom.com/wiki/Treasure",
+        "note": "Spelunky: treasure raises score, which is spent at shops"
       }
     ],
     "verification": {
-      "status": "unverified",
-      "checkedAt": "2026-11-23",
+      "status": "verified",
+      "checkedAt": "2026-12-13",
       "by": "claude-code"
     }
   },
@@ -1805,17 +1837,21 @@
     },
     "sources": [
       {
+        "url": "https://www.gamepressure.com/editorials/the-great-and-forgotten-mechanics-of-old-games/pathways-a-la-the-settlers/z72e0",
+        "note": "The Settlers: settlers carry goods between workplaces along roads"
+      },
+      {
         "url": "https://settlers.fandom.com/wiki/The_Settlers",
-        "note": "The Settlers: automated production chains"
+        "note": "The Settlers: woodcutter, sawmill and production chain buildings"
       },
       {
         "url": "https://runescape.wiki/w/Woodcutting",
-        "note": "RuneScape: Woodcutting is a gathering skill, click a tree to chop"
+        "note": "RuneScape: Woodcutting is a gathering skill, chopping trees for logs"
       }
     ],
     "verification": {
-      "status": "unverified",
-      "checkedAt": "2026-11-23",
+      "status": "verified",
+      "checkedAt": "2026-12-13",
       "by": "claude-code"
     }
   },
@@ -1974,7 +2010,7 @@
         "pole": "none",
         "game": "Everspace",
         "year": 2017,
-        "how": "Loot wrecks and craft equipment between runs; there is no commodity trading loop."
+        "how": "Credits from kills buy ship upgrades between runs; resources are looted or mined for crafting, and buying from traders is a convenience, not a loop."
       }
     ],
     "tags": {
@@ -1992,17 +2028,25 @@
     },
     "sources": [
       {
+        "url": "https://www.bbcelite.com/deep_dives/market_item_prices_and_availability.html",
+        "note": "Elite: cargo prices generated per system by economy type"
+      },
+      {
         "url": "https://elite.fandom.com/wiki/Trading",
-        "note": "Elite: commodity trading between systems"
+        "note": "Elite: buying and selling commodities between systems"
+      },
+      {
+        "url": "https://www.pcgamer.com/death-is-the-road-to-glory-in-everspace/",
+        "note": "Everspace: loot, crafting and between-run upgrades"
       },
       {
         "url": "https://store.steampowered.com/app/396750/",
-        "note": "Everspace: shoot, craft and loot"
+        "note": "Everspace: roguelike space shooter with crafting"
       }
     ],
     "verification": {
-      "status": "unverified",
-      "checkedAt": "2026-11-23",
+      "status": "verified",
+      "checkedAt": "2026-12-13",
       "by": "claude-code"
     }
   },
@@ -2081,17 +2125,21 @@
     },
     "sources": [
       {
+        "url": "https://www.pcgamer.com/offworld-trading-company-review/",
+        "note": "Offworld Trading Company: fluctuating market prices and rival buyouts"
+      },
+      {
         "url": "https://store.steampowered.com/app/271240/",
-        "note": "Offworld Trading Company: market forces as weapons, goods to build and sell"
+        "note": "Offworld Trading Company: economic RTS on a shared market"
       },
       {
         "url": "https://starcraft.fandom.com/wiki/Resource",
-        "note": "StarCraft: minerals and vespene gas"
+        "note": "StarCraft: minerals and vespene gas harvested by workers"
       }
     ],
     "verification": {
-      "status": "unverified",
-      "checkedAt": "2026-11-23",
+      "status": "verified",
+      "checkedAt": "2026-12-13",
       "by": "claude-code"
     }
   },
@@ -2195,7 +2243,7 @@
         "pole": "physical",
         "game": "The Settlers",
         "year": 1993,
-        "how": "Carriers walk every good flag to flag along roads you build; a jammed road starves the next building."
+        "how": "Carriers walk every good flag to flag along roads you build, one carrier per segment; a jammed road starves the next building."
       },
       {
         "pole": "global",
@@ -2217,17 +2265,21 @@
     },
     "sources": [
       {
-        "url": "https://settlers.fandom.com/wiki/Carrier",
-        "note": "The Settlers: carriers on road segments"
+        "url": "https://www.gamepressure.com/editorials/the-great-and-forgotten-mechanics-of-old-games/pathways-a-la-the-settlers/z72e0",
+        "note": "The Settlers: road and flag network that carriers walk"
       },
       {
-        "url": "https://ageofempires.fandom.com/wiki/Resources",
-        "note": "Age of Empires II: resources dropped off into a shared stockpile"
+        "url": "https://settlers.fandom.com/wiki/Carrier",
+        "note": "The Settlers: carriers move goods between flags"
+      },
+      {
+        "url": "https://ageofempires.fandom.com/wiki/Town_Center_(Age_of_Empires_II)",
+        "note": "Age of Empires II: drop-off points add resources to one stockpile"
       }
     ],
     "verification": {
-      "status": "unverified",
-      "checkedAt": "2026-11-23",
+      "status": "verified",
+      "checkedAt": "2026-12-13",
       "by": "claude-code"
     }
   },
@@ -2353,17 +2405,21 @@
     },
     "sources": [
       {
-        "url": "https://deathstranding.fandom.com/wiki/Cargo",
-        "note": "Death Stranding: cargo weight and balance"
+        "url": "https://www.gamespot.com/articles/death-stranding-inventory-guide-how-to-manage-your/1100-6471199/",
+        "note": "Death Stranding: cargo weight and balance on Sam's back"
       },
       {
-        "url": "https://metalgear.fandom.com/wiki/Mother_Base",
-        "note": "Metal Gear Solid V: Fulton extraction to Mother Base"
+        "url": "https://deathstranding.fandom.com/wiki/Cargo",
+        "note": "Death Stranding: cargo carried on foot or by vehicle"
+      },
+      {
+        "url": "https://www.gamesradar.com/how-mgs-5s-mother-base-works/",
+        "note": "Metal Gear Solid V: The Phantom Pain: Fulton extraction feeds Mother Base resources"
       }
     ],
     "verification": {
-      "status": "unverified",
-      "checkedAt": "2026-11-23",
+      "status": "verified",
+      "checkedAt": "2026-12-13",
       "by": "claude-code"
     }
   },
@@ -2415,7 +2471,7 @@
     }
   },
   {
-    "id": "cmp.econ.monetized.diabloimmortal-pathofexile",
+    "id": "cmp.econ.monetized.diabloimmortal-diablo2",
     "axis": "econ.monetized",
     "options": [
       {
@@ -2426,9 +2482,9 @@
       },
       {
         "pole": "none",
-        "game": "Path of Exile",
-        "year": 2013,
-        "how": "The store sells cosmetics and stash tabs; currency orbs come only from play and trading."
+        "game": "Diablo II",
+        "year": 2000,
+        "how": "Gold drops from monsters and pays for repairs, potions and gambling; the boxed game sells no currency, so all wealth comes from play."
       }
     ],
     "tags": {
@@ -2441,22 +2497,26 @@
         "console",
         "mobile"
       ],
-      "era": "2010s",
+      "era": "2000s",
       "indie": false
     },
     "sources": [
       {
-        "url": "https://diablo.fandom.com/wiki/Eternal_Orb",
-        "note": "Diablo Immortal: Eternal Orbs as premium currency"
+        "url": "https://news.blizzard.com/en-us/article/23580185/our-free-to-play-approach-and-values",
+        "note": "Diablo Immortal: Eternal Orbs acquired with real money, spent on Crests and more"
       },
       {
-        "url": "https://www.pathofexile.com/shop",
-        "note": "Path of Exile: official shop sells cosmetics and stash tabs"
+        "url": "https://www.pcgamer.com/diablo-immortal-isnt-quite-pay-to-win-but-its-close/",
+        "note": "Diablo Immortal: Legendary Crests bought with real money boost rift rewards"
+      },
+      {
+        "url": "https://diablo.fandom.com/wiki/Gold_(Diablo_II)",
+        "note": "Diablo II: gold from play for NPC purchases, repairs and gambling"
       }
     ],
     "verification": {
-      "status": "unverified",
-      "checkedAt": "2026-11-23",
+      "status": "verified",
+      "checkedAt": "2026-12-13",
       "by": "claude-code"
     }
   },
@@ -2827,6 +2887,102 @@
     "verification": {
       "status": "verified",
       "checkedAt": "2026-11-23",
+      "by": "claude-code"
+    }
+  },
+  {
+    "id": "cmp.econ.production.againstthestorm-subnauticabelowzero",
+    "axis": "econ.production",
+    "options": [
+      {
+        "pole": "automated",
+        "game": "Against the Storm",
+        "year": 2023,
+        "how": "Assign villagers to camps and workshops; they gather, haul and run recipes into goods while you plan the chain and settle shortfalls."
+      },
+      {
+        "pole": "manual",
+        "game": "Subnautica: Below Zero",
+        "year": 2021,
+        "how": "Swim out and pick up every ore chunk and plant sample by hand, then carry it back to a fabricator to craft tools and parts."
+      }
+    ],
+    "tags": {
+      "genres": [
+        "strategy",
+        "simulation",
+        "survival"
+      ],
+      "platforms": [
+        "pc",
+        "console"
+      ],
+      "era": "2020s",
+      "indie": true
+    },
+    "sources": [
+      {
+        "url": "https://wiki.hoodedhorse.com/Against_the_Storm/Building",
+        "note": "Against the Storm: villagers assigned to production buildings run recipes"
+      },
+      {
+        "url": "https://www.pcgamer.com/subnautica-below-zero-review/",
+        "note": "Subnautica: Below Zero: gathering resources by hand for the fabricator"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-12-13",
+      "by": "claude-code"
+    }
+  },
+  {
+    "id": "cmp.econ.monetized.marvelsnap-monstertrain",
+    "axis": "econ.monetized",
+    "options": [
+      {
+        "pole": "real",
+        "game": "Marvel Snap",
+        "year": 2022,
+        "how": "Gold, the premium currency, is sold for real money and buys Credits, the season pass and cosmetics; free players earn small amounts."
+      },
+      {
+        "pole": "none",
+        "game": "Monster Train",
+        "year": 2020,
+        "how": "Gold exists only inside a run, earned from battles and spent at merchants on upgrades and artifacts; none of it can be bought."
+      }
+    ],
+    "tags": {
+      "genres": [
+        "card",
+        "strategy"
+      ],
+      "platforms": [
+        "pc",
+        "console",
+        "mobile"
+      ],
+      "era": "2020s",
+      "indie": true
+    },
+    "sources": [
+      {
+        "url": "https://www.gamespot.com/articles/marvel-snaps-microtransactions-are-all-over-the-place/1100-6510978/",
+        "note": "Marvel Snap: Gold sold for real money in the shop"
+      },
+      {
+        "url": "https://www.gog.com/en/game/monster_train",
+        "note": "Monster Train: premium roguelike deckbuilder"
+      },
+      {
+        "url": "https://store.steampowered.com/app/1102190/",
+        "note": "Monster Train: in-run gold spent at merchants"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-12-13",
       "by": "claude-code"
     }
   }
