@@ -1,0 +1,681 @@
+{
+  "soulslike_arpg": [
+    { "id": "bonfire_rest", "text": "Resting at a bonfire-style checkpoint heals you and refills your flasks, but it also respawns every normal enemy.", "exemplars": ["Dark Souls", "Elden Ring", "Lies of P"] },
+    { "id": "corpse_run", "text": "Dying drops all your unspent souls where you fell; reach that spot without dying again or they are gone.", "exemplars": ["Dark Souls", "Elden Ring", "Lies of P"], "axis": "fail.penalty", "pole": "drop_recover" },
+    { "id": "stamina_bar", "text": "Attacks, dodges and blocks all draw from one stamina bar, so greedy combos leave you exposed.", "exemplars": ["Dark Souls", "Elden Ring"], "axis": "combat.resource", "pole": "stamina" },
+    { "id": "boss_walls", "text": "Hard bosses with readable attack patterns gate progress and are learned through repeated deaths.", "exemplars": ["Dark Souls", "Elden Ring", "Sekiro: Shadows Die Twice"], "axis": "combat.ai", "pole": "patterned" },
+    { "id": "looping_shortcuts", "text": "Levels loop back on themselves, and locked doors or elevators open shortcuts to the last checkpoint.", "exemplars": ["Dark Souls", "Lies of P"] },
+    { "id": "item_lore", "text": "The story hides in item descriptions, ruins and terse NPC lines rather than in long cutscenes.", "exemplars": ["Dark Souls", "Elden Ring", "Bloodborne"], "axis": "narr.delivery", "pole": "environmental" }
+  ],
+  "immersive_sim": [
+    { "id": "many_routes", "text": "Every objective can be reached several ways: fighting, sneaking, hacking, or a vent or rooftop around the guarded door.", "exemplars": ["Deus Ex", "Dishonored", "Prey (2017)"] },
+    { "id": "consistent_systems", "text": "Tools and objects obey consistent rules that players combine in ways the designers never scripted.", "exemplars": ["Deus Ex", "Prey (2017)", "Dishonored"], "axis": "replay.source", "pole": "systems" },
+    { "id": "stealth_option", "text": "Stealth is always available, with light, noise and sight lines deciding whether guards notice you.", "exemplars": ["Thief", "Dishonored"], "axis": "stealth.model", "pole": "light_sound" },
+    { "id": "lethality_matters", "text": "Players can avoid killing, and how lethal they were changes the world state and the ending.", "exemplars": ["Dishonored", "Dishonored 2"], "axis": "narr.endings", "pole": "multiple" },
+    { "id": "readable_world", "text": "Emails, notes and audio logs hold door codes, passwords and hints at alternate routes.", "exemplars": ["Deus Ex", "Prey (2017)", "System Shock 2"] },
+    { "id": "specialize_build", "text": "Augmentations or skill points let players specialize in hacking, stealth or combat, which decides which paths open.", "exemplars": ["Deus Ex", "Prey (2017)"], "axis": "prog.build", "pole": "freeform" }
+  ],
+  "physics_brawler": [
+    { "id": "ragdoll_bodies", "text": "Characters are wobbly physics bodies, so clumsy, unpredictable movement is part of the comedy or the challenge.", "exemplars": ["Gang Beasts", "Half Sword", "Exanima"], "axis": "ctl.physicality", "pole": "physics" },
+    { "id": "momentum_damage", "text": "Damage comes from contact speed, mass and where a blow lands, not from a fixed number per attack.", "exemplars": ["Half Sword", "Exanima"], "axis": "combat.sim", "pole": "physics" },
+    { "id": "grab_and_throw", "text": "Grabbing opponents with each hand and hurling them off the stage or into hazards is a core way to win.", "exemplars": ["Gang Beasts", "Party Animals"], "axis": "fight.win", "pole": "ringout" },
+    { "id": "mouse_steered_swings", "text": "Mouse movement steers the weapon or arms directly, so landing a good swing is a physical skill.", "exemplars": ["Half Sword"], "axis": "combat.input", "pole": "directional" },
+    { "id": "few_buttons", "text": "Controls are a handful of buttons; the difficulty is steering an unruly body, not memorizing combos.", "exemplars": ["Gang Beasts", "Party Animals"] },
+    { "id": "laugh_over_balance", "text": "Short multiplayer rounds where friends laugh at the chaos matter more than tight competitive balance.", "exemplars": ["Gang Beasts", "Party Animals"] }
+  ],
+  "business_tycoon": [
+    { "id": "inspect_customers", "text": "Clicking any customer shows their needs and thoughts, so complaints point straight at what to fix.", "exemplars": ["RollerCoaster Tycoon", "Two Point Hospital"], "axis": "mgmt.agents", "pole": "individuals" },
+    { "id": "scenario_goals", "text": "Scenarios set targets like park value or guest count by a deadline, alongside a free sandbox mode.", "exemplars": ["RollerCoaster Tycoon", "Planet Coaster"], "axis": "mgmt.goal", "pole": "scenario" },
+    { "id": "staff_wages", "text": "Players hire, train and pay staff whose wages are a constant drain on profit.", "exemplars": ["Two Point Hospital", "Theme Hospital"] },
+    { "id": "grid_layout", "text": "Rooms, rides and stalls snap to a grid, and an efficient layout is a big part of making money.", "exemplars": ["RollerCoaster Tycoon", "Theme Hospital"], "axis": "build.placement", "pole": "grid" },
+    { "id": "set_prices", "text": "Players set the prices of tickets, goods or services and watch customer demand respond.", "exemplars": ["RollerCoaster Tycoon", "Big Ambitions"], "axis": "econ.openness", "pole": "player" },
+    { "id": "loans_and_graphs", "text": "The bank balance and profit graphs are the scoreboard, and loans fund early expansion.", "exemplars": ["RollerCoaster Tycoon", "Two Point Hospital"] }
+  ],
+  "x4": [
+    { "id": "one_more_turn", "text": "Turns are short and each one ends with a new goal close at hand, feeding the one more turn pull.", "exemplars": ["Civilization VI", "Endless Legend"], "axis": "loop.time", "pole": "turns" },
+    { "id": "fog_scouting", "text": "The map starts hidden, and early scouting reveals land, resources and rival empires.", "exemplars": ["Civilization VI", "Stellaris"] },
+    { "id": "many_victories", "text": "Several victory types such as science, culture, diplomacy and conquest let players win without total war.", "exemplars": ["Civilization VI", "Endless Legend"], "axis": "strat.victory", "pole": "multiple" },
+    { "id": "tech_tree", "text": "A large tech tree unlocks units, buildings and policies, and research order shapes the whole game.", "exemplars": ["Civilization VI", "Endless Legend"] },
+    { "id": "unique_factions", "text": "Each civilization or faction has unique bonuses and units, and sometimes whole mechanics of its own.", "exemplars": ["Civilization VI", "Endless Legend"], "axis": "strat.asymmetry", "pole": "asymmetric" },
+    { "id": "leader_diplomacy", "text": "Rival leaders can be met, traded with, allied or denounced through a dedicated diplomacy screen.", "exemplars": ["Civilization VI", "Stellaris"], "axis": "strat.diplomacy", "pole": "deep" }
+  ],
+  "grand_strategy": [
+    { "id": "pausable_calendar", "text": "Time ticks by day on a calendar that players can pause and speed up at will.", "exemplars": ["Crusader Kings III", "Europa Universalis IV", "Hearts of Iron IV"], "axis": "world.time", "pole": "calendar" },
+    { "id": "map_as_interface", "text": "A detailed political map is the main interface, recolored by map modes for terrain, trade or religion.", "exemplars": ["Europa Universalis IV", "Crusader Kings III"] },
+    { "id": "self_set_goals", "text": "There is no single win condition; players set their own ambitions and play until the end date.", "exemplars": ["Europa Universalis IV", "Crusader Kings III"], "axis": "loop.goal", "pole": "self" },
+    { "id": "play_any_nation", "text": "Players can start as any nation or ruler at real historical dates, from great powers to one-province minors.", "exemplars": ["Europa Universalis IV", "Crusader Kings III"], "axis": "world.setting", "pole": "historical" },
+    { "id": "nested_tooltips", "text": "Modifiers, percentages and tooltips inside tooltips expose the math behind every outcome.", "exemplars": ["Crusader Kings III", "Victoria 3"], "axis": "ui.transparency", "pole": "spreadsheet" },
+    { "id": "play_as_heir", "text": "When your ruler dies, play continues as the heir, so the dynasty is the real character.", "exemplars": ["Crusader Kings III", "Crusader Kings II"] }
+  ],
+  "rts": [
+    { "id": "worker_economy", "text": "Workers gather resources that fund buildings and units, and the economy runs while armies fight.", "exemplars": ["StarCraft II", "Age of Empires II"] },
+    { "id": "apm_micro", "text": "Speed matters: precise unit control and actions per minute separate good players from great ones.", "exemplars": ["StarCraft II", "Age of Empires II"], "axis": "strat.micro", "pole": "micro" },
+    { "id": "control_groups", "text": "Players box-select units and bind them to number-key control groups and hotkeys for fast commands.", "exemplars": ["StarCraft II", "Age of Empires II"], "axis": "frame.input", "pole": "mkb" },
+    { "id": "distinct_factions", "text": "Factions play very differently, with their own units, buildings and ways of growing an economy.", "exemplars": ["StarCraft II", "Warcraft III"], "axis": "strat.asymmetry", "pole": "asymmetric" },
+    { "id": "scout_the_build", "text": "Fog of war hides the enemy base, so scouting their build order is part of the strategy.", "exemplars": ["StarCraft II", "Age of Empires II"], "axis": "combat.info", "pole": "hidden" },
+    { "id": "unit_counters", "text": "Units counter one another, so the right army composition beats a bigger army.", "exemplars": ["Age of Empires II", "StarCraft II"] }
+  ],
+  "tactics_rpg": [
+    { "id": "grid_turns", "text": "Battles play on a grid in alternating phases: you move and act with every unit, then the enemy does.", "exemplars": ["Fire Emblem: Three Houses", "XCOM 2", "Into the Breach"], "axis": "combat.time_model", "pole": "alternating" },
+    { "id": "hit_percentages", "text": "Attacks show a hit chance before you commit, and a shot that looked certain can still miss.", "exemplars": ["XCOM 2", "Fire Emblem: Three Houses"], "axis": "combat.info", "pole": "hidden" },
+    { "id": "unit_permadeath", "text": "Fallen units can be gone for good, so every risky move puts a character you have raised on the line.", "exemplars": ["Fire Emblem: Three Houses", "XCOM 2"], "axis": "fail.penalty", "pole": "permadeath" },
+    { "id": "cover_and_flanks", "text": "Half and full cover protect units, and flanking an enemy out of cover is the key tactical move.", "exemplars": ["XCOM 2", "XCOM: Enemy Unknown"], "axis": "combat.defense", "pole": "cover" },
+    { "id": "between_battles", "text": "Between battles players level units, change classes and gear, and manage a base or camp.", "exemplars": ["XCOM 2", "Fire Emblem: Three Houses"] }
+  ],
+  "crpg": [
+    { "id": "skill_check_dialogue", "text": "Conversations branch through dialogue trees with skill and attribute checks that open or close options.", "exemplars": ["Baldur's Gate 3", "Disco Elysium", "Pillars of Eternity"], "axis": "narr.dialogue", "pole": "deep" },
+    { "id": "consequential_choices", "text": "Quest choices have lasting consequences for companions, factions and the ending.", "exemplars": ["Baldur's Gate 3", "Divinity: Original Sin 2"], "axis": "narr.branching", "pole": "branching" },
+    { "id": "custom_character", "text": "Players create their own character from races, classes and attributes before the story begins.", "exemplars": ["Baldur's Gate 3", "Pillars of Eternity", "Divinity: Original Sin 2"], "axis": "narr.protagonist", "pole": "blank" },
+    { "id": "companion_party", "text": "Recruitable companions with their own stories, opinions and approval make up your party.", "exemplars": ["Baldur's Gate 3", "Dragon Age: Origins"] },
+    { "id": "save_anywhere", "text": "Players can quicksave and reload at any moment, and reloading after a bad roll is accepted.", "exemplars": ["Baldur's Gate 3", "Divinity: Original Sin 2"], "axis": "fail.save", "pole": "free" },
+    { "id": "overhead_party_view", "text": "An angled overhead camera shows the whole party, and combat pauses or turns into a tactical layer.", "exemplars": ["Baldur's Gate 3", "Pillars of Eternity"] }
+  ],
+  "jrpg": [
+    { "id": "menu_turns", "text": "Battles use menus of Attack, Skills, Items and Run, with party members and enemies taking turns.", "exemplars": ["Dragon Quest XI", "Persona 5", "Final Fantasy X"], "axis": "loop.time", "pole": "turns" },
+    { "id": "written_hero", "text": "You play a set protagonist in a long, authored story carried by cutscenes.", "exemplars": ["Final Fantasy X", "Xenoblade Chronicles"], "axis": "narr.protagonist", "pole": "defined" },
+    { "id": "elemental_weakness", "text": "Enemies have elemental weaknesses, and exploiting them is the heart of battle strategy.", "exemplars": ["Persona 5", "Shin Megami Tensei V"] },
+    { "id": "xp_grinding", "text": "Party members level up from battle experience, and grinding is the fallback when a boss is too hard.", "exemplars": ["Dragon Quest XI", "Final Fantasy VI"], "axis": "prog.source", "pole": "xp" },
+    { "id": "separate_battle_screen", "text": "Encounters on the field cut to a separate battle screen, whether they are random or visible enemies.", "exemplars": ["Final Fantasy X", "Dragon Quest XI"] },
+    { "id": "story_party", "text": "A fixed cast of party members joins as the story unfolds, and you fight as a group.", "exemplars": ["Final Fantasy X", "Persona 5"], "axis": "combat.party", "pole": "party" }
+  ],
+  "mmo": [
+    { "id": "holy_trinity", "text": "Group content expects a tank, a healer and damage dealers, and groups form around those roles.", "exemplars": ["World of Warcraft", "Final Fantasy XIV"], "axis": "prog.build", "pole": "fixed" },
+    { "id": "hotbar_combat", "text": "Combat runs on tab targeting and hotbars of abilities with cooldowns and a global cooldown.", "exemplars": ["World of Warcraft", "Final Fantasy XIV"], "axis": "combat.targeting", "pole": "lockon" },
+    { "id": "cap_then_endgame", "text": "Leveling to the cap unlocks the real endgame of dungeons, raids and gear upgrades.", "exemplars": ["World of Warcraft", "Final Fantasy XIV"], "axis": "prog.cap", "pole": "cap" },
+    { "id": "quest_markers", "text": "Quest givers are marked over their heads and send players to kill or collect things nearby.", "exemplars": ["World of Warcraft", "Final Fantasy XIV"] },
+    { "id": "player_market", "text": "A player-driven auction house or market board sets prices for crafted goods and loot.", "exemplars": ["World of Warcraft", "Final Fantasy XIV", "Guild Wars 2"], "axis": "econ.openness", "pole": "player" },
+    { "id": "expansions_raise_cap", "text": "Regular patches add content, and paid expansions raise the level cap and open new zones.", "exemplars": ["World of Warcraft", "Final Fantasy XIV"] }
+  ],
+  "moba": [
+    { "id": "three_lanes", "text": "Two teams of five push three lanes guarded by towers, with a jungle of neutral camps between them.", "exemplars": ["Dota 2", "League of Legends"], "axis": "world.structure", "pole": "arena" },
+    { "id": "last_hitting", "text": "Gold comes from landing the killing blow on minions, so last-hitting is a core skill.", "exemplars": ["Dota 2", "League of Legends"] },
+    { "id": "fresh_each_match", "text": "Every match starts all heroes at level 1 with no items, so only player skill carries over.", "exemplars": ["Dota 2", "League of Legends"], "axis": "prog.meta", "pole": "none" },
+    { "id": "huge_roster", "text": "A roster of over a hundred heroes, each with a few distinct abilities and an ultimate.", "exemplars": ["Dota 2", "League of Legends"] },
+    { "id": "ranked_ladder", "text": "Ranked matchmaking pairs players against others of similar skill and shows a visible rank.", "exemplars": ["League of Legends", "Dota 2"], "axis": "mp.matching", "pole": "ranked" },
+    { "id": "free_with_cosmetics", "text": "The game is free to play and earns money from cosmetic skins and battle passes.", "exemplars": ["Dota 2"], "axis": "frame.monetization", "pole": "f2p_cosmetic" }
+  ],
+  "battle_royale": [
+    { "id": "shrinking_zone", "text": "A shrinking safe zone forces players together and ends the match in a small final circle.", "exemplars": ["PUBG: Battlegrounds", "Fortnite", "Apex Legends"] },
+    { "id": "choose_drop", "text": "Players choose where to drop from a plane or ship, trading rich early loot against early fights.", "exemplars": ["PUBG: Battlegrounds", "Fortnite", "Apex Legends"] },
+    { "id": "land_with_nothing", "text": "Everyone lands with nothing and scavenges weapons and armor from the ground.", "exemplars": ["PUBG: Battlegrounds", "Apex Legends"], "axis": "prog.meta", "pole": "none" },
+    { "id": "one_life", "text": "Death ends your match unless squadmates revive or respawn you, and costs nothing beyond that match.", "exemplars": ["Apex Legends", "PUBG: Battlegrounds"], "axis": "mp.loss", "pole": "nothing" },
+    { "id": "hundred_players", "text": "Around a hundred players share one large map in every match.", "exemplars": ["PUBG: Battlegrounds", "Fortnite"], "axis": "mp.size", "pole": "hundred" },
+    { "id": "seasons_and_pass", "text": "Seasons with a battle pass bring map changes, new items and new cosmetics.", "exemplars": ["Fortnite", "Apex Legends"], "axis": "live.model", "pole": "live" }
+  ],
+  "extraction_shooter": [
+    { "id": "lose_it_all", "text": "Everything you bring into a raid and everything you find there is lost if you die before extracting.", "exemplars": ["Escape from Tarkov", "Hunt: Showdown", "Arc Raiders"], "axis": "mp.loss", "pole": "loot" },
+    { "id": "extraction_points", "text": "A raid only pays off when you reach an extraction point, usually before a timer runs out.", "exemplars": ["Escape from Tarkov", "Arc Raiders"] },
+    { "id": "pve_plus_pvp", "text": "AI enemies and other player squads share the map, so every gunshot draws attention.", "exemplars": ["Escape from Tarkov", "Hunt: Showdown"] },
+    { "id": "persistent_stash", "text": "A persistent stash and hideout between raids holds gear, upgrades and crafting stations.", "exemplars": ["Escape from Tarkov", "Arc Raiders"] },
+    { "id": "ammo_matters", "text": "Ballistics are simulated and fights are lethal, with ammo type deciding whether rounds get through armor.", "exemplars": ["Escape from Tarkov"], "axis": "ranged.ballistics", "pole": "simulated" },
+    { "id": "sell_to_rekit", "text": "Selling loot to traders or other players funds the next kit, so every raid is also a trade run.", "exemplars": ["Escape from Tarkov", "Arc Raiders"], "axis": "econ.trade", "pole": "core" }
+  ],
+  "arena_fps": [
+    { "id": "item_timing", "text": "Health, armor and power-ups respawn at fixed spots on timers that good players track.", "exemplars": ["Quake III Arena", "Unreal Tournament"] },
+    { "id": "equal_spawns", "text": "Everyone spawns with the same basic weapon and picks up the rest of the arsenal from the map.", "exemplars": ["Quake III Arena", "Unreal Tournament"], "axis": "mp.symmetry", "pole": "symmetric" },
+    { "id": "fast_movement", "text": "Movement is fast, and tricks like strafe jumps, rocket jumps or dodges are skills in their own right.", "exemplars": ["Quake III Arena", "Unreal Tournament"], "axis": "move.feel", "pole": "acrobatic" },
+    { "id": "raw_aim", "text": "Arsenals mix instant-hit weapons with slow projectiles that must be led, and aim is entirely the player's.", "exemplars": ["Quake III Arena", "Unreal Tournament"], "axis": "ranged.assist", "pole": "raw" },
+    { "id": "no_unlocks", "text": "There are no loadouts or unlocks, so a newcomer has exactly the same tools as a veteran.", "exemplars": ["Quake III Arena", "Unreal Tournament"], "axis": "prog.presence", "pole": "none" },
+    { "id": "classic_modes", "text": "Modes center on deathmatch, team deathmatch and capture the flag on compact, vertical maps.", "exemplars": ["Quake III Arena", "Unreal Tournament"] }
+  ],
+  "milsim": [
+    { "id": "lethal_rounds", "text": "One well-placed shot can kill, and the wounded need a medic or bandages to stay in the fight.", "exemplars": ["Arma 3", "Squad", "Hell Let Loose"], "axis": "combat.ttk", "pole": "short" },
+    { "id": "squad_roles", "text": "Players fill roles such as squad leader, medic and machine gunner, each with a fixed kit.", "exemplars": ["Squad", "Hell Let Loose"] },
+    { "id": "voice_coordination", "text": "Proximity and radio voice chat is how squads coordinate, and a silent player is a liability.", "exemplars": ["Squad", "Hell Let Loose", "Arma 3"], "axis": "mp.comm", "pole": "voice" },
+    { "id": "simulated_ballistics", "text": "Bullet drop, travel time and penetration are simulated, so judging range is part of every shot.", "exemplars": ["Arma 3", "Squad"], "axis": "ranged.ballistics", "pole": "simulated" },
+    { "id": "minimal_hud", "text": "The HUD is minimal, with no hit markers and no enemy dots on a minimap.", "exemplars": ["Squad", "Hell Let Loose"], "axis": "ui.diegesis", "pole": "diegetic" },
+    { "id": "long_walk_front", "text": "Maps are kilometers wide, with long trips to the front and spawn points placed by squad leaders.", "exemplars": ["Squad", "Hell Let Loose"] }
+  ],
+  "hero_shooter": [
+    { "id": "fixed_kits", "text": "Each hero has a fixed kit of abilities and an ultimate, so choosing a hero is choosing a role.", "exemplars": ["Overwatch 2", "Marvel Rivals", "Valorant"], "axis": "prog.build", "pole": "fixed" },
+    { "id": "role_mix", "text": "Heroes fall into roles like tank, damage and support, and teams expect a balanced mix.", "exemplars": ["Overwatch 2", "Marvel Rivals"] },
+    { "id": "objective_modes", "text": "Matches revolve around payloads, control points or bomb sites rather than raw kill counts.", "exemplars": ["Overwatch 2", "Valorant"] },
+    { "id": "ult_charge", "text": "Ultimates charge through damage and healing dealt, and combining them at the right moment wins team fights.", "exemplars": ["Overwatch 2", "Marvel Rivals"], "axis": "combat.resource", "pole": "aggression" },
+    { "id": "pings", "text": "Pings and quick voice lines communicate intent to teammates without a microphone.", "exemplars": ["Overwatch 2", "Valorant"], "axis": "mp.comm", "pole": "ping" },
+    { "id": "free_cosmetics", "text": "The game is free to play, funded by cosmetic skins and a seasonal battle pass.", "exemplars": ["Overwatch 2", "Marvel Rivals", "Valorant"], "axis": "frame.monetization", "pole": "f2p_cosmetic" }
+  ],
+  "survival_crafting": [
+    { "id": "draining_meters", "text": "Hunger, thirst and health meters drain over time, and letting them run out kills you.", "exemplars": ["Subnautica", "The Forest", "Don't Starve"], "axis": "surv.needs", "pole": "strict" },
+    { "id": "tool_ladder", "text": "Players start with bare hands and gather raw materials to craft better tools that reach better materials.", "exemplars": ["Valheim", "Subnautica", "Minecraft"] },
+    { "id": "functional_base", "text": "Players build a base from gathered materials to store items, craft and stay safe.", "exemplars": ["Valheim", "The Forest"], "axis": "build.purpose", "pole": "functional" },
+    { "id": "danger_gradient", "text": "Night, deeper water or new biomes bring tougher threats, so players prepare before venturing out.", "exemplars": ["Valheim", "Subnautica", "Minecraft"] },
+    { "id": "friends_coop", "text": "A small group of friends can share one world on a private server or hosted session.", "exemplars": ["Valheim", "The Forest"], "axis": "frame.players", "pole": "online_coop" },
+    { "id": "recipes_unlock", "text": "New recipes appear as players pick up new materials or scan new objects.", "exemplars": ["Valheim", "Subnautica"], "axis": "craft.discovery", "pole": "discovered" }
+  ],
+  "colony_sim": [
+    { "id": "indirect_orders", "text": "Players set work priorities, zones and jobs rather than steering each colonist directly.", "exemplars": ["RimWorld", "Dwarf Fortress", "Oxygen Not Included"], "axis": "mgmt.control", "pole": "indirect" },
+    { "id": "colonist_moods", "text": "Each colonist has traits, needs, moods and relationships, and can break down under stress.", "exemplars": ["RimWorld", "Dwarf Fortress"], "axis": "mgmt.agents", "pole": "individuals" },
+    { "id": "emergent_stories", "text": "Unscripted disasters and colonist drama create the stories players retell, not a written plot.", "exemplars": ["RimWorld", "Dwarf Fortress"], "axis": "narr.source", "pole": "emergent" },
+    { "id": "raids_and_events", "text": "Raids, disease and harsh weather arrive over time to test the colony's defenses and stores.", "exemplars": ["RimWorld", "Dwarf Fortress"], "axis": "mgmt.threat", "pole": "threats" },
+    { "id": "losing_is_fun", "text": "A collapsing colony is an expected outcome, and starting over with lessons learned is part of the appeal.", "exemplars": ["Dwarf Fortress", "RimWorld"] },
+    { "id": "pause_and_speed", "text": "Time can be paused and sped up, and players issue many orders while the game is paused.", "exemplars": ["RimWorld", "Oxygen Not Included"] }
+  ],
+  "city_builder": [
+    { "id": "zoning", "text": "Players zone residential, commercial and industrial land, and buildings grow there on their own.", "exemplars": ["Cities: Skylines", "SimCity 4"], "axis": "mgmt.control", "pole": "indirect" },
+    { "id": "traffic_puzzle", "text": "Road layout and traffic are the central puzzle, and congestion is the most common way a city fails.", "exemplars": ["Cities: Skylines", "SimCity 4"] },
+    { "id": "service_radius", "text": "Services like police, fire and schools cover an area shown on the map, and gaps cause trouble.", "exemplars": ["Cities: Skylines", "SimCity 4"] },
+    { "id": "no_win_state", "text": "There is no win state; the city grows as large as the player can keep it running.", "exemplars": ["Cities: Skylines", "SimCity 4"], "axis": "mgmt.goal", "pole": "open" },
+    { "id": "population_unlocks", "text": "Reaching population milestones or resident tiers unlocks new buildings and services.", "exemplars": ["Cities: Skylines", "Anno 1800"] },
+    { "id": "data_overlays", "text": "Overlays for land value, pollution and happiness reveal the numbers behind the city.", "exemplars": ["Cities: Skylines", "SimCity 4"], "axis": "ui.transparency", "pole": "spreadsheet" }
+  ],
+  "cozy_farming": [
+    { "id": "seasonal_calendar", "text": "A calendar of days and seasons decides which crops grow, and each day ends when you go to bed.", "exemplars": ["Stardew Valley", "Harvest Moon"], "axis": "world.time", "pole": "calendar" },
+    { "id": "daily_energy", "text": "A daily energy or stamina bar limits how much work fits into one day.", "exemplars": ["Stardew Valley", "Harvest Moon"] },
+    { "id": "gift_friendship", "text": "Giving villagers gifts they like raises friendship hearts, which unlock events and eventually marriage.", "exemplars": ["Stardew Valley", "Harvest Moon"], "axis": "social.model", "pole": "meters" },
+    { "id": "no_fail_pace", "text": "There is no game over and no deadline that truly matters; the farm grows at the player's own pace.", "exemplars": ["Stardew Valley", "Animal Crossing: New Horizons"], "axis": "exp.pace", "pole": "relaxed" },
+    { "id": "shipping_bin", "text": "Crops and goods are sold by dropping them in a shipping bin, with the money paid out overnight.", "exemplars": ["Stardew Valley", "Harvest Moon"] },
+    { "id": "decorate_home", "text": "Players upgrade and decorate their house and lay out their farm or island as self-expression.", "exemplars": ["Animal Crossing: New Horizons", "Stardew Valley"], "axis": "build.purpose", "pole": "cosmetic" }
+  ],
+  "roguelike_deckbuilder": [
+    { "id": "branching_map", "text": "A branching map lets players choose fights, shops, rest sites and events between battles.", "exemplars": ["Slay the Spire", "Monster Train"] },
+    { "id": "deck_thinning", "text": "Players can remove cards to thin the deck, not only add them.", "exemplars": ["Slay the Spire", "Inscryption"] },
+    { "id": "enemy_intents", "text": "Enemies show what they will do next turn, so each turn is a readable puzzle.", "exemplars": ["Slay the Spire", "Griftlands"], "axis": "combat.info", "pole": "perfect" },
+    { "id": "runs_reset", "text": "Death ends the run; the next one starts fresh with a new deck.", "exemplars": ["Slay the Spire", "Monster Train"], "axis": "loop.run", "pole": "runs" },
+    { "id": "unlocks_not_power", "text": "What carries over between runs unlocks new cards, characters or modes rather than raw power.", "exemplars": ["Slay the Spire", "Balatro"] },
+    { "id": "turn_based", "text": "Combat is turn-based, with time to plan every card.", "exemplars": ["Slay the Spire", "Balatro"], "axis": "loop.time", "pole": "turns" }
+  ],
+  "action_roguelite": [
+    { "id": "runs_reset", "text": "Death ends the run and sends players back to the first area with a fresh build.", "exemplars": ["Hades", "Dead Cells", "The Binding of Isaac"], "axis": "loop.run", "pole": "runs" },
+    { "id": "meta_upgrades", "text": "Currency earned in a run buys permanent upgrades back at the hub, so even a failed run moves players forward.", "exemplars": ["Hades", "Dead Cells", "Rogue Legacy"], "axis": "prog.meta", "pole": "meta" },
+    { "id": "dodge_iframes", "text": "A dash or roll with invulnerability frames is the main defensive tool.", "exemplars": ["Hades", "Enter the Gungeon", "Dead Cells"], "axis": "combat.defense", "pole": "dodge" },
+    { "id": "stacking_synergies", "text": "Random upgrades found during a run stack and combine, so each run grows into a different build.", "exemplars": ["Hades", "The Binding of Isaac", "Enter the Gungeon"] },
+    { "id": "shuffled_rooms", "text": "Floors are assembled from handmade rooms in a new arrangement each run.", "exemplars": ["The Binding of Isaac", "Enter the Gungeon", "Dead Cells"], "axis": "world.authoring", "pole": "procedural" },
+    { "id": "reward_previews", "text": "Exits preview the reward behind them, so players steer their build by choosing which door to take.", "exemplars": ["Hades"] }
+  ],
+  "survivors_like": [
+    { "id": "auto_attack", "text": "Weapons fire on their own; the player only moves, dodging and herding enemies.", "exemplars": ["Vampire Survivors", "Brotato"], "axis": "ctl.complexity", "pole": "few" },
+    { "id": "level_up_picks", "text": "Each level-up offers a pick of three or four weapons or passives from a random draw.", "exemplars": ["Vampire Survivors", "Halls of Torment"] },
+    { "id": "weapon_evolution", "text": "Pairing a maxed weapon with a specific passive evolves it into a far stronger form.", "exemplars": ["Vampire Survivors"] },
+    { "id": "timed_run", "text": "A run lasts a fixed timer of around 15 to 30 minutes, with waves escalating to a final threat.", "exemplars": ["Vampire Survivors", "Halls of Torment"], "axis": "frame.session", "pole": "short" },
+    { "id": "screen_filling_hordes", "text": "Enemy counts climb into the hundreds on screen, turning the late run into a power fantasy.", "exemplars": ["Vampire Survivors", "Brotato", "Halls of Torment"], "axis": "combat.crowd", "pole": "hordes" },
+    { "id": "gold_carries_over", "text": "Gold carries between runs to buy permanent stat boosts and unlock new characters.", "exemplars": ["Vampire Survivors"], "axis": "prog.meta", "pole": "meta" }
+  ],
+  "metroidvania": [
+    { "id": "ability_gates", "text": "New movement abilities, like a double jump or dash, open paths the player saw earlier but could not reach.", "exemplars": ["Super Metroid", "Hollow Knight", "Castlevania: Symphony of the Night"], "axis": "prog.gating", "pole": "ability" },
+    { "id": "interlocking_map", "text": "One interlocking map loops back on itself with shortcuts, instead of separate levels.", "exemplars": ["Super Metroid", "Hollow Knight"], "axis": "world.structure", "pole": "metroidvania" },
+    { "id": "map_fills_in", "text": "A pause map fills in as players explore, marking rooms, doors and unexplored exits.", "exemplars": ["Super Metroid", "Metroid Dread", "Castlevania: Symphony of the Night"] },
+    { "id": "save_rooms", "text": "Progress is saved only at dedicated save rooms or benches spread across the map.", "exemplars": ["Hollow Knight", "Castlevania: Symphony of the Night", "Super Metroid"], "axis": "fail.save", "pole": "limited" },
+    { "id": "hidden_upgrades", "text": "Hidden health and ammo upgrades reward backtracking and poking at suspicious walls.", "exemplars": ["Super Metroid", "Metroid Dread", "Hollow Knight"] },
+    { "id": "bosses_guard_powers", "text": "Bosses guard key abilities and test the moves the last area taught.", "exemplars": ["Hollow Knight", "Metroid Dread"] }
+  ],
+  "precision_platformer": [
+    { "id": "instant_respawn", "text": "Death respawns the player within a second at the start of the room, so failure costs almost nothing.", "exemplars": ["Celeste", "Super Meat Boy"], "axis": "fail.penalty", "pole": "none" },
+    { "id": "short_rooms", "text": "Levels are short rooms or chunks, each a self-contained challenge that takes seconds once mastered.", "exemplars": ["Celeste", "Super Meat Boy"] },
+    { "id": "tight_controls", "text": "Jumps have tight, predictable arcs, with hidden help like coyote time and input buffering to feel fair.", "exemplars": ["Celeste"], "axis": "move.precision", "pole": "precise" },
+    { "id": "deaths_celebrated", "text": "Deaths are counted or replayed openly, framing failure as part of the climb rather than a shame.", "exemplars": ["Celeste", "Super Meat Boy"] },
+    { "id": "optional_collectibles", "text": "Optional collectibles sit on harder detours, so the main path stays beatable while experts take the risk.", "exemplars": ["Celeste", "Super Meat Boy"] },
+    { "id": "no_stat_growth", "text": "The character never levels up or gains stats; only the player's skill improves.", "exemplars": ["Celeste", "Super Meat Boy"], "axis": "prog.presence", "pole": "none" }
+  ],
+  "collectathon_3d": [
+    { "id": "hub_and_worlds", "text": "A hub world opens into themed levels, reached through paintings, portals or doors.", "exemplars": ["Super Mario 64", "Banjo-Kazooie", "Spyro the Dragon"], "axis": "world.structure", "pole": "hub" },
+    { "id": "main_collectible_gates", "text": "A main collectible counts toward gates, so players can skip hard ones and still progress.", "exemplars": ["Super Mario 64", "Banjo-Kazooie", "Super Mario Odyssey"] },
+    { "id": "breadcrumb_collectibles", "text": "Many small collectibles like coins, notes or gems trail along routes and guide players through each level.", "exemplars": ["Super Mario 64", "Banjo-Kazooie", "Spyro the Dragon"] },
+    { "id": "moves_open_old_levels", "text": "The move set grows over the game, opening spots in earlier levels that were out of reach.", "exemplars": ["Banjo-Kazooie"], "axis": "prog.gating", "pole": "ability" },
+    { "id": "free_camera", "text": "Players steer a free camera with the right stick, with fixed angles only for set pieces.", "exemplars": ["Super Mario Odyssey", "A Hat in Time"], "axis": "cam.control", "pole": "player" },
+    { "id": "gentle_challenge", "text": "Surviving is easy; the challenge lies in finding things and reaching them.", "exemplars": ["Super Mario Odyssey", "Spyro the Dragon"], "axis": "exp.challenge", "pole": "accessible" }
+  ],
+  "puzzle_game": [
+    { "id": "undo_restart", "text": "Undo and restart are always one key away, so experimenting costs nothing.", "exemplars": ["Baba Is You", "Stephen's Sausage Roll"], "axis": "fail.penalty", "pole": "none" },
+    { "id": "introduce_then_combine", "text": "Each new mechanic is shown alone in a simple puzzle before it is combined with others.", "exemplars": ["Portal", "Baba Is You", "The Witness"] },
+    { "id": "wordless_teaching", "text": "Rules are taught by the puzzles themselves, with little or no tutorial text.", "exemplars": ["The Witness", "Stephen's Sausage Roll"], "axis": "puzzle.teaching", "pole": "wordless" },
+    { "id": "one_intended_answer", "text": "Each puzzle has one intended solution, and the moment of seeing it is the reward.", "exemplars": ["The Witness", "Stephen's Sausage Roll"], "axis": "puzzle.solutions", "pole": "single" },
+    { "id": "skip_when_stuck", "text": "Players can leave a stuck puzzle for another, so one wall never halts the whole game.", "exemplars": ["Baba Is You", "The Witness"] },
+    { "id": "no_timer", "text": "There is no clock; players can think about a puzzle as long as they like.", "exemplars": ["Baba Is You", "The Witness", "Stephen's Sausage Roll"], "axis": "loop.cadence", "pole": "planning" }
+  ],
+  "narrative_adventure": [
+    { "id": "choice_will_be_remembered", "text": "An on-screen notice flags choices the story will remember, so players feel their decisions land.", "exemplars": ["The Walking Dead", "Life is Strange"], "axis": "narr.branching", "pole": "branching" },
+    { "id": "story_never_stops", "text": "Players rarely fail; the story keeps moving whatever happens.", "exemplars": ["Life is Strange", "Oxenfree"], "axis": "exp.challenge", "pole": "accessible" },
+    { "id": "episodic_chapters", "text": "The story is split into episodes or chapters that end on a cliffhanger.", "exemplars": ["The Walking Dead", "Life is Strange"] },
+    { "id": "timed_dialogue", "text": "Dialogue choices often run on a timer, and staying silent is a choice too.", "exemplars": ["The Walking Dead", "Oxenfree"] },
+    { "id": "choice_statistics", "text": "Chapter ends show how other players chose, inviting comparison and replays.", "exemplars": ["The Walking Dead", "Life is Strange", "Detroit: Become Human"] },
+    { "id": "written_protagonist", "text": "Players play a written character with a fixed name, voice and personality.", "exemplars": ["Life is Strange", "The Walking Dead"], "axis": "narr.protagonist", "pole": "defined" }
+  ],
+  "visual_novel": [
+    { "id": "text_box_portraits", "text": "Text advances line by line in a box beneath character portraits, one click per line.", "exemplars": ["Doki Doki Literature Club!", "Steins;Gate", "Phoenix Wright: Ace Attorney"] },
+    { "id": "reading_controls", "text": "Players expect a backlog, auto-advance and a skip button for text they have already read.", "exemplars": ["Steins;Gate", "Doki Doki Literature Club!"] },
+    { "id": "save_slots", "text": "Many save slots let players bookmark choices and jump back to branch points.", "exemplars": ["Steins;Gate", "Doki Doki Literature Club!"], "axis": "fail.save", "pole": "free" },
+    { "id": "character_routes", "text": "Choices lock players into a character's route, and each route has its own endings.", "exemplars": ["Katawa Shoujo", "Clannad"], "axis": "narr.endings", "pole": "multiple" },
+    { "id": "true_ending", "text": "A true ending or final route unlocks only after other routes or endings are seen.", "exemplars": ["Fate/stay night", "999: Nine Hours, Nine Persons"] },
+    { "id": "gallery_unlocks", "text": "A gallery of illustrations and a music room fill in as scenes are seen, rewarding full completion.", "exemplars": ["Katawa Shoujo", "Steins;Gate"] }
+  ],
+  "walking_sim": [
+    { "id": "no_fail_state", "text": "There is no way to die or fail; players walk, look and listen at their own pace.", "exemplars": ["Gone Home", "Dear Esther", "What Remains of Edith Finch"], "axis": "exp.challenge", "pole": "accessible" },
+    { "id": "story_in_objects", "text": "The story is told through notes, objects and rooms rather than cutscenes.", "exemplars": ["Gone Home", "What Remains of Edith Finch"], "axis": "narr.delivery", "pole": "environmental" },
+    { "id": "few_verbs", "text": "Verbs are few: move, look, pick up, read and open.", "exemplars": ["Gone Home", "Dear Esther"], "axis": "ctl.complexity", "pole": "few" },
+    { "id": "voice_carries_story", "text": "A narrator or a voice on the radio carries the story as players move.", "exemplars": ["Dear Esther", "Firewatch"] },
+    { "id": "one_sitting", "text": "The whole game takes one to four hours and is often finished in a single sitting.", "exemplars": ["Gone Home", "What Remains of Edith Finch", "Dear Esther"] },
+    { "id": "gentle_funnel", "text": "Paths gently funnel players forward, with doors opening as the story allows.", "exemplars": ["What Remains of Edith Finch", "Gone Home"], "axis": "world.structure", "pole": "linear" }
+  ],
+  "survival_horror": [
+    { "id": "scarce_ammo", "text": "Ammo and healing are scarce, so every fight is a choice between spending and running past.", "exemplars": ["Resident Evil 2", "Silent Hill 2", "Dead Space"], "axis": "horror.agency", "pole": "scarce_combat" },
+    { "id": "small_inventory", "text": "A small inventory plus storage boxes forces choices about what to carry.", "exemplars": ["Resident Evil", "Resident Evil 2"] },
+    { "id": "safe_rooms", "text": "Safe rooms with calm music and a save point give relief between threats.", "exemplars": ["Resident Evil", "Resident Evil 2"], "axis": "fail.save", "pole": "limited" },
+    { "id": "keys_and_locks", "text": "Locked doors open with keys, crests and puzzle items found elsewhere in one large building.", "exemplars": ["Resident Evil", "Resident Evil 2", "Silent Hill 2"] },
+    { "id": "map_tracks_loot", "text": "The map marks locked doors and rooms with items left, easing backtracking.", "exemplars": ["Resident Evil 2"] },
+    { "id": "fragile_hero", "text": "The protagonist is fragile and clumsy in a fight, so running away is often the right call.", "exemplars": ["Resident Evil 2", "Silent Hill 2"], "axis": "exp.fantasy", "pole": "vulnerable" }
+  ],
+  "fighting_game": [
+    { "id": "rounds_and_health", "text": "Matches are best of three rounds, each won by draining the opponent's health bar before the timer ends.", "exemplars": ["Street Fighter II", "Tekken 7"], "axis": "fight.win", "pole": "health" },
+    { "id": "motion_inputs", "text": "Special moves use motion inputs like quarter-circles, dragon punches and charge moves.", "exemplars": ["Street Fighter II", "Guilty Gear Strive"], "axis": "fight.input", "pole": "motion" },
+    { "id": "combos_and_cancels", "text": "Hits chain into combos, with normal attacks cancelling into specials.", "exemplars": ["Street Fighter II", "Marvel vs. Capcom 2"], "axis": "combat.input", "pole": "combo" },
+    { "id": "training_mode", "text": "A training mode with frame data, hitbox display and input history is expected.", "exemplars": ["Street Fighter 6", "Tekken 8"] },
+    { "id": "ranked_rollback", "text": "Online ranked play with rollback netcode is now a baseline expectation.", "exemplars": ["Street Fighter 6", "Guilty Gear Strive"], "axis": "mp.matching", "pole": "ranked" },
+    { "id": "character_archetypes", "text": "Each character fits a recognizable archetype like all-rounder, grappler or zoner.", "exemplars": ["Street Fighter II", "Street Fighter 6"] }
+  ],
+  "platform_fighter": [
+    { "id": "percent_and_launch", "text": "Damage is a percentage that raises knockback, and stocks are lost by being launched off the stage.", "exemplars": ["Super Smash Bros. Melee", "Super Smash Bros. Ultimate"], "axis": "fight.win", "pole": "ringout" },
+    { "id": "button_plus_direction", "text": "Special moves come from one button plus a direction, not motion inputs.", "exemplars": ["Super Smash Bros. Ultimate", "Brawlhalla"], "axis": "fight.input", "pole": "simplified" },
+    { "id": "toggle_items", "text": "Items and stage hazards can be switched off, so the same game serves parties and tournaments.", "exemplars": ["Super Smash Bros. Ultimate", "Super Smash Bros. Melee"] },
+    { "id": "four_on_a_couch", "text": "Up to four players fight at once on one shared screen.", "exemplars": ["Super Smash Bros. Ultimate", "Super Smash Bros. Melee", "Brawlhalla"], "axis": "frame.players", "pole": "local_versus" },
+    { "id": "recovery_game", "text": "Getting back to the stage with extra jumps and an upward special is a core skill.", "exemplars": ["Super Smash Bros. Melee", "Rivals of Aether"] },
+    { "id": "crossover_cast", "text": "A wide cast, often of crossover icons, is part of the draw.", "exemplars": ["Super Smash Bros. Ultimate", "MultiVersus"], "axis": "fight.roster", "pole": "wide" }
+  ],
+  "arcade_racer": [
+    { "id": "drift_boost", "text": "Drifting through corners builds a speed boost, rewarding style over braking.", "exemplars": ["Mario Kart 8 Deluxe", "Ridge Racer"], "axis": "veh.handling", "pole": "arcade" },
+    { "id": "catch_up_items", "text": "Trailing racers get stronger items, keeping the pack close until the final lap.", "exemplars": ["Mario Kart 8 Deluxe", "Crash Team Racing Nitro-Fueled"], "axis": "race.catchup", "pole": "items" },
+    { "id": "quick_recovery", "text": "Falling off or crashing costs a few seconds before the car is back on the track.", "exemplars": ["Mario Kart 8 Deluxe", "Burnout Paradise"], "axis": "fail.penalty", "pole": "none" },
+    { "id": "damage_is_cosmetic", "text": "Cars shrug off contact or show damage only visually, so a collision never ends a race.", "exemplars": ["Mario Kart 8 Deluxe", "Forza Horizon 5"], "axis": "veh.damage", "pole": "cosmetic" },
+    { "id": "cups_and_series", "text": "Races are grouped into cups or event series, with a trophy or podium at the end.", "exemplars": ["Mario Kart 8 Deluxe", "Crash Team Racing Nitro-Fueled"] },
+    { "id": "wins_unlock_cars", "text": "Winning events unlocks new cars, characters or tracks.", "exemplars": ["Burnout Paradise", "Crash Team Racing Nitro-Fueled"] }
+  ],
+  "sim_racer": [
+    { "id": "wheel_support", "text": "Full steering wheel and pedal support with force feedback is expected.", "exemplars": ["Assetto Corsa", "iRacing", "Gran Turismo 7"] },
+    { "id": "setup_garage", "text": "A garage lets players tune tire pressure, gearing, suspension and aero.", "exemplars": ["Assetto Corsa Competizione", "iRacing", "Gran Turismo 7"], "axis": "race.tuning", "pole": "garage" },
+    { "id": "real_handling", "text": "Handling models weight transfer and tire grip, so braking points and throttle control must be learned.", "exemplars": ["Assetto Corsa", "iRacing"], "axis": "veh.handling", "pole": "sim" },
+    { "id": "licensed_cars_tracks", "text": "Licensed real cars and laser-scanned real circuits are a main selling point.", "exemplars": ["iRacing", "Assetto Corsa Competizione", "Gran Turismo 7"] },
+    { "id": "driving_aids", "text": "Aids like ABS, traction control and a racing line can be switched on for newcomers.", "exemplars": ["Gran Turismo 7", "Forza Motorsport"], "axis": "diff.options", "pole": "many" },
+    { "id": "safety_rating", "text": "Online racing tracks a safety or sportsmanship rating beside skill, punishing contact.", "exemplars": ["iRacing", "Gran Turismo 7"], "axis": "mp.matching", "pole": "ranked" }
+  ],
+  "sports_sim": [
+    { "id": "real_licenses", "text": "Real leagues, teams, kits and player names are licensed.", "exemplars": ["EA Sports FC 24", "Madden NFL 24", "NBA 2K24"], "axis": "sport.realism", "pole": "licensed" },
+    { "id": "yearly_edition", "text": "A new edition ships every year with updated rosters, ratings and tweaks.", "exemplars": ["EA Sports FC 24", "Madden NFL 24", "NBA 2K24"] },
+    { "id": "switch_players", "text": "Players control whoever matters in the play, switching between teammates at a button press.", "exemplars": ["EA Sports FC 24", "NBA 2K24"], "axis": "sport.control", "pole": "team" },
+    { "id": "card_team_mode", "text": "A card-collecting team mode with purchasable packs sits beside regular play.", "exemplars": ["EA Sports FC 24", "Madden NFL 24", "NBA 2K24"], "axis": "econ.monetized", "pole": "real" },
+    { "id": "career_mode", "text": "A career or franchise mode follows a club or a single athlete over many seasons.", "exemplars": ["EA Sports FC 24", "Madden NFL 24", "NBA 2K24"] },
+    { "id": "broadcast_presentation", "text": "Presentation mimics a TV broadcast, with commentary, replays and score overlays.", "exemplars": ["EA Sports FC 24", "NBA 2K24"] }
+  ],
+  "arcade_sports": [
+    { "id": "short_matches", "text": "Matches last about five minutes, so one more game is always tempting.", "exemplars": ["Rocket League"], "axis": "frame.session", "pole": "short" },
+    { "id": "exaggerated_rules", "text": "Physics and rules are exaggerated, with huge jumps, boosts and no fouls to slow play.", "exemplars": ["Rocket League", "NBA Jam", "Mario Strikers: Battle League"], "axis": "sport.realism", "pole": "arcade" },
+    { "id": "small_teams", "text": "Teams are small, two to four a side, so every player is in every play.", "exemplars": ["Rocket League", "NBA Jam", "Mario Strikers: Battle League"] },
+    { "id": "cosmetic_only_store", "text": "The game is free to play with cosmetics and a season pass, and nothing bought affects play.", "exemplars": ["Rocket League"], "axis": "frame.monetization", "pole": "f2p_cosmetic" },
+    { "id": "ranked_seasons", "text": "Competitive ranks reset each season, with rewards for how high players climbed.", "exemplars": ["Rocket League"], "axis": "mp.matching", "pole": "ranked" },
+    { "id": "hot_streaks", "text": "Scoring streaks or special moves give a short, flashy power spike.", "exemplars": ["NBA Jam", "Mario Strikers: Battle League"] }
+  ],
+  "rhythm_game": [
+    { "id": "notes_on_the_beat", "text": "Notes scroll toward a hit line, each one placed on a beat of the song.", "exemplars": ["Guitar Hero", "Beat Saber", "Dance Dance Revolution"], "axis": "audio.sync", "pole": "synced" },
+    { "id": "timing_judgments", "text": "Each hit is judged for timing, feeding a combo counter and a score multiplier.", "exemplars": ["Dance Dance Revolution", "Guitar Hero", "osu!"] },
+    { "id": "difficulty_charts", "text": "Every song has several charts, from easy to expert.", "exemplars": ["Guitar Hero", "Beat Saber", "Dance Dance Revolution"], "axis": "diff.options", "pole": "many" },
+    { "id": "end_grades", "text": "Songs end with a letter grade or star rating that invites replays to improve.", "exemplars": ["Dance Dance Revolution", "Guitar Hero", "osu!"] },
+    { "id": "fail_meter", "text": "A health or performance meter drains on misses and ends the song early when empty.", "exemplars": ["Guitar Hero", "Beat Saber", "Dance Dance Revolution"] },
+    { "id": "authored_song_list", "text": "Charts are hand-made for a fixed song list, extended by paid song packs.", "exemplars": ["Beat Saber", "Rock Band"], "axis": "rhythm.charts", "pole": "authored" }
+  ],
+  "idle_game": [
+    { "id": "big_numbers", "text": "Numbers grow exponentially, shown with suffixes like million, billion and beyond.", "exemplars": ["Cookie Clicker", "Adventure Capitalist"], "axis": "prog.cap", "pole": "endless" },
+    { "id": "offline_progress", "text": "Progress keeps accruing while the game is closed, with a summary of earnings on return.", "exemplars": ["Adventure Capitalist", "Melvor Idle"], "axis": "idle.offline", "pole": "offline" },
+    { "id": "prestige_reset", "text": "A prestige reset trades all progress for a permanent multiplier that makes the next climb faster.", "exemplars": ["Cookie Clicker", "Adventure Capitalist", "Clicker Heroes"], "axis": "idle.prestige", "pole": "prestige" },
+    { "id": "clicking_to_automation", "text": "Early play is active clicking, which bought automation gradually replaces.", "exemplars": ["Cookie Clicker", "Adventure Capitalist", "Clicker Heroes"], "axis": "econ.production", "pole": "automated" },
+    { "id": "rising_generator_costs", "text": "Generators raise income, and each purchase raises the next one's cost by a fixed percentage.", "exemplars": ["Cookie Clicker", "Adventure Capitalist"] },
+    { "id": "new_layers_unlock", "text": "New mechanics and layers unlock as numbers grow, keeping a long game from going stale.", "exemplars": ["Cookie Clicker", "Antimatter Dimensions"] }
+  ],
+  "party_game": [
+    { "id": "minigame_rotation", "text": "Short games rotate quickly, so no single game outstays its welcome.", "exemplars": ["Mario Party", "WarioWare", "Jackbox Party Pack"] },
+    { "id": "rules_in_seconds", "text": "Rules are explained in a few seconds on screen, so anyone can join in mid-session.", "exemplars": ["Mario Party", "WarioWare", "Jackbox Party Pack"], "axis": "ctl.complexity", "pole": "few" },
+    { "id": "same_room_play", "text": "Everyone plays in the same room on one screen, and watching others is half the fun.", "exemplars": ["Mario Party", "Jackbox Party Pack"], "axis": "frame.players", "pole": "local_versus" },
+    { "id": "luck_keeps_it_close", "text": "Luck and bonus rewards keep the leader within reach, so losing players stay invested.", "exemplars": ["Mario Party"] },
+    { "id": "no_grind_needed", "text": "No unlocks or levels are needed; a first-timer is on equal footing with regulars.", "exemplars": ["Jackbox Party Pack", "Gang Beasts"], "axis": "prog.presence", "pole": "none" },
+    { "id": "funny_failure", "text": "Failure is played for laughs, so losing a round is entertaining too.", "exemplars": ["Overcooked! 2", "Gang Beasts", "Fall Guys"] }
+  ],
+  "social_deduction": [
+    { "id": "hidden_roles", "text": "Secret roles are dealt at the start, with a few impostors hidden among the majority.", "exemplars": ["Among Us", "Town of Salem", "Werewolf"], "axis": "mp.symmetry", "pole": "asymmetric" },
+    { "id": "discuss_then_vote", "text": "Play alternates between action and a discussion that ends in a vote to remove someone.", "exemplars": ["Among Us", "Town of Salem", "Werewolf"] },
+    { "id": "cover_tasks", "text": "Innocent players have busywork tasks, which give impostors cover to fake.", "exemplars": ["Among Us", "Goose Goose Duck"] },
+    { "id": "talking_is_the_game", "text": "Talking, accusing and lying is the core verb, so voice or chat is essential.", "exemplars": ["Among Us", "Town of Salem"], "axis": "mp.comm", "pole": "voice" },
+    { "id": "dead_stay_quiet", "text": "Eliminated players can watch but cannot speak to the living.", "exemplars": ["Among Us", "Town of Salem", "Werewolf"] },
+    { "id": "short_rounds", "text": "A round lasts about ten to fifteen minutes, so groups play many in one evening.", "exemplars": ["Among Us"], "axis": "frame.session", "pole": "short" }
+  ],
+  "vr_physics_sandbox": [
+    { "id": "physical_hands", "text": "Hands collide with the world, so objects have weight and cannot pass through walls.", "exemplars": ["Boneworks", "Blade and Sorcery"], "axis": "ctl.physicality", "pole": "physics" },
+    { "id": "physical_weapons", "text": "Weapons are physical objects; damage depends on swing speed and where they land.", "exemplars": ["Blade and Sorcery", "Boneworks"], "axis": "combat.sim", "pole": "physics" },
+    { "id": "grab_anything", "text": "Almost any object can be picked up, thrown or used as an improvised weapon.", "exemplars": ["Boneworks", "Blade and Sorcery", "Half-Life: Alyx"] },
+    { "id": "sandbox_spawner", "text": "A sandbox map with a spawn menu lets players stage their own scenarios.", "exemplars": ["Blade and Sorcery", "Boneworks"], "axis": "exp.agency", "pole": "sandbox" },
+    { "id": "comfort_options", "text": "Comfort options like snap turning, vignettes and teleport movement are expected for motion sickness.", "exemplars": ["Half-Life: Alyx"] },
+    { "id": "community_mods", "text": "Mod support adds community weapons, maps and characters to the sandbox.", "exemplars": ["Blade and Sorcery", "Bonelab"], "axis": "mod.support", "pole": "mods" }
+  ],
+  "open_world_action": [
+    { "id": "go_anywhere", "text": "Once the opening ends, players can head toward almost any horizon, with few hard walls or locked regions.", "exemplars": ["The Legend of Zelda: Breath of the Wild", "The Elder Scrolls V: Skyrim"], "axis": "world.structure", "pole": "open_world" },
+    { "id": "map_markers", "text": "The map fills with markers for quests, camps and points of interest, so there is always something nearby to do.", "exemplars": ["The Witcher 3", "The Elder Scrolls V: Skyrim"] },
+    { "id": "fast_travel", "text": "Discovered locations become fast travel points, so crossing the map a second time is optional.", "exemplars": ["The Elder Scrolls V: Skyrim", "The Witcher 3", "The Legend of Zelda: Breath of the Wild"] },
+    { "id": "main_quest_waits", "text": "The main quest waits patiently while players wander off into side quests and exploration for dozens of hours.", "exemplars": ["The Elder Scrolls V: Skyrim", "The Witcher 3"] },
+    { "id": "day_night", "text": "A day and night cycle changes what is out in the world, with some enemies, shops or events tied to the hour.", "exemplars": ["The Elder Scrolls V: Skyrim", "The Witcher 3", "The Legend of Zelda: Breath of the Wild"], "axis": "world.time", "pole": "day_night" },
+    { "id": "mount", "text": "A horse or other mount can be summoned to speed up long trips across open country.", "exemplars": ["The Witcher 3", "The Legend of Zelda: Breath of the Wild"] }
+  ],
+  "stealth_action": [
+    { "id": "light_and_noise", "text": "Shadows hide the player and noise from footsteps or thrown objects draws guards, so light and sound are the core tools.", "exemplars": ["Splinter Cell: Chaos Theory", "Mark of the Ninja", "Thief"], "axis": "stealth.model", "pole": "light_sound" },
+    { "id": "detection_meter", "text": "An indicator fills before a guard fully spots the player, giving a short window to break line of sight.", "exemplars": ["Hitman: World of Assassination", "Metal Gear Solid V: The Phantom Pain"] },
+    { "id": "readable_patrols", "text": "Guards walk readable patrol routes, investigate a noise, then return to their routes, so players can study and time them.", "exemplars": ["Splinter Cell: Chaos Theory", "Mark of the Ninja", "Metal Gear Solid V: The Phantom Pain"], "axis": "combat.ai", "pole": "patterned" },
+    { "id": "spotted_escalates", "text": "Getting spotted raises an alarm and starts a fight or chase rather than an instant game over, so a broken plan can be recovered.", "exemplars": ["Hitman: World of Assassination", "Metal Gear Solid V: The Phantom Pain"], "axis": "stealth.failure", "pole": "escalate" },
+    { "id": "ghost_rating", "text": "Missions end with a rating that rewards staying unseen and sparing lives, making a clean ghost run the prestige path.", "exemplars": ["Hitman: World of Assassination", "Splinter Cell: Chaos Theory", "Mark of the Ninja"] },
+    { "id": "many_routes", "text": "Each level offers several routes such as vents, ledges and side doors, so players scout first and then pick an approach.", "exemplars": ["Hitman: World of Assassination", "Dishonored"] }
+  ],
+  "sandbox_builder": [
+    { "id": "mine_anything", "text": "Almost every block of the world can be mined and placed back, so the terrain itself is building material.", "exemplars": ["Minecraft", "Terraria"], "axis": "world.destruction", "pole": "destructible" },
+    { "id": "seeded_worlds", "text": "Each new world is procedurally generated from a seed, so no two saves share the same map.", "exemplars": ["Minecraft", "Terraria"], "axis": "world.authoring", "pole": "procedural" },
+    { "id": "first_night", "text": "The first night is a deadline: build a shelter before monsters come out in the dark.", "exemplars": ["Minecraft", "Terraria"], "axis": "world.time", "pole": "day_night" },
+    { "id": "material_tiers", "text": "Tools climb through material tiers, from wood and stone to iron and beyond, and each tier opens new areas to mine.", "exemplars": ["Minecraft", "Terraria"] },
+    { "id": "own_goals", "text": "There is no required goal, so players invent their own projects, and any boss or ending is optional.", "exemplars": ["Minecraft", "Garry's Mod"] },
+    { "id": "player_servers", "text": "Players host worlds for friends, and community servers run their own rules, modes and economies.", "exemplars": ["Minecraft", "Terraria", "Garry's Mod"], "axis": "mp.hosting", "pole": "player" }
+  ],
+  "factory_automation": [
+    { "id": "hand_then_machines", "text": "Players mine and craft by hand at first, then hand every chore to machines as soon as they can.", "exemplars": ["Factorio", "Satisfactory"], "axis": "econ.production", "pole": "automated" },
+    { "id": "belts_carry_items", "text": "Belts or conveyors physically carry items between machines, and routing them cleanly is a puzzle in itself.", "exemplars": ["Factorio", "Satisfactory", "Shapez"], "axis": "econ.logistics", "pole": "physical" },
+    { "id": "exact_rates", "text": "Every machine has exact input and output rates, so players can calculate ratios and plan production on paper.", "exemplars": ["Factorio", "Satisfactory"], "axis": "ui.transparency", "pole": "spreadsheet" },
+    { "id": "grid_layout", "text": "Buildings snap to a grid, so layouts can be planned, tiled and expanded without fiddly alignment.", "exemplars": ["Factorio", "Shapez"], "axis": "build.placement", "pole": "grid" },
+    { "id": "research_tree", "text": "Research or milestones unlock new machines step by step, and each step demands more complex products.", "exemplars": ["Factorio", "Satisfactory"] },
+    { "id": "blueprints", "text": "Once a design works, blueprints let players copy and paste whole sections of the factory.", "exemplars": ["Factorio", "Satisfactory"] }
+  ],
+  "space_sim": [
+    { "id": "cockpit_view", "text": "Ships are flown from a cockpit view, with instruments and displays as part of the pilot fantasy.", "exemplars": ["Elite Dangerous", "X4: Foundations"], "axis": "cam.view", "pole": "first_person" },
+    { "id": "trade_routes", "text": "Buying cheap at one station and selling high at another is always a reliable way to earn credits.", "exemplars": ["Elite Dangerous", "EVE Online", "X4: Foundations"], "axis": "econ.trade", "pole": "core" },
+    { "id": "living_markets", "text": "Prices shift with supply and demand, and NPC or player activity moves the markets.", "exemplars": ["EVE Online", "X4: Foundations"], "axis": "econ.prices", "pole": "dynamic" },
+    { "id": "vast_galaxy", "text": "The galaxy is enormous, and travel between systems takes real time through jumps or long cruises.", "exemplars": ["Elite Dangerous", "EVE Online", "X4: Foundations"], "axis": "world.size", "pole": "vast" },
+    { "id": "ships_are_progress", "text": "Earnings go into bigger ships and better modules, and the hangar of owned ships is the main measure of progress.", "exemplars": ["Elite Dangerous", "EVE Online", "X4: Foundations"] },
+    { "id": "pick_a_career", "text": "Players choose their own careers, such as trading, mining, combat or exploration, with no required path.", "exemplars": ["Elite Dangerous", "EVE Online", "X4: Foundations"] }
+  ],
+  "creature_collector": [
+    { "id": "weaken_then_catch", "text": "Wild creatures are weakened in battle and then caught, with lower health raising the odds of success.", "exemplars": ["Pokemon Scarlet and Violet", "Temtem"], "axis": "collect.acquire", "pole": "earned" },
+    { "id": "type_chart", "text": "A chart of type strengths and weaknesses decides matchups, so a varied team matters more than one strong creature.", "exemplars": ["Pokemon Scarlet and Violet", "Temtem", "Cassette Beasts"] },
+    { "id": "small_party", "text": "Only a small party travels with the player while the rest wait in storage, so picking the team is a recurring choice.", "exemplars": ["Pokemon Scarlet and Violet", "Temtem"] },
+    { "id": "level_and_evolve", "text": "Creatures gain experience from battles and evolve into stronger forms, rewarding players who keep raising them.", "exemplars": ["Pokemon Scarlet and Violet", "Temtem"], "axis": "prog.source", "pole": "xp" },
+    { "id": "dex_completion", "text": "A creature index tracks every species seen and caught, and filling it is the long-term goal.", "exemplars": ["Pokemon Scarlet and Violet", "Temtem", "Cassette Beasts"], "axis": "collect.roster", "pole": "many" },
+    { "id": "turn_based_battles", "text": "Battles are turn-based, so players pick moves and swaps without time pressure.", "exemplars": ["Pokemon Scarlet and Violet", "Temtem", "Cassette Beasts"], "axis": "loop.time", "pole": "turns" }
+  ],
+  "creature_survival": [
+    { "id": "tame_and_ride", "text": "Tamed creatures can be ridden for travel, including flyers that open up the whole map.", "exemplars": ["Palworld", "ARK: Survival Evolved"], "axis": "move.vehicles", "pole": "matter" },
+    { "id": "creatures_work", "text": "Creatures do jobs at the base, such as gathering, crafting or carrying, not only fighting.", "exemplars": ["Palworld", "ARK: Survival Evolved"], "axis": "collect.use", "pole": "utility" },
+    { "id": "eat_and_stay_warm", "text": "Players must eat and dress for the climate, and starving or freezing slowly drains health.", "exemplars": ["Palworld", "ARK: Survival Evolved"], "axis": "surv.presence", "pole": "core" },
+    { "id": "snap_base", "text": "Players claim land and build a base from snap-together foundations, walls and roofs.", "exemplars": ["Palworld", "ARK: Survival Evolved"], "axis": "build.placement", "pole": "grid" },
+    { "id": "tech_points", "text": "Levels grant points spent on a technology list that unlocks new structures, gear and saddles.", "exemplars": ["Palworld", "ARK: Survival Evolved"] },
+    { "id": "shared_servers", "text": "Worlds can be shared with friends on co-op or community servers, often with adjustable rates for taming and gathering.", "exemplars": ["Palworld", "ARK: Survival Evolved"] }
+  ],
+  "life_sim": [
+    { "id": "needs_bars", "text": "Each person has needs such as hunger, energy and fun that drain over time and shape their mood.", "exemplars": ["The Sims 4", "inZOI"], "axis": "mgmt.agents", "pole": "individuals" },
+    { "id": "free_will", "text": "Characters act on their own when left alone, sometimes in funny or disastrous ways.", "exemplars": ["The Sims 4", "Tomodachi Life"] },
+    { "id": "deep_creator", "text": "A deep character creator is expected, with sliders for faces and bodies, outfits and personality traits.", "exemplars": ["The Sims 4", "inZOI"] },
+    { "id": "build_mode", "text": "A separate build mode lets players design houses room by room and furnish them piece by piece.", "exemplars": ["The Sims 4", "inZOI"], "axis": "build.scale", "pole": "rooms" },
+    { "id": "no_ending", "text": "There is no ending or fail state, so players write their own stories, sometimes across generations.", "exemplars": ["The Sims 4", "inZOI"], "axis": "frame.length", "pole": "endless" },
+    { "id": "social_actions", "text": "Relationships rise and fall through repeated social actions, moving from strangers to friends, partners or rivals.", "exemplars": ["The Sims 4", "Tomodachi Life"], "axis": "social.model", "pole": "meters" }
+  ],
+  "dating_sim": [
+    { "id": "character_routes", "text": "Each love interest has a route, and committing to one leads to that character's own ending.", "exemplars": ["Hatoful Boyfriend", "Dream Daddy", "Monster Prom"], "axis": "narr.endings", "pole": "multiple" },
+    { "id": "choices_shift_affection", "text": "Dialogue choices quietly raise or lower affection, and the right answer depends on who you are talking to.", "exemplars": ["Dream Daddy", "Monster Prom"], "axis": "narr.branching", "pole": "branching" },
+    { "id": "limited_days", "text": "A limited number of days or turns forces players to choose whom to spend time with.", "exemplars": ["Monster Prom", "Hatoful Boyfriend"], "axis": "social.time", "pole": "scarce" },
+    { "id": "self_insert_lead", "text": "The player character is lightly defined or customizable, so players can picture themselves in the romance.", "exemplars": ["Dream Daddy", "Hatoful Boyfriend"], "axis": "narr.protagonist", "pole": "blank" },
+    { "id": "portrait_scenes", "text": "Characters appear as large portraits over painted backgrounds, with expressions that change as they talk.", "exemplars": ["Hatoful Boyfriend", "Dream Daddy", "Doki Doki Literature Club"] },
+    { "id": "skip_read_text", "text": "A skip button for already-read text is expected, since players replay the opening many times to see every route.", "exemplars": ["Doki Doki Literature Club"] }
+  ],
+  "social_rpg": [
+    { "id": "calendar_days", "text": "A calendar ticks forward, and each free afternoon or evening can go to only one activity or friend.", "exemplars": ["Persona 5 Royal", "Persona 4 Golden", "Persona 3 Reload"], "axis": "social.time", "pole": "scarce" },
+    { "id": "bonds_give_power", "text": "Ranking up bonds with friends unlocks combat perks or stronger fusions, so socializing is also leveling.", "exemplars": ["Persona 5 Royal", "Persona 4 Golden", "Persona 3 Reload"], "axis": "social.payoff", "pole": "mechanical" },
+    { "id": "dungeon_deadlines", "text": "Each dungeon has a deadline, so players balance dungeon days against social days.", "exemplars": ["Persona 5 Royal", "Persona 4 Golden"] },
+    { "id": "social_stats", "text": "Social stats such as courage, charm or knowledge gate certain conversations, jobs and friendships.", "exemplars": ["Persona 5 Royal", "Persona 4 Golden", "Persona 3 Reload"] },
+    { "id": "weakness_turns", "text": "Battles are turn-based, and hitting an enemy weakness grants an extra action or a follow-up attack.", "exemplars": ["Persona 5 Royal", "Persona 4 Golden", "Persona 3 Reload"], "axis": "loop.time", "pole": "turns" },
+    { "id": "romance_through_bonds", "text": "Several friends can be romanced, and the romance plays out through their bond scenes.", "exemplars": ["Persona 5 Royal", "Persona 4 Golden"], "axis": "social.romance", "pole": "romance" }
+  ],
+  "level_maker": [
+    { "id": "tile_palette", "text": "Levels are built by dragging tiles, enemies and objects from a palette onto a grid, with no scripting needed.", "exemplars": ["Super Mario Maker 2", "Levelhead"], "axis": "ugc.tools", "pole": "kit" },
+    { "id": "clear_check", "text": "A level can only be uploaded after its creator beats it, so impossible stages cannot be shared.", "exemplars": ["Super Mario Maker 2"] },
+    { "id": "browse_and_rate", "text": "An online browser lets players search, play and rate levels made by strangers, with popular and featured lists.", "exemplars": ["Super Mario Maker 2", "LittleBigPlanet", "Levelhead"], "axis": "ugc.sharing", "pole": "public" },
+    { "id": "likes_and_follows", "text": "Creators earn likes, plays and followers, and that recognition is the main reward for building.", "exemplars": ["Super Mario Maker 2", "LittleBigPlanet"], "axis": "ugc.rewards", "pole": "fame" },
+    { "id": "instant_playtest", "text": "Switching between editing and playtesting takes a button press, so creators iterate in seconds.", "exemplars": ["Super Mario Maker 2", "Levelhead"] },
+    { "id": "teaching_campaign", "text": "A built-in campaign shows off the parts and models good level design before players build their own.", "exemplars": ["Super Mario Maker 2", "LittleBigPlanet"] }
+  ],
+  "creation_platform": [
+    { "id": "players_make_the_games", "text": "Most play time is spent in experiences made by other players, and the platform itself is the product.", "exemplars": ["Roblox", "Dreams", "Core"], "axis": "ugc.role", "pole": "platform" },
+    { "id": "pro_editor", "text": "Serious creators get a full editor with scripting, while most players only browse and play.", "exemplars": ["Roblox", "Core"], "axis": "ugc.tools", "pole": "editor" },
+    { "id": "creators_earn", "text": "Creators can earn real money from their experiences through a platform currency or revenue share.", "exemplars": ["Roblox", "Core"], "axis": "ugc.rewards", "pole": "paid" },
+    { "id": "premium_currency", "text": "Playing is free, and a premium currency bought with real money pays for avatar items and in-experience purchases.", "exemplars": ["Roblox"], "axis": "econ.monetized", "pole": "real" },
+    { "id": "one_avatar_everywhere", "text": "One avatar and its cosmetics carry across every experience on the platform.", "exemplars": ["Roblox", "Core"] },
+    { "id": "charts_decide_discovery", "text": "A front page of charts, sorts and recommendations decides which creations get seen.", "exemplars": ["Roblox", "Dreams"] }
+  ],
+  "looter_shooter": [
+    { "id": "rarity_colors", "text": "Loot drops in color-coded rarity tiers, so a glance at a beam or icon says whether it is worth picking up.", "exemplars": ["Destiny 2", "Borderlands 3", "The Division 2"] },
+    { "id": "random_rolls", "text": "Weapons of the same name roll different stats and perks, so players keep farming for a better roll.", "exemplars": ["Destiny 2", "Borderlands 3", "The Division 2"] },
+    { "id": "damage_numbers", "text": "Every hit pops a damage number, with crits and weak spot hits called out in a different color.", "exemplars": ["Borderlands 3", "Destiny 2", "The Division 2"], "axis": "combat.numbers", "pole": "visible" },
+    { "id": "gear_is_power", "text": "Power comes mainly from gear, and a gear score or power level gates the hardest content.", "exemplars": ["Destiny 2", "The Division 2"], "axis": "prog.source", "pole": "gear" },
+    { "id": "group_endgame", "text": "An endgame of raids, strongholds or high-tier activities exists to chase the best drops with a group.", "exemplars": ["Destiny 2", "The Division 2"] },
+    { "id": "seasons", "text": "Seasons add new loot, activities and a pass, so the game keeps changing long after launch.", "exemplars": ["Destiny 2", "The Division 2"], "axis": "live.model", "pole": "live" }
+  ],
+  "arpg_looter": [
+    { "id": "isometric_hotbar", "text": "The hero is seen from an isometric camera above, with skills bound to a hotbar of a few keys.", "exemplars": ["Diablo IV", "Path of Exile", "Grim Dawn"], "axis": "cam.view", "pole": "top_down" },
+    { "id": "loot_explosions", "text": "Enemies burst into piles of loot, and filtering what is worth picking up becomes a skill of its own.", "exemplars": ["Path of Exile", "Diablo IV", "Grim Dawn"], "axis": "econ.scarcity", "pole": "abundant" },
+    { "id": "random_affixes", "text": "Items roll random affixes, and a single perfect drop can transform a build.", "exemplars": ["Diablo IV", "Path of Exile", "Grim Dawn"] },
+    { "id": "named_builds", "text": "Deep skill trees and item synergies let players craft builds that the community names, shares and copies.", "exemplars": ["Path of Exile", "Grim Dawn", "Diablo IV"], "axis": "prog.build", "pole": "freeform" },
+    { "id": "difficulty_ladder", "text": "Escalating difficulty tiers or endgame maps raise monster strength and loot quality together.", "exemplars": ["Path of Exile", "Diablo IV", "Grim Dawn"] },
+    { "id": "seasonal_restart", "text": "Seasons or leagues start everyone on fresh characters and a clean economy, with a new mechanic each time.", "exemplars": ["Path of Exile", "Diablo IV"], "axis": "live.model", "pole": "live" }
+  ],
+  "coop_horde_shooter": [
+    { "id": "horde_waves", "text": "Dozens of enemies rush the team at once, broken up by special enemies built to split the squad.", "exemplars": ["Left 4 Dead 2", "Deep Rock Galactic", "Helldivers 2"], "axis": "combat.crowd", "pole": "hordes" },
+    { "id": "revive_teammates", "text": "Downed players need a teammate to revive them, so straying from the squad gets people killed.", "exemplars": ["Left 4 Dead 2", "Deep Rock Galactic"] },
+    { "id": "director_pacing", "text": "A director varies spawns, items and pacing each time, so the same mission never plays out the same way twice.", "exemplars": ["Left 4 Dead 2", "Deep Rock Galactic"], "axis": "diff.dynamic", "pole": "dynamic" },
+    { "id": "friendly_fire", "text": "Friendly fire is on, so careless shots and explosives hurt the team as much as the enemy.", "exemplars": ["Helldivers 2", "Deep Rock Galactic"] },
+    { "id": "final_extraction", "text": "Each mission ends with a dash to a safe room or extraction point under a final rush.", "exemplars": ["Left 4 Dead 2", "Deep Rock Galactic", "Helldivers 2"] },
+    { "id": "ping_system", "text": "Players can ping enemies, items and objectives, so strangers coordinate without voice chat.", "exemplars": ["Deep Rock Galactic", "Helldivers 2"], "axis": "mp.comm", "pole": "ping" }
+  ],
+  "tactical_shooter": [
+    { "id": "one_life_rounds", "text": "Each round gives one life, and dead players spectate until the next round begins.", "exemplars": ["Counter-Strike 2", "Valorant", "Rainbow Six Siege"] },
+    { "id": "fast_kills", "text": "A single headshot or a few body shots kill, so positioning and who sees whom first decide fights.", "exemplars": ["Counter-Strike 2", "Valorant", "Rainbow Six Siege"], "axis": "combat.ttk", "pole": "short" },
+    { "id": "buy_phase", "text": "Money earned each round buys weapons and utility in a buy phase, so economy calls span the whole match.", "exemplars": ["Counter-Strike 2", "Valorant"] },
+    { "id": "learnable_recoil", "text": "Recoil follows learnable spray patterns and accuracy drops while moving, so players stop to shoot.", "exemplars": ["Counter-Strike 2", "Valorant"], "axis": "ranged.assist", "pole": "raw" },
+    { "id": "attack_and_defend", "text": "One team attacks an objective while the other defends it, and the sides swap at half time.", "exemplars": ["Counter-Strike 2", "Valorant", "Rainbow Six Siege"] },
+    { "id": "ranked_ladder", "text": "Ranked matchmaking with visible skill tiers is the main long-term pursuit.", "exemplars": ["Counter-Strike 2", "Valorant", "Rainbow Six Siege"], "axis": "mp.matching", "pole": "ranked" }
+  ],
+  "character_action": [
+    { "id": "style_meter", "text": "A live style or combo score rewards varied attacks and avoiding damage, not just winning the fight.", "exemplars": ["Devil May Cry 5", "Bayonetta"] },
+    { "id": "mission_grades", "text": "Each mission ends with a letter or medal grade, inviting replays for a higher rank.", "exemplars": ["Devil May Cry 5", "Bayonetta"], "axis": "world.structure", "pole": "linear" },
+    { "id": "cancel_combos", "text": "Attacks chain into long combos and cancel into jumps, dodges or other moves.", "exemplars": ["Devil May Cry 5", "Bayonetta"], "axis": "combat.commitment", "pole": "cancel" },
+    { "id": "perfect_dodge", "text": "Dodging at the last moment is rewarded, for example with slow motion, so defense feeds straight into offense.", "exemplars": ["Bayonetta"], "axis": "combat.defense", "pole": "dodge" },
+    { "id": "harder_modes", "text": "Finishing the game unlocks harder modes that remix enemies, and veterans treat those as the real game.", "exemplars": ["Devil May Cry 5", "Bayonetta", "Ninja Gaiden Black"], "axis": "diff.options", "pole": "many" },
+    { "id": "buy_moves", "text": "Currency dropped by enemies buys new moves and upgrades between or during missions.", "exemplars": ["Devil May Cry 5", "Bayonetta", "Ninja Gaiden Black"] }
+  ],
+  "shmup": [
+    { "id": "tiny_hitbox", "text": "The ship's hitbox is far smaller than its sprite, which is what makes dense bullet patterns fair to weave through.", "exemplars": ["DoDonPachi Resurrection", "Touhou Project"] },
+    { "id": "panic_bombs", "text": "A limited stock of bombs clears the screen in an emergency, trading score for survival.", "exemplars": ["DoDonPachi Resurrection", "Touhou Project"] },
+    { "id": "score_chasing", "text": "Score is the real goal, with chaining systems and leaderboards that reward risky, aggressive play.", "exemplars": ["Ikaruga", "DoDonPachi Resurrection"] },
+    { "id": "one_credit_clear", "text": "Skilled players chase a one credit clear, finishing every stage without using a continue.", "exemplars": ["Ikaruga", "DoDonPachi Resurrection"], "axis": "exp.challenge", "pole": "punishing" },
+    { "id": "fixed_patterns", "text": "Enemy waves and bullet patterns are fixed, so every stage can be learned and memorized.", "exemplars": ["Ikaruga", "DoDonPachi Resurrection"], "axis": "combat.ai", "pole": "patterned" },
+    { "id": "short_stage_run", "text": "A full game is a short run of stages, each ending in a boss, built to be replayed for mastery.", "exemplars": ["Ikaruga", "DoDonPachi Resurrection"], "axis": "world.structure", "pole": "linear" }
+  ],
+  "beat_em_up": [
+    { "id": "couch_coop", "text": "Friends can join on the same couch at any time, and the game is tuned with co-op in mind.", "exemplars": ["Streets of Rage 4", "TMNT: Shredder's Revenge", "Castle Crashers"], "axis": "frame.players", "pole": "local_coop" },
+    { "id": "scroll_and_lock", "text": "Stages scroll from left to right and stop at screens that stay locked until every enemy is beaten.", "exemplars": ["Streets of Rage 4", "TMNT: Shredder's Revenge", "Castle Crashers"], "axis": "world.structure", "pole": "linear" },
+    { "id": "depth_lanes", "text": "Fighters move up and down a shallow depth plane, and lining up with enemies is part of the skill.", "exemplars": ["Streets of Rage 4", "TMNT: Shredder's Revenge", "Castle Crashers"], "axis": "frame.dimension", "pole": "d25" },
+    { "id": "food_heals", "text": "Food hidden in breakable objects or lying on the floor restores health.", "exemplars": ["Streets of Rage 4", "TMNT: Shredder's Revenge"] },
+    { "id": "crowd_clearer", "text": "A special move clears space around the player at the cost of some health or a meter.", "exemplars": ["Streets of Rage 4", "TMNT: Shredder's Revenge"] },
+    { "id": "distinct_roster", "text": "Each playable character has distinct speed, power and moves, so picking a fighter matters.", "exemplars": ["Streets of Rage 4", "TMNT: Shredder's Revenge"] }
+  ],
+  "ccg_online": [
+    { "id": "growing_mana", "text": "A resource that grows each turn lets cheap cards come out early and big ones late, so a deck needs a curve.", "exemplars": ["Hearthstone", "Magic: The Gathering Arena", "Marvel Snap"], "axis": "card.resource", "pole": "curve" },
+    { "id": "collection_and_crafting", "text": "Cards come from packs or random rewards, and a crafting currency lets players target the ones they are missing.", "exemplars": ["Hearthstone", "Magic: The Gathering Arena"], "axis": "card.acquisition", "pole": "collect" },
+    { "id": "fixed_deck_size", "text": "Players build decks of a fixed size from their collection before queuing for a match.", "exemplars": ["Hearthstone", "Magic: The Gathering Arena", "Marvel Snap"] },
+    { "id": "season_ladder", "text": "A ranked ladder resets every season, giving players a fresh climb on a regular schedule.", "exemplars": ["Hearthstone", "Magic: The Gathering Arena", "Marvel Snap"], "axis": "mp.matching", "pole": "ranked" },
+    { "id": "new_sets", "text": "New card sets arrive several times a year and shake up which decks are strongest.", "exemplars": ["Hearthstone", "Magic: The Gathering Arena", "Marvel Snap"], "axis": "live.model", "pole": "live" },
+    { "id": "daily_quests", "text": "Daily quests pay out currency for playing, building a habit of a few matches every day.", "exemplars": ["Hearthstone", "Magic: The Gathering Arena", "Marvel Snap"] }
+  ],
+  "auto_battler": [
+    { "id": "reroll_shop", "text": "Each round offers a shop of random units, and rerolling it for new options costs gold.", "exemplars": ["Teamfight Tactics", "Super Auto Pets", "Dota Underlords"] },
+    { "id": "three_star", "text": "Three copies of the same unit combine into a stronger, higher star version.", "exemplars": ["Teamfight Tactics", "Dota Underlords"] },
+    { "id": "trait_synergies", "text": "Units share traits that grant team bonuses once enough units with the same trait are fielded.", "exemplars": ["Teamfight Tactics", "Dota Underlords"] },
+    { "id": "gold_interest", "text": "Saved gold earns interest, so players weigh spending now against a stronger economy later.", "exemplars": ["Teamfight Tactics", "Dota Underlords"], "axis": "econ.presence", "pole": "core" },
+    { "id": "eight_player_lobby", "text": "Eight players share a lobby and fight each other's boards until only one is left standing.", "exemplars": ["Teamfight Tactics", "Dota Underlords"], "axis": "frame.players", "pole": "online_competitive" },
+    { "id": "hands_off_combat", "text": "Combat plays out on its own; every decision happens in the planning phase between fights.", "exemplars": ["Teamfight Tactics", "Super Auto Pets", "Dota Underlords"], "axis": "loop.cadence", "pole": "planning" }
+  ],
+  "tower_defense": [
+    { "id": "fixed_paths", "text": "Enemies follow fixed paths or lanes, and the puzzle is where to place towers along them.", "exemplars": ["Bloons TD 6", "Kingdom Rush", "Plants vs. Zombies"] },
+    { "id": "upgrade_paths", "text": "Towers upgrade in place along branching paths that specialize their role.", "exemplars": ["Bloons TD 6", "Kingdom Rush"] },
+    { "id": "lives_leak", "text": "Enemies that reach the exit cost lives, and the level is lost when the lives run out.", "exemplars": ["Bloons TD 6", "Kingdom Rush"] },
+    { "id": "level_economy", "text": "Currency earned during a level, from kills or producers, is spent on towers within that same level.", "exemplars": ["Kingdom Rush", "Plants vs. Zombies", "Bloons TD 6"], "axis": "econ.presence", "pole": "core" },
+    { "id": "realtime_waves", "text": "Waves play out in real time, and players keep building while the enemies advance.", "exemplars": ["Bloons TD 6", "Kingdom Rush", "Plants vs. Zombies"], "axis": "loop.time", "pole": "realtime" },
+    { "id": "swarming_waves", "text": "Enemies arrive in large, growing waves rather than one at a time.", "exemplars": ["Bloons TD 6", "Plants vs. Zombies"], "axis": "combat.crowd", "pole": "hordes" }
+  ],
+  "sports_management": [
+    { "id": "real_data", "text": "Real leagues, clubs and player databases are expected, or at least an editor to add them.", "exemplars": ["Football Manager 2024", "Out of the Park Baseball 25"], "axis": "sport.realism", "pole": "licensed" },
+    { "id": "numeric_ratings", "text": "Every player is rated on many numeric attributes, and scouting reveals them over time.", "exemplars": ["Football Manager 2024", "Out of the Park Baseball 25"], "axis": "ui.transparency", "pole": "spreadsheet" },
+    { "id": "season_calendar", "text": "Play advances day by day through a season calendar of matches, transfer windows and finances.", "exemplars": ["Football Manager 2024", "Out of the Park Baseball 25"], "axis": "world.time", "pole": "calendar" },
+    { "id": "simulated_matches", "text": "Matches are simulated and watched, with the player intervening only through tactics, substitutions or strategy calls.", "exemplars": ["Football Manager 2024", "Out of the Park Baseball 25", "Motorsport Manager"], "axis": "sport.role", "pole": "manage" },
+    { "id": "endless_career", "text": "A save runs across many seasons with no ending beyond retiring or being sacked.", "exemplars": ["Football Manager 2024", "Out of the Park Baseball 25"] },
+    { "id": "board_expectations", "text": "A board sets goals each season and can fire the manager for missing them.", "exemplars": ["Football Manager 2024"] }
+  ],
+  "flight_sim": [
+    { "id": "real_flight_model", "text": "Flight models aim for realism: stalls, trim, weather and instruments behave like the real aircraft.", "exemplars": ["Microsoft Flight Simulator 2024", "DCS World", "X-Plane 12"], "axis": "frame.realism", "pole": "grounded" },
+    { "id": "clickable_cockpits", "text": "Cockpits are fully modeled and clickable, so switches and systems work as in the real aircraft.", "exemplars": ["DCS World", "X-Plane 12", "Microsoft Flight Simulator 2024"] },
+    { "id": "peripherals", "text": "Joysticks, throttles, rudder pedals and head tracking are supported and expected by serious players.", "exemplars": ["DCS World", "Microsoft Flight Simulator 2024", "X-Plane 12"] },
+    { "id": "real_world", "text": "The world is the real Earth or a real region, at real scale.", "exemplars": ["Microsoft Flight Simulator 2024", "X-Plane 12"], "axis": "world.size", "pole": "vast" },
+    { "id": "addon_ecosystem", "text": "A third-party add-on market sells aircraft, scenery and modules that extend the base sim.", "exemplars": ["Microsoft Flight Simulator 2024", "X-Plane 12", "DCS World"], "axis": "mod.support", "pole": "mods" },
+    { "id": "self_directed", "text": "Players plan their own flights; no campaign is required to enjoy the sim.", "exemplars": ["Microsoft Flight Simulator 2024", "X-Plane 12"], "axis": "loop.goal", "pole": "self" }
+  ],
+  "arcade_flight_combat": [
+    { "id": "missile_lockon", "text": "Planes carry dozens of missiles that lock on with a tone, far beyond any real loadout.", "exemplars": ["Ace Combat 7", "Project Wingman"], "axis": "combat.targeting", "pole": "lockon" },
+    { "id": "forgiving_handling", "text": "Flight is forgiving, so the focus stays on dogfighting rather than stall and energy management.", "exemplars": ["Ace Combat 7", "Project Wingman", "Star Fox 64"], "axis": "veh.handling", "pole": "arcade" },
+    { "id": "mission_campaign", "text": "A campaign of scripted missions tells its story through briefings between sorties.", "exemplars": ["Ace Combat 7", "Project Wingman"], "axis": "world.structure", "pole": "linear" },
+    { "id": "radio_chatter", "text": "Wingmen and enemies chatter over the radio throughout missions, carrying character and plot.", "exemplars": ["Ace Combat 7", "Star Fox 64", "Project Wingman"] },
+    { "id": "aircraft_unlocks", "text": "Credits earned in missions buy new aircraft and weapons from a hangar or tree.", "exemplars": ["Ace Combat 7", "Project Wingman"] },
+    { "id": "readable_hud", "text": "A HUD with radar and target boxes marks every enemy, so the sky is always readable.", "exemplars": ["Ace Combat 7", "Project Wingman"], "axis": "ui.diegesis", "pole": "hud" }
+  ],
+  "god_game": [
+    { "id": "divine_powers", "text": "Players act on the world through divine powers such as miracles, weather and disasters, not through a body.", "exemplars": ["Black & White", "Populous: The Beginning", "From Dust"], "axis": "ctl.embodiment", "pole": "command" },
+    { "id": "belief_currency", "text": "Worship from followers is the currency that fuels the god's powers.", "exemplars": ["Black & White", "Populous: The Beginning"] },
+    { "id": "terraforming", "text": "The land itself is malleable: players raise, lower and reshape terrain.", "exemplars": ["Populous: The Beginning", "From Dust"] },
+    { "id": "autonomous_followers", "text": "Followers live and build on their own; the god shapes conditions rather than ordering each task.", "exemplars": ["Black & White"], "axis": "mgmt.control", "pole": "indirect" },
+    { "id": "moral_reflection", "text": "How the god treats followers, kind or cruel, visibly changes the land and the god's look.", "exemplars": ["Black & White"] },
+    { "id": "rivals_and_disasters", "text": "Rival gods or natural disasters threaten the followers, giving the sandbox an opponent.", "exemplars": ["Populous: The Beginning", "From Dust", "Black & White"], "axis": "mgmt.threat", "pole": "threats" }
+  ],
+  "detective": [
+    { "id": "state_conclusions", "text": "Players must state their conclusions by filling in names, causes or events, not just by finding clues.", "exemplars": ["Return of the Obra Dinn", "The Case of the Golden Idol"] },
+    { "id": "guessing_discouraged", "text": "Feedback on answers is withheld or batched, so brute-force guessing does not pay.", "exemplars": ["Return of the Obra Dinn", "The Case of the Golden Idol"] },
+    { "id": "no_fail_state", "text": "There is no fail state; the case stays open until the player reasons it out.", "exemplars": ["Return of the Obra Dinn", "Her Story", "The Case of the Golden Idol"], "axis": "fail.penalty", "pole": "none" },
+    { "id": "knowledge_progress", "text": "Progress comes from what the player figures out, never from character stats or items.", "exemplars": ["Return of the Obra Dinn", "Her Story", "The Case of the Golden Idol"], "axis": "prog.gating", "pole": "knowledge" },
+    { "id": "evidence_log", "text": "An in-game logbook or clue list records evidence and lets the player organize it.", "exemplars": ["Return of the Obra Dinn", "The Case of the Golden Idol"] },
+    { "id": "fair_single_answer", "text": "Each question has one correct answer that the evidence fully supports, with no luck or reflexes involved.", "exemplars": ["Return of the Obra Dinn", "The Case of the Golden Idol"], "axis": "puzzle.solutions", "pole": "single" }
+  ],
+  "knowledge_explorer": [
+    { "id": "knowledge_only", "text": "No items or levels unlock the way; the only progress is what the player understands.", "exemplars": ["Outer Wilds", "The Witness"], "axis": "prog.source", "pole": "knowledge" },
+    { "id": "open_from_start", "text": "Most of the world is reachable from the start, so the order of discovery is the player's own.", "exemplars": ["Outer Wilds", "The Witness"], "axis": "world.structure", "pole": "open_world" },
+    { "id": "wordless_rules", "text": "Rules are taught without words, through the environment and worked examples.", "exemplars": ["The Witness", "Tunic"], "axis": "puzzle.teaching", "pole": "wordless" },
+    { "id": "discovery_log", "text": "Discoveries are recorded in a ship log or a found manual that the player pieces together.", "exemplars": ["Outer Wilds", "Tunic"] },
+    { "id": "late_reframe", "text": "A late revelation reframes the whole world and sends the player back to old places with new eyes.", "exemplars": ["Outer Wilds", "Tunic", "The Witness"] },
+    { "id": "no_markers", "text": "There are no quest markers telling the player what to do next; curiosity is the guide.", "exemplars": ["Outer Wilds", "The Witness", "Tunic"], "axis": "loop.goal", "pole": "self" }
+  ],
+  "asymmetric_horror": [
+    { "id": "hunter_vs_group", "text": "A lone killer or small family of killers hunts a larger team of weaker victims, and each side plays differently.", "exemplars": ["Dead by Daylight", "Friday the 13th: The Game", "Texas Chain Saw Massacre"], "axis": "mp.symmetry", "pole": "asymmetric" },
+    { "id": "escape_objectives", "text": "Victims win by completing objectives, such as repairing generators or finding keys, to open an exit.", "exemplars": ["Dead by Daylight", "Friday the 13th: The Game", "Texas Chain Saw Massacre"] },
+    { "id": "victims_hide", "text": "Victims mostly run, hide and break line of sight rather than fight back.", "exemplars": ["Dead by Daylight", "Texas Chain Saw Massacre"], "axis": "horror.agency", "pole": "hide" },
+    { "id": "perk_loadouts", "text": "Characters level up to unlock perks that customize each match's loadout.", "exemplars": ["Dead by Daylight", "Texas Chain Saw Massacre"] },
+    { "id": "short_matches", "text": "Matches are short sessions that end, then everyone queues again.", "exemplars": ["Dead by Daylight", "Friday the 13th: The Game", "Texas Chain Saw Massacre"], "axis": "mp.structure", "pole": "sessions" },
+    { "id": "licensed_killers", "text": "Famous horror villains arrive as paid DLC characters.", "exemplars": ["Dead by Daylight"], "axis": "frame.monetization", "pole": "premium_dlc" }
+  ],
+  "coop_horror": [
+    { "id": "proximity_voice", "text": "Proximity voice chat means teammates are heard only nearby, and the monster may hear them too.", "exemplars": ["Phasmophobia", "Lethal Company", "Content Warning"], "axis": "mp.comm", "pole": "voice" },
+    { "id": "earn_for_gear", "text": "Each trip earns money toward a quota or better equipment, tying rounds together.", "exemplars": ["Lethal Company", "Phasmophobia", "Content Warning"] },
+    { "id": "comedy_horror", "text": "Horror and comedy mix: panicked deaths are meant to be laughed about together afterwards.", "exemplars": ["Lethal Company", "Content Warning"] },
+    { "id": "dead_spectate", "text": "Dead players spectate the survivors until the round ends.", "exemplars": ["Lethal Company", "Content Warning"] },
+    { "id": "friend_groups", "text": "Built for a small group of friends, around four, who invite each other.", "exemplars": ["Lethal Company", "Phasmophobia", "Content Warning"], "axis": "mp.matching", "pole": "friends" },
+    { "id": "learnable_monsters", "text": "Threats are supernatural monsters or ghosts whose rules players learn and exploit.", "exemplars": ["Phasmophobia", "Lethal Company"], "axis": "horror.source", "pole": "supernatural" }
+  ],
+  "dungeon_crawler": [
+    { "id": "grid_steps", "text": "Movement is step by step on a grid with 90 degree turns.", "exemplars": ["Legend of Grimrock", "Etrian Odyssey Nexus", "Wizardry: Proving Grounds of the Mad Overlord"] },
+    { "id": "custom_party", "text": "Players create a party of several characters from classes and races.", "exemplars": ["Wizardry: Proving Grounds of the Mad Overlord", "Etrian Odyssey Nexus", "Legend of Grimrock"], "axis": "combat.party", "pole": "party" },
+    { "id": "mapping", "text": "Mapping is a core activity, whether the player draws the map by hand or reads an automap.", "exemplars": ["Etrian Odyssey Nexus", "Legend of Grimrock"] },
+    { "id": "turn_battles", "text": "Battles are turn-based, with orders chosen for each party member every round.", "exemplars": ["Etrian Odyssey Nexus", "Wizardry: Proving Grounds of the Mad Overlord"], "axis": "loop.time", "pole": "turns" },
+    { "id": "town_hub", "text": "A town above the dungeon lets the party rest, heal and buy gear before going deeper.", "exemplars": ["Etrian Odyssey Nexus", "Wizardry: Proving Grounds of the Mad Overlord"], "axis": "world.structure", "pole": "hub" },
+    { "id": "attrition", "text": "Difficulty is high and resources run down, so deciding when to retreat is a real choice.", "exemplars": ["Etrian Odyssey Nexus", "Wizardry: Proving Grounds of the Mad Overlord", "Legend of Grimrock"], "axis": "exp.challenge", "pole": "punishing" }
+  ],
+  "traditional_roguelike": [
+    { "id": "permadeath", "text": "Death is permanent and ends the game, with no unlocks carried into the next one.", "exemplars": ["NetHack", "Brogue", "Caves of Qud"], "axis": "fail.penalty", "pole": "permadeath" },
+    { "id": "turn_grid", "text": "Every action takes one turn on a grid, and the world waits for the player.", "exemplars": ["NetHack", "Brogue", "Caves of Qud"], "axis": "loop.time", "pole": "turns" },
+    { "id": "generated_dungeons", "text": "Dungeon levels are generated, so each game's layout is new.", "exemplars": ["NetHack", "Brogue", "Caves of Qud"], "axis": "world.authoring", "pole": "procedural" },
+    { "id": "unidentified_items", "text": "Potions, scrolls and wands start unidentified, and learning what they do is part of the game.", "exemplars": ["NetHack", "Brogue"] },
+    { "id": "systemic_interactions", "text": "Systems interact in surprising ways, like fire spreading through grass or gases mixing.", "exemplars": ["Brogue", "NetHack", "Caves of Qud"], "axis": "replay.source", "pole": "systems" },
+    { "id": "keyboard_verbs", "text": "Keyboard commands cover a large verb set, with a key for nearly every action.", "exemplars": ["NetHack", "Caves of Qud"] }
+  ],
+  "survival_city_builder": [
+    { "id": "threat_clock", "text": "A hostile force, such as deepening cold, a final wave or a storm season, escalates on a known clock.", "exemplars": ["Frostpunk", "They Are Billions", "Against the Storm"], "axis": "mgmt.threat", "pole": "threats" },
+    { "id": "scenario_goals", "text": "Each map is a scenario with a win condition, such as surviving until a deadline or the final wave.", "exemplars": ["Frostpunk", "They Are Billions"], "axis": "mgmt.goal", "pole": "scenario" },
+    { "id": "basic_needs", "text": "Citizens need heat, food and shelter; neglect them and they sicken, die or leave.", "exemplars": ["Frostpunk", "Against the Storm"], "axis": "surv.presence", "pole": "core" },
+    { "id": "worker_assignment", "text": "Workers are a limited count assigned to buildings, so every loss cuts production.", "exemplars": ["Frostpunk", "They Are Billions", "Against the Storm"] },
+    { "id": "hard_laws", "text": "Laws or policies force hard tradeoffs between survival and the people's morale.", "exemplars": ["Frostpunk"] },
+    { "id": "cascading_collapse", "text": "One mistake can cascade into collapse, and losing a colony is part of learning.", "exemplars": ["They Are Billions", "Frostpunk"], "axis": "exp.challenge", "pole": "punishing" }
+  ],
+  "programming_puzzle": [
+    { "id": "open_solutions", "text": "Every puzzle accepts many valid programs, so each solution is the player's own.", "exemplars": ["Opus Magnum", "TIS-100", "Human Resource Machine"], "axis": "puzzle.solutions", "pole": "open" },
+    { "id": "histograms", "text": "After a solve, histograms compare cost, cycles and size with other players.", "exemplars": ["Opus Magnum", "TIS-100"] },
+    { "id": "gradual_instructions", "text": "A small set of instructions or parts is introduced a few pieces at a time.", "exemplars": ["Human Resource Machine", "Opus Magnum"] },
+    { "id": "reference_manual", "text": "A dense reference manual, sometimes meant to be printed, explains the rules up front.", "exemplars": ["TIS-100"], "axis": "puzzle.teaching", "pole": "explicit" },
+    { "id": "parallel_levels", "text": "Puzzles sit in a level list with several open at once, so being stuck rarely blocks progress.", "exemplars": ["Opus Magnum", "TIS-100"], "axis": "world.structure", "pole": "level_select" },
+    { "id": "step_debugging", "text": "Programs can be stepped, paused and run fast, like a debugger.", "exemplars": ["Opus Magnum", "TIS-100", "Human Resource Machine"] }
+  ],
+  "interactive_drama": [
+    { "id": "remembered_choices", "text": "Choices branch the story, and the game flags the ones that will be remembered later.", "exemplars": ["Life is Strange", "Until Dawn", "Detroit: Become Human"], "axis": "narr.branching", "pole": "branching" },
+    { "id": "characters_can_die", "text": "Main characters can die for good, and the story carries on without them.", "exemplars": ["Until Dawn", "Detroit: Become Human"] },
+    { "id": "qte_action", "text": "Action scenes play out as quick-time events rather than free combat.", "exemplars": ["Until Dawn", "Detroit: Become Human"] },
+    { "id": "choice_recap", "text": "Chapter ends recap the choices made, often against other players' percentages, to invite replays.", "exemplars": ["Detroit: Become Human", "Life is Strange"] },
+    { "id": "multiple_endings", "text": "Several endings depend on who survived and what was chosen along the way.", "exemplars": ["Until Dawn", "Detroit: Become Human", "Life is Strange"], "axis": "narr.endings", "pole": "multiple" },
+    { "id": "written_leads", "text": "Players control written, voiced characters rather than blank avatars.", "exemplars": ["Detroit: Become Human", "Life is Strange", "Until Dawn"], "axis": "narr.protagonist", "pole": "defined" }
+  ],
+  "vehicle_combat": [
+    { "id": "deathmatch_arenas", "text": "Matches take place in arenas built for vehicular deathmatch, full of ramps and hazards.", "exemplars": ["Twisted Metal 2"], "axis": "world.structure", "pole": "arena" },
+    { "id": "pickups", "text": "Weapons, ammo and repairs come from pickups scattered around the map.", "exemplars": ["Twisted Metal 2", "Carmageddon"] },
+    { "id": "arcade_driving", "text": "Handling is arcade and forgiving, so aiming and ramming matter more than racing lines.", "exemplars": ["Twisted Metal 2", "Carmageddon"], "axis": "veh.handling", "pole": "arcade" },
+    { "id": "signature_vehicles", "text": "Each vehicle has its own stats, driver and signature special weapon.", "exemplars": ["Twisted Metal 2"] },
+    { "id": "vehicle_building", "text": "Players build or customize their vehicle, mounting weapons and armor where they like.", "exemplars": ["Crossout"] },
+    { "id": "visible_damage", "text": "Vehicles visibly crumple or lose parts as they take damage.", "exemplars": ["Crossout", "Carmageddon"], "axis": "veh.damage", "pole": "softbody" }
+  ],
+  "hunting_action": [
+    { "id": "carve_and_craft", "text": "Parts carved from defeated monsters craft new weapons and armor, which is the main progression.", "exemplars": ["Monster Hunter: World", "Wild Hearts", "Dauntless"], "axis": "prog.source", "pole": "gear" },
+    { "id": "weapon_classes", "text": "Many weapon types each play like a different character, with their own moveset.", "exemplars": ["Monster Hunter: World", "Wild Hearts"] },
+    { "id": "hunt_loop", "text": "Play loops through a hub: take a hunt, track and fight the monster, return to craft.", "exemplars": ["Monster Hunter: World", "Wild Hearts", "Dauntless"], "axis": "world.structure", "pole": "hub" },
+    { "id": "squad_hunts", "text": "Small groups can join any hunt together, with monster health scaled to the party.", "exemplars": ["Monster Hunter: World", "Dauntless"], "axis": "mp.mode", "pole": "coop" },
+    { "id": "breakable_parts", "text": "Monsters have breakable parts, like horns and tails, that yield extra materials.", "exemplars": ["Monster Hunter: World", "Dauntless"] },
+    { "id": "committed_attacks", "text": "Attacks are committed, so reading the monster and positioning matter more than mashing.", "exemplars": ["Monster Hunter: World"], "axis": "combat.commitment", "pole": "committed" }
+  ],
+  "cozy_puzzle": [
+    { "id": "no_fail", "text": "There is no way to fail and no timer; players take as long as they like.", "exemplars": ["Unpacking", "A Little to the Left"], "axis": "fail.penalty", "pole": "none" },
+    { "id": "tactile_feedback", "text": "Handling objects is tactile, with satisfying sounds as things are placed or sorted.", "exemplars": ["Unpacking", "A Little to the Left"] },
+    { "id": "wordless_story", "text": "Any story is told without words, through objects and spaces.", "exemplars": ["Unpacking"], "axis": "narr.delivery", "pole": "environmental" },
+    { "id": "bite_sized", "text": "Levels are short enough to finish in a few minutes, and the whole game takes a few hours.", "exemplars": ["Unpacking", "A Little to the Left"], "axis": "frame.session", "pole": "short" },
+    { "id": "gentle_answers", "text": "Several answers are accepted, and hints are offered so nobody stays stuck.", "exemplars": ["A Little to the Left"], "axis": "puzzle.solutions", "pole": "open" },
+    { "id": "soft_presentation", "text": "A soft, warm art style and gentle soundtrack set a calm mood.", "exemplars": ["Unpacking", "A Little to the Left", "Islanders"] }
+  ],
+  "match3_casual": [
+    { "id": "lives_system", "text": "Failed attempts cost lives that refill over time, or right away for a purchase.", "exemplars": ["Candy Crush Saga", "Royal Match"] },
+    { "id": "move_limits", "text": "Levels give a fixed number of moves to reach a goal, such as clearing jelly or collecting items.", "exemplars": ["Candy Crush Saga", "Royal Match"], "axis": "loop.time", "pole": "turns" },
+    { "id": "special_pieces", "text": "Matching four or more makes special pieces, and combining specials makes bigger blasts.", "exemplars": ["Candy Crush Saga", "Royal Match", "Bejeweled"] },
+    { "id": "saga_map", "text": "Levels sit along a long map path, and new ones are added in regular updates.", "exemplars": ["Candy Crush Saga", "Royal Match"], "axis": "world.structure", "pole": "level_select" },
+    { "id": "buy_extra_moves", "text": "When a level is nearly lost, players can buy extra moves or boosters with premium currency.", "exemplars": ["Candy Crush Saga", "Royal Match"], "axis": "econ.monetized", "pole": "real" },
+    { "id": "meta_renovation", "text": "Beating levels earns stars or coins spent on decorating or restoring a meta area.", "exemplars": ["Royal Match"] }
+  ],
+  "wargame": [
+    { "id": "hex_terrain", "text": "Maps are laid out on hexes, and terrain changes movement and defense.", "exemplars": ["Unity of Command II", "Panzer Corps 2", "Shadow Empire"] },
+    { "id": "supply_lines", "text": "Supply matters: units cut off from their supply lines weaken and can be destroyed.", "exemplars": ["Unity of Command II", "Shadow Empire"] },
+    { "id": "historical_operations", "text": "Campaigns follow historical operations, with real units and orders of battle.", "exemplars": ["Unity of Command II", "Panzer Corps 2"], "axis": "world.setting", "pole": "historical" },
+    { "id": "turn_limits", "text": "Scenarios run on a turn limit, so tempo matters as much as winning each fight.", "exemplars": ["Unity of Command II", "Panzer Corps 2"], "axis": "loop.time", "pole": "turns" },
+    { "id": "veteran_core", "text": "Core units carry over between scenarios, gaining experience that makes them worth protecting.", "exemplars": ["Panzer Corps 2"], "axis": "prog.source", "pole": "xp" },
+    { "id": "exposed_numbers", "text": "Every number is available, from combat odds to supply levels, for players who want it.", "exemplars": ["Shadow Empire", "Unity of Command II"], "axis": "ui.transparency", "pole": "spreadsheet" }
+  ],
+  "pvp_survival": [
+    { "id": "fresh_spawn", "text": "Players spawn with almost nothing and must gather everything from scratch.", "exemplars": ["Rust", "DayZ"] },
+    { "id": "lose_everything", "text": "Death drops everything you carried for others to loot.", "exemplars": ["Rust", "DayZ"], "axis": "mp.loss", "pole": "loot" },
+    { "id": "defended_bases", "text": "Players build bases that store loot and must be defended against raids.", "exemplars": ["Rust", "Last Oasis"], "axis": "build.purpose", "pole": "functional" },
+    { "id": "offline_raiding", "text": "Bases can be raided while their owners are logged off.", "exemplars": ["Rust"], "axis": "mp.async", "pole": "async" },
+    { "id": "server_wipes", "text": "Servers wipe on a schedule, resetting everyone to a fresh start.", "exemplars": ["Rust"] },
+    { "id": "stranger_danger", "text": "Any stranger may be a friend or a killer, and trust is a constant gamble.", "exemplars": ["DayZ", "Rust"] }
+  ],
+  "gacha_rpg": [
+    { "id": "banner_pulls", "text": "Characters come from randomized pulls on banners with featured rate-ups for a limited time.", "exemplars": ["Genshin Impact", "Honkai: Star Rail", "Fate/Grand Order"], "axis": "collect.acquire", "pole": "chance" },
+    { "id": "pity_counter", "text": "A pity counter guarantees a top-rarity pull after a set number of attempts.", "exemplars": ["Genshin Impact", "Honkai: Star Rail"], "axis": "frame.monetization", "pole": "f2p_gacha" },
+    { "id": "stamina_gate", "text": "A regenerating stamina resource limits how many reward runs a player can do each day.", "exemplars": ["Genshin Impact", "Honkai: Star Rail", "Fate/Grand Order"] },
+    { "id": "daily_tasks", "text": "Daily and weekly tasks pay out premium currency for logging in and playing.", "exemplars": ["Genshin Impact", "Honkai: Star Rail", "Fate/Grand Order"] },
+    { "id": "team_synergy", "text": "Building a team around elements or classes matters more than any single character.", "exemplars": ["Genshin Impact", "Honkai: Star Rail", "Fate/Grand Order"], "axis": "combat.party", "pole": "party" },
+    { "id": "version_updates", "text": "Versions on a fixed schedule bring new story chapters, events and characters.", "exemplars": ["Genshin Impact", "Honkai: Star Rail"], "axis": "live.model", "pole": "live" }
+  ]
+}

@@ -90,5 +90,10 @@
   them, and show the scope verdict and prototype plan when the brief is ready.
 - Demo: keyboard play (1 to 4 pick or toggle, Enter continues a checklist, U don't know, S skip, Z undo), with a key
   hint that hides on touch screens.
+- Genre conventions (#32): `src/data/conventions.json` holds 509 conventions, 4 to 6 per archetype for all 85, each
+  with the games that set the expectation and, for 308 of them, the axis and pole it corresponds to. The brief's genre
+  section lists them for the closest archetype (and the second when it holds 20% or more), marked kept, broken
+  (only when the user decided otherwise or ruled the module out) or undecided. Data validation checks coverage, ids,
+  axes and poles.
 - The brief collapses whitespace and line breaks in the title and pitch, so a blank or multi-line title no longer breaks
   the Markdown heading; a blank pitch leaves out the "Original pitch" sentence.

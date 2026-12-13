@@ -122,6 +122,19 @@ export const TensionSchema = z
   .strict();
 export type Tension = z.infer<typeof TensionSchema>;
 
+/** What players of an archetype expect. axis and pole link it to an ontology position when one exists. */
+export const ConventionSchema = z
+  .object({
+    id: z.string().regex(/^[a-z0-9_]+$/),
+    text: z.string().min(1).max(160),
+    exemplars: z.array(z.string().min(1)).min(1).max(4),
+    axis: z.string().optional(),
+    pole: z.string().optional(),
+  })
+  .strict();
+export type Convention = z.infer<typeof ConventionSchema>;
+export const ConventionsSchema = z.record(z.string(), z.array(ConventionSchema));
+
 export const ERAS = ['pre2000', '2000s', '2010s', '2020s'] as const;
 export const ComparisonOptionSchema = z
   .object({

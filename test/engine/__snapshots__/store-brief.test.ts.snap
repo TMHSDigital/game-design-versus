@@ -36,6 +36,66 @@ exports[`brief > matches the snapshot for a fixed scripted session 1`] = `
       },
     ],
   },
+  "conventions": [
+    {
+      "archetype": "physics_brawler",
+      "items": [
+        {
+          "axis": "ctl.physicality",
+          "exemplars": [
+            "Gang Beasts",
+            "Half Sword",
+            "Exanima",
+          ],
+          "status": "open",
+          "text": "Characters are wobbly physics bodies, so clumsy, unpredictable movement is part of the comedy or the challenge.",
+        },
+        {
+          "axis": "combat.sim",
+          "exemplars": [
+            "Half Sword",
+            "Exanima",
+          ],
+          "status": "kept",
+          "text": "Damage comes from contact speed, mass and where a blow lands, not from a fixed number per attack.",
+        },
+        {
+          "axis": "fight.win",
+          "exemplars": [
+            "Gang Beasts",
+            "Party Animals",
+          ],
+          "status": "open",
+          "text": "Grabbing opponents with each hand and hurling them off the stage or into hazards is a core way to win.",
+        },
+        {
+          "axis": "combat.input",
+          "exemplars": [
+            "Half Sword",
+          ],
+          "status": "open",
+          "text": "Mouse movement steers the weapon or arms directly, so landing a good swing is a physical skill.",
+        },
+        {
+          "exemplars": [
+            "Gang Beasts",
+            "Party Animals",
+          ],
+          "status": "check",
+          "text": "Controls are a handful of buttons; the difficulty is steering an unruly body, not memorizing combos.",
+        },
+        {
+          "exemplars": [
+            "Gang Beasts",
+            "Party Animals",
+          ],
+          "status": "check",
+          "text": "Short multiplayer rounds where friends laugh at the chaos matter more than tight competitive balance.",
+        },
+      ],
+      "label": "Physics brawler",
+    },
+  ],
   "coreLoop": {
     "beats": [
       "Act: the player plays.",

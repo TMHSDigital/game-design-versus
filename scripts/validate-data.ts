@@ -14,6 +14,7 @@ errors.push(
   ...findForbiddenChars(raw.ontology, 'axes.json'),
   ...findForbiddenChars(raw.archetypes, 'archetypes.json'),
   ...findForbiddenChars(raw.tensions, 'tensions.json'),
+  ...findForbiddenChars(raw.conventions, 'conventions.json'),
   ...Object.entries(raw.comparisonFiles).flatMap(([f, v]) => findForbiddenChars(v, `comparisons/${f}.json`)),
 );
 if (errors.length) {

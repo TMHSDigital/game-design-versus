@@ -1,15 +1,18 @@
 import axesJson from '../data/axes.json';
 import archetypesJson from '../data/archetypes.json';
 import tensionsJson from '../data/tensions.json';
+import conventionsJson from '../data/conventions.json';
 import { COMPARISON_FILES } from '../data/comparisons/index';
 import {
   ArchetypeSchema,
   ComparisonSchema,
+  ConventionsSchema,
   OntologySchema,
   TensionSchema,
   type Archetype,
   type Axis,
   type Comparison,
+  type Convention,
   type ModuleDef,
   type Ontology,
   type Tension,
@@ -24,6 +27,8 @@ export type Knowledge = {
   moduleById: Map<string, ModuleDef>;
   archetypes: Archetype[];
   tensions: Tension[];
+  /** Genre conventions per archetype id. */
+  conventions: Map<string, Convention[]>;
   /** Every comparison in the library, verified or not. */
   allComparisons: Comparison[];
   /** Comparisons the server may serve (verified, or all when GDV_ALLOW_UNVERIFIED=1). */
@@ -40,17 +45,19 @@ export type RawData = {
   ontology: unknown;
   archetypes: unknown;
   tensions: unknown;
+  conventions: unknown;
   comparisonFiles: Record<string, unknown>;
 };
 
 export function rawData(): RawData {
-  return { ontology: axesJson, archetypes: archetypesJson, tensions: tensionsJson, comparisonFiles: COMPARISON_FILES };
+  return { ontology: axesJson, archetypes: archetypesJson, tensions: tensionsJson, conventions: conventionsJson, comparisonFiles: COMPARISON_FILES };
 }
 
 export function buildKnowledge(raw: RawData, opts: { allowUnverified?: boolean } = {}): Knowledge {
   const ontology = OntologySchema.parse(raw.ontology);
   const archetypes = z.array(ArchetypeSchema).parse(raw.archetypes);
   const tensions = z.array(TensionSchema).parse(raw.tensions);
+  const conventions = new Map(Object.entries(ConventionsSchema.parse(raw.conventions ?? {})));
   const allComparisons: Comparison[] = [];
   const fileOf = new Map<string, string>();
   const loadErrors: string[] = [];
@@ -86,6 +93,7 @@ export function buildKnowledge(raw: RawData, opts: { allowUnverified?: boolean }
     moduleById: new Map(ontology.modules.map((m) => [m.id, m])),
     archetypes,
     tensions,
+    conventions,
     allComparisons,
     comparisons,
     comparisonsByAxis,

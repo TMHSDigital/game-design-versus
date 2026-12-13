@@ -90,6 +90,22 @@ export function validateKnowledge(k: Knowledge, raw: RawData): string[] {
     }
   }
 
+  for (const [archId, list] of k.conventions) {
+    if (!k.archetypes.some((a) => a.id === archId)) errs.push(`conventions: unknown archetype ${archId}`);
+    for (const d of dupes(list.map((c) => c.id))) errs.push(`conventions ${archId}: duplicate id ${d}`);
+    for (const c of list) {
+      if ((c.axis === undefined) !== (c.pole === undefined)) errs.push(`conventions ${archId}.${c.id}: axis and pole go together`);
+      if (!c.axis) continue;
+      const a = k.axisById.get(c.axis);
+      if (!a) errs.push(`conventions ${archId}.${c.id}: unknown axis ${c.axis}`);
+      else if (!a.poles.some((p) => p.id === c.pole)) errs.push(`conventions ${archId}.${c.id}: ${c.axis} has no pole ${c.pole}`);
+    }
+  }
+  for (const a of k.archetypes) {
+    const n = k.conventions.get(a.id)?.length ?? 0;
+    if (n < 4 || n > 6) errs.push(`conventions: archetype ${a.id} has ${n} conventions (4 to 6 expected)`);
+  }
+
   const validGenres = new Set(k.axisById.get('genre.family')?.poles.map((p) => p.id) ?? []);
   const validPlatforms = new Set(k.axisById.get('frame.platform')?.poles.map((p) => p.id) ?? []);
   for (const c of k.allComparisons) {

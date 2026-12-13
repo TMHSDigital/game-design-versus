@@ -4,6 +4,8 @@ import { rankAffinity } from './affinity';
 import { claritySummary, countedAxes, topArchetypes, type AxisState, type CustomAxisState, type SessionState } from './session';
 import { gameKey } from './coverage';
 
+/** kept: the design matches; broken: the user decided otherwise; open: linked but undecided; check: no linked axis. */
+export type ConventionStatus = 'kept' | 'broken' | 'open' | 'check';
 export type BriefSystemItem = { axis: string; label: string; position: string; lean?: number; status: string; clarity: number; reference?: string; notes?: string[] };
 export type Brief = {
   title: string;
@@ -12,6 +14,8 @@ export type Brief = {
   frame: Record<string, string>;
   experience: { aesthetics: string[]; motivations: string[]; tone: string; pace: string; challenge: string };
   genre: { families: string[]; forms: string[]; tags: string[]; archetypes: { label: string; p: number }[] };
+  /** What players of the closest archetypes expect, and whether the design keeps or breaks each expectation. */
+  conventions: { archetype: string; label: string; items: { text: string; exemplars: string[]; status: ConventionStatus; axis?: string }[] }[];
   /** implication: what the pillar commits the build to, and what it rules out. */
   pillars: { title: string; description: string; implication?: string }[];
   /** beats: act, reward and invest steps of the loop, in the order a player meets them. */
@@ -283,6 +287,7 @@ export function buildBrief(k: Knowledge, state: SessionState): Brief {
       challenge: axisValue(state, 'exp.challenge'),
     },
     genre: { families, forms, tags, archetypes: arch.map((a) => ({ label: a.label, p: round(a.p) })) },
+    conventions: conventionsFor(k, state, arch),
     pillars: pillars.slice(0, 5),
     coreLoop: coreLoop(state, verbs),
     systems,
@@ -297,6 +302,37 @@ export function buildBrief(k: Knowledge, state: SessionState): Brief {
     decisionLog: state.log.map((l) => ({ at: l.at, kind: l.kind, axis: l.axis, answer: l.answer, note: l.note, ...(l.revised ? { revised: true } : {}) })),
     clarity: { overall: round(sum.overall), questionCount: sum.questionCount, stopRecommended: sum.stop.recommended },
   };
+}
+
+/** Conventions of the top archetype, and of the second when it holds at least 20%. */
+function conventionsFor(k: Knowledge, state: SessionState, arch: { id: string; label: string; p: number }[]): Brief['conventions'] {
+  const picked = arch.filter((a, i) => i === 0 || (i === 1 && a.p >= 0.2));
+  return picked
+    .map((a) => ({
+      archetype: a.id, label: a.label,
+      items: (k.conventions.get(a.id) ?? []).map((c) => ({
+        text: c.text, exemplars: c.exemplars, status: c.axis && c.pole ? conventionStatus(state, c.axis, c.pole) : ('check' as const),
+        ...(c.axis ? { axis: c.axis } : {}),
+      })),
+    }))
+    .filter((x) => x.items.length > 0);
+}
+
+/** Kept when the position matches (decided, or confidently inferred); broken only when the user decided otherwise. */
+export function conventionStatus(state: SessionState, axisId: string, pole: string): ConventionStatus {
+  const s = state.axes.get(axisId);
+  if (!s) return 'open';
+  if (s.status === 'na' || s.applicable === false) return 'broken';
+  const confident = s.status === 'decided' || (s.status === 'open' && s.applicable === true && s.clarity >= 0.7);
+  if (!confident) return 'open';
+  if (isBinary(s.axis)) {
+    const idx = s.axis.poles.findIndex((p) => p.id === pole);
+    if (s.lean === 'center' || s.lean === undefined) return 'open';
+    const match = (s.lean === 'A' && idx === 0) || (s.lean === 'B' && idx === 1);
+    return match ? 'kept' : s.status === 'decided' ? 'broken' : 'open';
+  }
+  const has = (s.selected ?? []).includes(pole);
+  return has ? 'kept' : s.status === 'decided' ? 'broken' : 'open';
 }
 
 function round(x: number): number {
@@ -494,6 +530,14 @@ export function renderBriefMarkdown(b: Brief): string {
   L.push('## 3. Genre', '');
   L.push(`- Families: ${b.genre.families.join(', ') || 'Undecided'}`, `- Forms: ${b.genre.forms.join(', ') || 'None'}`, `- Tags: ${b.genre.tags.join(', ') || 'None'}`);
   L.push(`- Closest archetypes: ${b.genre.archetypes.map((a) => `${a.label} (${Math.round(a.p * 100)}%)`).join(', ')}`, '');
+  const MARK: Record<ConventionStatus, string> = { broken: 'Breaks it', kept: 'Keeps it', open: 'Undecided', check: 'Check' };
+  for (const c of b.conventions) {
+    L.push(`**What players of ${c.label.toLowerCase()} games expect**`, '');
+    const order: ConventionStatus[] = ['broken', 'open', 'check', 'kept'];
+    for (const st of order) for (const i of c.items.filter((x) => x.status === st)) L.push(`- ${MARK[st]}: ${i.text} (${i.exemplars.join(', ')})`);
+    if (c.items.some((x) => x.status === 'broken')) L.push('', 'Breaking a genre expectation can be the point; say why in the GDD so players are told early.');
+    L.push('');
+  }
   L.push('## 4. Design pillars', '', ...b.pillars.map((p, i) => `${i + 1}. **${p.title}**${p.description ? `. ${p.description}` : ''}${p.implication ? ` ${p.implication}` : ''}`), '');
   L.push('## 5. Core loop', '', `- ${b.coreLoop.moment}`, `- ${b.coreLoop.session}`, `- ${b.coreLoop.longTerm}`, '', '**Loop beats**', '', ...b.coreLoop.beats.map((x, i) => `${i + 1}. ${x}`), '');
   L.push('## 6. Systems spec', '');

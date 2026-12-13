@@ -38,6 +38,15 @@ Overall clarity 0.79 after 33 questions.
 - Tags: Action, Fighting, Over-shoulder third person, 3D, Local versus
 - Closest archetypes: Physics brawler (100%), Fighting game (0%), Tactical shooter (0%)
 
+**What players of physics brawler games expect**
+
+- Undecided: Grabbing opponents with each hand and hurling them off the stage or into hazards is a core way to win. (Gang Beasts, Party Animals)
+- Check: Controls are a handful of buttons; the difficulty is steering an unruly body, not memorizing combos. (Gang Beasts, Party Animals)
+- Check: Short multiplayer rounds where friends laugh at the chaos matter more than tight competitive balance. (Gang Beasts, Party Animals)
+- Keeps it: Characters are wobbly physics bodies, so clumsy, unpredictable movement is part of the comedy or the challenge. (Gang Beasts, Half Sword, Exanima)
+- Keeps it: Damage comes from contact speed, mass and where a blow lands, not from a fixed number per attack. (Half Sword, Exanima)
+- Keeps it: Mouse movement steers the weapon or arms directly, so landing a good swing is a physical skill. (Half Sword)
+
 ## 4. Design pillars
 
 1. **Camera view: Over-shoulder third person**. Like Resident Evil 4 (2005) (An over-the-shoulder camera follows Leon; aiming zooms in further and he cannot move while aiming.), not Resident Evil or Half-Life: Alyx. Build for: camera behind and beside the character.

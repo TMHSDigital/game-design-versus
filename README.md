@@ -146,6 +146,8 @@ pillars, core loop, systems spec, comparable titles, USPs and non-goals, scope, 
 plan, next steps and a decision log. It states only what you decided or what the evidence strongly implies, and lists
 the rest as open questions.
 
+- The genre section lists what players of the closest archetype expect (509 conventions across all 85 archetypes,
+  each with the games that set it) and marks each one kept, broken or undecided from your answers, broken first.
 - Each pillar says what it commits the build to and what it rules out.
 - The core loop adds its beats: act, reward, invest, return.
 - Each comparable title says why it is there: games you picked, or exemplars of the closest archetype.
