@@ -1,6 +1,6 @@
 import { ENGINE, isDeterministic } from './config';
 import type { Knowledge } from './data';
-import { gateIndex } from './gating';
+import { exprFlags, gateIndex } from './gating';
 import { BLEND_POLE, isBinary, type Axis, type Comparison, type Flag } from './ontology';
 import { binaryEntropy, entropy, likForAnswer, normalize, type PoleDist } from './posterior';
 import { evidenceLikelihood, type Evidence } from './archetypes';
@@ -125,6 +125,18 @@ function gateIdx(k: Knowledge) {
   return gateIdxCache.idx;
 }
 
+/** Axes that set a still-unknown flag this axis's applicability depends on. */
+function undecidedBy(k: Knowledge, state: SessionState, s: AxisState): string[] {
+  const m = k.moduleById.get(s.axis.module);
+  const fs = new Set<Flag>();
+  if (m?.appliesWhen) exprFlags(m.appliesWhen, fs);
+  if (s.axis.appliesWhen) exprFlags(s.axis.appliesWhen, fs);
+  const { setsFlags } = gateIdx(k);
+  const out: string[] = [];
+  for (const [id, flags] of setsFlags) if (flags.some((f) => fs.has(f as Flag) && state.flags[f as Flag] === undefined)) out.push(id);
+  return out;
+}
+
 function gateBonus(k: Knowledge, state: SessionState, s: AxisState): number {
   if (!isGateLike(s)) return 0;
   const { setsFlags, controlled } = gateIdx(k);
@@ -183,6 +195,7 @@ export function candidates(k: Knowledge, state: SessionState): Candidate[] {
   const out: Candidate[] = [];
   const post = state.archetypePost;
   const anyPriority = [...state.axes.values()].some((s) => isPriority(state, s) && isAskable(state, s));
+  const askable = new Set([...state.axes.values()].filter((s) => isAskable(state, s)).map((s) => s.axis.id));
   for (const s of state.axes.values()) {
     if (!isAskable(state, s)) continue;
     const a = s.axis;
@@ -190,6 +203,9 @@ export function candidates(k: Knowledge, state: SessionState): Candidate[] {
     // While frame or gate questions are open, other axes may only fill a round when they surely apply (a gate answer
     // cannot rule them out), so no question turns out to be irrelevant. Frame and gates still come first (phaseOf).
     if (anyPriority && !priority && s.applicable !== true) continue;
+    // A gate whose module may not apply waits while a question that decides it can still be asked: "is there combat?"
+    // before "melee or ranged?", "do you control an avatar?" before "do vehicles matter?".
+    if (priority && s.applicable === undefined && undecidedBy(k, state, s).some((id) => id !== a.id && askable.has(id))) continue;
     const imp = a.importance * s.importanceMult;
     const bonus = gateBonus(k, state, s);
     if (isBinary(a)) {
@@ -242,8 +258,10 @@ export function candidates(k: Knowledge, state: SessionState): Candidate[] {
     out.push({ axis: s, options: poleOptions(a, shown), format: 'poles', page: s.pagesSeen + 1, pages, priority, score });
   }
   const checklist = systemsChecklist(state, out);
-  if (checklist) out.push(checklist);
-  return out;
+  if (!checklist) return out;
+  // While a checklist can settle presence gates four at a time, they are not also asked one by one. A gate the user
+  // skipped in a checklist is on cooldown, so it is not in this list; it comes back alone once fewer than 2 are open.
+  return [...out.filter((c) => !(isPresenceGate(c.axis.axis) && c.covers === undefined)), checklist];
 }
 
 /**
@@ -253,13 +271,11 @@ export function candidates(k: Knowledge, state: SessionState): Candidate[] {
 function systemsChecklist(state: SessionState, out: Candidate[]): Candidate | undefined {
   const best = new Map<string, number>();
   for (const c of out) if (isPresenceGate(c.axis.axis)) best.set(c.axis.axis.id, Math.max(best.get(c.axis.axis.id) ?? -Infinity, c.score));
+  const byScore = (x: AxisState, y: AxisState) => (best.get(y.axis.id) ?? 0) - (best.get(x.axis.id) ?? 0) || x.axis.id.localeCompare(y.axis.id);
   const open = [...state.axes.values()].filter((s) => best.has(s.axis.id) && s.applicable !== false);
   // Gates whose module surely applies come first; one whose module may not apply (vehicles before the avatar
-  // question) fills the checklist only when fewer than 2 sure gates are open.
-  const sure = open.filter((s) => s.applicable === true);
-  const gates = (sure.length >= 2 ? sure : open)
-    .sort((x, y) => (best.get(y.axis.id) ?? 0) - (best.get(x.axis.id) ?? 0) || x.axis.id.localeCompare(y.axis.id))
-    .slice(0, 4);
+  // question) only tops the checklist up to 4, since an extra checkbox costs less than another round.
+  const gates = [...open.filter((s) => s.applicable === true).sort(byScore), ...open.filter((s) => s.applicable !== true).sort(byScore)].slice(0, 4);
   if (gates.length < 2) return undefined;
   const options: QuestionOption[] = gates.map((s, i) => ({
     key: KEYS[i] as OptionKey, pole: s.axis.id, label: s.axis.header,
@@ -316,10 +332,13 @@ export function nextQuestions(k: Knowledge, state: SessionState, opts: NextOptio
     const fresh = pool.filter((c) => !usedModules.has(c.axis.axis.module));
     const from = fresh.length ? fresh : pool;
     if (!from.length) break;
-    // Only one candidate per axis competes for the top-K pool.
+    // Only one candidate per axis competes for the top-K pool, and only from the best phase present: a lone frame or
+    // gate question must not lose a random draw to detail questions round after round.
     const seen = new Set<string>();
     const top: Candidate[] = [];
+    const best = phaseOf(from[0] as Candidate);
     for (const c of from) {
+      if (phaseOf(c) !== best) break;
       if (seen.has(c.axis.axis.id)) continue;
       seen.add(c.axis.axis.id);
       top.push(c);

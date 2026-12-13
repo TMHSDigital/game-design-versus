@@ -36,3 +36,12 @@ Each step lands on main with `npm run check` green and the bundle rebuilt.
 - Ideal users: 48 of 48 archetypes converge (22 to 35 questions, own archetype first) after two fixes.
 - Hybrids, seeds 1 to 40: module mix median 40, core settled 38/40 at median 36; axis mix median 48, core settled
   34/40 at median 40. Phase split roughly 18 to 19 frame and gate questions, 12 to 16 core, 10 detail.
+
+## Step 2 result
+
+- 183 axes in 30 modules, 85 archetypes, 72 tensions. New modules: collection, relationships, creation.
+- All 85 archetypes converge for an ideal user (own archetype in the top 3 within 36 questions, nothing irrelevant).
+- Hybrids, seeds 1 to 40: module mix median 44, max 48, core settled 40/40; axis mix median 44, max 48, core settled
+  39/40. Frame and gate questions about 16 to 17. Selection fixes that paid for the growth: phase-aware top-3 draw,
+  presence gates only through the checklist while it applies, and gates wait for the questions that decide them.
+- 36 bipolar axes are below 4 comparisons (the new ones have none yet): step 3.

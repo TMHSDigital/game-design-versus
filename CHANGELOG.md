@@ -63,5 +63,16 @@
 - The systems checklist fills with gates whose module surely applies first; a gate whose module may not apply
   (vehicles before the user said whether there is an avatar) joins only when fewer than 2 sure gates are open.
 - Fixed: multi-select information gain could go a hair below zero near certain inclusion.
+- Ontology: 183 axes in 30 modules (was 154 in 27). New gated modules Collection (catching, taming and recruiting),
+  Relationships (affinity, romance, social time) and Player creation (editors, sharing, creator rewards), each behind
+  a presence gate in the systems checklist, and new axes for racing, sports, rhythm, fighting, card, party, horror,
+  puzzle and strategy games. 85 archetypes (was 48), among them creature collector, life sim, social RPG, looter
+  shooter, tactical shooter, character action, auto battler, tower defense, sports management, detective, co-op and
+  asymmetric horror, traditional roguelike, wargame and gacha RPG. 72 tension rules (was 35).
+- Selection: the top-3 random pick draws only from the best phase, so a lone frame or gate question no longer loses
+  to detail questions round after round (one simulated user hit the 60-question cap this way). While the systems
+  checklist can settle presence gates, they are not also asked one by one. A gate whose module may not apply waits
+  while a question that decides it can still be asked. With the larger ontology, simulated hybrid users settle the
+  core more often (79 of 80, was 72) with fewer frame and gate questions (16 to 17, was 18 to 19), and none goes past 48.
 - The brief collapses whitespace and line breaks in the title and pitch, so a blank or multi-line title no longer breaks
   the Markdown heading; a blank pitch leaves out the "Original pitch" sentence.

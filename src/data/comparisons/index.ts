@@ -1,8 +1,10 @@
 // Static index so esbuild can bundle every comparison file. validate-data checks this list matches the directory.
 import camera_controls from './camera_controls.json';
 import card from './card.json';
+import collection from './collection.json';
 import combat from './combat.json';
 import crafting_building_survival from './crafting_building_survival.json';
+import creation from './creation.json';
 import economy from './economy.json';
 import experience from './experience.json';
 import failure_difficulty from './failure_difficulty.json';
@@ -22,6 +24,7 @@ import presentation from './presentation.json';
 import progression from './progression.json';
 import puzzle from './puzzle.json';
 import racing from './racing.json';
+import relationships from './relationships.json';
 import rhythm from './rhythm.json';
 import sports from './sports.json';
 import strategy from './strategy.json';
@@ -30,8 +33,10 @@ import world from './world.json';
 export const COMPARISON_FILES: Record<string, unknown> = {
   camera_controls,
   card,
+  collection,
   combat,
   crafting_building_survival,
+  creation,
   economy,
   experience,
   failure_difficulty,
@@ -51,6 +56,7 @@ export const COMPARISON_FILES: Record<string, unknown> = {
   progression,
   puzzle,
   racing,
+  relationships,
   rhythm,
   sports,
   strategy,

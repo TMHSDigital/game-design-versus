@@ -81,6 +81,27 @@
       ]
     },
     {
+      "id": "collection",
+      "label": "Collection",
+      "gates": [
+        "collect.presence"
+      ]
+    },
+    {
+      "id": "relationships",
+      "label": "Relationships",
+      "gates": [
+        "social.presence"
+      ]
+    },
+    {
+      "id": "creation",
+      "label": "Player creation",
+      "gates": [
+        "ugc.presence"
+      ]
+    },
+    {
       "id": "failure_difficulty",
       "label": "Failure and difficulty"
     },
@@ -3907,6 +3928,405 @@
       "header": "Endings"
     },
     {
+      "id": "collect.presence",
+      "module": "collection",
+      "label": "Collecting",
+      "kind": "gate",
+      "poles": [
+        {
+          "id": "none",
+          "label": "No collecting",
+          "summary": "Nothing to catch, tame or recruit"
+        },
+        {
+          "id": "core",
+          "label": "Collecting matters",
+          "summary": "You catch, tame or recruit creatures or characters"
+        }
+      ],
+      "sets": [
+        {
+          "flag": "has_collection",
+          "when": {
+            "not": {
+              "axis": "collect.presence",
+              "lean": "A"
+            }
+          }
+        }
+      ],
+      "importance": 3,
+      "tier": 1,
+      "questionTemplate": "Collecting: {a} or {b}?",
+      "header": "Collecting"
+    },
+    {
+      "id": "collect.use",
+      "module": "collection",
+      "label": "Creature use",
+      "kind": "bipolar",
+      "poles": [
+        {
+          "id": "battle",
+          "label": "They fight for you",
+          "summary": "Collected creatures are your combat team"
+        },
+        {
+          "id": "utility",
+          "label": "They work for you",
+          "summary": "Collected creatures gather, craft, carry or build"
+        }
+      ],
+      "appliesWhen": {
+        "flag": "has_collection"
+      },
+      "importance": 3,
+      "tier": 2,
+      "questionTemplate": "Creature use: {a} or {b}?",
+      "header": "Creature use"
+    },
+    {
+      "id": "collect.acquire",
+      "module": "collection",
+      "label": "Acquiring",
+      "kind": "bipolar",
+      "poles": [
+        {
+          "id": "earned",
+          "label": "Earned in play",
+          "summary": "Catch, defeat or befriend each one"
+        },
+        {
+          "id": "chance",
+          "label": "Chance and breeding",
+          "summary": "Random pulls, eggs or breeding decide what you get"
+        }
+      ],
+      "appliesWhen": {
+        "flag": "has_collection"
+      },
+      "importance": 2,
+      "tier": 2,
+      "questionTemplate": "Acquiring: {a} or {b}?",
+      "header": "Acquire"
+    },
+    {
+      "id": "collect.roster",
+      "module": "collection",
+      "label": "Roster size",
+      "kind": "bipolar",
+      "poles": [
+        {
+          "id": "few",
+          "label": "A few, deep",
+          "summary": "A small roster you know one by one"
+        },
+        {
+          "id": "many",
+          "label": "Catch them all",
+          "summary": "Hundreds to find, with completion as a goal"
+        }
+      ],
+      "appliesWhen": {
+        "flag": "has_collection"
+      },
+      "importance": 2,
+      "tier": 2,
+      "questionTemplate": "Roster size: {a} or {b}?",
+      "header": "Roster"
+    },
+    {
+      "id": "collect.bond",
+      "module": "collection",
+      "label": "Bond",
+      "kind": "bipolar",
+      "poles": [
+        {
+          "id": "tools",
+          "label": "Interchangeable",
+          "summary": "Swap them freely like equipment"
+        },
+        {
+          "id": "individuals",
+          "label": "Individuals",
+          "summary": "Each has a name, history and loyalty"
+        }
+      ],
+      "appliesWhen": {
+        "flag": "has_collection"
+      },
+      "importance": 2,
+      "tier": 2,
+      "questionTemplate": "Bond: {a} or {b}?",
+      "header": "Bond"
+    },
+    {
+      "id": "social.presence",
+      "module": "relationships",
+      "label": "Relationships",
+      "kind": "gate",
+      "poles": [
+        {
+          "id": "none",
+          "label": "No relationships",
+          "summary": "Characters do not track how they feel about you"
+        },
+        {
+          "id": "core",
+          "label": "Relationships matter",
+          "summary": "Friendship, romance or rivalry with characters is a system"
+        }
+      ],
+      "sets": [
+        {
+          "flag": "has_relationships",
+          "when": {
+            "not": {
+              "axis": "social.presence",
+              "lean": "A"
+            }
+          }
+        }
+      ],
+      "importance": 3,
+      "tier": 1,
+      "questionTemplate": "Relationships: {a} or {b}?",
+      "header": "Relations"
+    },
+    {
+      "id": "social.model",
+      "module": "relationships",
+      "label": "Relationship model",
+      "kind": "bipolar",
+      "poles": [
+        {
+          "id": "meters",
+          "label": "Affinity meters",
+          "summary": "Gifts and actions raise a score with each character"
+        },
+        {
+          "id": "arcs",
+          "label": "Written arcs",
+          "summary": "Authored scenes and choices move each relationship"
+        }
+      ],
+      "appliesWhen": {
+        "flag": "has_relationships"
+      },
+      "importance": 3,
+      "tier": 2,
+      "questionTemplate": "Relationship model: {a} or {b}?",
+      "header": "Model"
+    },
+    {
+      "id": "social.romance",
+      "module": "relationships",
+      "label": "Romance",
+      "kind": "bipolar",
+      "poles": [
+        {
+          "id": "none",
+          "label": "No romance",
+          "summary": "Friendship and rivalry only"
+        },
+        {
+          "id": "romance",
+          "label": "Romance",
+          "summary": "Characters can be dated or married"
+        }
+      ],
+      "appliesWhen": {
+        "flag": "has_relationships"
+      },
+      "importance": 2,
+      "tier": 2,
+      "questionTemplate": "Romance: {a} or {b}?",
+      "header": "Romance"
+    },
+    {
+      "id": "social.payoff",
+      "module": "relationships",
+      "label": "Relationship payoff",
+      "kind": "bipolar",
+      "poles": [
+        {
+          "id": "story",
+          "label": "Story payoff",
+          "summary": "Relationships unlock scenes and endings"
+        },
+        {
+          "id": "mechanical",
+          "label": "Mechanical payoff",
+          "summary": "Relationships unlock skills, bonuses or combat links"
+        }
+      ],
+      "appliesWhen": {
+        "flag": "has_relationships"
+      },
+      "importance": 2,
+      "tier": 2,
+      "questionTemplate": "Relationship payoff: {a} or {b}?",
+      "header": "Payoff"
+    },
+    {
+      "id": "social.time",
+      "module": "relationships",
+      "label": "Time with others",
+      "kind": "bipolar",
+      "poles": [
+        {
+          "id": "free",
+          "label": "Any time",
+          "summary": "Spend time with anyone whenever you like"
+        },
+        {
+          "id": "scarce",
+          "label": "Scarce time",
+          "summary": "A calendar forces choices about who to see"
+        }
+      ],
+      "appliesWhen": {
+        "flag": "has_relationships"
+      },
+      "importance": 2,
+      "tier": 2,
+      "questionTemplate": "Time with others: {a} or {b}?",
+      "header": "Social time"
+    },
+    {
+      "id": "ugc.presence",
+      "module": "creation",
+      "label": "Player creation",
+      "kind": "gate",
+      "poles": [
+        {
+          "id": "none",
+          "label": "No player creation",
+          "summary": "Players play what you made"
+        },
+        {
+          "id": "core",
+          "label": "Players create",
+          "summary": "Players build levels, modes or items others can play"
+        }
+      ],
+      "sets": [
+        {
+          "flag": "has_ugc",
+          "when": {
+            "not": {
+              "axis": "ugc.presence",
+              "lean": "A"
+            }
+          }
+        }
+      ],
+      "importance": 3,
+      "tier": 1,
+      "questionTemplate": "Player creation: {a} or {b}?",
+      "header": "Creation"
+    },
+    {
+      "id": "ugc.tools",
+      "module": "creation",
+      "label": "Creation tools",
+      "kind": "bipolar",
+      "poles": [
+        {
+          "id": "kit",
+          "label": "Simple kit",
+          "summary": "Snap together pieces anyone can use"
+        },
+        {
+          "id": "editor",
+          "label": "Full editor",
+          "summary": "Scripting and logic for dedicated creators"
+        }
+      ],
+      "appliesWhen": {
+        "flag": "has_ugc"
+      },
+      "importance": 3,
+      "tier": 2,
+      "questionTemplate": "Creation tools: {a} or {b}?",
+      "header": "Tools"
+    },
+    {
+      "id": "ugc.role",
+      "module": "creation",
+      "label": "Role of creation",
+      "kind": "bipolar",
+      "poles": [
+        {
+          "id": "side",
+          "label": "Side mode",
+          "summary": "Creation sits beside a full authored game"
+        },
+        {
+          "id": "platform",
+          "label": "The platform",
+          "summary": "Most play time is in player-made content"
+        }
+      ],
+      "appliesWhen": {
+        "flag": "has_ugc"
+      },
+      "importance": 2,
+      "tier": 2,
+      "questionTemplate": "Role of creation: {a} or {b}?",
+      "header": "UGC role"
+    },
+    {
+      "id": "ugc.sharing",
+      "module": "creation",
+      "label": "Sharing",
+      "kind": "bipolar",
+      "poles": [
+        {
+          "id": "friends",
+          "label": "Friends and files",
+          "summary": "Share codes or files with people you know"
+        },
+        {
+          "id": "public",
+          "label": "Public and curated",
+          "summary": "Browse, rate and feature creations in game"
+        }
+      ],
+      "appliesWhen": {
+        "flag": "has_ugc"
+      },
+      "importance": 2,
+      "tier": 2,
+      "questionTemplate": "Sharing: {a} or {b}?",
+      "header": "Sharing"
+    },
+    {
+      "id": "ugc.rewards",
+      "module": "creation",
+      "label": "Creator rewards",
+      "kind": "bipolar",
+      "poles": [
+        {
+          "id": "fame",
+          "label": "For fun and fame",
+          "summary": "Creators earn likes and followers"
+        },
+        {
+          "id": "paid",
+          "label": "Paid creators",
+          "summary": "Creators earn money or premium currency"
+        }
+      ],
+      "appliesWhen": {
+        "flag": "has_ugc"
+      },
+      "importance": 2,
+      "tier": 2,
+      "questionTemplate": "Creator rewards: {a} or {b}?",
+      "header": "Rewards"
+    },
+    {
       "id": "fail.penalty",
       "module": "failure_difficulty",
       "label": "Failure penalty",
@@ -4608,6 +5028,31 @@
       "header": "Diplomacy"
     },
     {
+      "id": "strat.economy",
+      "module": "strategy",
+      "label": "Strategy economy",
+      "kind": "bipolar",
+      "poles": [
+        {
+          "id": "lean",
+          "label": "Lean economy",
+          "summary": "Few resources, the battles are the game"
+        },
+        {
+          "id": "deep",
+          "label": "Deep economy",
+          "summary": "Production chains matter as much as war"
+        }
+      ],
+      "appliesWhen": {
+        "flag": "is_strategy"
+      },
+      "importance": 2,
+      "tier": 2,
+      "questionTemplate": "Strategy economy: {a} or {b}?",
+      "header": "Economy"
+    },
+    {
       "id": "puzzle.teaching",
       "module": "puzzle",
       "label": "Puzzle teaching",
@@ -4658,6 +5103,31 @@
       "header": "Solutions"
     },
     {
+      "id": "puzzle.structure",
+      "module": "puzzle",
+      "label": "Puzzle structure",
+      "kind": "bipolar",
+      "poles": [
+        {
+          "id": "levels",
+          "label": "Discrete levels",
+          "summary": "Solve one, move to the next"
+        },
+        {
+          "id": "world",
+          "label": "Connected world",
+          "summary": "Puzzles hide in a space you explore"
+        }
+      ],
+      "appliesWhen": {
+        "flag": "is_puzzle"
+      },
+      "importance": 2,
+      "tier": 2,
+      "questionTemplate": "Puzzle structure: {a} or {b}?",
+      "header": "Structure"
+    },
+    {
       "id": "race.catchup",
       "module": "racing",
       "label": "Catch-up",
@@ -4681,6 +5151,56 @@
       "tier": 2,
       "questionTemplate": "Catch-up: {a} or {b}?",
       "header": "Catch-up"
+    },
+    {
+      "id": "race.format",
+      "module": "racing",
+      "label": "Race format",
+      "kind": "bipolar",
+      "poles": [
+        {
+          "id": "circuit",
+          "label": "Circuits",
+          "summary": "Laps on closed tracks"
+        },
+        {
+          "id": "open",
+          "label": "Open roads",
+          "summary": "Point to point or an open world to drive"
+        }
+      ],
+      "appliesWhen": {
+        "flag": "is_racing"
+      },
+      "importance": 2,
+      "tier": 2,
+      "questionTemplate": "Race format: {a} or {b}?",
+      "header": "Format"
+    },
+    {
+      "id": "race.tuning",
+      "module": "racing",
+      "label": "Car setup",
+      "kind": "bipolar",
+      "poles": [
+        {
+          "id": "drive",
+          "label": "Pick and drive",
+          "summary": "Cars differ, but setup is not your job"
+        },
+        {
+          "id": "garage",
+          "label": "Garage tuning",
+          "summary": "Upgrades and setup are a game of their own"
+        }
+      ],
+      "appliesWhen": {
+        "flag": "is_racing"
+      },
+      "importance": 2,
+      "tier": 2,
+      "questionTemplate": "Car setup: {a} or {b}?",
+      "header": "Tuning"
     },
     {
       "id": "fight.input",
@@ -4733,6 +5253,56 @@
       "header": "Fight win"
     },
     {
+      "id": "fight.roster",
+      "module": "fighting",
+      "label": "Roster",
+      "kind": "bipolar",
+      "poles": [
+        {
+          "id": "deep",
+          "label": "Few, deep",
+          "summary": "A small cast, each a deep study"
+        },
+        {
+          "id": "wide",
+          "label": "Big roster",
+          "summary": "Dozens of fighters to pick from"
+        }
+      ],
+      "appliesWhen": {
+        "flag": "is_fighting"
+      },
+      "importance": 2,
+      "tier": 2,
+      "questionTemplate": "Roster: {a} or {b}?",
+      "header": "Roster"
+    },
+    {
+      "id": "fight.format",
+      "module": "fighting",
+      "label": "Fight format",
+      "kind": "bipolar",
+      "poles": [
+        {
+          "id": "duel",
+          "label": "One on one",
+          "summary": "One fighter each"
+        },
+        {
+          "id": "team",
+          "label": "Teams and tags",
+          "summary": "Tag teams, assists or several fighters per side"
+        }
+      ],
+      "appliesWhen": {
+        "flag": "is_fighting"
+      },
+      "importance": 2,
+      "tier": 2,
+      "questionTemplate": "Fight format: {a} or {b}?",
+      "header": "Teams"
+    },
+    {
       "id": "sport.realism",
       "module": "sports",
       "label": "Sports realism",
@@ -4756,6 +5326,56 @@
       "tier": 2,
       "questionTemplate": "Sports realism: {a} or {b}?",
       "header": "Sport sim"
+    },
+    {
+      "id": "sport.control",
+      "module": "sports",
+      "label": "Who you control",
+      "kind": "bipolar",
+      "poles": [
+        {
+          "id": "athlete",
+          "label": "One athlete",
+          "summary": "You play a single person or their career"
+        },
+        {
+          "id": "team",
+          "label": "Whole team",
+          "summary": "You switch to whoever matters in the play"
+        }
+      ],
+      "appliesWhen": {
+        "flag": "is_sports"
+      },
+      "importance": 2,
+      "tier": 2,
+      "questionTemplate": "Who you control: {a} or {b}?",
+      "header": "Control"
+    },
+    {
+      "id": "sport.role",
+      "module": "sports",
+      "label": "Sports role",
+      "kind": "bipolar",
+      "poles": [
+        {
+          "id": "play",
+          "label": "Play the matches",
+          "summary": "You are on the field"
+        },
+        {
+          "id": "manage",
+          "label": "Manage the club",
+          "summary": "You pick tactics, transfers and lineups"
+        }
+      ],
+      "appliesWhen": {
+        "flag": "is_sports"
+      },
+      "importance": 2,
+      "tier": 2,
+      "questionTemplate": "Sports role: {a} or {b}?",
+      "header": "Role"
     },
     {
       "id": "horror.agency",
@@ -4808,6 +5428,56 @@
       "header": "Threat"
     },
     {
+      "id": "horror.source",
+      "module": "horror",
+      "label": "Source of fear",
+      "kind": "bipolar",
+      "poles": [
+        {
+          "id": "grounded",
+          "label": "Grounded",
+          "summary": "People, animals or disease"
+        },
+        {
+          "id": "supernatural",
+          "label": "Supernatural",
+          "summary": "Ghosts, monsters and the unknown"
+        }
+      ],
+      "appliesWhen": {
+        "flag": "is_horror"
+      },
+      "importance": 2,
+      "tier": 2,
+      "questionTemplate": "Source of fear: {a} or {b}?",
+      "header": "Source"
+    },
+    {
+      "id": "horror.scares",
+      "module": "horror",
+      "label": "Scare style",
+      "kind": "bipolar",
+      "poles": [
+        {
+          "id": "jump",
+          "label": "Jump scares",
+          "summary": "Sudden shocks and stingers"
+        },
+        {
+          "id": "dread",
+          "label": "Slow dread",
+          "summary": "Atmosphere and anticipation"
+        }
+      ],
+      "appliesWhen": {
+        "flag": "is_horror"
+      },
+      "importance": 2,
+      "tier": 2,
+      "questionTemplate": "Scare style: {a} or {b}?",
+      "header": "Scares"
+    },
+    {
       "id": "card.acquisition",
       "module": "card",
       "label": "Card acquisition",
@@ -4856,6 +5526,31 @@
       "tier": 2,
       "questionTemplate": "Card resolution: {a} or {b}?",
       "header": "Card win"
+    },
+    {
+      "id": "card.resource",
+      "module": "card",
+      "label": "Card resource",
+      "kind": "bipolar",
+      "poles": [
+        {
+          "id": "curve",
+          "label": "Growing resource",
+          "summary": "A budget that grows turn by turn"
+        },
+        {
+          "id": "flat",
+          "label": "Fixed budget",
+          "summary": "The same energy every turn"
+        }
+      ],
+      "appliesWhen": {
+        "flag": "is_card"
+      },
+      "importance": 2,
+      "tier": 2,
+      "questionTemplate": "Card resource: {a} or {b}?",
+      "header": "Resource"
     },
     {
       "id": "idle.offline",
@@ -4958,6 +5653,31 @@
       "header": "Party mode"
     },
     {
+      "id": "party.length",
+      "module": "party",
+      "label": "Party length",
+      "kind": "bipolar",
+      "poles": [
+        {
+          "id": "micro",
+          "label": "Short bursts",
+          "summary": "Rounds of a minute or less"
+        },
+        {
+          "id": "board",
+          "label": "Long arc",
+          "summary": "A board or campaign ties the rounds together"
+        }
+      ],
+      "appliesWhen": {
+        "flag": "is_party"
+      },
+      "importance": 2,
+      "tier": 2,
+      "questionTemplate": "Party length: {a} or {b}?",
+      "header": "Length"
+    },
+    {
       "id": "rhythm.core",
       "module": "rhythm",
       "label": "Rhythm core",
@@ -4981,6 +5701,56 @@
       "tier": 2,
       "questionTemplate": "Rhythm core: {a} or {b}?",
       "header": "Rhythm"
+    },
+    {
+      "id": "rhythm.input",
+      "module": "rhythm",
+      "label": "Rhythm input",
+      "kind": "bipolar",
+      "poles": [
+        {
+          "id": "standard",
+          "label": "Standard controls",
+          "summary": "Buttons, keys or touch"
+        },
+        {
+          "id": "body",
+          "label": "Instrument or motion",
+          "summary": "Plastic instruments, VR or your whole body"
+        }
+      ],
+      "appliesWhen": {
+        "flag": "is_rhythm"
+      },
+      "importance": 2,
+      "tier": 2,
+      "questionTemplate": "Rhythm input: {a} or {b}?",
+      "header": "Input"
+    },
+    {
+      "id": "rhythm.charts",
+      "module": "rhythm",
+      "label": "Charts",
+      "kind": "bipolar",
+      "poles": [
+        {
+          "id": "authored",
+          "label": "Authored charts",
+          "summary": "Hand-made charts for a fixed song list"
+        },
+        {
+          "id": "open",
+          "label": "Any song",
+          "summary": "Generated or player-made charts for any music"
+        }
+      ],
+      "appliesWhen": {
+        "flag": "is_rhythm"
+      },
+      "importance": 2,
+      "tier": 2,
+      "questionTemplate": "Charts: {a} or {b}?",
+      "header": "Charts"
     }
   ]
 }

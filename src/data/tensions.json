@@ -771,5 +771,819 @@
     "severity": "info",
     "message": "Procedural levels and precision platforming conflict: tight jumps need hand-tuned geometry.",
     "probe": "Will generation assemble handmade rooms rather than raw terrain?"
+  },
+  {
+    "id": "huge_roster_small_team",
+    "when": {
+      "all": [
+        {
+          "flag": "has_collection"
+        },
+        {
+          "axis": "collect.roster",
+          "lean": "B"
+        },
+        {
+          "axis": "frame.team",
+          "in": [
+            "solo",
+            "small"
+          ]
+        }
+      ]
+    },
+    "severity": "risk",
+    "message": "Hundreds of collectible creatures means hundreds of designs, animations and balance passes; that is most of the budget for a small team.",
+    "probe": "Could the roster start at 30 to 60 with variants, regional forms or fusions doing the multiplying?"
+  },
+  {
+    "id": "gacha_collection_regulation",
+    "when": {
+      "all": [
+        {
+          "flag": "has_collection"
+        },
+        {
+          "axis": "collect.acquire",
+          "lean": "B"
+        },
+        {
+          "axis": "frame.monetization",
+          "in": [
+            "f2p_gacha"
+          ]
+        }
+      ]
+    },
+    "severity": "risk",
+    "message": "Paid random pulls for characters fall under loot box rules in several countries (odds disclosure, age limits, outright bans).",
+    "probe": "Will pulls be purchasable with real money, and in which markets will you launch?"
+  },
+  {
+    "id": "bonded_creatures_permadeath",
+    "when": {
+      "all": [
+        {
+          "flag": "has_collection"
+        },
+        {
+          "axis": "collect.bond",
+          "lean": "B"
+        },
+        {
+          "axis": "fail.penalty",
+          "in": [
+            "permadeath"
+          ]
+        }
+      ]
+    },
+    "severity": "warn",
+    "message": "Permanent loss of named companions is memorable but makes many players reload or quit after a bad roll.",
+    "probe": "Is losing a companion meant to be a rare story beat or an everyday risk?"
+  },
+  {
+    "id": "creature_workers_no_automation",
+    "when": {
+      "all": [
+        {
+          "flag": "has_collection"
+        },
+        {
+          "axis": "collect.use",
+          "lean": "B"
+        },
+        {
+          "flag": "has_economy"
+        },
+        {
+          "axis": "econ.production",
+          "lean": "A"
+        }
+      ]
+    },
+    "severity": "info",
+    "message": "Creatures that work for you imply automation, but production is manual; players will expect their workers to take over chores.",
+    "probe": "Which chores should creatures take off the player's hands, and which stay hands-on?"
+  },
+  {
+    "id": "romance_all_ages",
+    "when": {
+      "all": [
+        {
+          "flag": "has_relationships"
+        },
+        {
+          "axis": "social.romance",
+          "lean": "B"
+        },
+        {
+          "axis": "frame.rating",
+          "lean": "A"
+        }
+      ]
+    },
+    "severity": "info",
+    "message": "Romance in an all-ages game needs care with content, age of characters and ratings boards.",
+    "probe": "How far do romances go, and are all romanceable characters clearly adults?"
+  },
+  {
+    "id": "deep_arcs_large_cast",
+    "when": {
+      "all": [
+        {
+          "flag": "has_relationships"
+        },
+        {
+          "axis": "social.model",
+          "lean": "B"
+        },
+        {
+          "axis": "frame.team",
+          "in": [
+            "solo",
+            "small"
+          ]
+        }
+      ]
+    },
+    "severity": "risk",
+    "message": "Written relationship arcs cost scenes, dialogue and often voice per character; a large cast multiplies that quickly.",
+    "probe": "How many characters get a full arc, and could the rest use lighter meters or shared events?"
+  },
+  {
+    "id": "scarce_time_short_sessions",
+    "when": {
+      "all": [
+        {
+          "flag": "has_relationships"
+        },
+        {
+          "axis": "social.time",
+          "lean": "B"
+        },
+        {
+          "axis": "frame.session",
+          "lean": "A"
+        }
+      ]
+    },
+    "severity": "warn",
+    "message": "A calendar that forces choices about who to see pays off over long play; in short sessions it can feel like busywork.",
+    "probe": "Does a calendar day fit in one short session, or would looser time suit your sessions better?"
+  },
+  {
+    "id": "mechanical_bonds_multiplayer",
+    "when": {
+      "all": [
+        {
+          "flag": "has_relationships"
+        },
+        {
+          "axis": "social.payoff",
+          "lean": "B"
+        },
+        {
+          "flag": "is_multiplayer"
+        }
+      ]
+    },
+    "severity": "warn",
+    "message": "Relationship bonuses are hard to share in multiplayer: whose bonds count, and can one player's choices block another's?",
+    "probe": "Are relationships per player or shared by the group?"
+  },
+  {
+    "id": "ugc_public_moderation",
+    "when": {
+      "all": [
+        {
+          "flag": "has_ugc"
+        },
+        {
+          "axis": "ugc.sharing",
+          "lean": "B"
+        }
+      ]
+    },
+    "severity": "risk",
+    "message": "Public sharing of player creations needs moderation, reporting and takedown tools from day one, plus a plan for copyrighted and offensive content.",
+    "probe": "Who reviews what players publish, and how quickly can something be taken down?"
+  },
+  {
+    "id": "ugc_paid_creators",
+    "when": {
+      "all": [
+        {
+          "flag": "has_ugc"
+        },
+        {
+          "axis": "ugc.rewards",
+          "lean": "B"
+        }
+      ]
+    },
+    "severity": "risk",
+    "message": "Paying creators brings payments, tax forms, fraud and minors' earnings into scope; it is a business, not a feature.",
+    "probe": "Could creators earn in-game rewards first, with money payouts only once the platform proves itself?"
+  },
+  {
+    "id": "ugc_platform_small_team",
+    "when": {
+      "all": [
+        {
+          "flag": "has_ugc"
+        },
+        {
+          "axis": "ugc.role",
+          "lean": "B"
+        },
+        {
+          "axis": "frame.team",
+          "in": [
+            "solo",
+            "small"
+          ]
+        }
+      ]
+    },
+    "severity": "risk",
+    "message": "A creation platform lives or dies on a creator community, servers and tooling support; most player-made-content games launch as side modes first.",
+    "probe": "Could the first release ship a full game with creation as a side mode?"
+  },
+  {
+    "id": "full_editor_mobile",
+    "when": {
+      "all": [
+        {
+          "flag": "has_ugc"
+        },
+        {
+          "axis": "ugc.tools",
+          "lean": "B"
+        },
+        {
+          "axis": "frame.platform",
+          "in": [
+            "mobile"
+          ]
+        }
+      ]
+    },
+    "severity": "warn",
+    "message": "Scripting and logic editors are hard to use on a touch screen; serious creators will want a PC.",
+    "probe": "Is the full editor a PC tool, with mobile used to play and share?"
+  },
+  {
+    "id": "ugc_young_audience",
+    "when": {
+      "all": [
+        {
+          "flag": "has_ugc"
+        },
+        {
+          "axis": "ugc.sharing",
+          "lean": "B"
+        },
+        {
+          "axis": "frame.rating",
+          "lean": "A"
+        }
+      ]
+    },
+    "severity": "risk",
+    "message": "Public creations and chat in a game for children bring child safety law (COPPA and its equivalents) and strict moderation.",
+    "probe": "Will under-13 players be able to publish, comment or chat?"
+  },
+  {
+    "id": "open_racing_small_team",
+    "when": {
+      "all": [
+        {
+          "flag": "is_racing"
+        },
+        {
+          "axis": "race.format",
+          "lean": "B"
+        },
+        {
+          "axis": "world.size",
+          "lean": "B"
+        },
+        {
+          "axis": "frame.team",
+          "in": [
+            "solo",
+            "small"
+          ]
+        }
+      ]
+    },
+    "severity": "risk",
+    "message": "An open world to drive is huge at driving speed: a few minutes of travel covers what an on-foot game fills in an hour.",
+    "probe": "Could a set of handmade road networks or point-to-point stages replace a seamless world?"
+  },
+  {
+    "id": "garage_tuning_arcade",
+    "when": {
+      "all": [
+        {
+          "flag": "is_racing"
+        },
+        {
+          "axis": "race.tuning",
+          "lean": "B"
+        },
+        {
+          "axis": "veh.handling",
+          "lean": "B"
+        }
+      ]
+    },
+    "severity": "info",
+    "message": "Deep setup tuning matters most when handling is simulated; with arcade handling, players may not feel the difference.",
+    "probe": "Should upgrades be bold and visible (more grip, more boost) rather than fine setup sliders?"
+  },
+  {
+    "id": "licensed_sports_small_team",
+    "when": {
+      "all": [
+        {
+          "flag": "is_sports"
+        },
+        {
+          "axis": "sport.realism",
+          "lean": "A"
+        },
+        {
+          "axis": "frame.team",
+          "in": [
+            "solo",
+            "small"
+          ]
+        }
+      ]
+    },
+    "severity": "risk",
+    "message": "Official leagues, teams and player likenesses are licensed, expensive and often exclusive.",
+    "probe": "Could the game use fictional teams with a strong editor, or one unlicensed sport?"
+  },
+  {
+    "id": "manager_with_twitch_matches",
+    "when": {
+      "all": [
+        {
+          "flag": "is_sports"
+        },
+        {
+          "axis": "sport.role",
+          "lean": "B"
+        },
+        {
+          "axis": "exp.pace",
+          "lean": "B"
+        }
+      ]
+    },
+    "severity": "info",
+    "message": "Management games usually run on considered decisions; an intense pace pulls toward playing the match yourself.",
+    "probe": "Does the player ever take direct control of a match, or only make calls from the bench?"
+  },
+  {
+    "id": "licensed_music_rhythm",
+    "when": {
+      "all": [
+        {
+          "flag": "is_rhythm"
+        },
+        {
+          "axis": "rhythm.charts",
+          "lean": "A"
+        },
+        {
+          "axis": "frame.team",
+          "in": [
+            "solo",
+            "small"
+          ]
+        }
+      ]
+    },
+    "severity": "warn",
+    "message": "Licensed songs are expensive and expire; many rhythm games have lost tracks or been delisted when licenses ran out.",
+    "probe": "Can the soundtrack be original or commissioned, with licensed tracks only as optional extras?"
+  },
+  {
+    "id": "any_song_quality",
+    "when": {
+      "all": [
+        {
+          "flag": "is_rhythm"
+        },
+        {
+          "axis": "rhythm.charts",
+          "lean": "B"
+        },
+        {
+          "axis": "exp.challenge",
+          "lean": "B"
+        }
+      ]
+    },
+    "severity": "warn",
+    "message": "Generated charts rarely feel as good as hand-made ones at high difficulty, where players notice every off-beat note.",
+    "probe": "Will top difficulties use curated charts while generated charts cover the long tail?"
+  },
+  {
+    "id": "peripheral_rhythm_mobile",
+    "when": {
+      "all": [
+        {
+          "flag": "is_rhythm"
+        },
+        {
+          "axis": "rhythm.input",
+          "lean": "B"
+        },
+        {
+          "axis": "frame.platform",
+          "in": [
+            "mobile",
+            "web"
+          ]
+        }
+      ]
+    },
+    "severity": "risk",
+    "message": "Instrument or motion input does not exist on phones and browsers, and audio latency there is hard to calibrate.",
+    "probe": "Which platform is the reference for input and latency?"
+  },
+  {
+    "id": "wide_roster_small_team",
+    "when": {
+      "all": [
+        {
+          "flag": "is_fighting"
+        },
+        {
+          "axis": "fight.roster",
+          "lean": "B"
+        },
+        {
+          "axis": "frame.team",
+          "in": [
+            "solo",
+            "small"
+          ]
+        }
+      ]
+    },
+    "severity": "risk",
+    "message": "Every fighter needs a moveset, animations, hitboxes and matchup balance against every other fighter.",
+    "probe": "Could launch have 8 to 12 fighters, with more added after release?"
+  },
+  {
+    "id": "tag_fighting_online",
+    "when": {
+      "all": [
+        {
+          "flag": "is_fighting"
+        },
+        {
+          "axis": "fight.format",
+          "lean": "B"
+        },
+        {
+          "flag": "is_online"
+        }
+      ]
+    },
+    "severity": "warn",
+    "message": "Tag and assist systems multiply the state that rollback netcode must save and replay each frame.",
+    "probe": "Is rollback netcode planned from the start of development?"
+  },
+  {
+    "id": "ccg_balance_live",
+    "when": {
+      "all": [
+        {
+          "flag": "is_card"
+        },
+        {
+          "axis": "card.acquisition",
+          "lean": "B"
+        },
+        {
+          "flag": "is_online"
+        }
+      ]
+    },
+    "severity": "warn",
+    "message": "A collectible card game with online play needs constant balance patches, new sets and a plan for cards players paid for when they are nerfed.",
+    "probe": "What is your policy when a card someone bought gets weaker?"
+  },
+  {
+    "id": "long_party_online",
+    "when": {
+      "all": [
+        {
+          "flag": "is_party"
+        },
+        {
+          "axis": "party.length",
+          "lean": "B"
+        },
+        {
+          "flag": "is_online"
+        }
+      ]
+    },
+    "severity": "info",
+    "message": "Long board-style party games online suffer when someone drops out midway; local play hides that problem.",
+    "probe": "Can a bot take over a player who leaves, and can a game be saved and resumed?"
+  },
+  {
+    "id": "jump_scares_systemic",
+    "when": {
+      "all": [
+        {
+          "flag": "is_horror"
+        },
+        {
+          "axis": "horror.scares",
+          "lean": "A"
+        },
+        {
+          "axis": "horror.threat",
+          "lean": "B"
+        }
+      ]
+    },
+    "severity": "info",
+    "message": "A systemic stalker produces surprise naturally; stacked scripted jump scares can undercut its credibility.",
+    "probe": "Should scares come only from the stalker, or are there authored set pieces too?"
+  },
+  {
+    "id": "dread_short_sessions",
+    "when": {
+      "all": [
+        {
+          "flag": "is_horror"
+        },
+        {
+          "axis": "horror.scares",
+          "lean": "B"
+        },
+        {
+          "axis": "frame.session",
+          "lean": "A"
+        }
+      ]
+    },
+    "severity": "warn",
+    "message": "Slow dread needs time to build; very short sessions reset the tension before it lands.",
+    "probe": "Is the game meant to be played in one long evening rather than in short bursts?"
+  },
+  {
+    "id": "connected_puzzle_world_scope",
+    "when": {
+      "all": [
+        {
+          "flag": "is_puzzle"
+        },
+        {
+          "axis": "puzzle.structure",
+          "lean": "B"
+        },
+        {
+          "axis": "frame.timeline",
+          "in": [
+            "jam",
+            "months"
+          ]
+        }
+      ]
+    },
+    "severity": "warn",
+    "message": "A connected puzzle world is level design and puzzle design at once, and both must be redone when one changes.",
+    "probe": "Could the first version be a hub with puzzle rooms, opened into a world later?"
+  },
+  {
+    "id": "knowledge_gating_mass_market",
+    "when": {
+      "all": [
+        {
+          "axis": "prog.gating",
+          "in": [
+            "knowledge"
+          ]
+        },
+        {
+          "axis": "exp.challenge",
+          "lean": "A"
+        }
+      ]
+    },
+    "severity": "info",
+    "message": "Progress gated only by what the player figures out leaves stuck players with nothing to grind; accessible games need hints.",
+    "probe": "What happens when a player is stuck for an hour?"
+  },
+  {
+    "id": "deep_economy_realtime_micro",
+    "when": {
+      "all": [
+        {
+          "flag": "is_strategy"
+        },
+        {
+          "axis": "strat.economy",
+          "lean": "B"
+        },
+        {
+          "axis": "strat.micro",
+          "lean": "B"
+        },
+        {
+          "axis": "loop.time",
+          "lean": "A"
+        }
+      ]
+    },
+    "severity": "warn",
+    "message": "Deep production chains plus unit micro in real time splits attention; players often lose battles while fixing the economy.",
+    "probe": "Should the economy automate, or should battles pause or slow down?"
+  },
+  {
+    "id": "gacha_young_audience",
+    "when": {
+      "all": [
+        {
+          "axis": "frame.monetization",
+          "in": [
+            "f2p_gacha"
+          ]
+        },
+        {
+          "axis": "frame.rating",
+          "lean": "A"
+        }
+      ]
+    },
+    "severity": "risk",
+    "message": "Gacha monetization aimed at all ages draws regulator and platform scrutiny, and some stores restrict it for minors.",
+    "probe": "Will spending be limited or disabled for younger players?"
+  },
+  {
+    "id": "subscription_small_team",
+    "when": {
+      "all": [
+        {
+          "axis": "frame.monetization",
+          "in": [
+            "subscription"
+          ]
+        },
+        {
+          "axis": "frame.team",
+          "in": [
+            "solo",
+            "small"
+          ]
+        }
+      ]
+    },
+    "severity": "warn",
+    "message": "A subscription promises a steady stream of new content; a small team can rarely keep up the cadence players expect.",
+    "probe": "What does a subscriber get each month that they did not have before?"
+  },
+  {
+    "id": "ad_supported_premium_feel",
+    "when": {
+      "all": [
+        {
+          "axis": "frame.monetization",
+          "in": [
+            "ad_supported"
+          ]
+        },
+        {
+          "axis": "exp.pace",
+          "lean": "B"
+        }
+      ]
+    },
+    "severity": "warn",
+    "message": "Ads interrupt flow; in an intense game they land at the worst moments and drive players away.",
+    "probe": "Where do ads appear: only between sessions, or as opt-in rewards?"
+  },
+  {
+    "id": "vast_handcrafted_short",
+    "when": {
+      "all": [
+        {
+          "axis": "world.size",
+          "lean": "B"
+        },
+        {
+          "axis": "world.authoring",
+          "lean": "A"
+        },
+        {
+          "axis": "frame.timeline",
+          "in": [
+            "jam",
+            "months"
+          ]
+        }
+      ]
+    },
+    "severity": "risk",
+    "message": "A vast world built by hand on a short timeline is the classic scope trap.",
+    "probe": "Could the world be smaller and denser, or partly procedural with handmade landmarks?"
+  },
+  {
+    "id": "multiplayer_persistent_small_team",
+    "when": {
+      "all": [
+        {
+          "flag": "is_multiplayer"
+        },
+        {
+          "axis": "mp.structure",
+          "lean": "B"
+        },
+        {
+          "axis": "frame.team",
+          "in": [
+            "solo",
+            "small"
+          ]
+        }
+      ]
+    },
+    "severity": "risk",
+    "message": "A persistent online world needs servers running around the clock, cheating countermeasures and moderation, forever.",
+    "probe": "Could worlds be player-hosted or session-based to keep running costs near zero?"
+  },
+  {
+    "id": "asymmetric_balance_small_player_base",
+    "when": {
+      "all": [
+        {
+          "flag": "is_multiplayer"
+        },
+        {
+          "axis": "mp.symmetry",
+          "lean": "B"
+        },
+        {
+          "axis": "mp.matching",
+          "lean": "B"
+        }
+      ]
+    },
+    "severity": "warn",
+    "message": "Asymmetric ranked play needs a large enough player base on each side; queues for the rarer role can grow long.",
+    "probe": "What happens to queue times if one role is much more popular than the other?"
+  },
+  {
+    "id": "voice_chat_young_audience",
+    "when": {
+      "all": [
+        {
+          "flag": "is_online"
+        },
+        {
+          "axis": "mp.comm",
+          "lean": "A"
+        },
+        {
+          "axis": "frame.rating",
+          "lean": "A"
+        }
+      ]
+    },
+    "severity": "risk",
+    "message": "Open voice chat in an all-ages online game is a child safety risk and a moderation burden.",
+    "probe": "Could voice be friends-only, with pings and quick chat for strangers?"
+  },
+  {
+    "id": "mods_and_competitive_integrity",
+    "when": {
+      "all": [
+        {
+          "axis": "mod.support",
+          "lean": "B"
+        },
+        {
+          "flag": "is_competitive"
+        },
+        {
+          "flag": "is_online"
+        }
+      ]
+    },
+    "severity": "info",
+    "message": "Mod support and competitive online play conflict: mods can be cheats, so ranked play usually locks them out.",
+    "probe": "Are mods for single-player and private matches only?"
   }
 ]

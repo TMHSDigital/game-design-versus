@@ -99,8 +99,11 @@ export function runPersona(k: Knowledge, p: Persona, opts: { maxQuestions?: numb
     if (!qs.length) break;
     for (const q of qs) {
       const ans = personaAnswer(k, profile, q);
-      const asked = q.axis === SYSTEMS_CHECKLIST ? q.options.map((o) => o.pole) : [q.axis];
-      for (const id of asked) if (truth.axes.get(id)?.applicable === false) irrelevant.push(id);
+      // A whole question about an axis that does not apply is a wasted round. A systems checklist entry is one checkbox:
+      // it only counts when its module was already known not to apply when it was offered.
+      if (q.axis === SYSTEMS_CHECKLIST) {
+        for (const o of q.options) if (truth.axes.get(o.pole)?.applicable === false && state.axes.get(o.pole)?.applicable !== undefined) irrelevant.push(o.pole);
+      } else if (truth.axes.get(q.axis)?.applicable === false) irrelevant.push(q.axis);
       trace.push({ axis: q.axis, choice: ans.selected ? `[${ans.selected.join(',')}]` : ans.choice });
       events.push({ type: 'answer', at, question: q, choice: ans.choice, selected: ans.selected });
     }
@@ -136,6 +139,9 @@ export type HybridResult = {
   coreAt: number;
   /** Questions asked per selection phase: 0 frame and gates, 1 core, 2 detail. */
   phases: [number, number, number];
+  /** Every round's answers, for debugging a run: axis and choice per question. */
+  trace: { axis: string; choice: string }[];
+  state: SessionState;
 };
 
 export function runHybrid(k: Knowledge, opts: HybridOptions): HybridResult {
@@ -161,6 +167,7 @@ export function runHybrid(k: Knowledge, opts: HybridOptions): HybridResult {
   let issued = 0;
   let rounds = 0;
   let coreAt = -1;
+  const trace: HybridResult['trace'] = [];
   const phases: [number, number, number] = [0, 0, 0];
   while (state.questionCount < maxQuestions) {
     const sum = claritySummary(k, state);
@@ -181,12 +188,13 @@ export function runHybrid(k: Knowledge, opts: HybridOptions): HybridResult {
       else if (r > 1 - pNoPref) ans = { choice: 'no_pref' };
       else ans = personaAnswer(k, profile, q);
       events.push({ type: 'answer', at, question: q, choice: ans.choice, selected: ans.selected });
+      trace.push({ axis: q.axis, choice: ans.selected ? `[${ans.selected.join(',')}]` : ans.choice });
     }
     state = foldSession(k, events);
   }
   const sum = claritySummary(k, state);
   return {
     questions: state.questionCount, rounds, clarity: sum.overall, stopRecommended: sum.stop.recommended, coreReady: sum.coreReady,
-    stopReasons: sum.stop.reasons, archetypes: [a1.id, a2.id], coreAt: coreAt < 0 && sum.coreReady ? state.questionCount : coreAt, phases,
+    stopReasons: sum.stop.reasons, archetypes: [a1.id, a2.id], coreAt: coreAt < 0 && sum.coreReady ? state.questionCount : coreAt, phases, trace, state,
   };
 }

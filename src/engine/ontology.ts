@@ -5,14 +5,16 @@ export const FLAGS = [
   'has_progression', 'has_economy', 'has_crafting', 'has_building', 'has_survival_needs',
   'has_management', 'has_narrative', 'is_multiplayer', 'is_online', 'is_competitive', 'is_f2p',
   'is_vr', 'is_realtime', 'is_run_based', 'is_strategy', 'is_puzzle', 'is_racing', 'is_fighting',
-  'is_sports', 'is_horror', 'is_card', 'is_rhythm', 'is_idle', 'is_party',
+  'is_sports', 'is_horror', 'is_card', 'is_rhythm', 'is_idle', 'is_party', 'has_collection', 'has_relationships',
+  'has_ugc',
 ] as const;
 export const FlagSchema = z.enum(FLAGS);
 export type Flag = z.infer<typeof FlagSchema>;
 
 export const MODULES = [
   'frame', 'experience', 'genre', 'camera_controls', 'loop', 'combat', 'movement', 'progression',
-  'economy', 'crafting_building_survival', 'management', 'world', 'narrative', 'failure_difficulty',
+  'economy', 'crafting_building_survival', 'management', 'world', 'narrative', 'collection', 'relationships', 'creation',
+  'failure_difficulty',
   'multiplayer', 'presentation', 'meta', 'strategy', 'puzzle', 'racing', 'fighting', 'sports',
   'horror', 'card', 'idle', 'party', 'rhythm',
 ] as const;

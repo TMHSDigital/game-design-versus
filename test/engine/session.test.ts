@@ -207,8 +207,19 @@ describe('selection', () => {
       }
     });
 
+    /** The plain-word candidates of a binary axis answered "not sure" once, after its cooldown. */
+    const plainAfterUnsure = () => {
+      const q = binaryPair();
+      let events: SessionEvent[] = [start, answer(q, 'unsure')];
+      for (let i = 0; i < ENGINE.unsureCooldown; i++) {
+        const other = nextQuestions(k, foldSession(k, events), { deterministic: true, issued: i + 1, exclude: new Set([q.axis]) })[0]!;
+        events = [...events, answer(other, 'skip')];
+      }
+      return candidates(k, foldSession(k, events)).filter((c) => c.axis.axis.id === q.axis);
+    };
+
     it('keeps Blend and Not in my game on plain-word binary questions', () => {
-      const c = candidates(k, s0).find((x) => x.format === 'poles' && isBinary(x.axis.axis));
+      const c = plainAfterUnsure().find((x) => x.format === 'poles' && isBinary(x.axis.axis));
       if (!c) throw new Error('no plain-word binary candidate');
       const q = render(c, 's1:q1');
       expect(q.askUserQuestion.options.slice(2).map((o) => q.answerMap[o.label])).toEqual(['blend', 'na']);
@@ -227,12 +238,7 @@ describe('selection', () => {
       // Cooling down right after the answer ...
       expect(candidates(k, s1).some((c) => c.axis.axis.id === q.axis)).toBe(false);
       // ... and back without games once a couple of other answers went by.
-      let events: SessionEvent[] = [start, answer(q, 'unsure')];
-      for (let i = 0; i < ENGINE.unsureCooldown; i++) {
-        const other = nextQuestions(k, foldSession(k, events), { deterministic: true, issued: i + 1, exclude: new Set([q.axis]) })[0]!;
-        events = [...events, answer(other, 'skip')];
-      }
-      const back = candidates(k, foldSession(k, events)).filter((c) => c.axis.axis.id === q.axis);
+      const back = plainAfterUnsure();
       expect(back.length).toBeGreaterThan(0);
       expect(back.every((c) => c.format === 'poles' && c.options.every((o) => !o.game))).toBe(true);
     });

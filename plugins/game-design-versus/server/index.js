@@ -35422,6 +35422,27 @@ var axes_default = {
       ]
     },
     {
+      id: "collection",
+      label: "Collection",
+      gates: [
+        "collect.presence"
+      ]
+    },
+    {
+      id: "relationships",
+      label: "Relationships",
+      gates: [
+        "social.presence"
+      ]
+    },
+    {
+      id: "creation",
+      label: "Player creation",
+      gates: [
+        "ugc.presence"
+      ]
+    },
+    {
       id: "failure_difficulty",
       label: "Failure and difficulty"
     },
@@ -39248,6 +39269,405 @@ var axes_default = {
       header: "Endings"
     },
     {
+      id: "collect.presence",
+      module: "collection",
+      label: "Collecting",
+      kind: "gate",
+      poles: [
+        {
+          id: "none",
+          label: "No collecting",
+          summary: "Nothing to catch, tame or recruit"
+        },
+        {
+          id: "core",
+          label: "Collecting matters",
+          summary: "You catch, tame or recruit creatures or characters"
+        }
+      ],
+      sets: [
+        {
+          flag: "has_collection",
+          when: {
+            not: {
+              axis: "collect.presence",
+              lean: "A"
+            }
+          }
+        }
+      ],
+      importance: 3,
+      tier: 1,
+      questionTemplate: "Collecting: {a} or {b}?",
+      header: "Collecting"
+    },
+    {
+      id: "collect.use",
+      module: "collection",
+      label: "Creature use",
+      kind: "bipolar",
+      poles: [
+        {
+          id: "battle",
+          label: "They fight for you",
+          summary: "Collected creatures are your combat team"
+        },
+        {
+          id: "utility",
+          label: "They work for you",
+          summary: "Collected creatures gather, craft, carry or build"
+        }
+      ],
+      appliesWhen: {
+        flag: "has_collection"
+      },
+      importance: 3,
+      tier: 2,
+      questionTemplate: "Creature use: {a} or {b}?",
+      header: "Creature use"
+    },
+    {
+      id: "collect.acquire",
+      module: "collection",
+      label: "Acquiring",
+      kind: "bipolar",
+      poles: [
+        {
+          id: "earned",
+          label: "Earned in play",
+          summary: "Catch, defeat or befriend each one"
+        },
+        {
+          id: "chance",
+          label: "Chance and breeding",
+          summary: "Random pulls, eggs or breeding decide what you get"
+        }
+      ],
+      appliesWhen: {
+        flag: "has_collection"
+      },
+      importance: 2,
+      tier: 2,
+      questionTemplate: "Acquiring: {a} or {b}?",
+      header: "Acquire"
+    },
+    {
+      id: "collect.roster",
+      module: "collection",
+      label: "Roster size",
+      kind: "bipolar",
+      poles: [
+        {
+          id: "few",
+          label: "A few, deep",
+          summary: "A small roster you know one by one"
+        },
+        {
+          id: "many",
+          label: "Catch them all",
+          summary: "Hundreds to find, with completion as a goal"
+        }
+      ],
+      appliesWhen: {
+        flag: "has_collection"
+      },
+      importance: 2,
+      tier: 2,
+      questionTemplate: "Roster size: {a} or {b}?",
+      header: "Roster"
+    },
+    {
+      id: "collect.bond",
+      module: "collection",
+      label: "Bond",
+      kind: "bipolar",
+      poles: [
+        {
+          id: "tools",
+          label: "Interchangeable",
+          summary: "Swap them freely like equipment"
+        },
+        {
+          id: "individuals",
+          label: "Individuals",
+          summary: "Each has a name, history and loyalty"
+        }
+      ],
+      appliesWhen: {
+        flag: "has_collection"
+      },
+      importance: 2,
+      tier: 2,
+      questionTemplate: "Bond: {a} or {b}?",
+      header: "Bond"
+    },
+    {
+      id: "social.presence",
+      module: "relationships",
+      label: "Relationships",
+      kind: "gate",
+      poles: [
+        {
+          id: "none",
+          label: "No relationships",
+          summary: "Characters do not track how they feel about you"
+        },
+        {
+          id: "core",
+          label: "Relationships matter",
+          summary: "Friendship, romance or rivalry with characters is a system"
+        }
+      ],
+      sets: [
+        {
+          flag: "has_relationships",
+          when: {
+            not: {
+              axis: "social.presence",
+              lean: "A"
+            }
+          }
+        }
+      ],
+      importance: 3,
+      tier: 1,
+      questionTemplate: "Relationships: {a} or {b}?",
+      header: "Relations"
+    },
+    {
+      id: "social.model",
+      module: "relationships",
+      label: "Relationship model",
+      kind: "bipolar",
+      poles: [
+        {
+          id: "meters",
+          label: "Affinity meters",
+          summary: "Gifts and actions raise a score with each character"
+        },
+        {
+          id: "arcs",
+          label: "Written arcs",
+          summary: "Authored scenes and choices move each relationship"
+        }
+      ],
+      appliesWhen: {
+        flag: "has_relationships"
+      },
+      importance: 3,
+      tier: 2,
+      questionTemplate: "Relationship model: {a} or {b}?",
+      header: "Model"
+    },
+    {
+      id: "social.romance",
+      module: "relationships",
+      label: "Romance",
+      kind: "bipolar",
+      poles: [
+        {
+          id: "none",
+          label: "No romance",
+          summary: "Friendship and rivalry only"
+        },
+        {
+          id: "romance",
+          label: "Romance",
+          summary: "Characters can be dated or married"
+        }
+      ],
+      appliesWhen: {
+        flag: "has_relationships"
+      },
+      importance: 2,
+      tier: 2,
+      questionTemplate: "Romance: {a} or {b}?",
+      header: "Romance"
+    },
+    {
+      id: "social.payoff",
+      module: "relationships",
+      label: "Relationship payoff",
+      kind: "bipolar",
+      poles: [
+        {
+          id: "story",
+          label: "Story payoff",
+          summary: "Relationships unlock scenes and endings"
+        },
+        {
+          id: "mechanical",
+          label: "Mechanical payoff",
+          summary: "Relationships unlock skills, bonuses or combat links"
+        }
+      ],
+      appliesWhen: {
+        flag: "has_relationships"
+      },
+      importance: 2,
+      tier: 2,
+      questionTemplate: "Relationship payoff: {a} or {b}?",
+      header: "Payoff"
+    },
+    {
+      id: "social.time",
+      module: "relationships",
+      label: "Time with others",
+      kind: "bipolar",
+      poles: [
+        {
+          id: "free",
+          label: "Any time",
+          summary: "Spend time with anyone whenever you like"
+        },
+        {
+          id: "scarce",
+          label: "Scarce time",
+          summary: "A calendar forces choices about who to see"
+        }
+      ],
+      appliesWhen: {
+        flag: "has_relationships"
+      },
+      importance: 2,
+      tier: 2,
+      questionTemplate: "Time with others: {a} or {b}?",
+      header: "Social time"
+    },
+    {
+      id: "ugc.presence",
+      module: "creation",
+      label: "Player creation",
+      kind: "gate",
+      poles: [
+        {
+          id: "none",
+          label: "No player creation",
+          summary: "Players play what you made"
+        },
+        {
+          id: "core",
+          label: "Players create",
+          summary: "Players build levels, modes or items others can play"
+        }
+      ],
+      sets: [
+        {
+          flag: "has_ugc",
+          when: {
+            not: {
+              axis: "ugc.presence",
+              lean: "A"
+            }
+          }
+        }
+      ],
+      importance: 3,
+      tier: 1,
+      questionTemplate: "Player creation: {a} or {b}?",
+      header: "Creation"
+    },
+    {
+      id: "ugc.tools",
+      module: "creation",
+      label: "Creation tools",
+      kind: "bipolar",
+      poles: [
+        {
+          id: "kit",
+          label: "Simple kit",
+          summary: "Snap together pieces anyone can use"
+        },
+        {
+          id: "editor",
+          label: "Full editor",
+          summary: "Scripting and logic for dedicated creators"
+        }
+      ],
+      appliesWhen: {
+        flag: "has_ugc"
+      },
+      importance: 3,
+      tier: 2,
+      questionTemplate: "Creation tools: {a} or {b}?",
+      header: "Tools"
+    },
+    {
+      id: "ugc.role",
+      module: "creation",
+      label: "Role of creation",
+      kind: "bipolar",
+      poles: [
+        {
+          id: "side",
+          label: "Side mode",
+          summary: "Creation sits beside a full authored game"
+        },
+        {
+          id: "platform",
+          label: "The platform",
+          summary: "Most play time is in player-made content"
+        }
+      ],
+      appliesWhen: {
+        flag: "has_ugc"
+      },
+      importance: 2,
+      tier: 2,
+      questionTemplate: "Role of creation: {a} or {b}?",
+      header: "UGC role"
+    },
+    {
+      id: "ugc.sharing",
+      module: "creation",
+      label: "Sharing",
+      kind: "bipolar",
+      poles: [
+        {
+          id: "friends",
+          label: "Friends and files",
+          summary: "Share codes or files with people you know"
+        },
+        {
+          id: "public",
+          label: "Public and curated",
+          summary: "Browse, rate and feature creations in game"
+        }
+      ],
+      appliesWhen: {
+        flag: "has_ugc"
+      },
+      importance: 2,
+      tier: 2,
+      questionTemplate: "Sharing: {a} or {b}?",
+      header: "Sharing"
+    },
+    {
+      id: "ugc.rewards",
+      module: "creation",
+      label: "Creator rewards",
+      kind: "bipolar",
+      poles: [
+        {
+          id: "fame",
+          label: "For fun and fame",
+          summary: "Creators earn likes and followers"
+        },
+        {
+          id: "paid",
+          label: "Paid creators",
+          summary: "Creators earn money or premium currency"
+        }
+      ],
+      appliesWhen: {
+        flag: "has_ugc"
+      },
+      importance: 2,
+      tier: 2,
+      questionTemplate: "Creator rewards: {a} or {b}?",
+      header: "Rewards"
+    },
+    {
       id: "fail.penalty",
       module: "failure_difficulty",
       label: "Failure penalty",
@@ -39949,6 +40369,31 @@ var axes_default = {
       header: "Diplomacy"
     },
     {
+      id: "strat.economy",
+      module: "strategy",
+      label: "Strategy economy",
+      kind: "bipolar",
+      poles: [
+        {
+          id: "lean",
+          label: "Lean economy",
+          summary: "Few resources, the battles are the game"
+        },
+        {
+          id: "deep",
+          label: "Deep economy",
+          summary: "Production chains matter as much as war"
+        }
+      ],
+      appliesWhen: {
+        flag: "is_strategy"
+      },
+      importance: 2,
+      tier: 2,
+      questionTemplate: "Strategy economy: {a} or {b}?",
+      header: "Economy"
+    },
+    {
       id: "puzzle.teaching",
       module: "puzzle",
       label: "Puzzle teaching",
@@ -39999,6 +40444,31 @@ var axes_default = {
       header: "Solutions"
     },
     {
+      id: "puzzle.structure",
+      module: "puzzle",
+      label: "Puzzle structure",
+      kind: "bipolar",
+      poles: [
+        {
+          id: "levels",
+          label: "Discrete levels",
+          summary: "Solve one, move to the next"
+        },
+        {
+          id: "world",
+          label: "Connected world",
+          summary: "Puzzles hide in a space you explore"
+        }
+      ],
+      appliesWhen: {
+        flag: "is_puzzle"
+      },
+      importance: 2,
+      tier: 2,
+      questionTemplate: "Puzzle structure: {a} or {b}?",
+      header: "Structure"
+    },
+    {
       id: "race.catchup",
       module: "racing",
       label: "Catch-up",
@@ -40022,6 +40492,56 @@ var axes_default = {
       tier: 2,
       questionTemplate: "Catch-up: {a} or {b}?",
       header: "Catch-up"
+    },
+    {
+      id: "race.format",
+      module: "racing",
+      label: "Race format",
+      kind: "bipolar",
+      poles: [
+        {
+          id: "circuit",
+          label: "Circuits",
+          summary: "Laps on closed tracks"
+        },
+        {
+          id: "open",
+          label: "Open roads",
+          summary: "Point to point or an open world to drive"
+        }
+      ],
+      appliesWhen: {
+        flag: "is_racing"
+      },
+      importance: 2,
+      tier: 2,
+      questionTemplate: "Race format: {a} or {b}?",
+      header: "Format"
+    },
+    {
+      id: "race.tuning",
+      module: "racing",
+      label: "Car setup",
+      kind: "bipolar",
+      poles: [
+        {
+          id: "drive",
+          label: "Pick and drive",
+          summary: "Cars differ, but setup is not your job"
+        },
+        {
+          id: "garage",
+          label: "Garage tuning",
+          summary: "Upgrades and setup are a game of their own"
+        }
+      ],
+      appliesWhen: {
+        flag: "is_racing"
+      },
+      importance: 2,
+      tier: 2,
+      questionTemplate: "Car setup: {a} or {b}?",
+      header: "Tuning"
     },
     {
       id: "fight.input",
@@ -40074,6 +40594,56 @@ var axes_default = {
       header: "Fight win"
     },
     {
+      id: "fight.roster",
+      module: "fighting",
+      label: "Roster",
+      kind: "bipolar",
+      poles: [
+        {
+          id: "deep",
+          label: "Few, deep",
+          summary: "A small cast, each a deep study"
+        },
+        {
+          id: "wide",
+          label: "Big roster",
+          summary: "Dozens of fighters to pick from"
+        }
+      ],
+      appliesWhen: {
+        flag: "is_fighting"
+      },
+      importance: 2,
+      tier: 2,
+      questionTemplate: "Roster: {a} or {b}?",
+      header: "Roster"
+    },
+    {
+      id: "fight.format",
+      module: "fighting",
+      label: "Fight format",
+      kind: "bipolar",
+      poles: [
+        {
+          id: "duel",
+          label: "One on one",
+          summary: "One fighter each"
+        },
+        {
+          id: "team",
+          label: "Teams and tags",
+          summary: "Tag teams, assists or several fighters per side"
+        }
+      ],
+      appliesWhen: {
+        flag: "is_fighting"
+      },
+      importance: 2,
+      tier: 2,
+      questionTemplate: "Fight format: {a} or {b}?",
+      header: "Teams"
+    },
+    {
       id: "sport.realism",
       module: "sports",
       label: "Sports realism",
@@ -40097,6 +40667,56 @@ var axes_default = {
       tier: 2,
       questionTemplate: "Sports realism: {a} or {b}?",
       header: "Sport sim"
+    },
+    {
+      id: "sport.control",
+      module: "sports",
+      label: "Who you control",
+      kind: "bipolar",
+      poles: [
+        {
+          id: "athlete",
+          label: "One athlete",
+          summary: "You play a single person or their career"
+        },
+        {
+          id: "team",
+          label: "Whole team",
+          summary: "You switch to whoever matters in the play"
+        }
+      ],
+      appliesWhen: {
+        flag: "is_sports"
+      },
+      importance: 2,
+      tier: 2,
+      questionTemplate: "Who you control: {a} or {b}?",
+      header: "Control"
+    },
+    {
+      id: "sport.role",
+      module: "sports",
+      label: "Sports role",
+      kind: "bipolar",
+      poles: [
+        {
+          id: "play",
+          label: "Play the matches",
+          summary: "You are on the field"
+        },
+        {
+          id: "manage",
+          label: "Manage the club",
+          summary: "You pick tactics, transfers and lineups"
+        }
+      ],
+      appliesWhen: {
+        flag: "is_sports"
+      },
+      importance: 2,
+      tier: 2,
+      questionTemplate: "Sports role: {a} or {b}?",
+      header: "Role"
     },
     {
       id: "horror.agency",
@@ -40149,6 +40769,56 @@ var axes_default = {
       header: "Threat"
     },
     {
+      id: "horror.source",
+      module: "horror",
+      label: "Source of fear",
+      kind: "bipolar",
+      poles: [
+        {
+          id: "grounded",
+          label: "Grounded",
+          summary: "People, animals or disease"
+        },
+        {
+          id: "supernatural",
+          label: "Supernatural",
+          summary: "Ghosts, monsters and the unknown"
+        }
+      ],
+      appliesWhen: {
+        flag: "is_horror"
+      },
+      importance: 2,
+      tier: 2,
+      questionTemplate: "Source of fear: {a} or {b}?",
+      header: "Source"
+    },
+    {
+      id: "horror.scares",
+      module: "horror",
+      label: "Scare style",
+      kind: "bipolar",
+      poles: [
+        {
+          id: "jump",
+          label: "Jump scares",
+          summary: "Sudden shocks and stingers"
+        },
+        {
+          id: "dread",
+          label: "Slow dread",
+          summary: "Atmosphere and anticipation"
+        }
+      ],
+      appliesWhen: {
+        flag: "is_horror"
+      },
+      importance: 2,
+      tier: 2,
+      questionTemplate: "Scare style: {a} or {b}?",
+      header: "Scares"
+    },
+    {
       id: "card.acquisition",
       module: "card",
       label: "Card acquisition",
@@ -40197,6 +40867,31 @@ var axes_default = {
       tier: 2,
       questionTemplate: "Card resolution: {a} or {b}?",
       header: "Card win"
+    },
+    {
+      id: "card.resource",
+      module: "card",
+      label: "Card resource",
+      kind: "bipolar",
+      poles: [
+        {
+          id: "curve",
+          label: "Growing resource",
+          summary: "A budget that grows turn by turn"
+        },
+        {
+          id: "flat",
+          label: "Fixed budget",
+          summary: "The same energy every turn"
+        }
+      ],
+      appliesWhen: {
+        flag: "is_card"
+      },
+      importance: 2,
+      tier: 2,
+      questionTemplate: "Card resource: {a} or {b}?",
+      header: "Resource"
     },
     {
       id: "idle.offline",
@@ -40299,6 +40994,31 @@ var axes_default = {
       header: "Party mode"
     },
     {
+      id: "party.length",
+      module: "party",
+      label: "Party length",
+      kind: "bipolar",
+      poles: [
+        {
+          id: "micro",
+          label: "Short bursts",
+          summary: "Rounds of a minute or less"
+        },
+        {
+          id: "board",
+          label: "Long arc",
+          summary: "A board or campaign ties the rounds together"
+        }
+      ],
+      appliesWhen: {
+        flag: "is_party"
+      },
+      importance: 2,
+      tier: 2,
+      questionTemplate: "Party length: {a} or {b}?",
+      header: "Length"
+    },
+    {
       id: "rhythm.core",
       module: "rhythm",
       label: "Rhythm core",
@@ -40322,6 +41042,56 @@ var axes_default = {
       tier: 2,
       questionTemplate: "Rhythm core: {a} or {b}?",
       header: "Rhythm"
+    },
+    {
+      id: "rhythm.input",
+      module: "rhythm",
+      label: "Rhythm input",
+      kind: "bipolar",
+      poles: [
+        {
+          id: "standard",
+          label: "Standard controls",
+          summary: "Buttons, keys or touch"
+        },
+        {
+          id: "body",
+          label: "Instrument or motion",
+          summary: "Plastic instruments, VR or your whole body"
+        }
+      ],
+      appliesWhen: {
+        flag: "is_rhythm"
+      },
+      importance: 2,
+      tier: 2,
+      questionTemplate: "Rhythm input: {a} or {b}?",
+      header: "Input"
+    },
+    {
+      id: "rhythm.charts",
+      module: "rhythm",
+      label: "Charts",
+      kind: "bipolar",
+      poles: [
+        {
+          id: "authored",
+          label: "Authored charts",
+          summary: "Hand-made charts for a fixed song list"
+        },
+        {
+          id: "open",
+          label: "Any song",
+          summary: "Generated or player-made charts for any music"
+        }
+      ],
+      appliesWhen: {
+        flag: "is_rhythm"
+      },
+      importance: 2,
+      tier: 2,
+      questionTemplate: "Charts: {a} or {b}?",
+      header: "Charts"
     }
   ]
 };
@@ -40461,7 +41231,10 @@ var archetypes_default = [
       "ranged.assist": 1,
       "ranged.ballistics": 1,
       "mp.async": -1,
-      "mp.comm": 0
+      "mp.comm": 0,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2
     },
     exemplars: [
       "Dark Souls",
@@ -40594,7 +41367,10 @@ var archetypes_default = [
       "combat.gore": 1,
       "combat.numbers": 0,
       "mp.async": -1,
-      "mp.comm": 0
+      "mp.comm": 0,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2
     },
     exemplars: [
       "Deus Ex",
@@ -40719,7 +41495,10 @@ var archetypes_default = [
       "prog.cap": -1,
       "mp.async": -1,
       "mp.comm": 0,
-      "combat.info": 0
+      "combat.info": 0,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2
     },
     exemplars: [
       "Half Sword",
@@ -40844,7 +41623,10 @@ var archetypes_default = [
       "combat.gore": -1,
       "combat.numbers": 0,
       "mp.async": -1,
-      "mp.comm": 0
+      "mp.comm": 0,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2
     },
     exemplars: [
       "Big Ambitions",
@@ -40983,7 +41765,11 @@ var archetypes_default = [
       "combat.gore": -1,
       "mp.async": -1,
       "mp.comm": 0,
-      "combat.ai": -1
+      "combat.ai": -1,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2,
+      "strat.economy": 2
     },
     exemplars: [
       "Civilization VI",
@@ -41121,7 +41907,11 @@ var archetypes_default = [
       "combat.gore": 1,
       "mp.async": -1,
       "mp.comm": 0,
-      "combat.ai": -1
+      "combat.ai": -1,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2,
+      "strat.economy": 2
     },
     exemplars: [
       "Crusader Kings III",
@@ -41258,7 +42048,11 @@ var archetypes_default = [
       "combat.gore": 1,
       "mp.async": -1,
       "mp.comm": 0,
-      "combat.ai": -1
+      "combat.ai": -1,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2,
+      "strat.economy": 1
     },
     exemplars: [
       "StarCraft II",
@@ -41392,7 +42186,15 @@ var archetypes_default = [
       "prog.cap": -1,
       "combat.gore": -1,
       "mp.async": -1,
-      "mp.comm": 0
+      "mp.comm": 0,
+      "collect.presence": -2,
+      "social.presence": 1,
+      "ugc.presence": -2,
+      "social.model": 1,
+      "social.romance": 0,
+      "social.payoff": 2,
+      "social.time": -1,
+      "strat.economy": -2
     },
     exemplars: [
       "XCOM 2",
@@ -41521,7 +42323,14 @@ var archetypes_default = [
       "audio.music": -1,
       "combat.gore": 1,
       "mp.async": -1,
-      "mp.comm": 0
+      "mp.comm": 0,
+      "collect.presence": -2,
+      "social.presence": 2,
+      "ugc.presence": -2,
+      "social.model": 2,
+      "social.romance": 1,
+      "social.payoff": -1,
+      "social.time": -2
     },
     exemplars: [
       "Baldur's Gate 3",
@@ -41652,7 +42461,14 @@ var archetypes_default = [
       "world.persistence": 1,
       "prog.respec": 0,
       "mp.async": -1,
-      "mp.comm": 0
+      "mp.comm": 0,
+      "collect.presence": -1,
+      "social.presence": 1,
+      "ugc.presence": -2,
+      "social.model": 1,
+      "social.romance": 0,
+      "social.payoff": 1,
+      "social.time": 0
     },
     exemplars: [
       "Final Fantasy X",
@@ -41788,7 +42604,10 @@ var archetypes_default = [
       "audio.music": -1,
       "combat.gore": -1,
       "mp.async": -1,
-      "combat.info": 0
+      "combat.info": 0,
+      "collect.presence": -1,
+      "social.presence": -2,
+      "ugc.presence": -2
     },
     exemplars: [
       "World of Warcraft",
@@ -41930,7 +42749,10 @@ var archetypes_default = [
       "prog.cap": -1,
       "combat.gore": -1,
       "mp.async": -1,
-      "combat.info": 0
+      "combat.info": 0,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2
     },
     exemplars: [
       "Dota 2",
@@ -42066,7 +42888,10 @@ var archetypes_default = [
       "combat.gore": -1,
       "mp.async": -1,
       "combat.info": 0,
-      "combat.ai": -1
+      "combat.ai": -1,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2
     },
     exemplars: [
       "PUBG: Battlegrounds",
@@ -42208,7 +43033,10 @@ var archetypes_default = [
       "audio.music": 1,
       "prog.respec": 0,
       "prog.cap": -1,
-      "mp.async": -1
+      "mp.async": -1,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2
     },
     exemplars: [
       "Escape from Tarkov",
@@ -42334,7 +43162,10 @@ var archetypes_default = [
       "mp.async": -1,
       "mp.comm": 0,
       "combat.info": 0,
-      "combat.ai": -1
+      "combat.ai": -1,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2
     },
     exemplars: [
       "Quake III Arena",
@@ -42466,7 +43297,10 @@ var archetypes_default = [
       "prog.respec": 0,
       "prog.cap": -1,
       "combat.gore": 1,
-      "mp.async": -1
+      "mp.async": -1,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2
     },
     exemplars: [
       "Arma 3",
@@ -42597,7 +43431,10 @@ var archetypes_default = [
       "combat.gore": -1,
       "mp.async": -1,
       "combat.info": 0,
-      "combat.ai": -1
+      "combat.ai": -1,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2
     },
     exemplars: [
       "Overwatch 2",
@@ -42728,7 +43565,14 @@ var archetypes_default = [
       "mp.comm": 0,
       "combat.party": -1,
       "combat.info": 0,
-      "combat.ai": -1
+      "combat.ai": -1,
+      "collect.presence": -1,
+      "social.presence": -2,
+      "ugc.presence": -2,
+      "collect.use": 1,
+      "collect.acquire": -1,
+      "collect.roster": 0,
+      "collect.bond": -1
     },
     exemplars: [
       "Valheim",
@@ -42860,7 +43704,10 @@ var archetypes_default = [
       "combat.numbers": 0,
       "mp.async": -1,
       "mp.comm": 0,
-      "combat.info": 0
+      "combat.info": 0,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2
     },
     exemplars: [
       "RimWorld",
@@ -42990,7 +43837,10 @@ var archetypes_default = [
       "combat.gore": -1,
       "combat.numbers": 0,
       "mp.async": -1,
-      "mp.comm": 0
+      "mp.comm": 0,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2
     },
     exemplars: [
       "Cities: Skylines",
@@ -43121,7 +43971,14 @@ var archetypes_default = [
       "combat.gore": -1,
       "combat.numbers": 0,
       "mp.async": -1,
-      "mp.comm": 0
+      "mp.comm": 0,
+      "collect.presence": -1,
+      "social.presence": 2,
+      "ugc.presence": -2,
+      "social.model": -2,
+      "social.romance": 2,
+      "social.payoff": -1,
+      "social.time": 1
     },
     exemplars: [
       "Stardew Valley",
@@ -43272,7 +44129,11 @@ var archetypes_default = [
       "prog.cap": -1,
       "combat.gore": -1,
       "mp.async": -1,
-      "mp.comm": 0
+      "mp.comm": 0,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2,
+      "card.resource": 1
     },
     exemplars: [
       "Slay the Spire",
@@ -43407,7 +44268,10 @@ var archetypes_default = [
       "prog.cap": -1,
       "combat.gore": -1,
       "mp.async": -1,
-      "mp.comm": 0
+      "mp.comm": 0,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2
     },
     exemplars: [
       "Hades",
@@ -43540,7 +44404,10 @@ var archetypes_default = [
       "prog.respec": 0,
       "mp.async": -1,
       "mp.comm": 0,
-      "combat.info": 0
+      "combat.info": 0,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2
     },
     exemplars: [
       "Vampire Survivors",
@@ -43674,7 +44541,10 @@ var archetypes_default = [
       "combat.gore": -1,
       "mp.async": -1,
       "mp.comm": 0,
-      "combat.info": 0
+      "combat.info": 0,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2
     },
     exemplars: [
       "Hollow Knight",
@@ -43788,7 +44658,10 @@ var archetypes_default = [
       "combat.gore": -1,
       "combat.numbers": 0,
       "mp.async": -1,
-      "mp.comm": 0
+      "mp.comm": 0,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -1
     },
     exemplars: [
       "Celeste",
@@ -43909,7 +44782,10 @@ var archetypes_default = [
       "prog.cap": -1,
       "combat.numbers": 0,
       "mp.async": -1,
-      "mp.comm": 0
+      "mp.comm": 0,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2
     },
     exemplars: [
       "Super Mario Odyssey",
@@ -44025,7 +44901,11 @@ var archetypes_default = [
       "combat.gore": -1,
       "combat.numbers": 0,
       "mp.async": -1,
-      "mp.comm": 0
+      "mp.comm": 0,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2,
+      "puzzle.structure": -1
     },
     exemplars: [
       "The Witness",
@@ -44145,7 +45025,14 @@ var archetypes_default = [
       "combat.gore": -1,
       "combat.numbers": 0,
       "mp.async": -1,
-      "mp.comm": 0
+      "mp.comm": 0,
+      "collect.presence": -2,
+      "social.presence": 1,
+      "ugc.presence": -2,
+      "social.model": 2,
+      "social.romance": -1,
+      "social.payoff": -2,
+      "social.time": -1
     },
     exemplars: [
       "Life is Strange",
@@ -44262,7 +45149,14 @@ var archetypes_default = [
       "combat.gore": -1,
       "combat.numbers": 0,
       "mp.async": -1,
-      "mp.comm": 0
+      "mp.comm": 0,
+      "collect.presence": -2,
+      "social.presence": 2,
+      "ugc.presence": -2,
+      "social.model": 2,
+      "social.romance": 1,
+      "social.payoff": -2,
+      "social.time": 0
     },
     exemplars: [
       "Doki Doki Literature Club!",
@@ -44381,7 +45275,10 @@ var archetypes_default = [
       "combat.gore": -1,
       "combat.numbers": 0,
       "mp.async": -1,
-      "mp.comm": 0
+      "mp.comm": 0,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2
     },
     exemplars: [
       "Firewatch",
@@ -44512,7 +45409,12 @@ var archetypes_default = [
       "mp.comm": 0,
       "combat.party": -1,
       "combat.info": 0,
-      "combat.ai": -1
+      "combat.ai": -1,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2,
+      "horror.source": 1,
+      "horror.scares": 1
     },
     exemplars: [
       "Resident Evil 2 (2019)",
@@ -44644,7 +45546,12 @@ var archetypes_default = [
       "combat.gore": -1,
       "mp.async": -1,
       "mp.comm": 0,
-      "combat.ai": -1
+      "combat.ai": -1,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2,
+      "fight.roster": -1,
+      "fight.format": -1
     },
     exemplars: [
       "Street Fighter 6",
@@ -44774,7 +45681,12 @@ var archetypes_default = [
       "mp.comm": 0,
       "combat.party": -1,
       "combat.info": 0,
-      "combat.ai": -1
+      "combat.ai": -1,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2,
+      "fight.roster": 2,
+      "fight.format": -1
     },
     exemplars: [
       "Super Smash Bros. Ultimate",
@@ -44898,7 +45810,12 @@ var archetypes_default = [
       "combat.gore": -1,
       "combat.numbers": 0,
       "mp.async": -1,
-      "mp.comm": 0
+      "mp.comm": 0,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2,
+      "race.format": -1,
+      "race.tuning": -1
     },
     exemplars: [
       "Mario Kart 8 Deluxe",
@@ -45022,7 +45939,12 @@ var archetypes_default = [
       "combat.gore": -1,
       "combat.numbers": 0,
       "mp.async": -1,
-      "mp.comm": 0
+      "mp.comm": 0,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2,
+      "race.format": -2,
+      "race.tuning": 2
     },
     exemplars: [
       "Gran Turismo 7",
@@ -45144,7 +46066,12 @@ var archetypes_default = [
       "combat.gore": -1,
       "combat.numbers": 0,
       "mp.async": -1,
-      "mp.comm": 0
+      "mp.comm": 0,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2,
+      "sport.control": 2,
+      "sport.role": -2
     },
     exemplars: [
       "EA SPORTS FC",
@@ -45261,7 +46188,12 @@ var archetypes_default = [
       "prog.cap": -1,
       "combat.gore": -1,
       "combat.numbers": 0,
-      "mp.async": -1
+      "mp.async": -1,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2,
+      "sport.control": 1,
+      "sport.role": -2
     },
     exemplars: [
       "Rocket League",
@@ -45372,7 +46304,12 @@ var archetypes_default = [
       "combat.gore": -1,
       "combat.numbers": 0,
       "mp.async": -1,
-      "mp.comm": 0
+      "mp.comm": 0,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2,
+      "rhythm.input": -1,
+      "rhythm.charts": -1
     },
     exemplars: [
       "Beat Saber",
@@ -45490,7 +46427,10 @@ var archetypes_default = [
       "combat.gore": -1,
       "combat.numbers": 0,
       "mp.async": -1,
-      "mp.comm": 0
+      "mp.comm": 0,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2
     },
     exemplars: [
       "Cookie Clicker",
@@ -45608,7 +46548,11 @@ var archetypes_default = [
       "prog.cap": -1,
       "combat.gore": -1,
       "combat.numbers": 0,
-      "mp.async": -1
+      "mp.async": -1,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2,
+      "party.length": -1
     },
     exemplars: [
       "Jackbox Party Pack",
@@ -45723,7 +46667,11 @@ var archetypes_default = [
       "prog.cap": -1,
       "combat.gore": -1,
       "combat.numbers": 0,
-      "mp.async": -1
+      "mp.async": -1,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2,
+      "party.length": 0
     },
     exemplars: [
       "Among Us",
@@ -45850,7 +46798,10 @@ var archetypes_default = [
       "mp.comm": 0,
       "combat.party": -1,
       "combat.info": 0,
-      "combat.ai": -1
+      "combat.ai": -1,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -1
     },
     exemplars: [
       "Boneworks",
@@ -45990,7 +46941,10 @@ var archetypes_default = [
       "combat.gore": 1,
       "mp.async": -1,
       "mp.comm": 0,
-      "combat.info": 0
+      "combat.info": 0,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2
     },
     exemplars: [
       "The Elder Scrolls V: Skyrim",
@@ -46114,7 +47068,10 @@ var archetypes_default = [
       "combat.gore": 1,
       "combat.numbers": 0,
       "mp.async": -1,
-      "mp.comm": 0
+      "mp.comm": 0,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2
     },
     exemplars: [
       "Hitman: World of Assassination",
@@ -46242,7 +47199,14 @@ var archetypes_default = [
       "mp.comm": 0,
       "combat.party": -1,
       "combat.info": 0,
-      "combat.ai": -1
+      "combat.ai": -1,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": 1,
+      "ugc.tools": 0,
+      "ugc.role": -1,
+      "ugc.sharing": 1,
+      "ugc.rewards": -2
     },
     exemplars: [
       "Minecraft",
@@ -46366,7 +47330,10 @@ var archetypes_default = [
       "combat.gore": -1,
       "combat.numbers": 0,
       "mp.async": -1,
-      "mp.comm": 0
+      "mp.comm": 0,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2
     },
     exemplars: [
       "Factorio",
@@ -46494,12 +47461,5044 @@ var archetypes_default = [
       "mp.comm": 0,
       "combat.party": -1,
       "combat.info": 0,
-      "combat.ai": -1
+      "combat.ai": -1,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2
     },
     exemplars: [
       "Elite Dangerous",
       "EVE Online",
       "X4: Foundations"
+    ]
+  },
+  {
+    id: "creature_collector",
+    label: "Creature collector",
+    genreFlags: [],
+    profile: {
+      "ctl.embodiment": -2,
+      "frame.monetization": "premium",
+      "live.model": -2,
+      "move.vehicles": -2,
+      "mgmt.presence": -2,
+      "frame.players": "solo",
+      "genre.family": [
+        "rpg"
+      ],
+      "frame.dimension": "d3",
+      "cam.view": "third_shoulder",
+      "frame.realism": 2,
+      "frame.session": 1,
+      "frame.length": -2,
+      "frame.rating": -2,
+      "exp.tone": -2,
+      "exp.pace": -1,
+      "exp.challenge": -1,
+      "exp.agency": -2,
+      "exp.fantasy": -1,
+      "exp.aesthetics": [
+        "narrative",
+        "fantasy",
+        "submission"
+      ],
+      "exp.motivation": [
+        "completion",
+        "discovery",
+        "fantasy",
+        "challenge"
+      ],
+      "ctl.complexity": -1,
+      "ctl.physicality": 2,
+      "loop.verb": [
+        "fight",
+        "collect",
+        "explore"
+      ],
+      "loop.cadence": 1,
+      "loop.goal": -2,
+      "loop.run": -2,
+      "loop.time": 1,
+      "combat.presence": 2,
+      "combat.centrality": 1,
+      "combat.time_model": "alternating",
+      "combat.sim": 2,
+      "combat.party": 2,
+      "combat.info": -1,
+      "combat.numbers": 2,
+      "combat.ttk": 2,
+      "combat.ai": -2,
+      "combat.gore": -2,
+      "stealth.presence": -2,
+      "prog.presence": 2,
+      "prog.source": "xp",
+      "prog.direction": -2,
+      "prog.build": -1,
+      "prog.gating": "story",
+      "prog.scaling": -2,
+      "prog.cap": -1,
+      "econ.presence": 1,
+      "econ.currency": -2,
+      "econ.prices": -2,
+      "craft.presence": 0,
+      "world.structure": "open_world",
+      "world.authoring": -2,
+      "world.size": 1,
+      "world.setting": "fantasy",
+      "narr.presence": 2,
+      "narr.source": -2,
+      "narr.branching": -2,
+      "narr.delivery": -2,
+      "narr.protagonist": -2,
+      "narr.dialogue": -2,
+      "narr.endings": -2,
+      "fail.penalty": "recent",
+      "fail.save": "limited",
+      "diff.options": 0,
+      "ui.diegesis": 2,
+      "ui.transparency": 1,
+      "art.style": 2,
+      "art.palette": 2,
+      "audio.music": 1,
+      "replay.source": -2,
+      "audio.sync": -2,
+      "diff.dynamic": -1,
+      "world.destruction": -1,
+      "cam.control": -1,
+      "econ.openness": -2,
+      "econ.sinks": 0,
+      "econ.logistics": -1,
+      "econ.production": -1,
+      "econ.trade": -1,
+      "econ.scarcity": 1,
+      "craft.quality": -1,
+      "craft.discovery": 0,
+      "craft.depth": 0,
+      "build.placement": 1,
+      "build.integrity": -1,
+      "build.purpose": 1,
+      "build.scale": -1,
+      "surv.pressure": -1,
+      "surv.needs": -1,
+      "move.climb": -1,
+      "move.tools": -1,
+      "move.precision": 0,
+      "move.feel": 0,
+      "stealth.model": -1,
+      "stealth.failure": 1,
+      "ranged.assist": 1,
+      "ranged.ballistics": -1,
+      "mod.support": -1,
+      "art.fidelity": -1,
+      "world.persistence": 1,
+      "prog.respec": 0,
+      "mp.async": -1,
+      "mp.comm": 0,
+      "collect.presence": 2,
+      "social.presence": -2,
+      "ugc.presence": -2,
+      "social.model": 1,
+      "social.romance": 0,
+      "social.payoff": 1,
+      "social.time": 0,
+      "collect.use": -2,
+      "collect.acquire": -1,
+      "collect.roster": 2,
+      "collect.bond": -1,
+      "frame.platform": [
+        "handheld",
+        "console"
+      ]
+    },
+    exemplars: [
+      "Pokemon Scarlet and Violet",
+      "Cassette Beasts",
+      "Temtem"
+    ]
+  },
+  {
+    id: "creature_survival",
+    label: "Creature survival",
+    genreFlags: [],
+    profile: {
+      "ctl.embodiment": -2,
+      "mgmt.presence": -2,
+      "genre.family": [
+        "survival",
+        "sandbox"
+      ],
+      "frame.players": "online_coop",
+      "frame.dimension": "d3",
+      "cam.view": "first_person",
+      "frame.realism": -1,
+      "frame.session": 2,
+      "frame.length": 1,
+      "frame.monetization": "premium",
+      "live.model": -2,
+      "exp.tone": 0,
+      "exp.pace": -1,
+      "exp.challenge": 0,
+      "exp.agency": 2,
+      "exp.fantasy": 2,
+      "exp.aesthetics": [
+        "discovery",
+        "expression",
+        "fellowship"
+      ],
+      "exp.motivation": [
+        "discovery",
+        "design",
+        "completion",
+        "community"
+      ],
+      "ctl.complexity": 1,
+      "ctl.physicality": 0,
+      "loop.verb": [
+        "build",
+        "collect",
+        "fight",
+        "explore"
+      ],
+      "loop.cadence": 0,
+      "loop.goal": 2,
+      "loop.run": -2,
+      "loop.time": -2,
+      "combat.presence": 0,
+      "combat.centrality": -1,
+      "combat.sim": 1,
+      "combat.range": -1,
+      "move.vehicles": 0,
+      "prog.presence": 1,
+      "prog.source": "gear",
+      "prog.gating": "ability",
+      "econ.presence": -1,
+      "craft.presence": 2,
+      "craft.discovery": 1,
+      "craft.depth": 1,
+      "craft.quality": -1,
+      "build.presence": 2,
+      "build.placement": 0,
+      "build.integrity": 1,
+      "build.purpose": 1,
+      "build.scale": -1,
+      "surv.presence": 2,
+      "surv.needs": 0,
+      "surv.pressure": 0,
+      "world.structure": "open_world",
+      "world.authoring": 2,
+      "world.size": 1,
+      "world.persistence": 2,
+      "world.destruction": 0,
+      "world.time": "day_night",
+      "narr.presence": -1,
+      "narr.source": 1,
+      "narr.delivery": 2,
+      "mp.mode": -2,
+      "mp.size": -1,
+      "mp.structure": 1,
+      "mp.matching": -2,
+      "mp.loss": 0,
+      "mp.hosting": -2,
+      "fail.penalty": "drop_recover",
+      "fail.save": "free",
+      "diff.options": 1,
+      "replay.source": 2,
+      "mod.support": 1,
+      "audio.sync": -2,
+      "diff.dynamic": -1,
+      "ui.diegesis": 1,
+      "cam.control": -1,
+      "narr.endings": -1,
+      "narr.dialogue": -1,
+      "narr.protagonist": 0,
+      "econ.currency": -1,
+      "econ.openness": -2,
+      "econ.prices": -1,
+      "econ.sinks": 0,
+      "econ.logistics": -1,
+      "econ.production": -1,
+      "econ.trade": -1,
+      "econ.scarcity": 1,
+      "move.climb": -1,
+      "move.tools": -1,
+      "move.precision": 0,
+      "move.feel": 0,
+      "stealth.model": -1,
+      "stealth.failure": 1,
+      "ranged.assist": 1,
+      "ranged.ballistics": 1,
+      "art.fidelity": 1,
+      "art.palette": 1,
+      "audio.music": -1,
+      "ui.transparency": -1,
+      "prog.respec": 0,
+      "prog.cap": -1,
+      "combat.gore": -1,
+      "combat.numbers": 0,
+      "mp.async": -1,
+      "mp.comm": 0,
+      "combat.party": -1,
+      "combat.info": 0,
+      "combat.ai": -1,
+      "collect.presence": 2,
+      "social.presence": -2,
+      "ugc.presence": -2,
+      "collect.use": 2,
+      "collect.acquire": -1,
+      "collect.roster": 1,
+      "collect.bond": -1
+    },
+    exemplars: [
+      "Palworld",
+      "ARK: Survival Evolved",
+      "Craftopia"
+    ]
+  },
+  {
+    id: "life_sim",
+    label: "Life sim",
+    genreFlags: [],
+    profile: {
+      "ctl.embodiment": 2,
+      "move.vehicles": -2,
+      "genre.family": [
+        "simulation"
+      ],
+      "genre.form": [
+        "sandbox_builder"
+      ],
+      "frame.players": "solo",
+      "frame.dimension": "d2",
+      "cam.view": "top_down",
+      "frame.realism": 1,
+      "frame.session": -1,
+      "frame.length": 2,
+      "frame.rating": -2,
+      "frame.monetization": "premium",
+      "live.model": -2,
+      "exp.tone": -2,
+      "exp.pace": -2,
+      "exp.challenge": -2,
+      "exp.agency": 2,
+      "exp.fantasy": -1,
+      "exp.aesthetics": [
+        "expression",
+        "fantasy",
+        "submission"
+      ],
+      "exp.motivation": [
+        "completion",
+        "design",
+        "community",
+        "discovery"
+      ],
+      "ctl.complexity": -1,
+      "ctl.physicality": 1,
+      "loop.verb": [
+        "create",
+        "build",
+        "talk",
+        "manage"
+      ],
+      "loop.cadence": 0,
+      "loop.goal": 2,
+      "loop.run": -2,
+      "loop.time": -2,
+      "combat.presence": -2,
+      "stealth.presence": -2,
+      "move.feel": 0,
+      "move.precision": -2,
+      "move.tools": -2,
+      "prog.presence": 1,
+      "prog.source": "use",
+      "prog.direction": 2,
+      "econ.presence": 2,
+      "econ.scale": -2,
+      "econ.currency": -2,
+      "econ.prices": -2,
+      "econ.scarcity": 1,
+      "econ.trade": -1,
+      "econ.production": -1,
+      "craft.presence": -2,
+      "craft.discovery": 1,
+      "craft.depth": -1,
+      "build.presence": 2,
+      "build.purpose": -1,
+      "build.scale": -2,
+      "surv.presence": -1,
+      "mgmt.presence": 1,
+      "mgmt.control": -1,
+      "mgmt.agents": 2,
+      "mgmt.threat": -2,
+      "mgmt.goal": -2,
+      "world.structure": "hub",
+      "world.authoring": -2,
+      "world.size": -2,
+      "world.persistence": 2,
+      "world.time": "calendar",
+      "world.setting": "modern",
+      "narr.presence": 1,
+      "narr.source": -1,
+      "narr.branching": 0,
+      "narr.delivery": -1,
+      "narr.protagonist": 2,
+      "narr.dialogue": -1,
+      "fail.penalty": "none",
+      "fail.save": "limited",
+      "diff.options": -2,
+      "art.style": 2,
+      "art.fidelity": -2,
+      "art.palette": 2,
+      "audio.music": -1,
+      "replay.source": 0,
+      "audio.sync": -2,
+      "diff.dynamic": -1,
+      "world.destruction": -1,
+      "ui.diegesis": 1,
+      "cam.control": -1,
+      "narr.endings": -1,
+      "econ.openness": -2,
+      "econ.sinks": 0,
+      "econ.logistics": -1,
+      "craft.quality": -1,
+      "build.placement": 1,
+      "build.integrity": -1,
+      "surv.pressure": -1,
+      "surv.needs": -1,
+      "move.climb": -1,
+      "stealth.model": -1,
+      "stealth.failure": 1,
+      "ranged.assist": 1,
+      "ranged.ballistics": -1,
+      "mod.support": -1,
+      "ui.transparency": -1,
+      "prog.respec": 0,
+      "prog.cap": -1,
+      "combat.gore": -1,
+      "combat.numbers": 0,
+      "mp.async": -1,
+      "mp.comm": 0,
+      "collect.presence": -1,
+      "social.presence": 2,
+      "ugc.presence": 1,
+      "social.model": -2,
+      "social.romance": 2,
+      "social.payoff": -1,
+      "social.time": -1,
+      "ugc.tools": -1,
+      "ugc.role": -2,
+      "ugc.sharing": 2,
+      "ugc.rewards": -2
+    },
+    exemplars: [
+      "The Sims 4",
+      "inZOI",
+      "Tomodachi Life"
+    ]
+  },
+  {
+    id: "dating_sim",
+    label: "Dating sim",
+    genreFlags: [],
+    profile: {
+      "ctl.embodiment": 2,
+      "frame.players": "solo",
+      "frame.monetization": "premium",
+      "live.model": -2,
+      "move.vehicles": -2,
+      "combat.presence": -2,
+      "stealth.presence": -2,
+      "prog.presence": -2,
+      "econ.presence": -2,
+      "craft.presence": -2,
+      "build.presence": -2,
+      "surv.presence": -2,
+      "mgmt.presence": -2,
+      "genre.family": [
+        "narrative"
+      ],
+      "genre.form": [
+        "visual_novel"
+      ],
+      "frame.dimension": "d2",
+      "cam.view": "fixed_cinematic",
+      "frame.realism": 1,
+      "frame.session": 0,
+      "frame.length": -2,
+      "exp.tone": -2,
+      "exp.pace": -2,
+      "exp.challenge": -2,
+      "exp.agency": -2,
+      "exp.fantasy": 0,
+      "exp.aesthetics": [
+        "narrative",
+        "fantasy"
+      ],
+      "exp.motivation": [
+        "story",
+        "fantasy",
+        "completion",
+        "discovery"
+      ],
+      "ctl.complexity": -2,
+      "ctl.physicality": 2,
+      "loop.verb": [
+        "talk"
+      ],
+      "loop.cadence": 2,
+      "loop.goal": -2,
+      "loop.run": -2,
+      "loop.time": 2,
+      "narr.presence": 2,
+      "narr.source": -2,
+      "narr.branching": 1,
+      "narr.delivery": -2,
+      "narr.protagonist": -2,
+      "narr.dialogue": 0,
+      "narr.endings": 2,
+      "world.structure": "linear",
+      "world.authoring": -2,
+      "world.size": -2,
+      "fail.penalty": "recent",
+      "fail.save": "free",
+      "diff.options": -2,
+      "art.style": 2,
+      "art.fidelity": -1,
+      "ui.diegesis": 2,
+      "replay.source": -2,
+      "audio.sync": -2,
+      "diff.dynamic": -1,
+      "world.destruction": -1,
+      "cam.control": 2,
+      "econ.currency": -1,
+      "econ.openness": -2,
+      "econ.prices": -1,
+      "econ.sinks": 0,
+      "econ.logistics": -1,
+      "econ.production": -1,
+      "econ.trade": -1,
+      "econ.scarcity": 1,
+      "craft.quality": -1,
+      "craft.discovery": 0,
+      "craft.depth": 0,
+      "build.placement": 1,
+      "build.integrity": -1,
+      "build.purpose": 1,
+      "build.scale": -1,
+      "surv.pressure": -1,
+      "surv.needs": -1,
+      "move.climb": -1,
+      "move.tools": -1,
+      "move.precision": 0,
+      "move.feel": 0,
+      "stealth.model": -1,
+      "stealth.failure": 1,
+      "ranged.assist": 1,
+      "ranged.ballistics": -1,
+      "mod.support": -1,
+      "art.palette": 1,
+      "audio.music": -1,
+      "world.persistence": 1,
+      "ui.transparency": 1,
+      "prog.respec": 0,
+      "prog.cap": -1,
+      "combat.gore": -1,
+      "combat.numbers": 0,
+      "mp.async": -1,
+      "mp.comm": 0,
+      "collect.presence": -2,
+      "social.presence": 2,
+      "ugc.presence": -2,
+      "social.model": 1,
+      "social.romance": 2,
+      "social.payoff": -2,
+      "social.time": 2,
+      "world.time": "calendar"
+    },
+    exemplars: [
+      "Hatoful Boyfriend",
+      "Dream Daddy",
+      "Monster Prom"
+    ]
+  },
+  {
+    id: "social_rpg",
+    label: "Social RPG",
+    genreFlags: [],
+    profile: {
+      "ctl.embodiment": -2,
+      "frame.monetization": "premium",
+      "live.model": -2,
+      "move.vehicles": -2,
+      "mgmt.presence": -2,
+      "frame.players": "solo",
+      "genre.family": [
+        "rpg",
+        "narrative"
+      ],
+      "frame.dimension": "d3",
+      "cam.view": "third_shoulder",
+      "frame.realism": 2,
+      "frame.session": 1,
+      "frame.length": -2,
+      "frame.rating": -1,
+      "exp.tone": -1,
+      "exp.pace": -1,
+      "exp.challenge": -1,
+      "exp.agency": -2,
+      "exp.fantasy": -1,
+      "exp.aesthetics": [
+        "narrative",
+        "fantasy",
+        "submission"
+      ],
+      "exp.motivation": [
+        "story",
+        "fantasy",
+        "completion",
+        "community"
+      ],
+      "ctl.complexity": -1,
+      "ctl.physicality": 2,
+      "loop.verb": [
+        "fight",
+        "talk",
+        "explore"
+      ],
+      "loop.cadence": 1,
+      "loop.goal": -2,
+      "loop.run": -2,
+      "loop.time": 1,
+      "combat.presence": 2,
+      "combat.centrality": 1,
+      "combat.time_model": "alternating",
+      "combat.sim": 2,
+      "combat.party": 2,
+      "combat.info": -1,
+      "combat.numbers": 2,
+      "combat.ttk": 2,
+      "combat.ai": -2,
+      "combat.gore": -2,
+      "stealth.presence": -2,
+      "prog.presence": 2,
+      "prog.source": "xp",
+      "prog.direction": -2,
+      "prog.build": -1,
+      "prog.gating": "story",
+      "prog.scaling": -2,
+      "prog.cap": -1,
+      "econ.presence": 1,
+      "econ.currency": -2,
+      "econ.prices": -2,
+      "craft.presence": 0,
+      "world.structure": "hub",
+      "world.authoring": -2,
+      "world.size": 1,
+      "world.setting": "modern",
+      "narr.presence": 2,
+      "narr.source": -2,
+      "narr.branching": -2,
+      "narr.delivery": -2,
+      "narr.protagonist": -2,
+      "narr.dialogue": -2,
+      "narr.endings": -2,
+      "fail.penalty": "recent",
+      "fail.save": "limited",
+      "diff.options": 0,
+      "ui.diegesis": 2,
+      "ui.transparency": 1,
+      "art.style": 2,
+      "art.palette": 2,
+      "audio.music": 1,
+      "replay.source": -2,
+      "audio.sync": -2,
+      "diff.dynamic": -1,
+      "world.destruction": -1,
+      "cam.control": -1,
+      "econ.openness": -2,
+      "econ.sinks": 0,
+      "econ.logistics": -1,
+      "econ.production": -1,
+      "econ.trade": -1,
+      "econ.scarcity": 1,
+      "craft.quality": -1,
+      "craft.discovery": 0,
+      "craft.depth": 0,
+      "build.placement": 1,
+      "build.integrity": -1,
+      "build.purpose": 1,
+      "build.scale": -1,
+      "surv.pressure": -1,
+      "surv.needs": -1,
+      "move.climb": -1,
+      "move.tools": -1,
+      "move.precision": 0,
+      "move.feel": 0,
+      "stealth.model": -1,
+      "stealth.failure": 1,
+      "ranged.assist": 1,
+      "ranged.ballistics": -1,
+      "mod.support": -1,
+      "art.fidelity": -1,
+      "world.persistence": 1,
+      "prog.respec": 0,
+      "mp.async": -1,
+      "mp.comm": 0,
+      "collect.presence": -1,
+      "social.presence": 2,
+      "ugc.presence": -2,
+      "social.model": 1,
+      "social.romance": 2,
+      "social.payoff": 2,
+      "social.time": 2,
+      "world.time": "calendar"
+    },
+    exemplars: [
+      "Persona 5 Royal",
+      "Persona 4 Golden",
+      "Persona 3 Reload"
+    ]
+  },
+  {
+    id: "level_maker",
+    label: "Level maker",
+    genreFlags: [],
+    profile: {
+      "ctl.embodiment": -2,
+      "frame.players": "solo",
+      "frame.monetization": "premium",
+      "live.model": 1,
+      "move.vehicles": -2,
+      "combat.presence": -2,
+      "stealth.presence": -2,
+      "prog.presence": -2,
+      "econ.presence": -2,
+      "craft.presence": -2,
+      "build.presence": -2,
+      "surv.presence": -2,
+      "mgmt.presence": -2,
+      "genre.family": [
+        "platformer"
+      ],
+      "frame.dimension": "d2",
+      "cam.view": "side",
+      "frame.realism": 2,
+      "frame.session": -2,
+      "frame.length": -2,
+      "frame.rating": -2,
+      "exp.tone": -1,
+      "exp.pace": 1,
+      "exp.challenge": 0,
+      "exp.agency": -2,
+      "exp.fantasy": 0,
+      "exp.aesthetics": [
+        "expression",
+        "challenge",
+        "fellowship"
+      ],
+      "exp.motivation": [
+        "challenge",
+        "completion",
+        "excitement",
+        "story"
+      ],
+      "ctl.complexity": -2,
+      "ctl.physicality": 2,
+      "loop.verb": [
+        "create",
+        "solve"
+      ],
+      "loop.cadence": -2,
+      "loop.goal": -2,
+      "loop.run": -2,
+      "loop.time": -2,
+      "move.feel": 2,
+      "move.precision": 2,
+      "move.tools": 0,
+      "move.climb": 0,
+      "world.structure": "linear",
+      "world.authoring": 0,
+      "world.size": -2,
+      "world.persistence": -2,
+      "narr.presence": 0,
+      "fail.penalty": "none",
+      "fail.save": "checkpoints",
+      "diff.options": 1,
+      "art.fidelity": -2,
+      "art.style": 2,
+      "replay.source": -2,
+      "audio.sync": -2,
+      "diff.dynamic": -1,
+      "world.destruction": -1,
+      "ui.diegesis": 1,
+      "cam.control": 1,
+      "narr.endings": -1,
+      "narr.dialogue": -1,
+      "narr.delivery": -1,
+      "narr.protagonist": 0,
+      "econ.currency": -1,
+      "econ.openness": -2,
+      "econ.prices": -1,
+      "econ.sinks": 0,
+      "econ.logistics": -1,
+      "econ.production": -1,
+      "econ.trade": -1,
+      "econ.scarcity": -1,
+      "craft.quality": -1,
+      "craft.discovery": 0,
+      "craft.depth": 0,
+      "build.placement": 1,
+      "build.integrity": -1,
+      "build.purpose": 1,
+      "build.scale": -1,
+      "surv.pressure": 1,
+      "surv.needs": 1,
+      "stealth.model": -1,
+      "stealth.failure": 1,
+      "ranged.assist": 1,
+      "ranged.ballistics": -1,
+      "mod.support": -1,
+      "art.palette": 1,
+      "audio.music": 1,
+      "ui.transparency": -1,
+      "prog.respec": 0,
+      "prog.cap": -1,
+      "combat.gore": -1,
+      "combat.numbers": 0,
+      "mp.async": -1,
+      "mp.comm": 0,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": 2,
+      "ugc.tools": -1,
+      "ugc.role": 2,
+      "ugc.sharing": 2,
+      "ugc.rewards": -2
+    },
+    exemplars: [
+      "Super Mario Maker 2",
+      "LittleBigPlanet",
+      "Levelhead"
+    ]
+  },
+  {
+    id: "creation_platform",
+    label: "Creation platform",
+    genreFlags: [],
+    profile: {
+      "ctl.embodiment": -2,
+      "mgmt.presence": -2,
+      "genre.family": [
+        "sandbox",
+        "survival"
+      ],
+      "genre.form": [
+        "sandbox_builder"
+      ],
+      "frame.players": "online_coop",
+      "frame.dimension": "d3",
+      "cam.view": "first_person",
+      "frame.realism": 1,
+      "frame.session": 2,
+      "frame.length": 2,
+      "frame.rating": -2,
+      "frame.monetization": "f2p_cosmetic",
+      "live.model": 2,
+      "exp.tone": -1,
+      "exp.pace": -2,
+      "exp.challenge": -1,
+      "exp.agency": 2,
+      "exp.fantasy": 0,
+      "exp.aesthetics": [
+        "expression",
+        "fellowship",
+        "discovery"
+      ],
+      "exp.motivation": [
+        "design",
+        "discovery",
+        "community",
+        "completion"
+      ],
+      "ctl.complexity": 0,
+      "ctl.physicality": 1,
+      "loop.verb": [
+        "create",
+        "build",
+        "trade"
+      ],
+      "loop.cadence": 0,
+      "loop.goal": 2,
+      "loop.run": -2,
+      "loop.time": -2,
+      "combat.presence": 0,
+      "combat.centrality": -2,
+      "prog.presence": 0,
+      "prog.source": "gear",
+      "craft.presence": -2,
+      "craft.discovery": -1,
+      "craft.depth": 1,
+      "build.presence": 2,
+      "build.placement": 2,
+      "build.integrity": -1,
+      "build.purpose": 0,
+      "build.scale": 1,
+      "surv.presence": -2,
+      "surv.needs": -1,
+      "surv.pressure": -1,
+      "world.structure": "open_world",
+      "world.authoring": 2,
+      "world.size": 2,
+      "world.persistence": 2,
+      "world.destruction": 2,
+      "world.time": "day_night",
+      "narr.presence": -2,
+      "mp.mode": -2,
+      "mp.structure": 1,
+      "mp.matching": -2,
+      "mp.hosting": -2,
+      "fail.penalty": "drop_recover",
+      "fail.save": "free",
+      "diff.options": 1,
+      "art.fidelity": -2,
+      "art.style": 2,
+      "replay.source": 2,
+      "mod.support": 2,
+      "audio.sync": -2,
+      "diff.dynamic": -1,
+      "ui.diegesis": 1,
+      "cam.control": -1,
+      "narr.endings": -1,
+      "narr.dialogue": -1,
+      "narr.delivery": -1,
+      "narr.protagonist": 0,
+      "econ.currency": -1,
+      "econ.openness": 2,
+      "econ.prices": -1,
+      "econ.sinks": 0,
+      "econ.logistics": -1,
+      "econ.production": -1,
+      "econ.trade": -1,
+      "econ.scarcity": 1,
+      "craft.quality": -1,
+      "move.climb": -1,
+      "move.tools": -1,
+      "move.precision": 0,
+      "move.feel": 0,
+      "stealth.model": -1,
+      "stealth.failure": 1,
+      "ranged.assist": 1,
+      "ranged.ballistics": -1,
+      "art.palette": 1,
+      "audio.music": -1,
+      "ui.transparency": -1,
+      "prog.respec": 0,
+      "prog.cap": -1,
+      "combat.gore": -1,
+      "combat.numbers": 0,
+      "mp.async": -1,
+      "mp.comm": 0,
+      "combat.party": -1,
+      "combat.info": 0,
+      "combat.ai": -1,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": 2,
+      "ugc.tools": 2,
+      "ugc.role": 2,
+      "ugc.sharing": 2,
+      "ugc.rewards": 2,
+      "frame.platform": [
+        "pc",
+        "mobile",
+        "console"
+      ],
+      "econ.presence": 1
+    },
+    exemplars: [
+      "Roblox",
+      "Dreams",
+      "Core"
+    ]
+  },
+  {
+    id: "looter_shooter",
+    label: "Looter shooter",
+    genreFlags: [],
+    profile: {
+      "ctl.embodiment": -2,
+      "move.vehicles": -2,
+      "craft.presence": -2,
+      "build.presence": -2,
+      "surv.presence": -2,
+      "mgmt.presence": -2,
+      "genre.family": [
+        "shooter",
+        "rpg"
+      ],
+      "frame.players": "online_coop",
+      "frame.dimension": "d3",
+      "cam.view": "first_person",
+      "frame.realism": 2,
+      "frame.session": -1,
+      "frame.rating": 0,
+      "frame.monetization": "f2p_cosmetic",
+      "live.model": 2,
+      "frame.length": 2,
+      "exp.tone": -1,
+      "exp.pace": 2,
+      "exp.challenge": 1,
+      "exp.agency": -1,
+      "exp.fantasy": -1,
+      "exp.aesthetics": [
+        "fellowship",
+        "challenge",
+        "fantasy"
+      ],
+      "exp.motivation": [
+        "power",
+        "completion",
+        "community",
+        "excitement"
+      ],
+      "ctl.complexity": 1,
+      "ctl.physicality": 1,
+      "loop.verb": [
+        "fight"
+      ],
+      "loop.cadence": -2,
+      "loop.run": 2,
+      "loop.time": -2,
+      "combat.presence": 2,
+      "combat.centrality": 2,
+      "combat.time_model": "realtime",
+      "combat.sim": 2,
+      "combat.range": 1,
+      "combat.targeting": 2,
+      "combat.ttk": 1,
+      "combat.numbers": 2,
+      "combat.party": -2,
+      "ranged.ballistics": -1,
+      "ranged.assist": 0,
+      "move.feel": 1,
+      "move.tools": 1,
+      "prog.presence": 2,
+      "prog.build": -2,
+      "prog.direction": -2,
+      "econ.presence": 1,
+      "econ.monetized": 1,
+      "world.structure": "hub",
+      "world.authoring": -2,
+      "world.size": -2,
+      "world.persistence": -2,
+      "narr.presence": 1,
+      "narr.delivery": 1,
+      "mp.mode": -2,
+      "mp.size": -1,
+      "mp.structure": -2,
+      "mp.matching": -1,
+      "mp.loss": -2,
+      "mp.symmetry": 2,
+      "mp.comm": 0,
+      "mp.hosting": 2,
+      "fail.penalty": "recent",
+      "art.style": 2,
+      "art.palette": 2,
+      "replay.source": 2,
+      "audio.sync": -2,
+      "diff.dynamic": -1,
+      "world.destruction": -1,
+      "ui.diegesis": 1,
+      "cam.control": -1,
+      "narr.endings": -1,
+      "narr.dialogue": -1,
+      "narr.protagonist": 0,
+      "econ.currency": -1,
+      "econ.openness": -2,
+      "econ.prices": -1,
+      "econ.sinks": 0,
+      "econ.logistics": -1,
+      "econ.production": -1,
+      "econ.trade": -1,
+      "econ.scarcity": -1,
+      "craft.quality": -1,
+      "craft.discovery": 0,
+      "craft.depth": 0,
+      "build.placement": 1,
+      "build.integrity": -1,
+      "build.purpose": 1,
+      "build.scale": -1,
+      "surv.pressure": 1,
+      "surv.needs": 1,
+      "move.climb": -1,
+      "move.precision": 0,
+      "stealth.model": -1,
+      "stealth.failure": 1,
+      "mod.support": -1,
+      "art.fidelity": -1,
+      "audio.music": 1,
+      "diff.options": -1,
+      "ui.transparency": -1,
+      "prog.respec": 0,
+      "prog.cap": -1,
+      "combat.gore": -1,
+      "mp.async": -1,
+      "combat.info": 0,
+      "combat.ai": -1,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2,
+      "prog.source": "gear"
+    },
+    exemplars: [
+      "Destiny 2",
+      "Borderlands 3",
+      "The Division 2"
+    ]
+  },
+  {
+    id: "arpg_looter",
+    label: "Action RPG looter",
+    genreFlags: [],
+    profile: {
+      "ctl.embodiment": -2,
+      "frame.players": "online_coop",
+      "frame.monetization": "premium",
+      "live.model": 1,
+      "move.vehicles": -2,
+      "craft.presence": -2,
+      "build.presence": -2,
+      "surv.presence": -2,
+      "mgmt.presence": -2,
+      "genre.family": [
+        "rpg",
+        "action"
+      ],
+      "genre.form": [],
+      "frame.dimension": "d2",
+      "cam.view": "top_down",
+      "frame.realism": 2,
+      "frame.session": -2,
+      "frame.length": 1,
+      "exp.tone": 0,
+      "exp.pace": 2,
+      "exp.challenge": -1,
+      "exp.agency": -1,
+      "exp.fantasy": -2,
+      "exp.aesthetics": [
+        "challenge",
+        "sensation",
+        "discovery"
+      ],
+      "exp.motivation": [
+        "power",
+        "completion",
+        "destruction",
+        "strategy"
+      ],
+      "ctl.complexity": 0,
+      "ctl.physicality": 2,
+      "loop.verb": [
+        "fight",
+        "collect"
+      ],
+      "loop.cadence": -2,
+      "loop.goal": -1,
+      "loop.run": -2,
+      "loop.time": -2,
+      "combat.presence": 2,
+      "combat.centrality": 2,
+      "combat.time_model": "realtime",
+      "combat.sim": 2,
+      "combat.range": -1,
+      "combat.targeting": 1,
+      "combat.input": 2,
+      "combat.resource": 1,
+      "combat.defense": "dodge",
+      "combat.commitment": 1,
+      "combat.ttk": -2,
+      "combat.numbers": 2,
+      "combat.crowd": 2,
+      "combat.ai": -2,
+      "combat.party": -2,
+      "combat.info": 0,
+      "move.feel": 2,
+      "move.precision": 0,
+      "prog.presence": 2,
+      "prog.source": "gear",
+      "prog.direction": 1,
+      "prog.meta": -2,
+      "prog.build": 2,
+      "econ.presence": 2,
+      "econ.currency": 1,
+      "econ.scarcity": 0,
+      "world.structure": "hub",
+      "world.authoring": 1,
+      "world.size": -2,
+      "world.persistence": 2,
+      "narr.presence": 1,
+      "narr.source": -1,
+      "narr.delivery": -1,
+      "fail.penalty": "recent",
+      "fail.save": "checkpoints",
+      "diff.options": 0,
+      "diff.dynamic": 0,
+      "art.style": 2,
+      "art.palette": 2,
+      "replay.source": 2,
+      "audio.sync": -2,
+      "world.destruction": -1,
+      "ui.diegesis": 1,
+      "cam.control": -1,
+      "narr.endings": -1,
+      "narr.dialogue": -1,
+      "narr.protagonist": 0,
+      "econ.openness": -2,
+      "econ.prices": -1,
+      "econ.sinks": 0,
+      "econ.logistics": -1,
+      "econ.production": -1,
+      "econ.trade": 1,
+      "craft.quality": -1,
+      "craft.discovery": 0,
+      "craft.depth": 0,
+      "build.placement": 1,
+      "build.integrity": -1,
+      "build.purpose": 1,
+      "build.scale": -1,
+      "surv.pressure": 1,
+      "surv.needs": 1,
+      "move.climb": -1,
+      "move.tools": -1,
+      "stealth.model": -1,
+      "stealth.failure": 1,
+      "ranged.assist": 1,
+      "ranged.ballistics": -1,
+      "mod.support": -1,
+      "art.fidelity": -1,
+      "audio.music": 1,
+      "ui.transparency": -1,
+      "prog.respec": 0,
+      "prog.cap": 2,
+      "combat.gore": -1,
+      "mp.async": -1,
+      "mp.comm": 0,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2,
+      "world.setting": "fantasy"
+    },
+    exemplars: [
+      "Diablo IV",
+      "Path of Exile",
+      "Grim Dawn"
+    ]
+  },
+  {
+    id: "coop_horde_shooter",
+    label: "Co-op horde shooter",
+    genreFlags: [],
+    profile: {
+      "ctl.embodiment": -2,
+      "move.vehicles": -2,
+      "craft.presence": -2,
+      "build.presence": -2,
+      "surv.presence": -2,
+      "mgmt.presence": -2,
+      "genre.family": [
+        "shooter",
+        "action"
+      ],
+      "frame.players": "online_coop",
+      "frame.dimension": "d3",
+      "cam.view": "first_person",
+      "frame.realism": 2,
+      "frame.session": -1,
+      "frame.rating": 0,
+      "frame.monetization": "f2p_cosmetic",
+      "live.model": 1,
+      "frame.length": 2,
+      "exp.tone": 0,
+      "exp.pace": 2,
+      "exp.challenge": 1,
+      "exp.agency": -1,
+      "exp.fantasy": -1,
+      "exp.aesthetics": [
+        "fellowship",
+        "sensation",
+        "challenge"
+      ],
+      "exp.motivation": [
+        "competition",
+        "community",
+        "excitement",
+        "fantasy"
+      ],
+      "ctl.complexity": 1,
+      "ctl.physicality": 1,
+      "loop.verb": [
+        "fight"
+      ],
+      "loop.cadence": -2,
+      "loop.run": 2,
+      "loop.time": -2,
+      "combat.presence": 2,
+      "combat.centrality": 2,
+      "combat.time_model": "realtime",
+      "combat.sim": 2,
+      "combat.range": 1,
+      "combat.targeting": 2,
+      "combat.ttk": 1,
+      "combat.numbers": 0,
+      "combat.party": -2,
+      "ranged.ballistics": -1,
+      "ranged.assist": 0,
+      "move.feel": 1,
+      "move.tools": 1,
+      "prog.presence": 1,
+      "prog.build": -2,
+      "prog.direction": 2,
+      "econ.presence": 0,
+      "econ.monetized": 1,
+      "world.structure": "arena",
+      "world.authoring": 1,
+      "world.size": -2,
+      "world.persistence": -2,
+      "narr.presence": -1,
+      "narr.delivery": 1,
+      "mp.mode": -2,
+      "mp.size": -2,
+      "mp.structure": -2,
+      "mp.matching": -1,
+      "mp.loss": -2,
+      "mp.symmetry": 2,
+      "mp.comm": -1,
+      "mp.hosting": 2,
+      "fail.penalty": "none",
+      "art.style": 2,
+      "art.palette": 2,
+      "replay.source": 2,
+      "audio.sync": -2,
+      "diff.dynamic": -1,
+      "world.destruction": -1,
+      "ui.diegesis": 1,
+      "cam.control": -1,
+      "narr.endings": -1,
+      "narr.dialogue": -1,
+      "narr.protagonist": 0,
+      "econ.currency": -1,
+      "econ.openness": -2,
+      "econ.prices": -1,
+      "econ.sinks": 0,
+      "econ.logistics": -1,
+      "econ.production": -1,
+      "econ.trade": -1,
+      "econ.scarcity": -1,
+      "craft.quality": -1,
+      "craft.discovery": 0,
+      "craft.depth": 0,
+      "build.placement": 1,
+      "build.integrity": -1,
+      "build.purpose": 1,
+      "build.scale": -1,
+      "surv.pressure": 1,
+      "surv.needs": 1,
+      "move.climb": -1,
+      "move.precision": 0,
+      "stealth.model": -1,
+      "stealth.failure": 1,
+      "mod.support": -1,
+      "art.fidelity": -1,
+      "audio.music": 1,
+      "diff.options": -1,
+      "ui.transparency": -1,
+      "prog.respec": 0,
+      "prog.cap": -1,
+      "combat.gore": -1,
+      "mp.async": -1,
+      "combat.info": 0,
+      "combat.ai": 2,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2,
+      "combat.crowd": 2
+    },
+    exemplars: [
+      "Left 4 Dead 2",
+      "Deep Rock Galactic",
+      "Helldivers 2"
+    ]
+  },
+  {
+    id: "tactical_shooter",
+    label: "Tactical shooter",
+    genreFlags: [],
+    profile: {
+      "ctl.embodiment": -2,
+      "move.vehicles": -2,
+      "econ.presence": -2,
+      "craft.presence": -2,
+      "build.presence": -2,
+      "surv.presence": -2,
+      "mgmt.presence": -2,
+      "narr.presence": -2,
+      "genre.family": [
+        "shooter",
+        "action"
+      ],
+      "frame.players": "online_competitive",
+      "frame.dimension": "d3",
+      "cam.view": "first_person",
+      "frame.realism": -1,
+      "frame.session": -2,
+      "frame.rating": 2,
+      "frame.monetization": "f2p_cosmetic",
+      "live.model": 2,
+      "exp.tone": 1,
+      "exp.pace": 0,
+      "exp.challenge": 2,
+      "exp.agency": -1,
+      "exp.fantasy": -2,
+      "exp.aesthetics": [
+        "sensation",
+        "challenge"
+      ],
+      "exp.motivation": [
+        "competition",
+        "challenge",
+        "strategy",
+        "community"
+      ],
+      "ctl.complexity": 0,
+      "ctl.physicality": 1,
+      "loop.verb": [
+        "fight"
+      ],
+      "loop.cadence": 0,
+      "loop.run": 2,
+      "loop.time": -2,
+      "combat.presence": 2,
+      "combat.centrality": 2,
+      "combat.time_model": "realtime",
+      "combat.sim": 1,
+      "combat.range": 2,
+      "combat.targeting": 2,
+      "combat.resource": 2,
+      "combat.ttk": -2,
+      "combat.crowd": -1,
+      "combat.numbers": -1,
+      "combat.party": -2,
+      "ranged.ballistics": -1,
+      "ranged.assist": 2,
+      "move.feel": -1,
+      "move.precision": 2,
+      "move.tools": 1,
+      "prog.presence": -2,
+      "world.structure": "arena",
+      "world.authoring": -2,
+      "world.size": -2,
+      "world.persistence": -2,
+      "mp.mode": 2,
+      "mp.size": -1,
+      "mp.structure": -2,
+      "mp.matching": 2,
+      "mp.loss": -2,
+      "mp.symmetry": -2,
+      "fail.penalty": "permadeath",
+      "ui.diegesis": 1,
+      "audio.music": 1,
+      "replay.source": 2,
+      "mod.support": 2,
+      "audio.sync": -2,
+      "diff.dynamic": -1,
+      "world.destruction": -1,
+      "cam.control": -1,
+      "narr.endings": -1,
+      "narr.dialogue": -1,
+      "narr.delivery": -1,
+      "narr.protagonist": 0,
+      "econ.currency": -1,
+      "econ.openness": -2,
+      "econ.prices": -1,
+      "econ.sinks": 0,
+      "econ.logistics": -1,
+      "econ.production": -1,
+      "econ.trade": -1,
+      "econ.scarcity": -1,
+      "craft.quality": -1,
+      "craft.discovery": 0,
+      "craft.depth": 0,
+      "build.placement": 1,
+      "build.integrity": -1,
+      "build.purpose": 1,
+      "build.scale": -1,
+      "surv.pressure": 1,
+      "surv.needs": 1,
+      "move.climb": -1,
+      "stealth.model": -1,
+      "stealth.failure": 1,
+      "art.fidelity": 1,
+      "art.palette": -1,
+      "diff.options": -1,
+      "ui.transparency": -1,
+      "prog.respec": 0,
+      "prog.cap": -1,
+      "combat.gore": 1,
+      "mp.async": -1,
+      "mp.comm": 0,
+      "combat.info": 1,
+      "combat.ai": -1,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2
+    },
+    exemplars: [
+      "Counter-Strike 2",
+      "Valorant",
+      "Rainbow Six Siege"
+    ]
+  },
+  {
+    id: "character_action",
+    label: "Character action",
+    genreFlags: [],
+    profile: {
+      "frame.players": "solo",
+      "ctl.embodiment": -2,
+      "frame.monetization": "premium",
+      "live.model": -2,
+      "mgmt.presence": -2,
+      "move.vehicles": -2,
+      "genre.family": [
+        "action",
+        "rpg"
+      ],
+      "genre.form": [
+        "soulslike"
+      ],
+      "frame.dimension": "d3",
+      "cam.view": "third_shoulder",
+      "frame.rating": 2,
+      "frame.realism": -1,
+      "frame.session": 1,
+      "frame.length": -2,
+      "exp.tone": 0,
+      "exp.pace": 1,
+      "exp.challenge": 2,
+      "exp.agency": -1,
+      "exp.fantasy": -2,
+      "exp.aesthetics": [
+        "challenge",
+        "fantasy",
+        "discovery"
+      ],
+      "exp.motivation": [
+        "power",
+        "challenge",
+        "excitement",
+        "destruction"
+      ],
+      "ctl.complexity": 0,
+      "ctl.physicality": 1,
+      "loop.verb": [
+        "fight",
+        "explore"
+      ],
+      "loop.cadence": -2,
+      "loop.goal": 1,
+      "loop.run": -2,
+      "loop.time": -2,
+      "combat.presence": 2,
+      "combat.centrality": 2,
+      "combat.time_model": "realtime",
+      "combat.sim": 1,
+      "combat.range": -2,
+      "combat.targeting": -2,
+      "combat.input": 2,
+      "combat.resource": 2,
+      "combat.defense": "dodge",
+      "combat.commitment": 2,
+      "combat.ttk": 0,
+      "combat.numbers": -1,
+      "combat.crowd": 1,
+      "combat.ai": -2,
+      "combat.party": -2,
+      "combat.info": -1,
+      "combat.gore": 1,
+      "stealth.presence": -2,
+      "move.feel": 2,
+      "move.precision": -1,
+      "move.tools": -2,
+      "move.climb": -2,
+      "prog.presence": 2,
+      "prog.source": "unlocks",
+      "prog.direction": -2,
+      "prog.build": 2,
+      "prog.gating": "level",
+      "prog.scaling": -2,
+      "prog.respec": -1,
+      "prog.cap": -1,
+      "econ.presence": 1,
+      "econ.currency": -2,
+      "econ.scarcity": -1,
+      "econ.trade": -2,
+      "craft.presence": -2,
+      "build.presence": -2,
+      "surv.presence": -2,
+      "world.structure": "linear",
+      "world.authoring": -2,
+      "world.size": 0,
+      "world.persistence": 1,
+      "world.destruction": -2,
+      "world.setting": "fantasy",
+      "narr.presence": 1,
+      "narr.source": -2,
+      "narr.branching": -1,
+      "narr.delivery": -2,
+      "narr.protagonist": 2,
+      "narr.dialogue": -1,
+      "narr.endings": 1,
+      "fail.penalty": "recent",
+      "fail.save": "checkpoints",
+      "diff.options": -2,
+      "diff.dynamic": -2,
+      "art.style": -1,
+      "art.fidelity": 1,
+      "art.palette": -2,
+      "ui.diegesis": 1,
+      "ui.transparency": -1,
+      "audio.music": -1,
+      "audio.sync": -2,
+      "mod.support": -1,
+      "replay.source": -1,
+      "cam.control": -1,
+      "econ.openness": -2,
+      "econ.prices": -1,
+      "econ.sinks": 0,
+      "econ.logistics": -1,
+      "econ.production": -1,
+      "craft.quality": -1,
+      "craft.discovery": 0,
+      "craft.depth": 0,
+      "build.placement": 1,
+      "build.integrity": -1,
+      "build.purpose": 1,
+      "build.scale": -1,
+      "surv.pressure": 1,
+      "surv.needs": 1,
+      "stealth.model": -1,
+      "stealth.failure": 1,
+      "ranged.assist": 1,
+      "ranged.ballistics": 1,
+      "mp.async": -1,
+      "mp.comm": 0,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2
+    },
+    exemplars: [
+      "Devil May Cry 5",
+      "Bayonetta",
+      "Ninja Gaiden Black"
+    ]
+  },
+  {
+    id: "shmup",
+    label: "Shoot em up",
+    genreFlags: [],
+    profile: {
+      "ctl.embodiment": -2,
+      "frame.players": "solo",
+      "frame.monetization": "premium",
+      "live.model": -2,
+      "move.vehicles": -2,
+      "craft.presence": -2,
+      "build.presence": -2,
+      "surv.presence": -2,
+      "mgmt.presence": -2,
+      "narr.presence": -2,
+      "genre.family": [
+        "shooter",
+        "action"
+      ],
+      "genre.form": [],
+      "frame.dimension": "d2",
+      "cam.view": "top_down",
+      "frame.realism": 2,
+      "frame.session": -2,
+      "frame.length": 1,
+      "frame.rating": -1,
+      "exp.tone": -1,
+      "exp.pace": 2,
+      "exp.challenge": 2,
+      "exp.agency": -1,
+      "exp.fantasy": -2,
+      "exp.aesthetics": [
+        "sensation",
+        "submission",
+        "challenge"
+      ],
+      "exp.motivation": [
+        "challenge",
+        "competition",
+        "excitement",
+        "destruction"
+      ],
+      "ctl.complexity": -2,
+      "ctl.physicality": 2,
+      "loop.verb": [
+        "fight",
+        "collect"
+      ],
+      "loop.cadence": -1,
+      "loop.goal": -1,
+      "loop.run": 2,
+      "loop.time": -2,
+      "combat.presence": 2,
+      "combat.centrality": 2,
+      "combat.time_model": "realtime",
+      "combat.sim": 2,
+      "combat.range": 2,
+      "combat.targeting": 1,
+      "combat.resource": 2,
+      "combat.defense": "none",
+      "combat.ttk": -2,
+      "combat.numbers": 2,
+      "combat.crowd": 2,
+      "combat.ai": -2,
+      "combat.party": -2,
+      "combat.gore": -1,
+      "move.feel": 0,
+      "prog.presence": -2,
+      "prog.source": "xp",
+      "prog.direction": -2,
+      "prog.meta": 2,
+      "prog.build": 1,
+      "prog.cap": 1,
+      "econ.presence": -2,
+      "econ.scarcity": 2,
+      "world.structure": "linear",
+      "world.authoring": -2,
+      "world.size": -1,
+      "world.persistence": -2,
+      "fail.penalty": "permadeath",
+      "diff.options": 0,
+      "art.fidelity": -2,
+      "art.style": 2,
+      "ui.transparency": 1,
+      "replay.source": 2,
+      "audio.sync": -2,
+      "diff.dynamic": -1,
+      "world.destruction": -1,
+      "ui.diegesis": 1,
+      "cam.control": -1,
+      "narr.endings": -1,
+      "narr.dialogue": -1,
+      "narr.delivery": -1,
+      "narr.protagonist": 0,
+      "econ.currency": -1,
+      "econ.openness": -2,
+      "econ.prices": -1,
+      "econ.sinks": 0,
+      "econ.logistics": -1,
+      "econ.production": -1,
+      "econ.trade": -1,
+      "craft.quality": -1,
+      "craft.discovery": 0,
+      "craft.depth": 0,
+      "build.placement": 1,
+      "build.integrity": -1,
+      "build.purpose": 1,
+      "build.scale": -1,
+      "surv.pressure": -1,
+      "surv.needs": -1,
+      "move.climb": -1,
+      "move.tools": -1,
+      "move.precision": 2,
+      "stealth.model": -1,
+      "stealth.failure": 1,
+      "ranged.assist": 1,
+      "ranged.ballistics": -1,
+      "mod.support": -1,
+      "art.palette": 1,
+      "audio.music": 1,
+      "prog.respec": 0,
+      "mp.async": -1,
+      "mp.comm": 0,
+      "combat.info": 0,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2
+    },
+    exemplars: [
+      "Ikaruga",
+      "DoDonPachi Resurrection",
+      "Sky Force Reloaded"
+    ]
+  },
+  {
+    id: "beat_em_up",
+    label: "Beat em up",
+    genreFlags: [
+      "is_fighting"
+    ],
+    profile: {
+      "ctl.embodiment": -2,
+      "frame.monetization": "premium",
+      "live.model": 1,
+      "move.vehicles": -2,
+      "econ.presence": -2,
+      "craft.presence": -2,
+      "build.presence": -2,
+      "surv.presence": -2,
+      "mgmt.presence": -2,
+      "genre.family": [
+        "action"
+      ],
+      "frame.players": "local_coop",
+      "frame.dimension": "d25",
+      "cam.view": "side",
+      "frame.realism": 2,
+      "frame.session": -2,
+      "frame.length": 2,
+      "frame.rating": 0,
+      "exp.tone": -1,
+      "exp.pace": 2,
+      "exp.challenge": -1,
+      "exp.agency": -1,
+      "exp.fantasy": -1,
+      "exp.aesthetics": [
+        "sensation",
+        "fellowship",
+        "challenge"
+      ],
+      "exp.motivation": [
+        "competition",
+        "challenge",
+        "excitement",
+        "power"
+      ],
+      "ctl.complexity": 2,
+      "ctl.physicality": 2,
+      "loop.verb": [
+        "fight"
+      ],
+      "loop.cadence": -2,
+      "loop.run": -1,
+      "loop.time": -2,
+      "combat.presence": 2,
+      "combat.centrality": 2,
+      "combat.time_model": "realtime",
+      "combat.sim": 2,
+      "combat.range": -2,
+      "combat.input": 1,
+      "combat.defense": "block",
+      "combat.commitment": 0,
+      "combat.ttk": 0,
+      "combat.crowd": 2,
+      "combat.party": -2,
+      "combat.info": -2,
+      "combat.numbers": -1,
+      "fight.input": -1,
+      "fight.win": -2,
+      "prog.presence": -1,
+      "world.structure": "linear",
+      "world.size": -2,
+      "world.persistence": -2,
+      "narr.presence": -1,
+      "mp.mode": -2,
+      "mp.size": -2,
+      "mp.structure": -2,
+      "mp.matching": 2,
+      "mp.loss": -2,
+      "mp.symmetry": -1,
+      "mp.hosting": -1,
+      "fail.penalty": "none",
+      "diff.options": 0,
+      "replay.source": 2,
+      "audio.sync": -2,
+      "diff.dynamic": -1,
+      "world.destruction": -1,
+      "ui.diegesis": 1,
+      "cam.control": 1,
+      "narr.endings": -1,
+      "narr.dialogue": -1,
+      "narr.delivery": -1,
+      "narr.protagonist": 0,
+      "econ.currency": -1,
+      "econ.openness": -2,
+      "econ.prices": -1,
+      "econ.sinks": 0,
+      "econ.logistics": -1,
+      "econ.production": -1,
+      "econ.trade": -1,
+      "econ.scarcity": -1,
+      "craft.quality": -1,
+      "craft.discovery": 0,
+      "craft.depth": 0,
+      "build.placement": 1,
+      "build.integrity": -1,
+      "build.purpose": 1,
+      "build.scale": -1,
+      "surv.pressure": 1,
+      "surv.needs": 1,
+      "move.climb": -1,
+      "move.tools": -1,
+      "move.precision": 0,
+      "move.feel": 0,
+      "stealth.model": -1,
+      "stealth.failure": 1,
+      "ranged.assist": 1,
+      "ranged.ballistics": -1,
+      "mod.support": -1,
+      "art.fidelity": 1,
+      "art.palette": 1,
+      "audio.music": 1,
+      "ui.transparency": -1,
+      "prog.respec": 0,
+      "prog.cap": -1,
+      "combat.gore": -1,
+      "mp.async": -1,
+      "mp.comm": 0,
+      "combat.ai": -2,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2,
+      "fight.roster": -1,
+      "fight.format": -1
+    },
+    exemplars: [
+      "Streets of Rage 4",
+      "TMNT: Shredder's Revenge",
+      "Castle Crashers"
+    ]
+  },
+  {
+    id: "ccg_online",
+    label: "Online card game",
+    genreFlags: [
+      "is_card",
+      "is_strategy"
+    ],
+    profile: {
+      "ctl.embodiment": 2,
+      "frame.players": "online_competitive",
+      "frame.monetization": "f2p_gacha",
+      "live.model": 2,
+      "move.vehicles": -2,
+      "craft.presence": -2,
+      "build.presence": -2,
+      "surv.presence": -2,
+      "mgmt.presence": -2,
+      "genre.family": [
+        "card",
+        "strategy"
+      ],
+      "genre.form": [],
+      "frame.dimension": "d2",
+      "cam.view": "side",
+      "frame.realism": 2,
+      "frame.session": -1,
+      "frame.length": 1,
+      "frame.rating": -1,
+      "exp.tone": 0,
+      "exp.pace": -2,
+      "exp.challenge": 1,
+      "exp.agency": -1,
+      "exp.fantasy": -1,
+      "exp.aesthetics": [
+        "challenge",
+        "discovery",
+        "expression"
+      ],
+      "exp.motivation": [
+        "competition",
+        "strategy",
+        "completion",
+        "design"
+      ],
+      "ctl.complexity": -1,
+      "ctl.physicality": 2,
+      "loop.verb": [
+        "fight",
+        "collect"
+      ],
+      "loop.cadence": 2,
+      "loop.goal": -1,
+      "loop.run": -2,
+      "loop.time": 2,
+      "combat.presence": 1,
+      "combat.centrality": 2,
+      "combat.time_model": "alternating",
+      "combat.sim": 2,
+      "combat.party": -1,
+      "combat.info": -1,
+      "combat.numbers": 2,
+      "combat.ai": -2,
+      "prog.presence": 1,
+      "prog.source": "unlocks",
+      "prog.direction": 2,
+      "prog.meta": -2,
+      "prog.build": 2,
+      "econ.presence": 1,
+      "econ.scarcity": -1,
+      "econ.trade": -2,
+      "card.acquisition": 2,
+      "card.scoring": -2,
+      "strat.scale": -2,
+      "strat.micro": -1,
+      "strat.asymmetry": 1,
+      "strat.victory": -2,
+      "strat.diplomacy": -2,
+      "combat.range": 0,
+      "combat.input": 2,
+      "combat.defense": "block",
+      "combat.crowd": -1,
+      "combat.ttk": 1,
+      "combat.resource": 1,
+      "combat.commitment": -1,
+      "combat.targeting": -2,
+      "world.setting": "fantasy",
+      "world.time": "static",
+      "prog.gating": "level",
+      "prog.scaling": -1,
+      "world.structure": "level_select",
+      "world.authoring": 2,
+      "world.size": -2,
+      "world.persistence": -2,
+      "narr.presence": -2,
+      "fail.penalty": "none",
+      "fail.save": "ironman",
+      "diff.options": -1,
+      "ui.transparency": 2,
+      "art.style": 2,
+      "replay.source": 2,
+      "mod.support": 1,
+      "audio.sync": -2,
+      "diff.dynamic": -1,
+      "world.destruction": -1,
+      "ui.diegesis": 1,
+      "cam.control": 1,
+      "narr.endings": -1,
+      "narr.dialogue": -1,
+      "narr.delivery": -1,
+      "narr.protagonist": 0,
+      "econ.currency": -1,
+      "econ.openness": -2,
+      "econ.prices": -1,
+      "econ.sinks": 0,
+      "econ.logistics": -1,
+      "econ.production": -1,
+      "craft.quality": -1,
+      "craft.discovery": 0,
+      "craft.depth": 0,
+      "build.placement": 1,
+      "build.integrity": -1,
+      "build.purpose": 1,
+      "build.scale": -1,
+      "surv.pressure": 1,
+      "surv.needs": 1,
+      "move.climb": -1,
+      "move.tools": -1,
+      "move.precision": 0,
+      "move.feel": 0,
+      "stealth.model": -1,
+      "stealth.failure": 1,
+      "ranged.assist": 1,
+      "ranged.ballistics": -1,
+      "art.fidelity": -1,
+      "art.palette": 1,
+      "audio.music": -1,
+      "prog.respec": 0,
+      "prog.cap": -1,
+      "combat.gore": -1,
+      "mp.async": -1,
+      "mp.comm": 0,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2,
+      "card.resource": -2,
+      "mp.mode": 2,
+      "mp.matching": 2,
+      "mp.size": -2,
+      "econ.monetized": 2
+    },
+    exemplars: [
+      "Hearthstone",
+      "Magic: The Gathering Arena",
+      "Marvel Snap"
+    ]
+  },
+  {
+    id: "auto_battler",
+    label: "Auto battler",
+    genreFlags: [
+      "is_card",
+      "is_strategy"
+    ],
+    profile: {
+      "ctl.embodiment": 2,
+      "frame.players": "online_competitive",
+      "frame.monetization": "f2p_cosmetic",
+      "live.model": 2,
+      "move.vehicles": -2,
+      "craft.presence": -2,
+      "build.presence": -2,
+      "surv.presence": -2,
+      "mgmt.presence": -2,
+      "genre.family": [
+        "strategy"
+      ],
+      "genre.form": [
+        "auto_battler"
+      ],
+      "frame.dimension": "d2",
+      "cam.view": "strategy",
+      "frame.realism": 2,
+      "frame.session": -1,
+      "frame.length": 1,
+      "frame.rating": -1,
+      "exp.tone": 0,
+      "exp.pace": -2,
+      "exp.challenge": 1,
+      "exp.agency": -1,
+      "exp.fantasy": -1,
+      "exp.aesthetics": [
+        "challenge",
+        "discovery",
+        "expression"
+      ],
+      "exp.motivation": [
+        "strategy",
+        "competition",
+        "design",
+        "completion"
+      ],
+      "ctl.complexity": -1,
+      "ctl.physicality": 2,
+      "loop.verb": [
+        "fight",
+        "collect"
+      ],
+      "loop.cadence": 2,
+      "loop.goal": -1,
+      "loop.run": 2,
+      "loop.time": 2,
+      "combat.presence": 1,
+      "combat.centrality": 2,
+      "combat.time_model": "realtime",
+      "combat.sim": 2,
+      "combat.party": -1,
+      "combat.info": -1,
+      "combat.numbers": 2,
+      "combat.ai": -2,
+      "prog.presence": 1,
+      "prog.source": "unlocks",
+      "prog.direction": 2,
+      "prog.meta": -1,
+      "prog.build": 2,
+      "econ.presence": 1,
+      "econ.scarcity": -1,
+      "econ.trade": -2,
+      "card.acquisition": -2,
+      "card.scoring": -2,
+      "strat.scale": -2,
+      "strat.micro": -2,
+      "strat.asymmetry": 1,
+      "strat.victory": -2,
+      "strat.diplomacy": -2,
+      "combat.range": 0,
+      "combat.input": 2,
+      "combat.defense": "block",
+      "combat.crowd": -1,
+      "combat.ttk": 1,
+      "combat.resource": 1,
+      "combat.commitment": -1,
+      "combat.targeting": -2,
+      "world.setting": "fantasy",
+      "world.time": "static",
+      "prog.gating": "level",
+      "prog.scaling": -1,
+      "world.structure": "level_select",
+      "world.authoring": 2,
+      "world.size": -2,
+      "world.persistence": -2,
+      "narr.presence": -2,
+      "fail.penalty": "permadeath",
+      "fail.save": "ironman",
+      "diff.options": -1,
+      "ui.transparency": 2,
+      "art.style": 2,
+      "replay.source": 2,
+      "mod.support": 1,
+      "audio.sync": -2,
+      "diff.dynamic": -1,
+      "world.destruction": -1,
+      "ui.diegesis": 1,
+      "cam.control": 1,
+      "narr.endings": -1,
+      "narr.dialogue": -1,
+      "narr.delivery": -1,
+      "narr.protagonist": 0,
+      "econ.currency": -1,
+      "econ.openness": -2,
+      "econ.prices": -1,
+      "econ.sinks": 0,
+      "econ.logistics": -1,
+      "econ.production": -1,
+      "craft.quality": -1,
+      "craft.discovery": 0,
+      "craft.depth": 0,
+      "build.placement": 1,
+      "build.integrity": -1,
+      "build.purpose": 1,
+      "build.scale": -1,
+      "surv.pressure": 1,
+      "surv.needs": 1,
+      "move.climb": -1,
+      "move.tools": -1,
+      "move.precision": 0,
+      "move.feel": 0,
+      "stealth.model": -1,
+      "stealth.failure": 1,
+      "ranged.assist": 1,
+      "ranged.ballistics": -1,
+      "art.fidelity": -1,
+      "art.palette": 1,
+      "audio.music": -1,
+      "prog.respec": 0,
+      "prog.cap": -1,
+      "combat.gore": -1,
+      "mp.async": -1,
+      "mp.comm": 0,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2,
+      "card.resource": 1,
+      "mp.mode": 2,
+      "mp.size": -1,
+      "mp.matching": 2,
+      "strat.economy": 1
+    },
+    exemplars: [
+      "Teamfight Tactics",
+      "Super Auto Pets",
+      "Dota Underlords"
+    ]
+  },
+  {
+    id: "tower_defense",
+    label: "Tower defense",
+    genreFlags: [
+      "is_strategy"
+    ],
+    profile: {
+      "ctl.embodiment": 2,
+      "frame.monetization": "premium",
+      "live.model": -2,
+      "move.vehicles": -2,
+      "craft.presence": -2,
+      "build.presence": 2,
+      "surv.presence": -2,
+      "genre.family": [
+        "strategy"
+      ],
+      "genre.form": [
+        "tower_defense"
+      ],
+      "frame.realism": 0,
+      "frame.session": -2,
+      "frame.rating": 1,
+      "cam.view": "strategy",
+      "frame.players": "solo",
+      "exp.tone": -2,
+      "exp.pace": 0,
+      "exp.challenge": 1,
+      "exp.agency": -1,
+      "exp.fantasy": -1,
+      "exp.aesthetics": [
+        "challenge",
+        "fellowship",
+        "sensation"
+      ],
+      "exp.motivation": [
+        "strategy",
+        "completion",
+        "challenge",
+        "design"
+      ],
+      "ctl.complexity": 2,
+      "ctl.physicality": 2,
+      "loop.verb": [
+        "fight",
+        "build",
+        "manage"
+      ],
+      "loop.cadence": 2,
+      "loop.goal": -1,
+      "loop.run": 2,
+      "loop.time": -2,
+      "combat.presence": 2,
+      "combat.centrality": 2,
+      "combat.time_model": "realtime",
+      "combat.party": 2,
+      "combat.info": 2,
+      "combat.crowd": 2,
+      "combat.numbers": -1,
+      "econ.presence": 2,
+      "econ.scale": 1,
+      "econ.production": 1,
+      "econ.trade": -2,
+      "econ.logistics": 0,
+      "mgmt.presence": 1,
+      "mgmt.control": -2,
+      "mgmt.threat": 2,
+      "mgmt.goal": 1,
+      "build.purpose": 2,
+      "build.placement": 1,
+      "strat.scale": -2,
+      "strat.micro": -2,
+      "strat.asymmetry": 2,
+      "strat.victory": -2,
+      "strat.diplomacy": -2,
+      "world.structure": "level_select",
+      "world.authoring": -2,
+      "world.size": -1,
+      "world.persistence": -2,
+      "mp.mode": 2,
+      "mp.size": -1,
+      "mp.structure": -2,
+      "mp.matching": 2,
+      "mp.loss": -2,
+      "mp.symmetry": 1,
+      "mp.hosting": 2,
+      "narr.presence": 0,
+      "fail.penalty": "none",
+      "diff.options": 1,
+      "replay.source": 2,
+      "audio.sync": -2,
+      "diff.dynamic": -1,
+      "world.destruction": -1,
+      "ui.diegesis": 1,
+      "cam.control": -1,
+      "narr.endings": -1,
+      "narr.dialogue": -1,
+      "narr.delivery": -1,
+      "narr.protagonist": 0,
+      "econ.currency": -1,
+      "econ.openness": -2,
+      "econ.prices": -1,
+      "econ.sinks": 0,
+      "econ.scarcity": -1,
+      "craft.quality": -1,
+      "craft.discovery": 0,
+      "craft.depth": 0,
+      "build.integrity": -1,
+      "build.scale": -1,
+      "surv.pressure": 1,
+      "surv.needs": 1,
+      "move.climb": -1,
+      "move.tools": -1,
+      "move.precision": 0,
+      "move.feel": 0,
+      "stealth.model": -1,
+      "stealth.failure": 1,
+      "ranged.assist": 1,
+      "ranged.ballistics": -1,
+      "mod.support": -1,
+      "art.fidelity": 1,
+      "art.palette": -1,
+      "audio.music": 1,
+      "ui.transparency": -1,
+      "prog.respec": 0,
+      "prog.cap": -1,
+      "combat.gore": 1,
+      "mp.async": -1,
+      "mp.comm": 0,
+      "combat.ai": -2,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2,
+      "strat.economy": -1,
+      "frame.platform": [
+        "mobile",
+        "pc"
+      ]
+    },
+    exemplars: [
+      "Bloons TD 6",
+      "Kingdom Rush",
+      "Plants vs. Zombies"
+    ]
+  },
+  {
+    id: "sports_management",
+    label: "Sports management",
+    genreFlags: [
+      "is_sports"
+    ],
+    profile: {
+      "ctl.embodiment": 2,
+      "combat.presence": -2,
+      "stealth.presence": -2,
+      "craft.presence": -2,
+      "build.presence": -2,
+      "surv.presence": -2,
+      "narr.presence": -2,
+      "genre.family": [
+        "sports"
+      ],
+      "frame.players": "solo",
+      "frame.dimension": "d3",
+      "cam.view": "strategy",
+      "frame.realism": -2,
+      "frame.session": 2,
+      "frame.rating": -2,
+      "frame.monetization": "premium",
+      "live.model": 1,
+      "exp.tone": 0,
+      "exp.pace": -1,
+      "exp.challenge": 0,
+      "exp.agency": -1,
+      "exp.fantasy": -2,
+      "exp.aesthetics": [
+        "fellowship",
+        "challenge",
+        "fantasy"
+      ],
+      "exp.motivation": [
+        "strategy",
+        "competition",
+        "completion",
+        "story"
+      ],
+      "ctl.complexity": 2,
+      "ctl.physicality": 1,
+      "loop.verb": [
+        "manage",
+        "trade"
+      ],
+      "loop.cadence": 2,
+      "loop.run": 1,
+      "loop.time": -2,
+      "sport.realism": -2,
+      "prog.presence": 1,
+      "prog.source": "gear",
+      "econ.presence": 2,
+      "econ.monetized": 1,
+      "mgmt.presence": 2,
+      "mgmt.control": 2,
+      "world.structure": "arena",
+      "world.authoring": -2,
+      "world.persistence": -2,
+      "mp.mode": 2,
+      "mp.size": -1,
+      "mp.structure": -2,
+      "mp.matching": 2,
+      "fail.penalty": "none",
+      "diff.options": 2,
+      "art.style": -2,
+      "art.fidelity": -2,
+      "replay.source": 1,
+      "audio.sync": -2,
+      "diff.dynamic": -1,
+      "world.destruction": -1,
+      "ui.diegesis": 1,
+      "cam.control": -1,
+      "narr.endings": -1,
+      "narr.dialogue": -1,
+      "narr.delivery": -1,
+      "narr.protagonist": 0,
+      "econ.currency": -1,
+      "econ.openness": -2,
+      "econ.prices": -1,
+      "econ.sinks": 0,
+      "econ.logistics": -1,
+      "econ.production": -1,
+      "econ.trade": -1,
+      "econ.scarcity": 1,
+      "craft.quality": -1,
+      "craft.discovery": 0,
+      "craft.depth": 0,
+      "build.placement": 1,
+      "build.integrity": -1,
+      "build.purpose": 1,
+      "build.scale": -1,
+      "surv.pressure": -1,
+      "surv.needs": -1,
+      "move.climb": -1,
+      "move.tools": -1,
+      "move.precision": 0,
+      "move.feel": 0,
+      "stealth.model": -1,
+      "stealth.failure": 1,
+      "ranged.assist": 1,
+      "ranged.ballistics": 1,
+      "mod.support": -1,
+      "art.palette": 1,
+      "audio.music": 1,
+      "world.size": -1,
+      "ui.transparency": 2,
+      "prog.respec": 0,
+      "prog.cap": -1,
+      "combat.gore": -1,
+      "combat.numbers": 0,
+      "mp.async": -1,
+      "mp.comm": 0,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2,
+      "sport.control": 2,
+      "sport.role": 2,
+      "mgmt.agents": 2,
+      "econ.scale": 1
+    },
+    exemplars: [
+      "Football Manager 2024",
+      "Out of the Park Baseball 25",
+      "Motorsport Manager"
+    ]
+  },
+  {
+    id: "flight_sim",
+    label: "Flight sim",
+    genreFlags: [],
+    profile: {
+      "ctl.embodiment": -2,
+      "genre.family": [
+        "simulation",
+        "sandbox"
+      ],
+      "frame.players": "mmo",
+      "frame.dimension": "d3",
+      "cam.view": "first_person",
+      "frame.realism": -2,
+      "frame.session": 2,
+      "frame.length": 2,
+      "frame.rating": -1,
+      "frame.monetization": "premium",
+      "live.model": -2,
+      "exp.tone": 1,
+      "exp.pace": -2,
+      "exp.challenge": 1,
+      "exp.agency": 2,
+      "exp.fantasy": 1,
+      "exp.aesthetics": [
+        "sensation",
+        "discovery",
+        "submission"
+      ],
+      "exp.motivation": [
+        "discovery",
+        "fantasy",
+        "strategy",
+        "community"
+      ],
+      "ctl.complexity": 2,
+      "ctl.physicality": -1,
+      "loop.verb": [
+        "explore",
+        "race"
+      ],
+      "loop.cadence": 0,
+      "loop.goal": 2,
+      "loop.run": -2,
+      "loop.time": -2,
+      "combat.presence": -1,
+      "combat.centrality": -1,
+      "combat.range": 2,
+      "combat.sim": -1,
+      "move.vehicles": 2,
+      "veh.handling": -2,
+      "prog.presence": 1,
+      "prog.source": "gear",
+      "econ.presence": -2,
+      "econ.scale": 0,
+      "econ.openness": 1,
+      "econ.prices": 2,
+      "econ.trade": 2,
+      "econ.logistics": 2,
+      "craft.presence": -2,
+      "world.structure": "open_world",
+      "world.authoring": 2,
+      "world.size": 2,
+      "world.persistence": 2,
+      "world.setting": "modern",
+      "narr.presence": -2,
+      "narr.source": 2,
+      "mp.mode": 0,
+      "mp.size": 2,
+      "mp.structure": 2,
+      "mp.loss": 2,
+      "mp.hosting": 2,
+      "fail.penalty": "gear",
+      "fail.save": "checkpoints",
+      "ui.transparency": 1,
+      "replay.source": 2,
+      "audio.sync": -2,
+      "diff.dynamic": -1,
+      "world.destruction": -1,
+      "ui.diegesis": 1,
+      "cam.control": -1,
+      "narr.endings": -1,
+      "narr.dialogue": -1,
+      "narr.delivery": -1,
+      "narr.protagonist": 0,
+      "econ.currency": -1,
+      "econ.sinks": 0,
+      "econ.production": -1,
+      "econ.scarcity": -1,
+      "craft.quality": -1,
+      "craft.discovery": 0,
+      "craft.depth": 0,
+      "build.placement": 1,
+      "build.integrity": -1,
+      "build.purpose": 1,
+      "build.scale": -1,
+      "surv.pressure": 1,
+      "surv.needs": 1,
+      "move.climb": -1,
+      "move.tools": -1,
+      "move.precision": 0,
+      "move.feel": 0,
+      "stealth.model": -1,
+      "stealth.failure": 1,
+      "ranged.assist": 1,
+      "ranged.ballistics": 1,
+      "mod.support": -1,
+      "art.fidelity": 1,
+      "art.palette": -1,
+      "audio.music": -1,
+      "diff.options": -1,
+      "prog.respec": 0,
+      "prog.cap": -1,
+      "combat.gore": -1,
+      "combat.numbers": 0,
+      "mp.async": -1,
+      "mp.comm": 0,
+      "combat.party": -1,
+      "combat.info": 0,
+      "combat.ai": -1,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2,
+      "frame.platform": [
+        "pc"
+      ],
+      "surv.presence": -2
+    },
+    exemplars: [
+      "Microsoft Flight Simulator 2024",
+      "DCS World",
+      "X-Plane 12"
+    ]
+  },
+  {
+    id: "arcade_flight_combat",
+    label: "Arcade flight combat",
+    genreFlags: [],
+    profile: {
+      "ctl.embodiment": -2,
+      "genre.family": [
+        "simulation",
+        "sandbox"
+      ],
+      "frame.players": "mmo",
+      "frame.dimension": "d3",
+      "cam.view": "first_person",
+      "frame.realism": 1,
+      "frame.session": 2,
+      "frame.length": 2,
+      "frame.rating": -1,
+      "frame.monetization": "premium",
+      "live.model": -2,
+      "exp.tone": 1,
+      "exp.pace": 1,
+      "exp.challenge": 1,
+      "exp.agency": 2,
+      "exp.fantasy": -2,
+      "exp.aesthetics": [
+        "discovery",
+        "fantasy",
+        "expression"
+      ],
+      "exp.motivation": [
+        "discovery",
+        "fantasy",
+        "strategy",
+        "community"
+      ],
+      "ctl.complexity": 2,
+      "ctl.physicality": -1,
+      "loop.verb": [
+        "fight",
+        "race"
+      ],
+      "loop.cadence": 0,
+      "loop.goal": 2,
+      "loop.run": -2,
+      "loop.time": -2,
+      "combat.presence": 2,
+      "combat.centrality": -1,
+      "combat.range": 2,
+      "combat.sim": -1,
+      "move.vehicles": 2,
+      "veh.handling": 2,
+      "prog.presence": 1,
+      "prog.source": "gear",
+      "econ.presence": -2,
+      "econ.scale": 0,
+      "econ.openness": 1,
+      "econ.prices": 2,
+      "econ.trade": 2,
+      "econ.logistics": 2,
+      "craft.presence": -2,
+      "world.structure": "level_select",
+      "world.authoring": 2,
+      "world.size": 2,
+      "world.persistence": 2,
+      "world.setting": "modern",
+      "narr.presence": 1,
+      "narr.source": 2,
+      "mp.mode": 0,
+      "mp.size": 2,
+      "mp.structure": 2,
+      "mp.loss": 2,
+      "mp.hosting": 2,
+      "fail.penalty": "gear",
+      "fail.save": "checkpoints",
+      "ui.transparency": 1,
+      "replay.source": 2,
+      "audio.sync": -2,
+      "diff.dynamic": -1,
+      "world.destruction": -1,
+      "ui.diegesis": 1,
+      "cam.control": -1,
+      "narr.endings": -1,
+      "narr.dialogue": -1,
+      "narr.delivery": -2,
+      "narr.protagonist": 0,
+      "econ.currency": -1,
+      "econ.sinks": 0,
+      "econ.production": -1,
+      "econ.scarcity": -1,
+      "craft.quality": -1,
+      "craft.discovery": 0,
+      "craft.depth": 0,
+      "build.placement": 1,
+      "build.integrity": -1,
+      "build.purpose": 1,
+      "build.scale": -1,
+      "surv.pressure": 1,
+      "surv.needs": 1,
+      "move.climb": -1,
+      "move.tools": -1,
+      "move.precision": 0,
+      "move.feel": 0,
+      "stealth.model": -1,
+      "stealth.failure": 1,
+      "ranged.assist": 1,
+      "ranged.ballistics": 1,
+      "mod.support": -1,
+      "art.fidelity": 1,
+      "art.palette": -1,
+      "audio.music": -1,
+      "diff.options": -1,
+      "prog.respec": 0,
+      "prog.cap": -1,
+      "combat.gore": -1,
+      "combat.numbers": 0,
+      "mp.async": -1,
+      "mp.comm": 0,
+      "combat.party": -1,
+      "combat.info": 0,
+      "combat.ai": -1,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2,
+      "surv.presence": -2
+    },
+    exemplars: [
+      "Ace Combat 7",
+      "Project Wingman",
+      "Star Fox 64"
+    ]
+  },
+  {
+    id: "god_game",
+    label: "God game",
+    genreFlags: [
+      "is_strategy"
+    ],
+    profile: {
+      "ctl.embodiment": 2,
+      "frame.players": "solo",
+      "frame.monetization": "premium",
+      "live.model": -2,
+      "move.vehicles": -2,
+      "combat.presence": -2,
+      "stealth.presence": -2,
+      "narr.presence": -2,
+      "genre.family": [
+        "simulation",
+        "strategy"
+      ],
+      "genre.form": [
+        "city_builder"
+      ],
+      "frame.dimension": "d3",
+      "cam.view": "strategy",
+      "frame.realism": -1,
+      "frame.session": 2,
+      "frame.length": 2,
+      "frame.rating": -2,
+      "exp.tone": -1,
+      "exp.pace": -2,
+      "exp.challenge": -1,
+      "exp.agency": 2,
+      "exp.fantasy": -2,
+      "exp.aesthetics": [
+        "fantasy",
+        "expression",
+        "sensation"
+      ],
+      "exp.motivation": [
+        "design",
+        "strategy",
+        "completion",
+        "power"
+      ],
+      "ctl.complexity": 1,
+      "ctl.physicality": 2,
+      "loop.verb": [
+        "manage",
+        "create"
+      ],
+      "loop.cadence": 2,
+      "loop.goal": 2,
+      "loop.run": -2,
+      "loop.time": -2,
+      "prog.presence": 1,
+      "prog.source": "unlocks",
+      "prog.direction": 2,
+      "econ.presence": 2,
+      "econ.scale": 2,
+      "econ.prices": -1,
+      "econ.production": 2,
+      "econ.logistics": 2,
+      "craft.presence": -2,
+      "build.presence": 2,
+      "build.placement": 1,
+      "build.integrity": -2,
+      "build.purpose": 2,
+      "build.scale": 2,
+      "surv.presence": -2,
+      "mgmt.presence": 2,
+      "mgmt.control": 2,
+      "mgmt.agents": 0,
+      "mgmt.threat": -2,
+      "mgmt.goal": -2,
+      "world.structure": "arena",
+      "world.authoring": -1,
+      "world.size": 1,
+      "world.persistence": 2,
+      "world.time": "calendar",
+      "world.setting": "mythological",
+      "fail.penalty": "none",
+      "fail.save": "free",
+      "diff.options": 1,
+      "ui.transparency": 2,
+      "art.style": -1,
+      "replay.source": 2,
+      "mod.support": 2,
+      "audio.sync": -2,
+      "diff.dynamic": -1,
+      "world.destruction": 2,
+      "ui.diegesis": 1,
+      "cam.control": -1,
+      "narr.endings": -1,
+      "narr.dialogue": -1,
+      "narr.delivery": -1,
+      "narr.protagonist": 0,
+      "econ.currency": -1,
+      "econ.openness": -2,
+      "econ.sinks": 0,
+      "econ.trade": -1,
+      "econ.scarcity": 1,
+      "craft.quality": -1,
+      "craft.discovery": 0,
+      "craft.depth": 0,
+      "surv.pressure": -1,
+      "surv.needs": -1,
+      "move.climb": -1,
+      "move.tools": -1,
+      "move.precision": 0,
+      "move.feel": 0,
+      "stealth.model": -1,
+      "stealth.failure": 1,
+      "ranged.assist": 1,
+      "ranged.ballistics": 1,
+      "art.fidelity": 1,
+      "art.palette": 1,
+      "audio.music": -1,
+      "prog.respec": 0,
+      "prog.cap": -1,
+      "combat.gore": -1,
+      "combat.numbers": 0,
+      "mp.async": -1,
+      "mp.comm": 0,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2
+    },
+    exemplars: [
+      "Black & White",
+      "Populous: The Beginning",
+      "From Dust"
+    ]
+  },
+  {
+    id: "detective",
+    label: "Detective game",
+    genreFlags: [
+      "is_puzzle"
+    ],
+    profile: {
+      "ctl.embodiment": -2,
+      "frame.players": "solo",
+      "frame.monetization": "premium",
+      "live.model": -2,
+      "move.vehicles": -2,
+      "combat.presence": -2,
+      "stealth.presence": -2,
+      "prog.presence": 1,
+      "econ.presence": -2,
+      "craft.presence": -2,
+      "build.presence": -2,
+      "surv.presence": -2,
+      "mgmt.presence": -2,
+      "genre.family": [
+        "puzzle",
+        "narrative"
+      ],
+      "frame.realism": 1,
+      "frame.session": -1,
+      "frame.length": -2,
+      "frame.rating": -2,
+      "exp.tone": 1,
+      "exp.pace": -2,
+      "exp.challenge": 1,
+      "exp.agency": -1,
+      "exp.fantasy": 0,
+      "exp.aesthetics": [
+        "discovery",
+        "narrative",
+        "challenge"
+      ],
+      "exp.motivation": [
+        "challenge",
+        "discovery",
+        "completion",
+        "strategy"
+      ],
+      "ctl.complexity": -2,
+      "ctl.physicality": 1,
+      "loop.verb": [
+        "solve",
+        "explore",
+        "talk"
+      ],
+      "loop.cadence": 2,
+      "loop.goal": -1,
+      "loop.run": -2,
+      "loop.time": 1,
+      "puzzle.teaching": 2,
+      "puzzle.solutions": -2,
+      "prog.gating": "knowledge",
+      "world.structure": "hub",
+      "world.authoring": -2,
+      "world.size": -2,
+      "world.persistence": -1,
+      "narr.presence": 2,
+      "narr.delivery": 2,
+      "fail.penalty": "none",
+      "fail.save": "checkpoints",
+      "diff.options": -2,
+      "ui.diegesis": -1,
+      "audio.music": -1,
+      "replay.source": -2,
+      "audio.sync": -2,
+      "diff.dynamic": -1,
+      "world.destruction": -1,
+      "cam.control": -1,
+      "narr.endings": -1,
+      "narr.dialogue": -1,
+      "narr.protagonist": 0,
+      "econ.currency": -1,
+      "econ.openness": -2,
+      "econ.prices": -1,
+      "econ.sinks": 0,
+      "econ.logistics": -1,
+      "econ.production": -1,
+      "econ.trade": -1,
+      "econ.scarcity": -1,
+      "craft.quality": -1,
+      "craft.discovery": 0,
+      "craft.depth": 0,
+      "build.placement": 1,
+      "build.integrity": -1,
+      "build.purpose": 1,
+      "build.scale": -1,
+      "surv.pressure": 1,
+      "surv.needs": 1,
+      "move.climb": -1,
+      "move.tools": -1,
+      "move.precision": 0,
+      "move.feel": 0,
+      "stealth.model": -1,
+      "stealth.failure": 1,
+      "ranged.assist": 1,
+      "ranged.ballistics": -1,
+      "mod.support": -1,
+      "art.fidelity": 1,
+      "art.palette": 1,
+      "ui.transparency": 1,
+      "prog.respec": 0,
+      "prog.cap": -1,
+      "combat.gore": -1,
+      "combat.numbers": 0,
+      "mp.async": -1,
+      "mp.comm": 0,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2,
+      "puzzle.structure": 1,
+      "prog.source": "knowledge",
+      "narr.source": -2
+    },
+    exemplars: [
+      "Return of the Obra Dinn",
+      "Her Story",
+      "The Case of the Golden Idol"
+    ]
+  },
+  {
+    id: "knowledge_explorer",
+    label: "Knowledge explorer",
+    genreFlags: [
+      "is_puzzle"
+    ],
+    profile: {
+      "ctl.embodiment": -2,
+      "frame.players": "solo",
+      "frame.monetization": "premium",
+      "live.model": -2,
+      "move.vehicles": -2,
+      "combat.presence": -2,
+      "stealth.presence": -2,
+      "prog.presence": 1,
+      "econ.presence": -2,
+      "craft.presence": -2,
+      "build.presence": -2,
+      "surv.presence": -2,
+      "mgmt.presence": -2,
+      "genre.family": [
+        "puzzle"
+      ],
+      "frame.realism": 1,
+      "frame.session": -1,
+      "frame.length": -2,
+      "frame.rating": -2,
+      "exp.tone": -1,
+      "exp.pace": -2,
+      "exp.challenge": 1,
+      "exp.agency": -1,
+      "exp.fantasy": 0,
+      "exp.aesthetics": [
+        "discovery",
+        "challenge",
+        "narrative"
+      ],
+      "exp.motivation": [
+        "challenge",
+        "discovery",
+        "completion",
+        "strategy"
+      ],
+      "ctl.complexity": -2,
+      "ctl.physicality": 1,
+      "loop.verb": [
+        "explore",
+        "solve"
+      ],
+      "loop.cadence": 2,
+      "loop.goal": -1,
+      "loop.run": -2,
+      "loop.time": 1,
+      "puzzle.teaching": 2,
+      "puzzle.solutions": -1,
+      "prog.gating": "knowledge",
+      "world.structure": "open_world",
+      "world.authoring": -2,
+      "world.size": -2,
+      "world.persistence": -1,
+      "narr.presence": 1,
+      "narr.delivery": 2,
+      "fail.penalty": "none",
+      "fail.save": "checkpoints",
+      "diff.options": -2,
+      "ui.diegesis": -1,
+      "audio.music": -1,
+      "replay.source": -2,
+      "audio.sync": -2,
+      "diff.dynamic": -1,
+      "world.destruction": -1,
+      "cam.control": -1,
+      "narr.endings": -1,
+      "narr.dialogue": -1,
+      "narr.protagonist": 0,
+      "econ.currency": -1,
+      "econ.openness": -2,
+      "econ.prices": -1,
+      "econ.sinks": 0,
+      "econ.logistics": -1,
+      "econ.production": -1,
+      "econ.trade": -1,
+      "econ.scarcity": -1,
+      "craft.quality": -1,
+      "craft.discovery": 0,
+      "craft.depth": 0,
+      "build.placement": 1,
+      "build.integrity": -1,
+      "build.purpose": 1,
+      "build.scale": -1,
+      "surv.pressure": 1,
+      "surv.needs": 1,
+      "move.climb": -1,
+      "move.tools": -1,
+      "move.precision": 0,
+      "move.feel": 0,
+      "stealth.model": -1,
+      "stealth.failure": 1,
+      "ranged.assist": 1,
+      "ranged.ballistics": -1,
+      "mod.support": -1,
+      "art.fidelity": 1,
+      "art.palette": 1,
+      "ui.transparency": 1,
+      "prog.respec": 0,
+      "prog.cap": -1,
+      "combat.gore": -1,
+      "combat.numbers": 0,
+      "mp.async": -1,
+      "mp.comm": 0,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2,
+      "puzzle.structure": 2,
+      "prog.source": "knowledge",
+      "cam.view": "first_person",
+      "frame.dimension": "d3"
+    },
+    exemplars: [
+      "Outer Wilds",
+      "Tunic",
+      "The Witness"
+    ]
+  },
+  {
+    id: "asymmetric_horror",
+    label: "Asymmetric horror",
+    genreFlags: [
+      "is_horror"
+    ],
+    profile: {
+      "ctl.embodiment": -2,
+      "frame.players": "online_competitive",
+      "frame.monetization": "premium_dlc",
+      "live.model": 2,
+      "move.vehicles": -2,
+      "mgmt.presence": -2,
+      "genre.family": [
+        "horror",
+        "action"
+      ],
+      "frame.dimension": "d3",
+      "cam.view": "third_shoulder",
+      "frame.realism": -1,
+      "frame.session": 0,
+      "frame.length": -2,
+      "frame.rating": 2,
+      "exp.tone": 2,
+      "exp.pace": 0,
+      "exp.challenge": 1,
+      "exp.agency": -2,
+      "exp.fantasy": 2,
+      "exp.aesthetics": [
+        "sensation",
+        "challenge",
+        "fellowship"
+      ],
+      "exp.motivation": [
+        "excitement",
+        "story",
+        "challenge",
+        "discovery"
+      ],
+      "ctl.complexity": 0,
+      "ctl.physicality": 1,
+      "loop.verb": [
+        "explore",
+        "fight",
+        "solve"
+      ],
+      "loop.cadence": 0,
+      "loop.goal": -1,
+      "loop.run": 2,
+      "loop.time": -2,
+      "combat.presence": 1,
+      "combat.centrality": -1,
+      "combat.time_model": "realtime",
+      "combat.sim": 1,
+      "combat.range": 1,
+      "combat.ttk": 1,
+      "combat.crowd": -1,
+      "combat.numbers": -2,
+      "combat.gore": 2,
+      "stealth.presence": 0,
+      "horror.agency": -2,
+      "horror.threat": 2,
+      "prog.presence": -1,
+      "econ.presence": 1,
+      "econ.scarcity": -2,
+      "craft.presence": 0,
+      "craft.depth": -2,
+      "world.structure": "metroidvania",
+      "world.authoring": -2,
+      "world.size": -2,
+      "world.persistence": 2,
+      "world.setting": "horror",
+      "narr.presence": -2,
+      "narr.source": -2,
+      "narr.branching": -1,
+      "narr.delivery": 1,
+      "narr.protagonist": -2,
+      "fail.penalty": "recent",
+      "fail.save": "limited",
+      "diff.options": 0,
+      "ui.diegesis": -2,
+      "ui.transparency": -1,
+      "audio.music": -2,
+      "art.style": -2,
+      "art.palette": -2,
+      "replay.source": -2,
+      "audio.sync": -2,
+      "diff.dynamic": -1,
+      "world.destruction": -1,
+      "cam.control": -1,
+      "narr.endings": -1,
+      "narr.dialogue": -1,
+      "econ.currency": -1,
+      "econ.openness": -2,
+      "econ.prices": -1,
+      "econ.sinks": 0,
+      "econ.logistics": -1,
+      "econ.production": -1,
+      "econ.trade": -1,
+      "craft.quality": -1,
+      "craft.discovery": 0,
+      "build.placement": 1,
+      "build.integrity": -1,
+      "build.purpose": 1,
+      "build.scale": -1,
+      "surv.pressure": 1,
+      "surv.needs": 1,
+      "move.climb": -1,
+      "move.tools": -1,
+      "move.precision": 0,
+      "move.feel": 0,
+      "stealth.model": -1,
+      "stealth.failure": 1,
+      "ranged.assist": 1,
+      "ranged.ballistics": 1,
+      "mod.support": -1,
+      "art.fidelity": 1,
+      "prog.respec": 0,
+      "prog.cap": -1,
+      "mp.async": -1,
+      "mp.comm": 0,
+      "combat.party": -1,
+      "combat.info": 0,
+      "combat.ai": -1,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2,
+      "horror.source": 1,
+      "horror.scares": 1,
+      "mp.mode": 2,
+      "mp.symmetry": 2,
+      "mp.size": -1,
+      "mp.matching": 1
+    },
+    exemplars: [
+      "Dead by Daylight",
+      "Friday the 13th: The Game",
+      "Texas Chain Saw Massacre"
+    ]
+  },
+  {
+    id: "coop_horror",
+    label: "Co-op horror",
+    genreFlags: [
+      "is_horror"
+    ],
+    profile: {
+      "ctl.embodiment": -2,
+      "frame.players": "online_coop",
+      "frame.monetization": "premium",
+      "live.model": -2,
+      "move.vehicles": -2,
+      "mgmt.presence": -2,
+      "genre.family": [
+        "horror",
+        "action"
+      ],
+      "frame.dimension": "d3",
+      "cam.view": "third_shoulder",
+      "frame.realism": -1,
+      "frame.session": 0,
+      "frame.length": -2,
+      "frame.rating": 2,
+      "exp.tone": 0,
+      "exp.pace": 0,
+      "exp.challenge": 1,
+      "exp.agency": -2,
+      "exp.fantasy": 2,
+      "exp.aesthetics": [
+        "fellowship",
+        "sensation",
+        "discovery"
+      ],
+      "exp.motivation": [
+        "excitement",
+        "story",
+        "challenge",
+        "discovery"
+      ],
+      "ctl.complexity": 0,
+      "ctl.physicality": 1,
+      "loop.verb": [
+        "explore",
+        "fight",
+        "solve"
+      ],
+      "loop.cadence": 0,
+      "loop.goal": -1,
+      "loop.run": 2,
+      "loop.time": -2,
+      "combat.presence": 1,
+      "combat.centrality": -1,
+      "combat.time_model": "realtime",
+      "combat.sim": 1,
+      "combat.range": 1,
+      "combat.ttk": 1,
+      "combat.crowd": -1,
+      "combat.numbers": -2,
+      "combat.gore": 2,
+      "stealth.presence": 0,
+      "horror.agency": -2,
+      "horror.threat": 2,
+      "prog.presence": -1,
+      "econ.presence": 1,
+      "econ.scarcity": -2,
+      "craft.presence": 0,
+      "craft.depth": -2,
+      "world.structure": "metroidvania",
+      "world.authoring": 1,
+      "world.size": -2,
+      "world.persistence": 2,
+      "world.setting": "horror",
+      "narr.presence": -2,
+      "narr.source": -2,
+      "narr.branching": -1,
+      "narr.delivery": 1,
+      "narr.protagonist": -2,
+      "fail.penalty": "recent",
+      "fail.save": "limited",
+      "diff.options": 0,
+      "ui.diegesis": -2,
+      "ui.transparency": -1,
+      "audio.music": -2,
+      "art.style": -2,
+      "art.palette": -2,
+      "replay.source": -2,
+      "audio.sync": -2,
+      "diff.dynamic": -1,
+      "world.destruction": -1,
+      "cam.control": -1,
+      "narr.endings": -1,
+      "narr.dialogue": -1,
+      "econ.currency": -1,
+      "econ.openness": -2,
+      "econ.prices": -1,
+      "econ.sinks": 0,
+      "econ.logistics": -1,
+      "econ.production": -1,
+      "econ.trade": -1,
+      "craft.quality": -1,
+      "craft.discovery": 0,
+      "build.placement": 1,
+      "build.integrity": -1,
+      "build.purpose": 1,
+      "build.scale": -1,
+      "surv.pressure": 1,
+      "surv.needs": 1,
+      "move.climb": -1,
+      "move.tools": -1,
+      "move.precision": 0,
+      "move.feel": 0,
+      "stealth.model": -1,
+      "stealth.failure": 1,
+      "ranged.assist": 1,
+      "ranged.ballistics": 1,
+      "mod.support": -1,
+      "art.fidelity": 1,
+      "prog.respec": 0,
+      "prog.cap": -1,
+      "mp.async": -1,
+      "mp.comm": -2,
+      "combat.party": -1,
+      "combat.info": 0,
+      "combat.ai": -1,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2,
+      "horror.source": 1,
+      "horror.scares": -1,
+      "mp.mode": -2,
+      "mp.size": -2,
+      "mp.matching": -2
+    },
+    exemplars: [
+      "Phasmophobia",
+      "Lethal Company",
+      "Content Warning"
+    ]
+  },
+  {
+    id: "dungeon_crawler",
+    label: "Dungeon crawler",
+    genreFlags: [],
+    profile: {
+      "ctl.embodiment": -2,
+      "frame.monetization": "premium",
+      "live.model": -2,
+      "move.vehicles": -2,
+      "mgmt.presence": -2,
+      "genre.family": [
+        "rpg",
+        "narrative"
+      ],
+      "frame.dimension": "d3",
+      "cam.view": "first_person",
+      "frame.realism": -1,
+      "frame.session": 2,
+      "frame.length": -2,
+      "frame.rating": 2,
+      "exp.tone": 1,
+      "exp.pace": -2,
+      "exp.challenge": 2,
+      "exp.agency": 1,
+      "exp.fantasy": -1,
+      "exp.aesthetics": [
+        "challenge",
+        "discovery",
+        "fantasy"
+      ],
+      "exp.motivation": [
+        "story",
+        "fantasy",
+        "strategy",
+        "discovery"
+      ],
+      "ctl.complexity": 2,
+      "ctl.physicality": 2,
+      "loop.verb": [
+        "explore",
+        "fight",
+        "collect"
+      ],
+      "loop.cadence": 2,
+      "loop.goal": 0,
+      "loop.run": -2,
+      "loop.time": 2,
+      "combat.presence": 2,
+      "combat.centrality": 0,
+      "combat.time_model": "alternating",
+      "combat.sim": 2,
+      "combat.party": 2,
+      "combat.info": 2,
+      "combat.numbers": 2,
+      "combat.ttk": 1,
+      "combat.ai": 0,
+      "stealth.presence": 0,
+      "move.tools": -2,
+      "prog.presence": 2,
+      "prog.source": "xp",
+      "prog.direction": -1,
+      "prog.build": 1,
+      "prog.gating": "story",
+      "prog.scaling": -2,
+      "prog.respec": 1,
+      "prog.cap": -2,
+      "econ.presence": 1,
+      "econ.scarcity": 0,
+      "econ.trade": -1,
+      "craft.presence": 0,
+      "world.structure": "hub",
+      "world.authoring": -1,
+      "world.size": 0,
+      "world.persistence": 2,
+      "world.setting": "fantasy",
+      "narr.presence": -1,
+      "narr.source": -2,
+      "narr.branching": 2,
+      "narr.delivery": -2,
+      "narr.protagonist": 1,
+      "narr.dialogue": -2,
+      "narr.endings": 2,
+      "fail.penalty": "recent",
+      "fail.save": "free",
+      "diff.options": 2,
+      "ui.transparency": 2,
+      "art.style": -1,
+      "replay.source": -1,
+      "mod.support": 1,
+      "audio.sync": -2,
+      "diff.dynamic": -1,
+      "world.destruction": -1,
+      "ui.diegesis": 1,
+      "cam.control": -1,
+      "econ.currency": -1,
+      "econ.openness": -2,
+      "econ.prices": -1,
+      "econ.sinks": 0,
+      "econ.logistics": -1,
+      "econ.production": -1,
+      "craft.quality": -1,
+      "craft.discovery": 0,
+      "craft.depth": 0,
+      "build.placement": 1,
+      "build.integrity": -1,
+      "build.purpose": 1,
+      "build.scale": -1,
+      "surv.pressure": -1,
+      "surv.needs": -1,
+      "move.climb": -1,
+      "move.precision": 0,
+      "move.feel": -2,
+      "stealth.model": -1,
+      "stealth.failure": 1,
+      "ranged.assist": 1,
+      "ranged.ballistics": 1,
+      "art.fidelity": 1,
+      "art.palette": -1,
+      "audio.music": -1,
+      "combat.gore": 1,
+      "mp.async": -1,
+      "mp.comm": 0,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2,
+      "social.model": 2,
+      "social.romance": 1,
+      "social.payoff": -1,
+      "social.time": -2
+    },
+    exemplars: [
+      "Legend of Grimrock",
+      "Etrian Odyssey Nexus",
+      "Wizardry: Proving Grounds of the Mad Overlord"
+    ]
+  },
+  {
+    id: "traditional_roguelike",
+    label: "Traditional roguelike",
+    genreFlags: [],
+    profile: {
+      "ctl.embodiment": -2,
+      "frame.players": "solo",
+      "frame.monetization": "premium",
+      "live.model": -2,
+      "move.vehicles": -2,
+      "craft.presence": -2,
+      "build.presence": -2,
+      "surv.presence": -2,
+      "mgmt.presence": -2,
+      "genre.family": [
+        "rpg"
+      ],
+      "genre.form": [
+        "roguelike"
+      ],
+      "frame.dimension": "d2",
+      "cam.view": "top_down",
+      "frame.realism": 2,
+      "frame.session": -2,
+      "frame.length": 1,
+      "exp.tone": 0,
+      "exp.pace": -2,
+      "exp.challenge": 2,
+      "exp.agency": 2,
+      "exp.fantasy": -2,
+      "exp.aesthetics": [
+        "discovery",
+        "challenge",
+        "narrative"
+      ],
+      "exp.motivation": [
+        "challenge",
+        "excitement",
+        "power",
+        "completion"
+      ],
+      "ctl.complexity": 2,
+      "ctl.physicality": 2,
+      "loop.verb": [
+        "fight",
+        "collect"
+      ],
+      "loop.cadence": 2,
+      "loop.goal": -1,
+      "loop.run": 2,
+      "loop.time": 2,
+      "combat.presence": 2,
+      "combat.centrality": 2,
+      "combat.time_model": "alternating",
+      "combat.sim": 2,
+      "combat.range": -1,
+      "combat.targeting": 1,
+      "combat.input": 2,
+      "combat.resource": 1,
+      "combat.defense": "dodge",
+      "combat.commitment": 1,
+      "combat.ttk": 0,
+      "combat.numbers": 1,
+      "combat.crowd": 1,
+      "combat.ai": -2,
+      "combat.party": -2,
+      "combat.info": 0,
+      "move.feel": 2,
+      "move.precision": 0,
+      "prog.presence": 2,
+      "prog.source": "unlocks",
+      "prog.direction": 1,
+      "prog.meta": -2,
+      "prog.build": 1,
+      "econ.presence": 1,
+      "econ.currency": 1,
+      "econ.scarcity": 0,
+      "world.structure": "linear",
+      "world.authoring": 2,
+      "world.size": -2,
+      "world.persistence": -2,
+      "narr.presence": 0,
+      "narr.source": -1,
+      "narr.delivery": -1,
+      "fail.penalty": "permadeath",
+      "fail.save": "ironman",
+      "diff.options": 0,
+      "diff.dynamic": 0,
+      "art.style": 2,
+      "art.palette": 2,
+      "replay.source": 2,
+      "audio.sync": -2,
+      "world.destruction": -1,
+      "ui.diegesis": 1,
+      "cam.control": -1,
+      "narr.endings": -1,
+      "narr.dialogue": -1,
+      "narr.protagonist": 0,
+      "econ.openness": -2,
+      "econ.prices": -1,
+      "econ.sinks": 0,
+      "econ.logistics": -1,
+      "econ.production": -1,
+      "econ.trade": -1,
+      "craft.quality": -1,
+      "craft.discovery": 0,
+      "craft.depth": 0,
+      "build.placement": 1,
+      "build.integrity": -1,
+      "build.purpose": 1,
+      "build.scale": -1,
+      "surv.pressure": 1,
+      "surv.needs": 1,
+      "move.climb": -1,
+      "move.tools": -1,
+      "stealth.model": -1,
+      "stealth.failure": 1,
+      "ranged.assist": 1,
+      "ranged.ballistics": -1,
+      "mod.support": -1,
+      "art.fidelity": -2,
+      "audio.music": 1,
+      "ui.transparency": 1,
+      "prog.respec": 0,
+      "prog.cap": -1,
+      "combat.gore": -1,
+      "mp.async": -1,
+      "mp.comm": 0,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2
+    },
+    exemplars: [
+      "NetHack",
+      "Caves of Qud",
+      "Brogue"
+    ]
+  },
+  {
+    id: "survival_city_builder",
+    label: "Survival city builder",
+    genreFlags: [
+      "is_strategy"
+    ],
+    profile: {
+      "ctl.embodiment": 2,
+      "frame.players": "solo",
+      "frame.monetization": "premium",
+      "live.model": -2,
+      "move.vehicles": -2,
+      "combat.presence": -2,
+      "stealth.presence": -2,
+      "narr.presence": 1,
+      "genre.family": [
+        "simulation",
+        "strategy"
+      ],
+      "genre.form": [
+        "city_builder"
+      ],
+      "frame.dimension": "d3",
+      "cam.view": "strategy",
+      "frame.realism": -1,
+      "frame.session": 2,
+      "frame.length": 2,
+      "frame.rating": -2,
+      "exp.tone": 2,
+      "exp.pace": 1,
+      "exp.challenge": 1,
+      "exp.agency": 2,
+      "exp.fantasy": -2,
+      "exp.aesthetics": [
+        "challenge",
+        "narrative",
+        "submission"
+      ],
+      "exp.motivation": [
+        "design",
+        "strategy",
+        "completion",
+        "power"
+      ],
+      "ctl.complexity": 1,
+      "ctl.physicality": 2,
+      "loop.verb": [
+        "build",
+        "manage"
+      ],
+      "loop.cadence": 2,
+      "loop.goal": 2,
+      "loop.run": -2,
+      "loop.time": -2,
+      "prog.presence": 1,
+      "prog.source": "unlocks",
+      "prog.direction": 2,
+      "econ.presence": 2,
+      "econ.scale": 2,
+      "econ.prices": -1,
+      "econ.production": 2,
+      "econ.logistics": 2,
+      "craft.presence": -2,
+      "build.presence": 2,
+      "build.placement": 1,
+      "build.integrity": -2,
+      "build.purpose": 2,
+      "build.scale": 2,
+      "surv.presence": 1,
+      "mgmt.presence": 2,
+      "mgmt.control": 2,
+      "mgmt.agents": 0,
+      "mgmt.threat": 2,
+      "mgmt.goal": 2,
+      "world.structure": "arena",
+      "world.authoring": -1,
+      "world.size": 1,
+      "world.persistence": 2,
+      "world.time": "calendar",
+      "world.setting": "post_apoc",
+      "fail.penalty": "none",
+      "fail.save": "free",
+      "diff.options": 1,
+      "ui.transparency": 2,
+      "art.style": -1,
+      "replay.source": 2,
+      "mod.support": 2,
+      "audio.sync": -2,
+      "diff.dynamic": -1,
+      "world.destruction": -1,
+      "ui.diegesis": 1,
+      "cam.control": -1,
+      "narr.endings": -1,
+      "narr.dialogue": -1,
+      "narr.delivery": -1,
+      "narr.protagonist": 0,
+      "econ.currency": -1,
+      "econ.openness": -2,
+      "econ.sinks": 0,
+      "econ.trade": -1,
+      "econ.scarcity": 1,
+      "craft.quality": -1,
+      "craft.discovery": 0,
+      "craft.depth": 0,
+      "surv.pressure": -1,
+      "surv.needs": -1,
+      "move.climb": -1,
+      "move.tools": -1,
+      "move.precision": 0,
+      "move.feel": 0,
+      "stealth.model": -1,
+      "stealth.failure": 1,
+      "ranged.assist": 1,
+      "ranged.ballistics": 1,
+      "art.fidelity": 1,
+      "art.palette": 1,
+      "audio.music": -1,
+      "prog.respec": 0,
+      "prog.cap": -1,
+      "combat.gore": -1,
+      "combat.numbers": 0,
+      "mp.async": -1,
+      "mp.comm": 0,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2,
+      "narr.source": 1
+    },
+    exemplars: [
+      "Frostpunk",
+      "They Are Billions",
+      "Against the Storm"
+    ]
+  },
+  {
+    id: "programming_puzzle",
+    label: "Programming puzzle",
+    genreFlags: [
+      "is_puzzle"
+    ],
+    profile: {
+      "ctl.embodiment": -2,
+      "frame.players": "solo",
+      "frame.monetization": "premium",
+      "live.model": -2,
+      "move.vehicles": -2,
+      "combat.presence": -2,
+      "stealth.presence": -2,
+      "prog.presence": -2,
+      "econ.presence": -2,
+      "craft.presence": -2,
+      "build.presence": -2,
+      "surv.presence": -2,
+      "mgmt.presence": -2,
+      "genre.family": [
+        "puzzle"
+      ],
+      "frame.realism": 1,
+      "frame.session": -1,
+      "frame.length": -2,
+      "frame.rating": -2,
+      "exp.tone": -1,
+      "exp.pace": -2,
+      "exp.challenge": 1,
+      "exp.agency": -1,
+      "exp.fantasy": 0,
+      "exp.aesthetics": [
+        "expression",
+        "challenge",
+        "discovery"
+      ],
+      "exp.motivation": [
+        "design",
+        "challenge",
+        "competition",
+        "completion"
+      ],
+      "ctl.complexity": 2,
+      "ctl.physicality": 1,
+      "loop.verb": [
+        "solve",
+        "create",
+        "build"
+      ],
+      "loop.cadence": 2,
+      "loop.goal": -1,
+      "loop.run": -2,
+      "loop.time": 1,
+      "puzzle.teaching": 1,
+      "puzzle.solutions": 2,
+      "prog.gating": "knowledge",
+      "world.structure": "level_select",
+      "world.authoring": -2,
+      "world.size": -2,
+      "world.persistence": -1,
+      "narr.presence": -1,
+      "narr.delivery": 1,
+      "fail.penalty": "none",
+      "fail.save": "checkpoints",
+      "diff.options": -2,
+      "ui.diegesis": -1,
+      "audio.music": -1,
+      "replay.source": -2,
+      "audio.sync": -2,
+      "diff.dynamic": -1,
+      "world.destruction": -1,
+      "cam.control": -1,
+      "narr.endings": -1,
+      "narr.dialogue": -1,
+      "narr.protagonist": 0,
+      "econ.currency": -1,
+      "econ.openness": -2,
+      "econ.prices": -1,
+      "econ.sinks": 0,
+      "econ.logistics": -1,
+      "econ.production": -1,
+      "econ.trade": -1,
+      "econ.scarcity": -1,
+      "craft.quality": -1,
+      "craft.discovery": 0,
+      "craft.depth": 0,
+      "build.placement": 1,
+      "build.integrity": -1,
+      "build.purpose": 1,
+      "build.scale": -1,
+      "surv.pressure": 1,
+      "surv.needs": 1,
+      "move.climb": -1,
+      "move.tools": -1,
+      "move.precision": 0,
+      "move.feel": 0,
+      "stealth.model": -1,
+      "stealth.failure": 1,
+      "ranged.assist": 1,
+      "ranged.ballistics": -1,
+      "mod.support": -1,
+      "art.fidelity": 1,
+      "art.palette": 1,
+      "ui.transparency": 2,
+      "prog.respec": 0,
+      "prog.cap": -1,
+      "combat.gore": -1,
+      "combat.numbers": 0,
+      "mp.async": 1,
+      "mp.comm": 0,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2,
+      "puzzle.structure": -2
+    },
+    exemplars: [
+      "Opus Magnum",
+      "TIS-100",
+      "Human Resource Machine"
+    ]
+  },
+  {
+    id: "interactive_drama",
+    label: "Interactive drama",
+    genreFlags: [],
+    profile: {
+      "ctl.embodiment": -2,
+      "frame.players": "solo",
+      "frame.monetization": "premium",
+      "live.model": -2,
+      "move.vehicles": -2,
+      "prog.presence": -2,
+      "econ.presence": -2,
+      "craft.presence": -2,
+      "build.presence": -2,
+      "surv.presence": -2,
+      "mgmt.presence": -2,
+      "genre.family": [
+        "narrative"
+      ],
+      "genre.form": [
+        "walking_sim"
+      ],
+      "frame.dimension": "d3",
+      "cam.view": "third_shoulder",
+      "frame.realism": -1,
+      "frame.session": 0,
+      "frame.length": -2,
+      "exp.tone": 1,
+      "exp.pace": -2,
+      "exp.challenge": -2,
+      "exp.agency": -2,
+      "exp.fantasy": 1,
+      "exp.aesthetics": [
+        "narrative",
+        "fantasy",
+        "sensation"
+      ],
+      "exp.motivation": [
+        "story",
+        "fantasy",
+        "discovery",
+        "completion"
+      ],
+      "ctl.complexity": -2,
+      "ctl.physicality": 2,
+      "loop.verb": [
+        "talk",
+        "explore"
+      ],
+      "loop.cadence": 1,
+      "loop.goal": -2,
+      "loop.run": -2,
+      "loop.time": 1,
+      "combat.presence": -2,
+      "stealth.presence": -2,
+      "narr.presence": 2,
+      "narr.source": -2,
+      "narr.branching": 2,
+      "narr.delivery": -2,
+      "narr.protagonist": -2,
+      "narr.dialogue": 1,
+      "narr.endings": 2,
+      "world.structure": "linear",
+      "world.authoring": -2,
+      "world.size": -2,
+      "world.persistence": 1,
+      "world.setting": "modern",
+      "fail.penalty": "none",
+      "fail.save": "checkpoints",
+      "diff.options": -1,
+      "ui.diegesis": -1,
+      "audio.music": 1,
+      "replay.source": -2,
+      "art.style": -2,
+      "audio.sync": -2,
+      "diff.dynamic": -1,
+      "world.destruction": -1,
+      "cam.control": -1,
+      "econ.currency": -1,
+      "econ.openness": -2,
+      "econ.prices": -1,
+      "econ.sinks": 0,
+      "econ.logistics": -1,
+      "econ.production": -1,
+      "econ.trade": -1,
+      "econ.scarcity": 1,
+      "craft.quality": -1,
+      "craft.discovery": 0,
+      "craft.depth": 0,
+      "build.placement": 1,
+      "build.integrity": -1,
+      "build.purpose": 1,
+      "build.scale": -1,
+      "surv.pressure": -1,
+      "surv.needs": -1,
+      "move.climb": -1,
+      "move.tools": -1,
+      "move.precision": 0,
+      "move.feel": 0,
+      "stealth.model": -1,
+      "stealth.failure": 1,
+      "ranged.assist": 1,
+      "ranged.ballistics": 1,
+      "mod.support": -1,
+      "art.fidelity": 2,
+      "art.palette": -1,
+      "ui.transparency": 1,
+      "prog.respec": 0,
+      "prog.cap": -1,
+      "combat.gore": -1,
+      "combat.numbers": 0,
+      "mp.async": -1,
+      "mp.comm": 0,
+      "collect.presence": -2,
+      "social.presence": 1,
+      "ugc.presence": -2,
+      "social.model": 2,
+      "social.romance": 0,
+      "social.payoff": -2,
+      "social.time": -1,
+      "frame.rating": 1
+    },
+    exemplars: [
+      "Detroit: Become Human",
+      "Until Dawn",
+      "Life is Strange"
+    ]
+  },
+  {
+    id: "vehicle_combat",
+    label: "Vehicle combat",
+    genreFlags: [
+      "is_racing"
+    ],
+    profile: {
+      "ctl.embodiment": -2,
+      "frame.monetization": "premium",
+      "live.model": -2,
+      "combat.presence": 2,
+      "stealth.presence": -2,
+      "craft.presence": -2,
+      "build.presence": -2,
+      "surv.presence": -2,
+      "mgmt.presence": -2,
+      "genre.family": [
+        "action",
+        "racing"
+      ],
+      "frame.players": "online_competitive",
+      "frame.dimension": "d3",
+      "cam.view": "third_shoulder",
+      "frame.realism": 2,
+      "frame.session": -2,
+      "frame.rating": 1,
+      "exp.tone": -2,
+      "exp.pace": 2,
+      "exp.challenge": -1,
+      "exp.agency": -1,
+      "exp.fantasy": -2,
+      "exp.aesthetics": [
+        "sensation",
+        "fellowship",
+        "challenge"
+      ],
+      "exp.motivation": [
+        "destruction",
+        "competition",
+        "excitement",
+        "power"
+      ],
+      "ctl.complexity": -2,
+      "ctl.physicality": 0,
+      "loop.verb": [
+        "fight",
+        "race"
+      ],
+      "loop.cadence": -2,
+      "loop.goal": -1,
+      "loop.run": 1,
+      "loop.time": -2,
+      "move.vehicles": 2,
+      "veh.handling": 2,
+      "veh.damage": 2,
+      "race.catchup": 1,
+      "prog.presence": 1,
+      "prog.source": "unlocks",
+      "prog.direction": 2,
+      "econ.presence": 0,
+      "world.structure": "arena",
+      "world.authoring": -2,
+      "world.size": -1,
+      "world.persistence": -2,
+      "narr.presence": -2,
+      "mp.mode": 2,
+      "mp.size": -1,
+      "mp.structure": -2,
+      "mp.matching": 0,
+      "fail.penalty": "none",
+      "diff.options": 1,
+      "diff.dynamic": 1,
+      "art.style": 2,
+      "art.palette": 2,
+      "audio.music": 1,
+      "replay.source": 1,
+      "audio.sync": -2,
+      "world.destruction": 1,
+      "ui.diegesis": 1,
+      "cam.control": -1,
+      "narr.endings": -1,
+      "narr.dialogue": -1,
+      "narr.delivery": -1,
+      "narr.protagonist": 0,
+      "econ.currency": -1,
+      "econ.openness": -2,
+      "econ.prices": -1,
+      "econ.sinks": 0,
+      "econ.logistics": -1,
+      "econ.production": -1,
+      "econ.trade": -1,
+      "econ.scarcity": 1,
+      "craft.quality": -1,
+      "craft.discovery": 0,
+      "craft.depth": 0,
+      "build.placement": 1,
+      "build.integrity": -1,
+      "build.purpose": 1,
+      "build.scale": -1,
+      "surv.pressure": -1,
+      "surv.needs": -1,
+      "move.climb": -1,
+      "move.tools": -1,
+      "move.precision": 0,
+      "move.feel": 0,
+      "stealth.model": -1,
+      "stealth.failure": 1,
+      "ranged.assist": 1,
+      "ranged.ballistics": -1,
+      "mod.support": -1,
+      "art.fidelity": -1,
+      "ui.transparency": -1,
+      "prog.respec": 0,
+      "prog.cap": -1,
+      "combat.gore": -1,
+      "combat.numbers": 0,
+      "mp.async": -1,
+      "mp.comm": 0,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2,
+      "race.format": -1,
+      "race.tuning": -1,
+      "combat.range": 2,
+      "combat.centrality": 2
+    },
+    exemplars: [
+      "Twisted Metal 2",
+      "Crossout",
+      "Carmageddon"
+    ]
+  },
+  {
+    id: "hunting_action",
+    label: "Hunting action",
+    genreFlags: [],
+    profile: {
+      "frame.players": "online_coop",
+      "ctl.embodiment": -2,
+      "frame.monetization": "premium",
+      "live.model": -2,
+      "mgmt.presence": -2,
+      "move.vehicles": -2,
+      "genre.family": [
+        "action",
+        "rpg"
+      ],
+      "genre.form": [
+        "soulslike"
+      ],
+      "frame.dimension": "d3",
+      "cam.view": "third_shoulder",
+      "frame.rating": 2,
+      "frame.realism": -1,
+      "frame.session": 1,
+      "frame.length": -2,
+      "exp.tone": -1,
+      "exp.pace": 1,
+      "exp.challenge": 1,
+      "exp.agency": -1,
+      "exp.fantasy": 1,
+      "exp.aesthetics": [
+        "challenge",
+        "fantasy",
+        "discovery"
+      ],
+      "exp.motivation": [
+        "challenge",
+        "completion",
+        "community",
+        "power"
+      ],
+      "ctl.complexity": 0,
+      "ctl.physicality": 1,
+      "loop.verb": [
+        "fight",
+        "collect",
+        "build"
+      ],
+      "loop.cadence": -2,
+      "loop.goal": 1,
+      "loop.run": -2,
+      "loop.time": -2,
+      "combat.presence": 2,
+      "combat.centrality": 2,
+      "combat.time_model": "realtime",
+      "combat.sim": 1,
+      "combat.range": -2,
+      "combat.targeting": -2,
+      "combat.input": 1,
+      "combat.resource": -2,
+      "combat.defense": "dodge",
+      "combat.commitment": -2,
+      "combat.ttk": 2,
+      "combat.numbers": -1,
+      "combat.crowd": -2,
+      "combat.ai": -2,
+      "combat.party": -2,
+      "combat.info": -1,
+      "combat.gore": 1,
+      "stealth.presence": -2,
+      "move.feel": -2,
+      "move.precision": -1,
+      "move.tools": -2,
+      "move.climb": -2,
+      "prog.presence": 2,
+      "prog.source": "gear",
+      "prog.direction": -2,
+      "prog.build": 2,
+      "prog.gating": "level",
+      "prog.scaling": -2,
+      "prog.respec": -1,
+      "prog.cap": -1,
+      "econ.presence": 1,
+      "econ.currency": -2,
+      "econ.scarcity": -1,
+      "econ.trade": -2,
+      "craft.presence": 2,
+      "build.presence": -2,
+      "surv.presence": -2,
+      "world.structure": "hub",
+      "world.authoring": -2,
+      "world.size": 0,
+      "world.persistence": 1,
+      "world.destruction": -2,
+      "world.setting": "fantasy",
+      "narr.presence": -1,
+      "narr.source": -2,
+      "narr.branching": -1,
+      "narr.delivery": 2,
+      "narr.protagonist": 2,
+      "narr.dialogue": -1,
+      "narr.endings": 1,
+      "fail.penalty": "recent",
+      "fail.save": "checkpoints",
+      "diff.options": -2,
+      "diff.dynamic": -2,
+      "art.style": -1,
+      "art.fidelity": 1,
+      "art.palette": -2,
+      "ui.diegesis": 1,
+      "ui.transparency": -1,
+      "audio.music": -1,
+      "audio.sync": -2,
+      "mod.support": -1,
+      "replay.source": -1,
+      "cam.control": -1,
+      "econ.openness": -2,
+      "econ.prices": -1,
+      "econ.sinks": 0,
+      "econ.logistics": -1,
+      "econ.production": -1,
+      "craft.quality": -1,
+      "craft.discovery": 0,
+      "craft.depth": 2,
+      "build.placement": 1,
+      "build.integrity": -1,
+      "build.purpose": 1,
+      "build.scale": -1,
+      "surv.pressure": 1,
+      "surv.needs": 1,
+      "stealth.model": -1,
+      "stealth.failure": 1,
+      "ranged.assist": 1,
+      "ranged.ballistics": 1,
+      "mp.async": -1,
+      "mp.comm": 0,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2,
+      "mp.mode": -2,
+      "mp.size": -2
+    },
+    exemplars: [
+      "Monster Hunter: World",
+      "Wild Hearts",
+      "Dauntless"
+    ]
+  },
+  {
+    id: "cozy_puzzle",
+    label: "Cozy puzzle",
+    genreFlags: [
+      "is_puzzle"
+    ],
+    profile: {
+      "ctl.embodiment": -2,
+      "frame.players": "solo",
+      "frame.monetization": "premium",
+      "live.model": -2,
+      "move.vehicles": -2,
+      "combat.presence": -2,
+      "stealth.presence": -2,
+      "prog.presence": -2,
+      "econ.presence": -2,
+      "craft.presence": -2,
+      "build.presence": -2,
+      "surv.presence": -2,
+      "mgmt.presence": -2,
+      "genre.family": [
+        "puzzle"
+      ],
+      "frame.realism": 1,
+      "frame.session": -2,
+      "frame.length": -2,
+      "frame.rating": -2,
+      "exp.tone": -2,
+      "exp.pace": -2,
+      "exp.challenge": -2,
+      "exp.agency": -1,
+      "exp.fantasy": 0,
+      "exp.aesthetics": [
+        "submission",
+        "expression",
+        "narrative"
+      ],
+      "exp.motivation": [
+        "challenge",
+        "discovery",
+        "completion",
+        "strategy"
+      ],
+      "ctl.complexity": -2,
+      "ctl.physicality": 1,
+      "loop.verb": [
+        "solve",
+        "explore"
+      ],
+      "loop.cadence": 2,
+      "loop.goal": -1,
+      "loop.run": -2,
+      "loop.time": 1,
+      "puzzle.teaching": 1,
+      "puzzle.solutions": 1,
+      "prog.gating": "knowledge",
+      "world.structure": "level_select",
+      "world.authoring": -2,
+      "world.size": -2,
+      "world.persistence": -1,
+      "narr.presence": 1,
+      "narr.delivery": 2,
+      "fail.penalty": "none",
+      "fail.save": "checkpoints",
+      "diff.options": -2,
+      "ui.diegesis": -1,
+      "audio.music": -1,
+      "replay.source": -2,
+      "audio.sync": -2,
+      "diff.dynamic": -1,
+      "world.destruction": -1,
+      "cam.control": -1,
+      "narr.endings": -1,
+      "narr.dialogue": -1,
+      "narr.protagonist": 0,
+      "econ.currency": -1,
+      "econ.openness": -2,
+      "econ.prices": -1,
+      "econ.sinks": 0,
+      "econ.logistics": -1,
+      "econ.production": -1,
+      "econ.trade": -1,
+      "econ.scarcity": -1,
+      "craft.quality": -1,
+      "craft.discovery": 0,
+      "craft.depth": 0,
+      "build.placement": 1,
+      "build.integrity": -1,
+      "build.purpose": 1,
+      "build.scale": -1,
+      "surv.pressure": 1,
+      "surv.needs": 1,
+      "move.climb": -1,
+      "move.tools": -1,
+      "move.precision": 0,
+      "move.feel": 0,
+      "stealth.model": -1,
+      "stealth.failure": 1,
+      "ranged.assist": 1,
+      "ranged.ballistics": -1,
+      "mod.support": -1,
+      "art.fidelity": 1,
+      "art.palette": 1,
+      "ui.transparency": 1,
+      "prog.respec": 0,
+      "prog.cap": -1,
+      "combat.gore": -1,
+      "combat.numbers": 0,
+      "mp.async": -1,
+      "mp.comm": 0,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2,
+      "puzzle.structure": -1,
+      "genre.form": [
+        "cozy"
+      ]
+    },
+    exemplars: [
+      "Unpacking",
+      "A Little to the Left",
+      "Islanders"
+    ]
+  },
+  {
+    id: "match3_casual",
+    label: "Casual match puzzle",
+    genreFlags: [
+      "is_puzzle"
+    ],
+    profile: {
+      "ctl.embodiment": -2,
+      "frame.players": "solo",
+      "frame.monetization": "ad_supported",
+      "live.model": 2,
+      "move.vehicles": -2,
+      "combat.presence": -2,
+      "stealth.presence": -2,
+      "prog.presence": -2,
+      "econ.presence": 1,
+      "craft.presence": -2,
+      "build.presence": -2,
+      "surv.presence": -2,
+      "mgmt.presence": -2,
+      "genre.family": [
+        "puzzle"
+      ],
+      "frame.realism": 1,
+      "frame.session": -2,
+      "frame.length": 2,
+      "frame.rating": -2,
+      "exp.tone": -2,
+      "exp.pace": -2,
+      "exp.challenge": -1,
+      "exp.agency": -1,
+      "exp.fantasy": 0,
+      "exp.aesthetics": [
+        "submission",
+        "sensation",
+        "challenge"
+      ],
+      "exp.motivation": [
+        "challenge",
+        "discovery",
+        "completion",
+        "strategy"
+      ],
+      "ctl.complexity": -2,
+      "ctl.physicality": 1,
+      "loop.verb": [
+        "solve",
+        "explore"
+      ],
+      "loop.cadence": 2,
+      "loop.goal": -1,
+      "loop.run": -2,
+      "loop.time": 1,
+      "puzzle.teaching": 1,
+      "puzzle.solutions": -1,
+      "prog.gating": "knowledge",
+      "world.structure": "level_select",
+      "world.authoring": -2,
+      "world.size": -2,
+      "world.persistence": -1,
+      "narr.presence": -1,
+      "narr.delivery": 1,
+      "fail.penalty": "none",
+      "fail.save": "checkpoints",
+      "diff.options": -2,
+      "ui.diegesis": -1,
+      "audio.music": -1,
+      "replay.source": -2,
+      "audio.sync": -2,
+      "diff.dynamic": -1,
+      "world.destruction": -1,
+      "cam.control": -1,
+      "narr.endings": -1,
+      "narr.dialogue": -1,
+      "narr.protagonist": 0,
+      "econ.currency": -1,
+      "econ.openness": -2,
+      "econ.prices": -1,
+      "econ.sinks": 0,
+      "econ.logistics": -1,
+      "econ.production": -1,
+      "econ.trade": -1,
+      "econ.scarcity": -1,
+      "craft.quality": -1,
+      "craft.discovery": 0,
+      "craft.depth": 0,
+      "build.placement": 1,
+      "build.integrity": -1,
+      "build.purpose": 1,
+      "build.scale": -1,
+      "surv.pressure": 1,
+      "surv.needs": 1,
+      "move.climb": -1,
+      "move.tools": -1,
+      "move.precision": 0,
+      "move.feel": 0,
+      "stealth.model": -1,
+      "stealth.failure": 1,
+      "ranged.assist": 1,
+      "ranged.ballistics": -1,
+      "mod.support": -1,
+      "art.fidelity": 1,
+      "art.palette": 1,
+      "ui.transparency": 1,
+      "prog.respec": 0,
+      "prog.cap": -1,
+      "combat.gore": -1,
+      "combat.numbers": 0,
+      "mp.async": -1,
+      "mp.comm": 0,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2,
+      "puzzle.structure": -2,
+      "frame.platform": [
+        "mobile"
+      ],
+      "econ.monetized": 2,
+      "frame.input": "touch"
+    },
+    exemplars: [
+      "Candy Crush Saga",
+      "Royal Match",
+      "Bejeweled"
+    ]
+  },
+  {
+    id: "wargame",
+    label: "Wargame",
+    genreFlags: [
+      "is_strategy"
+    ],
+    profile: {
+      "ctl.embodiment": 2,
+      "frame.monetization": "premium",
+      "live.model": -2,
+      "move.vehicles": -2,
+      "craft.presence": -2,
+      "build.presence": -2,
+      "surv.presence": -2,
+      "frame.players": "solo",
+      "genre.family": [
+        "strategy",
+        "rpg"
+      ],
+      "genre.form": [
+        "tactics"
+      ],
+      "frame.realism": -2,
+      "frame.session": 0,
+      "cam.view": "top_down",
+      "exp.tone": 1,
+      "exp.pace": -1,
+      "exp.challenge": 2,
+      "exp.agency": -1,
+      "exp.fantasy": 0,
+      "exp.aesthetics": [
+        "challenge",
+        "narrative",
+        "fantasy"
+      ],
+      "exp.motivation": [
+        "strategy",
+        "challenge",
+        "completion",
+        "competition"
+      ],
+      "ctl.complexity": 2,
+      "ctl.physicality": 2,
+      "loop.verb": [
+        "fight",
+        "manage"
+      ],
+      "loop.cadence": 2,
+      "loop.goal": -1,
+      "loop.run": -1,
+      "loop.time": 2,
+      "combat.presence": 2,
+      "combat.centrality": 2,
+      "combat.time_model": "alternating",
+      "combat.party": 2,
+      "combat.info": 2,
+      "combat.numbers": 2,
+      "combat.ttk": -1,
+      "combat.crowd": -1,
+      "combat.ai": 0,
+      "prog.presence": 2,
+      "prog.source": "xp",
+      "prog.direction": 0,
+      "prog.build": -1,
+      "prog.respec": -1,
+      "econ.presence": 1,
+      "econ.scarcity": -1,
+      "mgmt.presence": 1,
+      "mgmt.control": -2,
+      "mgmt.agents": 2,
+      "strat.scale": 1,
+      "strat.micro": 1,
+      "strat.asymmetry": 1,
+      "strat.victory": -2,
+      "strat.diplomacy": -2,
+      "world.structure": "hub",
+      "world.authoring": 0,
+      "world.size": -2,
+      "narr.presence": -2,
+      "narr.source": -1,
+      "fail.penalty": "permadeath",
+      "fail.save": "limited",
+      "diff.options": 1,
+      "ui.transparency": 2,
+      "replay.source": 1,
+      "audio.sync": -2,
+      "diff.dynamic": -1,
+      "world.destruction": -1,
+      "ui.diegesis": 1,
+      "cam.control": -1,
+      "narr.endings": -1,
+      "narr.dialogue": -1,
+      "narr.delivery": -1,
+      "narr.protagonist": 0,
+      "econ.currency": -1,
+      "econ.openness": -2,
+      "econ.prices": -1,
+      "econ.sinks": 0,
+      "econ.logistics": -1,
+      "econ.production": -1,
+      "econ.trade": -1,
+      "craft.quality": -1,
+      "craft.discovery": 0,
+      "craft.depth": 0,
+      "build.placement": 1,
+      "build.integrity": -1,
+      "build.purpose": 1,
+      "build.scale": -1,
+      "surv.pressure": 1,
+      "surv.needs": 1,
+      "move.climb": -1,
+      "move.tools": -1,
+      "move.precision": 0,
+      "move.feel": 0,
+      "stealth.model": -1,
+      "stealth.failure": 1,
+      "ranged.assist": 1,
+      "ranged.ballistics": -1,
+      "mod.support": -1,
+      "art.fidelity": -2,
+      "art.palette": -1,
+      "audio.music": -1,
+      "world.persistence": 1,
+      "prog.cap": -1,
+      "combat.gore": -1,
+      "mp.async": -1,
+      "mp.comm": 0,
+      "collect.presence": -2,
+      "social.presence": -2,
+      "ugc.presence": -2,
+      "social.model": 1,
+      "social.romance": 0,
+      "social.payoff": 2,
+      "social.time": -1,
+      "strat.economy": -1,
+      "world.setting": "historical"
+    },
+    exemplars: [
+      "Unity of Command II",
+      "Panzer Corps 2",
+      "Shadow Empire"
+    ]
+  },
+  {
+    id: "pvp_survival",
+    label: "PvP survival",
+    genreFlags: [],
+    profile: {
+      "ctl.embodiment": -2,
+      "mgmt.presence": -2,
+      "genre.family": [
+        "survival",
+        "sandbox"
+      ],
+      "frame.players": "online_competitive",
+      "frame.dimension": "d3",
+      "cam.view": "first_person",
+      "frame.realism": -1,
+      "frame.session": 2,
+      "frame.length": 1,
+      "frame.monetization": "premium",
+      "live.model": 1,
+      "exp.tone": 2,
+      "exp.pace": -1,
+      "exp.challenge": 2,
+      "exp.agency": 2,
+      "exp.fantasy": 2,
+      "exp.aesthetics": [
+        "discovery",
+        "expression",
+        "fellowship"
+      ],
+      "exp.motivation": [
+        "competition",
+        "community",
+        "power",
+        "challenge"
+      ],
+      "ctl.complexity": 1,
+      "ctl.physicality": 0,
+      "loop.verb": [
+        "build",
+        "explore",
+        "collect",
+        "fight"
+      ],
+      "loop.cadence": 0,
+      "loop.goal": 2,
+      "loop.run": -2,
+      "loop.time": -2,
+      "combat.presence": 0,
+      "combat.centrality": -1,
+      "combat.sim": 1,
+      "combat.range": -1,
+      "move.vehicles": 0,
+      "prog.presence": 1,
+      "prog.source": "gear",
+      "prog.gating": "ability",
+      "econ.presence": -1,
+      "craft.presence": 2,
+      "craft.discovery": 1,
+      "craft.depth": 1,
+      "craft.quality": -1,
+      "build.presence": 2,
+      "build.placement": 0,
+      "build.integrity": 1,
+      "build.purpose": 1,
+      "build.scale": -1,
+      "surv.presence": 2,
+      "surv.needs": 0,
+      "surv.pressure": 0,
+      "world.structure": "open_world",
+      "world.authoring": 2,
+      "world.size": 1,
+      "world.persistence": 2,
+      "world.destruction": 0,
+      "world.time": "day_night",
+      "narr.presence": -1,
+      "narr.source": 1,
+      "narr.delivery": 2,
+      "mp.mode": 2,
+      "mp.size": 2,
+      "mp.structure": 2,
+      "mp.matching": -2,
+      "mp.loss": 2,
+      "mp.hosting": 2,
+      "fail.penalty": "drop_recover",
+      "fail.save": "free",
+      "diff.options": 1,
+      "replay.source": 2,
+      "mod.support": 1,
+      "audio.sync": -2,
+      "diff.dynamic": -1,
+      "ui.diegesis": 1,
+      "cam.control": -1,
+      "narr.endings": -1,
+      "narr.dialogue": -1,
+      "narr.protagonist": 0,
+      "econ.currency": -1,
+      "econ.openness": -2,
+      "econ.prices": -1,
+      "econ.sinks": 0,
+      "econ.logistics": -1,
+      "econ.production": -1,
+      "econ.trade": -1,
+      "econ.scarcity": 1,
+      "move.climb": -1,
+      "move.tools": -1,
+      "move.precision": 0,
+      "move.feel": 0,
+      "stealth.model": -1,
+      "stealth.failure": 1,
+      "ranged.assist": 1,
+      "ranged.ballistics": 1,
+      "art.fidelity": 1,
+      "art.palette": 1,
+      "audio.music": -1,
+      "ui.transparency": -1,
+      "prog.respec": 0,
+      "prog.cap": -1,
+      "combat.gore": -1,
+      "combat.numbers": 0,
+      "mp.async": -1,
+      "mp.comm": 0,
+      "combat.party": -1,
+      "combat.info": 0,
+      "combat.ai": -1,
+      "collect.presence": -1,
+      "social.presence": -2,
+      "ugc.presence": -2,
+      "collect.use": 1,
+      "collect.acquire": -1,
+      "collect.roster": 0,
+      "collect.bond": -1
+    },
+    exemplars: [
+      "Rust",
+      "DayZ",
+      "Last Oasis"
+    ]
+  },
+  {
+    id: "gacha_rpg",
+    label: "Gacha RPG",
+    genreFlags: [],
+    profile: {
+      "ctl.embodiment": -2,
+      "frame.monetization": "f2p_gacha",
+      "live.model": 2,
+      "move.vehicles": -2,
+      "mgmt.presence": -2,
+      "frame.players": "solo",
+      "genre.family": [
+        "rpg",
+        "narrative"
+      ],
+      "frame.dimension": "d3",
+      "cam.view": "third_shoulder",
+      "frame.realism": 2,
+      "frame.session": 1,
+      "frame.length": 2,
+      "frame.rating": -1,
+      "exp.tone": -1,
+      "exp.pace": -1,
+      "exp.challenge": -1,
+      "exp.agency": -2,
+      "exp.fantasy": -1,
+      "exp.aesthetics": [
+        "narrative",
+        "fantasy",
+        "submission"
+      ],
+      "exp.motivation": [
+        "completion",
+        "fantasy",
+        "story",
+        "power"
+      ],
+      "ctl.complexity": -1,
+      "ctl.physicality": 2,
+      "loop.verb": [
+        "fight",
+        "explore",
+        "talk",
+        "collect"
+      ],
+      "loop.cadence": 1,
+      "loop.goal": -2,
+      "loop.run": -2,
+      "loop.time": 1,
+      "combat.presence": 2,
+      "combat.centrality": 1,
+      "combat.time_model": "atb",
+      "combat.sim": 2,
+      "combat.party": 2,
+      "combat.info": -1,
+      "combat.numbers": 2,
+      "combat.ttk": 2,
+      "combat.ai": -2,
+      "combat.gore": -2,
+      "stealth.presence": -2,
+      "prog.presence": 2,
+      "prog.source": "xp",
+      "prog.direction": -2,
+      "prog.build": -1,
+      "prog.gating": "story",
+      "prog.scaling": -2,
+      "prog.cap": -1,
+      "econ.presence": 1,
+      "econ.currency": -2,
+      "econ.prices": -2,
+      "craft.presence": 0,
+      "world.structure": "hub",
+      "world.authoring": -2,
+      "world.size": 1,
+      "world.setting": "fantasy",
+      "narr.presence": 2,
+      "narr.source": -2,
+      "narr.branching": -2,
+      "narr.delivery": -2,
+      "narr.protagonist": -2,
+      "narr.dialogue": -2,
+      "narr.endings": -2,
+      "fail.penalty": "recent",
+      "fail.save": "limited",
+      "diff.options": 0,
+      "ui.diegesis": 2,
+      "ui.transparency": 1,
+      "art.style": 2,
+      "art.palette": 2,
+      "audio.music": 1,
+      "replay.source": -2,
+      "audio.sync": -2,
+      "diff.dynamic": -1,
+      "world.destruction": -1,
+      "cam.control": -1,
+      "econ.openness": -2,
+      "econ.sinks": 0,
+      "econ.logistics": -1,
+      "econ.production": -1,
+      "econ.trade": -1,
+      "econ.scarcity": 1,
+      "craft.quality": -1,
+      "craft.discovery": 0,
+      "craft.depth": 0,
+      "build.placement": 1,
+      "build.integrity": -1,
+      "build.purpose": 1,
+      "build.scale": -1,
+      "surv.pressure": -1,
+      "surv.needs": -1,
+      "move.climb": -1,
+      "move.tools": -1,
+      "move.precision": 0,
+      "move.feel": 0,
+      "stealth.model": -1,
+      "stealth.failure": 1,
+      "ranged.assist": 1,
+      "ranged.ballistics": -1,
+      "mod.support": -1,
+      "art.fidelity": -1,
+      "world.persistence": 1,
+      "prog.respec": 0,
+      "mp.async": -1,
+      "mp.comm": 0,
+      "collect.presence": 2,
+      "social.presence": 1,
+      "ugc.presence": -2,
+      "social.model": 1,
+      "social.romance": 0,
+      "social.payoff": 1,
+      "social.time": 0,
+      "collect.use": -2,
+      "collect.acquire": 2,
+      "collect.roster": 1,
+      "collect.bond": 2,
+      "frame.platform": [
+        "mobile",
+        "pc",
+        "console"
+      ],
+      "econ.monetized": 2
+    },
+    exemplars: [
+      "Genshin Impact",
+      "Honkai: Star Rail",
+      "Fate/Grand Order"
     ]
   }
 ];
@@ -47278,6 +53277,820 @@ var tensions_default = [
     severity: "info",
     message: "Procedural levels and precision platforming conflict: tight jumps need hand-tuned geometry.",
     probe: "Will generation assemble handmade rooms rather than raw terrain?"
+  },
+  {
+    id: "huge_roster_small_team",
+    when: {
+      all: [
+        {
+          flag: "has_collection"
+        },
+        {
+          axis: "collect.roster",
+          lean: "B"
+        },
+        {
+          axis: "frame.team",
+          in: [
+            "solo",
+            "small"
+          ]
+        }
+      ]
+    },
+    severity: "risk",
+    message: "Hundreds of collectible creatures means hundreds of designs, animations and balance passes; that is most of the budget for a small team.",
+    probe: "Could the roster start at 30 to 60 with variants, regional forms or fusions doing the multiplying?"
+  },
+  {
+    id: "gacha_collection_regulation",
+    when: {
+      all: [
+        {
+          flag: "has_collection"
+        },
+        {
+          axis: "collect.acquire",
+          lean: "B"
+        },
+        {
+          axis: "frame.monetization",
+          in: [
+            "f2p_gacha"
+          ]
+        }
+      ]
+    },
+    severity: "risk",
+    message: "Paid random pulls for characters fall under loot box rules in several countries (odds disclosure, age limits, outright bans).",
+    probe: "Will pulls be purchasable with real money, and in which markets will you launch?"
+  },
+  {
+    id: "bonded_creatures_permadeath",
+    when: {
+      all: [
+        {
+          flag: "has_collection"
+        },
+        {
+          axis: "collect.bond",
+          lean: "B"
+        },
+        {
+          axis: "fail.penalty",
+          in: [
+            "permadeath"
+          ]
+        }
+      ]
+    },
+    severity: "warn",
+    message: "Permanent loss of named companions is memorable but makes many players reload or quit after a bad roll.",
+    probe: "Is losing a companion meant to be a rare story beat or an everyday risk?"
+  },
+  {
+    id: "creature_workers_no_automation",
+    when: {
+      all: [
+        {
+          flag: "has_collection"
+        },
+        {
+          axis: "collect.use",
+          lean: "B"
+        },
+        {
+          flag: "has_economy"
+        },
+        {
+          axis: "econ.production",
+          lean: "A"
+        }
+      ]
+    },
+    severity: "info",
+    message: "Creatures that work for you imply automation, but production is manual; players will expect their workers to take over chores.",
+    probe: "Which chores should creatures take off the player's hands, and which stay hands-on?"
+  },
+  {
+    id: "romance_all_ages",
+    when: {
+      all: [
+        {
+          flag: "has_relationships"
+        },
+        {
+          axis: "social.romance",
+          lean: "B"
+        },
+        {
+          axis: "frame.rating",
+          lean: "A"
+        }
+      ]
+    },
+    severity: "info",
+    message: "Romance in an all-ages game needs care with content, age of characters and ratings boards.",
+    probe: "How far do romances go, and are all romanceable characters clearly adults?"
+  },
+  {
+    id: "deep_arcs_large_cast",
+    when: {
+      all: [
+        {
+          flag: "has_relationships"
+        },
+        {
+          axis: "social.model",
+          lean: "B"
+        },
+        {
+          axis: "frame.team",
+          in: [
+            "solo",
+            "small"
+          ]
+        }
+      ]
+    },
+    severity: "risk",
+    message: "Written relationship arcs cost scenes, dialogue and often voice per character; a large cast multiplies that quickly.",
+    probe: "How many characters get a full arc, and could the rest use lighter meters or shared events?"
+  },
+  {
+    id: "scarce_time_short_sessions",
+    when: {
+      all: [
+        {
+          flag: "has_relationships"
+        },
+        {
+          axis: "social.time",
+          lean: "B"
+        },
+        {
+          axis: "frame.session",
+          lean: "A"
+        }
+      ]
+    },
+    severity: "warn",
+    message: "A calendar that forces choices about who to see pays off over long play; in short sessions it can feel like busywork.",
+    probe: "Does a calendar day fit in one short session, or would looser time suit your sessions better?"
+  },
+  {
+    id: "mechanical_bonds_multiplayer",
+    when: {
+      all: [
+        {
+          flag: "has_relationships"
+        },
+        {
+          axis: "social.payoff",
+          lean: "B"
+        },
+        {
+          flag: "is_multiplayer"
+        }
+      ]
+    },
+    severity: "warn",
+    message: "Relationship bonuses are hard to share in multiplayer: whose bonds count, and can one player's choices block another's?",
+    probe: "Are relationships per player or shared by the group?"
+  },
+  {
+    id: "ugc_public_moderation",
+    when: {
+      all: [
+        {
+          flag: "has_ugc"
+        },
+        {
+          axis: "ugc.sharing",
+          lean: "B"
+        }
+      ]
+    },
+    severity: "risk",
+    message: "Public sharing of player creations needs moderation, reporting and takedown tools from day one, plus a plan for copyrighted and offensive content.",
+    probe: "Who reviews what players publish, and how quickly can something be taken down?"
+  },
+  {
+    id: "ugc_paid_creators",
+    when: {
+      all: [
+        {
+          flag: "has_ugc"
+        },
+        {
+          axis: "ugc.rewards",
+          lean: "B"
+        }
+      ]
+    },
+    severity: "risk",
+    message: "Paying creators brings payments, tax forms, fraud and minors' earnings into scope; it is a business, not a feature.",
+    probe: "Could creators earn in-game rewards first, with money payouts only once the platform proves itself?"
+  },
+  {
+    id: "ugc_platform_small_team",
+    when: {
+      all: [
+        {
+          flag: "has_ugc"
+        },
+        {
+          axis: "ugc.role",
+          lean: "B"
+        },
+        {
+          axis: "frame.team",
+          in: [
+            "solo",
+            "small"
+          ]
+        }
+      ]
+    },
+    severity: "risk",
+    message: "A creation platform lives or dies on a creator community, servers and tooling support; most player-made-content games launch as side modes first.",
+    probe: "Could the first release ship a full game with creation as a side mode?"
+  },
+  {
+    id: "full_editor_mobile",
+    when: {
+      all: [
+        {
+          flag: "has_ugc"
+        },
+        {
+          axis: "ugc.tools",
+          lean: "B"
+        },
+        {
+          axis: "frame.platform",
+          in: [
+            "mobile"
+          ]
+        }
+      ]
+    },
+    severity: "warn",
+    message: "Scripting and logic editors are hard to use on a touch screen; serious creators will want a PC.",
+    probe: "Is the full editor a PC tool, with mobile used to play and share?"
+  },
+  {
+    id: "ugc_young_audience",
+    when: {
+      all: [
+        {
+          flag: "has_ugc"
+        },
+        {
+          axis: "ugc.sharing",
+          lean: "B"
+        },
+        {
+          axis: "frame.rating",
+          lean: "A"
+        }
+      ]
+    },
+    severity: "risk",
+    message: "Public creations and chat in a game for children bring child safety law (COPPA and its equivalents) and strict moderation.",
+    probe: "Will under-13 players be able to publish, comment or chat?"
+  },
+  {
+    id: "open_racing_small_team",
+    when: {
+      all: [
+        {
+          flag: "is_racing"
+        },
+        {
+          axis: "race.format",
+          lean: "B"
+        },
+        {
+          axis: "world.size",
+          lean: "B"
+        },
+        {
+          axis: "frame.team",
+          in: [
+            "solo",
+            "small"
+          ]
+        }
+      ]
+    },
+    severity: "risk",
+    message: "An open world to drive is huge at driving speed: a few minutes of travel covers what an on-foot game fills in an hour.",
+    probe: "Could a set of handmade road networks or point-to-point stages replace a seamless world?"
+  },
+  {
+    id: "garage_tuning_arcade",
+    when: {
+      all: [
+        {
+          flag: "is_racing"
+        },
+        {
+          axis: "race.tuning",
+          lean: "B"
+        },
+        {
+          axis: "veh.handling",
+          lean: "B"
+        }
+      ]
+    },
+    severity: "info",
+    message: "Deep setup tuning matters most when handling is simulated; with arcade handling, players may not feel the difference.",
+    probe: "Should upgrades be bold and visible (more grip, more boost) rather than fine setup sliders?"
+  },
+  {
+    id: "licensed_sports_small_team",
+    when: {
+      all: [
+        {
+          flag: "is_sports"
+        },
+        {
+          axis: "sport.realism",
+          lean: "A"
+        },
+        {
+          axis: "frame.team",
+          in: [
+            "solo",
+            "small"
+          ]
+        }
+      ]
+    },
+    severity: "risk",
+    message: "Official leagues, teams and player likenesses are licensed, expensive and often exclusive.",
+    probe: "Could the game use fictional teams with a strong editor, or one unlicensed sport?"
+  },
+  {
+    id: "manager_with_twitch_matches",
+    when: {
+      all: [
+        {
+          flag: "is_sports"
+        },
+        {
+          axis: "sport.role",
+          lean: "B"
+        },
+        {
+          axis: "exp.pace",
+          lean: "B"
+        }
+      ]
+    },
+    severity: "info",
+    message: "Management games usually run on considered decisions; an intense pace pulls toward playing the match yourself.",
+    probe: "Does the player ever take direct control of a match, or only make calls from the bench?"
+  },
+  {
+    id: "licensed_music_rhythm",
+    when: {
+      all: [
+        {
+          flag: "is_rhythm"
+        },
+        {
+          axis: "rhythm.charts",
+          lean: "A"
+        },
+        {
+          axis: "frame.team",
+          in: [
+            "solo",
+            "small"
+          ]
+        }
+      ]
+    },
+    severity: "warn",
+    message: "Licensed songs are expensive and expire; many rhythm games have lost tracks or been delisted when licenses ran out.",
+    probe: "Can the soundtrack be original or commissioned, with licensed tracks only as optional extras?"
+  },
+  {
+    id: "any_song_quality",
+    when: {
+      all: [
+        {
+          flag: "is_rhythm"
+        },
+        {
+          axis: "rhythm.charts",
+          lean: "B"
+        },
+        {
+          axis: "exp.challenge",
+          lean: "B"
+        }
+      ]
+    },
+    severity: "warn",
+    message: "Generated charts rarely feel as good as hand-made ones at high difficulty, where players notice every off-beat note.",
+    probe: "Will top difficulties use curated charts while generated charts cover the long tail?"
+  },
+  {
+    id: "peripheral_rhythm_mobile",
+    when: {
+      all: [
+        {
+          flag: "is_rhythm"
+        },
+        {
+          axis: "rhythm.input",
+          lean: "B"
+        },
+        {
+          axis: "frame.platform",
+          in: [
+            "mobile",
+            "web"
+          ]
+        }
+      ]
+    },
+    severity: "risk",
+    message: "Instrument or motion input does not exist on phones and browsers, and audio latency there is hard to calibrate.",
+    probe: "Which platform is the reference for input and latency?"
+  },
+  {
+    id: "wide_roster_small_team",
+    when: {
+      all: [
+        {
+          flag: "is_fighting"
+        },
+        {
+          axis: "fight.roster",
+          lean: "B"
+        },
+        {
+          axis: "frame.team",
+          in: [
+            "solo",
+            "small"
+          ]
+        }
+      ]
+    },
+    severity: "risk",
+    message: "Every fighter needs a moveset, animations, hitboxes and matchup balance against every other fighter.",
+    probe: "Could launch have 8 to 12 fighters, with more added after release?"
+  },
+  {
+    id: "tag_fighting_online",
+    when: {
+      all: [
+        {
+          flag: "is_fighting"
+        },
+        {
+          axis: "fight.format",
+          lean: "B"
+        },
+        {
+          flag: "is_online"
+        }
+      ]
+    },
+    severity: "warn",
+    message: "Tag and assist systems multiply the state that rollback netcode must save and replay each frame.",
+    probe: "Is rollback netcode planned from the start of development?"
+  },
+  {
+    id: "ccg_balance_live",
+    when: {
+      all: [
+        {
+          flag: "is_card"
+        },
+        {
+          axis: "card.acquisition",
+          lean: "B"
+        },
+        {
+          flag: "is_online"
+        }
+      ]
+    },
+    severity: "warn",
+    message: "A collectible card game with online play needs constant balance patches, new sets and a plan for cards players paid for when they are nerfed.",
+    probe: "What is your policy when a card someone bought gets weaker?"
+  },
+  {
+    id: "long_party_online",
+    when: {
+      all: [
+        {
+          flag: "is_party"
+        },
+        {
+          axis: "party.length",
+          lean: "B"
+        },
+        {
+          flag: "is_online"
+        }
+      ]
+    },
+    severity: "info",
+    message: "Long board-style party games online suffer when someone drops out midway; local play hides that problem.",
+    probe: "Can a bot take over a player who leaves, and can a game be saved and resumed?"
+  },
+  {
+    id: "jump_scares_systemic",
+    when: {
+      all: [
+        {
+          flag: "is_horror"
+        },
+        {
+          axis: "horror.scares",
+          lean: "A"
+        },
+        {
+          axis: "horror.threat",
+          lean: "B"
+        }
+      ]
+    },
+    severity: "info",
+    message: "A systemic stalker produces surprise naturally; stacked scripted jump scares can undercut its credibility.",
+    probe: "Should scares come only from the stalker, or are there authored set pieces too?"
+  },
+  {
+    id: "dread_short_sessions",
+    when: {
+      all: [
+        {
+          flag: "is_horror"
+        },
+        {
+          axis: "horror.scares",
+          lean: "B"
+        },
+        {
+          axis: "frame.session",
+          lean: "A"
+        }
+      ]
+    },
+    severity: "warn",
+    message: "Slow dread needs time to build; very short sessions reset the tension before it lands.",
+    probe: "Is the game meant to be played in one long evening rather than in short bursts?"
+  },
+  {
+    id: "connected_puzzle_world_scope",
+    when: {
+      all: [
+        {
+          flag: "is_puzzle"
+        },
+        {
+          axis: "puzzle.structure",
+          lean: "B"
+        },
+        {
+          axis: "frame.timeline",
+          in: [
+            "jam",
+            "months"
+          ]
+        }
+      ]
+    },
+    severity: "warn",
+    message: "A connected puzzle world is level design and puzzle design at once, and both must be redone when one changes.",
+    probe: "Could the first version be a hub with puzzle rooms, opened into a world later?"
+  },
+  {
+    id: "knowledge_gating_mass_market",
+    when: {
+      all: [
+        {
+          axis: "prog.gating",
+          in: [
+            "knowledge"
+          ]
+        },
+        {
+          axis: "exp.challenge",
+          lean: "A"
+        }
+      ]
+    },
+    severity: "info",
+    message: "Progress gated only by what the player figures out leaves stuck players with nothing to grind; accessible games need hints.",
+    probe: "What happens when a player is stuck for an hour?"
+  },
+  {
+    id: "deep_economy_realtime_micro",
+    when: {
+      all: [
+        {
+          flag: "is_strategy"
+        },
+        {
+          axis: "strat.economy",
+          lean: "B"
+        },
+        {
+          axis: "strat.micro",
+          lean: "B"
+        },
+        {
+          axis: "loop.time",
+          lean: "A"
+        }
+      ]
+    },
+    severity: "warn",
+    message: "Deep production chains plus unit micro in real time splits attention; players often lose battles while fixing the economy.",
+    probe: "Should the economy automate, or should battles pause or slow down?"
+  },
+  {
+    id: "gacha_young_audience",
+    when: {
+      all: [
+        {
+          axis: "frame.monetization",
+          in: [
+            "f2p_gacha"
+          ]
+        },
+        {
+          axis: "frame.rating",
+          lean: "A"
+        }
+      ]
+    },
+    severity: "risk",
+    message: "Gacha monetization aimed at all ages draws regulator and platform scrutiny, and some stores restrict it for minors.",
+    probe: "Will spending be limited or disabled for younger players?"
+  },
+  {
+    id: "subscription_small_team",
+    when: {
+      all: [
+        {
+          axis: "frame.monetization",
+          in: [
+            "subscription"
+          ]
+        },
+        {
+          axis: "frame.team",
+          in: [
+            "solo",
+            "small"
+          ]
+        }
+      ]
+    },
+    severity: "warn",
+    message: "A subscription promises a steady stream of new content; a small team can rarely keep up the cadence players expect.",
+    probe: "What does a subscriber get each month that they did not have before?"
+  },
+  {
+    id: "ad_supported_premium_feel",
+    when: {
+      all: [
+        {
+          axis: "frame.monetization",
+          in: [
+            "ad_supported"
+          ]
+        },
+        {
+          axis: "exp.pace",
+          lean: "B"
+        }
+      ]
+    },
+    severity: "warn",
+    message: "Ads interrupt flow; in an intense game they land at the worst moments and drive players away.",
+    probe: "Where do ads appear: only between sessions, or as opt-in rewards?"
+  },
+  {
+    id: "vast_handcrafted_short",
+    when: {
+      all: [
+        {
+          axis: "world.size",
+          lean: "B"
+        },
+        {
+          axis: "world.authoring",
+          lean: "A"
+        },
+        {
+          axis: "frame.timeline",
+          in: [
+            "jam",
+            "months"
+          ]
+        }
+      ]
+    },
+    severity: "risk",
+    message: "A vast world built by hand on a short timeline is the classic scope trap.",
+    probe: "Could the world be smaller and denser, or partly procedural with handmade landmarks?"
+  },
+  {
+    id: "multiplayer_persistent_small_team",
+    when: {
+      all: [
+        {
+          flag: "is_multiplayer"
+        },
+        {
+          axis: "mp.structure",
+          lean: "B"
+        },
+        {
+          axis: "frame.team",
+          in: [
+            "solo",
+            "small"
+          ]
+        }
+      ]
+    },
+    severity: "risk",
+    message: "A persistent online world needs servers running around the clock, cheating countermeasures and moderation, forever.",
+    probe: "Could worlds be player-hosted or session-based to keep running costs near zero?"
+  },
+  {
+    id: "asymmetric_balance_small_player_base",
+    when: {
+      all: [
+        {
+          flag: "is_multiplayer"
+        },
+        {
+          axis: "mp.symmetry",
+          lean: "B"
+        },
+        {
+          axis: "mp.matching",
+          lean: "B"
+        }
+      ]
+    },
+    severity: "warn",
+    message: "Asymmetric ranked play needs a large enough player base on each side; queues for the rarer role can grow long.",
+    probe: "What happens to queue times if one role is much more popular than the other?"
+  },
+  {
+    id: "voice_chat_young_audience",
+    when: {
+      all: [
+        {
+          flag: "is_online"
+        },
+        {
+          axis: "mp.comm",
+          lean: "A"
+        },
+        {
+          axis: "frame.rating",
+          lean: "A"
+        }
+      ]
+    },
+    severity: "risk",
+    message: "Open voice chat in an all-ages online game is a child safety risk and a moderation burden.",
+    probe: "Could voice be friends-only, with pings and quick chat for strangers?"
+  },
+  {
+    id: "mods_and_competitive_integrity",
+    when: {
+      all: [
+        {
+          axis: "mod.support",
+          lean: "B"
+        },
+        {
+          flag: "is_competitive"
+        },
+        {
+          flag: "is_online"
+        }
+      ]
+    },
+    severity: "info",
+    message: "Mod support and competitive online play conflict: mods can be cheats, so ranked play usually locks them out.",
+    probe: "Are mods for single-player and private matches only?"
   }
 ];
 
@@ -49246,6 +56059,9 @@ var card_default = [
     verification: { status: "verified", checkedAt: "2026-11-23", by: "claude-code" }
   }
 ];
+
+// src/data/comparisons/collection.json
+var collection_default = [];
 
 // src/data/comparisons/combat.json
 var combat_default = [
@@ -54999,6 +61815,9 @@ var crafting_building_survival_default = [
     }
   }
 ];
+
+// src/data/comparisons/creation.json
+var creation_default = [];
 
 // src/data/comparisons/economy.json
 var economy_default = [
@@ -72767,6 +79586,9 @@ var racing_default = [
   }
 ];
 
+// src/data/comparisons/relationships.json
+var relationships_default = [];
+
 // src/data/comparisons/rhythm.json
 var rhythm_default = [
   {
@@ -75076,8 +81898,10 @@ var world_default = [
 var COMPARISON_FILES = {
   camera_controls: camera_controls_default,
   card: card_default,
+  collection: collection_default,
   combat: combat_default,
   crafting_building_survival: crafting_building_survival_default,
+  creation: creation_default,
   economy: economy_default,
   experience: experience_default,
   failure_difficulty: failure_difficulty_default,
@@ -75097,6 +81921,7 @@ var COMPARISON_FILES = {
   progression: progression_default,
   puzzle: puzzle_default,
   racing: racing_default,
+  relationships: relationships_default,
   rhythm: rhythm_default,
   sports: sports_default,
   strategy: strategy_default,
@@ -75134,7 +81959,10 @@ var FLAGS = [
   "is_card",
   "is_rhythm",
   "is_idle",
-  "is_party"
+  "is_party",
+  "has_collection",
+  "has_relationships",
+  "has_ugc"
 ];
 var FlagSchema = external_exports.enum(FLAGS);
 var MODULES = [
@@ -75151,6 +81979,9 @@ var MODULES = [
   "management",
   "world",
   "narrative",
+  "collection",
+  "relationships",
+  "creation",
   "failure_difficulty",
   "multiplayer",
   "presentation",
@@ -76322,6 +83153,16 @@ function gateIdx(k2) {
   if (gateIdxCache?.k !== k2) gateIdxCache = { k: k2, idx: gateIndex(k2) };
   return gateIdxCache.idx;
 }
+function undecidedBy(k2, state, s) {
+  const m = k2.moduleById.get(s.axis.module);
+  const fs = /* @__PURE__ */ new Set();
+  if (m?.appliesWhen) exprFlags(m.appliesWhen, fs);
+  if (s.axis.appliesWhen) exprFlags(s.axis.appliesWhen, fs);
+  const { setsFlags } = gateIdx(k2);
+  const out = [];
+  for (const [id, flags] of setsFlags) if (flags.some((f) => fs.has(f) && state.flags[f] === void 0)) out.push(id);
+  return out;
+}
 function gateBonus(k2, state, s) {
   if (!isGateLike(s)) return 0;
   const { setsFlags, controlled } = gateIdx(k2);
@@ -76367,11 +83208,13 @@ function candidates(k2, state) {
   const out = [];
   const post = state.archetypePost;
   const anyPriority = [...state.axes.values()].some((s) => isPriority(state, s) && isAskable(state, s));
+  const askable = new Set([...state.axes.values()].filter((s) => isAskable(state, s)).map((s) => s.axis.id));
   for (const s of state.axes.values()) {
     if (!isAskable(state, s)) continue;
     const a = s.axis;
     const priority = isPriority(state, s);
     if (anyPriority && !priority && s.applicable !== true) continue;
+    if (priority && s.applicable === void 0 && undecidedBy(k2, state, s).some((id) => id !== a.id && askable.has(id))) continue;
     const imp = a.importance * s.importanceMult;
     const bonus = gateBonus(k2, state, s);
     if (isBinary(a)) {
@@ -76421,15 +83264,15 @@ function candidates(k2, state) {
     out.push({ axis: s, options: poleOptions(a, shown), format: "poles", page: s.pagesSeen + 1, pages, priority, score });
   }
   const checklist = systemsChecklist(state, out);
-  if (checklist) out.push(checklist);
-  return out;
+  if (!checklist) return out;
+  return [...out.filter((c) => !(isPresenceGate(c.axis.axis) && c.covers === void 0)), checklist];
 }
 function systemsChecklist(state, out) {
   const best = /* @__PURE__ */ new Map();
   for (const c of out) if (isPresenceGate(c.axis.axis)) best.set(c.axis.axis.id, Math.max(best.get(c.axis.axis.id) ?? -Infinity, c.score));
+  const byScore = (x, y) => (best.get(y.axis.id) ?? 0) - (best.get(x.axis.id) ?? 0) || x.axis.id.localeCompare(y.axis.id);
   const open2 = [...state.axes.values()].filter((s) => best.has(s.axis.id) && s.applicable !== false);
-  const sure = open2.filter((s) => s.applicable === true);
-  const gates = (sure.length >= 2 ? sure : open2).sort((x, y) => (best.get(y.axis.id) ?? 0) - (best.get(x.axis.id) ?? 0) || x.axis.id.localeCompare(y.axis.id)).slice(0, 4);
+  const gates = [...open2.filter((s) => s.applicable === true).sort(byScore), ...open2.filter((s) => s.applicable !== true).sort(byScore)].slice(0, 4);
   if (gates.length < 2) return void 0;
   const options = gates.map((s, i) => ({
     key: KEYS[i],
@@ -76489,7 +83332,9 @@ function nextQuestions(k2, state, opts = {}) {
     if (!from.length) break;
     const seen = /* @__PURE__ */ new Set();
     const top = [];
+    const best = phaseOf(from[0]);
     for (const c of from) {
+      if (phaseOf(c) !== best) break;
       if (seen.has(c.axis.axis.id)) continue;
       seen.add(c.axis.axis.id);
       top.push(c);
