@@ -62625,6 +62625,241 @@ var combat_default = [
       checkedAt: "2026-12-13",
       by: "claude-code"
     }
+  },
+  {
+    id: "cmp.combat.commitment.liesofp-dragonballfighterz",
+    axis: "combat.commitment",
+    options: [
+      {
+        pole: "committed",
+        game: "Lies of P",
+        year: 2023,
+        how: "The weapon handle sets your attack animations, and a swing in its wind-up cannot be canceled into a dodge, so a mistimed attack eats the hit."
+      },
+      {
+        pole: "cancel",
+        game: "Dragon Ball FighterZ",
+        year: 2018,
+        how: "Z Combos let normal attacks cancel into other normals, and the last hit of a Dragon Rush cancels into Vanish, specials or supers."
+      }
+    ],
+    tags: {
+      genres: [
+        "action",
+        "rpg",
+        "fighting"
+      ],
+      platforms: [
+        "pc",
+        "console",
+        "handheld"
+      ],
+      era: "2010s",
+      indie: false
+    },
+    sources: [
+      {
+        url: "https://www.pcgamer.com/lies-of-p-review/",
+        note: "Lies of P: handles determine attack animations; taking a hit during an attack wind-up when you cannot cancel into a dodge"
+      },
+      {
+        url: "https://www.dustloop.com/w/DBFZ/Mechanics",
+        note: "Dragon Ball FighterZ: Z Combo normals cancel into other normals; Dragon Rush last hit cancels into Vanish, Specials and Supers"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.combat.numbers.apeout-warframe",
+    axis: "combat.numbers",
+    options: [
+      {
+        pole: "hidden",
+        game: "Ape Out",
+        year: 2019,
+        how: "Guards are grabbed and thrown: slammed into a wall or a same-size enemy they splat, and the biggest enemies splat as hard as the smallest."
+      },
+      {
+        pole: "visible",
+        game: "Warframe",
+        year: 2013,
+        how: "Hits pop damage numbers on the HUD; crits turn them yellow, then orange and red as Critical Chance passes 100% and 200%."
+      }
+    ],
+    tags: {
+      genres: [
+        "action",
+        "shooter"
+      ],
+      platforms: [
+        "pc",
+        "console",
+        "handheld",
+        "mobile"
+      ],
+      era: "2010s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://www.pcgamer.com/ape-out-review/",
+        note: "Ape Out: thrown enemies splat into walls or other enemies; the biggest splat as hard as the smallest"
+      },
+      {
+        url: "https://store.steampowered.com/app/447150/",
+        note: "Ape Out: store page (release and platform reference)"
+      },
+      {
+        url: "https://wiki.warframe.com/w/Critical_Hit",
+        note: "Warframe: critical damage displayed as a yellow, orange or red number on the HUD instead of white"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.combat.numbers.exanima-guildwars",
+    axis: "combat.numbers",
+    options: [
+      {
+        pole: "hidden",
+        game: "Exanima",
+        year: 2015,
+        how: "Damage comes from real momentum, forces and collisions against locational armor, so a blow is judged by how the bodies react."
+      },
+      {
+        pole: "visible",
+        game: "Guild Wars",
+        year: 2005,
+        how: "Damage shows as numbers in the graphical display, and a critical hit pops larger numbers with a distinct hit sound."
+      }
+    ],
+    tags: {
+      genres: [
+        "action",
+        "rpg"
+      ],
+      platforms: [
+        "pc"
+      ],
+      era: "2000s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://store.steampowered.com/app/362490/",
+        note: "Exanima: truly physics based combat, real momentum, forces and collisions; damage model with locational protection"
+      },
+      {
+        url: "https://wiki.guildwars.com/wiki/Critical_hit",
+        note: "Guild Wars: a critical hit is indicated by a distinct hit sound and larger numbers in the graphical display"
+      }
+    ],
+    verification: {
+      status: "unverified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.combat.info.shogunshowdown-fireemblemblazingblade",
+    axis: "combat.info",
+    options: [
+      {
+        pole: "perfect",
+        game: "Shogun Showdown",
+        year: 2024,
+        how: "You always know what each enemy will do next, and their set patterns let you read steps beyond that once learned."
+      },
+      {
+        pole: "hidden",
+        game: "Fire Emblem: The Blazing Blade",
+        year: 2003,
+        how: "Attacks roll against hit rate, but true hit averages two random numbers, so the displayed odds are not the real chance."
+      }
+    ],
+    tags: {
+      genres: [
+        "strategy",
+        "rpg"
+      ],
+      platforms: [
+        "pc",
+        "console",
+        "handheld"
+      ],
+      era: "2000s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://www.pcgamer.com/games/roguelike/shogun-showdown-review/",
+        note: "Shogun Showdown: you always know what enemies will do for their next action; predictable patterns"
+      },
+      {
+        url: "https://fireemblemwiki.org/wiki/True_hit",
+        note: "Fire Emblem: The Blazing Blade: true hit (2RN) differs from the displayed hit rate, from The Binding Blade onward"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.stealth.failure.inside-invisibleinc",
+    axis: "stealth.failure",
+    options: [
+      {
+        pole: "restart",
+        game: "Inside",
+        year: 2016,
+        how: "Masked figures who catch the boy pin him down and kill him, sending you back to a nearby checkpoint to retry the section."
+      },
+      {
+        pole: "escalate",
+        game: "Invisible, Inc.",
+        year: 2015,
+        how: "A slip raises the alarm level, which switches on cameras and calls heavier armored guards toward your agents."
+      }
+    ],
+    tags: {
+      genres: [
+        "platformer",
+        "puzzle",
+        "strategy"
+      ],
+      platforms: [
+        "pc",
+        "console",
+        "mobile"
+      ],
+      era: "2010s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://www.pcgamer.com/inside-review/",
+        note: "Inside: a figure pins the boy and chokes him to death; dying sends you back to a generously placed checkpoint"
+      },
+      {
+        url: "https://www.pcgamer.com/invisible-inc-review/",
+        note: "Invisible, Inc.: killing a guard raises the alarm level, activating cameras and calling heavier armored guards"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
   }
 ];
 
@@ -64674,6 +64909,286 @@ var crafting_building_survival_default = [
       {
         url: "https://store.steampowered.com/app/815370/Green_Hell/",
         note: "Green Hell: Amazon jungle survival"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.craft.discovery.potioncraft-ark",
+    axis: "craft.discovery",
+    options: [
+      {
+        pole: "discovered",
+        game: "Potion Craft: Alchemist Simulator",
+        year: 2021,
+        how: "You invent recipes yourself by experimenting, plotting a route across the Alchemy Map with ingredients to combine effects, then save what works."
+      },
+      {
+        pole: "known",
+        game: "ARK: Survival Evolved",
+        year: 2015,
+        how: "Every engram is listed with its level and point cost; leveling up earns Engram Points you spend to unlock the recipes you choose."
+      }
+    ],
+    tags: {
+      genres: [
+        "simulation",
+        "survival"
+      ],
+      platforms: [
+        "pc",
+        "console",
+        "mobile"
+      ],
+      era: "2010s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://store.steampowered.com/app/1210320/",
+        note: "Potion Craft: Alchemist Simulator: Steam: invent new recipes and experiment; plan your route via the Alchemy Map to combine different effects"
+      },
+      {
+        url: "https://ark.wiki.gg/wiki/Engrams",
+        note: "ARK: Survival Evolved: Engram Points earned on level up are spent to unlock engrams; table lists each engram's level and EP cost; level 1 engrams already unlocked"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.craft.discovery.raft-oldschoolrunescape",
+    axis: "craft.discovery",
+    options: [
+      {
+        pole: "discovered",
+        game: "Raft",
+        year: 2018,
+        how: "New things to craft are learned at the research table, so salvaged materials must be researched before their blueprints open up."
+      },
+      {
+        pole: "known",
+        game: "Old School RuneScape",
+        year: 2013,
+        how: "Each production skill has a published level-up table: Smithing items, from bars to armor at the anvil, unlock at fixed levels known in advance."
+      }
+    ],
+    tags: {
+      genres: [
+        "survival",
+        "rpg"
+      ],
+      platforms: [
+        "pc",
+        "console",
+        "mobile"
+      ],
+      era: "2010s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://store.steampowered.com/app/648800/",
+        note: "Raft: Steam: Research! Learn new things to craft in the research table"
+      },
+      {
+        url: "https://oldschool.runescape.wiki/w/Smithing",
+        note: "Old School RuneScape: Smithing turns ore into bars at furnaces and items at anvils; all unlockables listed in the Smithing level up table"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.build.integrity.medievalengineers-dragonquestbuilders2",
+    axis: "build.integrity",
+    options: [
+      {
+        pole: "structural",
+        game: "Medieval Engineers",
+        year: 2015,
+        how: "Buildings follow structural integrity: make a castle wall or tower too tall or unsupported and it collapses."
+      },
+      {
+        pole: "none",
+        game: "Dragon Quest Builders 2",
+        year: 2018,
+        how: "Gravity does not affect builds: smash out a structure's foundations and the rest keeps hovering in the air."
+      }
+    ],
+    tags: {
+      genres: [
+        "simulation",
+        "sandbox",
+        "rpg"
+      ],
+      platforms: [
+        "pc",
+        "console",
+        "handheld"
+      ],
+      era: "2010s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://store.steampowered.com/app/333950/",
+        note: "Medieval Engineers: Steam: build with structural integrity; make buildings too tall and they will collapse"
+      },
+      {
+        url: "https://www.gamesradar.com/dragon-quest-builders-2-tips/",
+        note: "Dragon Quest Builders 2: GamesRadar: gravity doesn't affect builds; remove the foundations and the building keeps hovering"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.surv.needs.strandeddeep-guildwars2",
+    axis: "surv.needs",
+    options: [
+      {
+        pole: "strict",
+        game: "Stranded Deep",
+        year: 2015,
+        how: "Health, hunger, thirst and sunstroke are tracked, and hunger, thirst and exposure conspire against you until you hunt, fish and find water."
+      },
+      {
+        pole: "buff",
+        game: "Guild Wars 2",
+        year: 2012,
+        how: "Food grants one timed nourishment buff; when it ends, a Malnourished reminder appears that has no other effect on the character."
+      }
+    ],
+    tags: {
+      genres: [
+        "survival",
+        "rpg"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2010s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://store.steampowered.com/app/313120/",
+        note: "Stranded Deep: Steam: hunger, thirst and exposure conspire against you; health, hunger, thirst and sunstroke"
+      },
+      {
+        url: "https://wiki.guildwars2.com/wiki/Nourishment",
+        note: "Guild Wars 2: official wiki: food consumables grant a single nourishment effect; Malnourished applies for 5 minutes when it expires"
+      },
+      {
+        url: "https://wiki.guildwars2.com/wiki/Malnourished",
+        note: "Guild Wars 2: Malnourished only reminds you a nourishment ended and has no other effects on the character"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.surv.needs.theforest-seaofthieves",
+    axis: "surv.needs",
+    options: [
+      {
+        pole: "strict",
+        game: "The Forest",
+        year: 2014,
+        how: "You must scavenge and hunt food to keep yourself from starving while surviving on the island."
+      },
+      {
+        pole: "buff",
+        game: "Sea of Thieves",
+        year: 2018,
+        how: "Food is a healing resource: fruit restores health at once and cooked meat or fish adds regeneration; raw meat can make you sick."
+      }
+    ],
+    tags: {
+      genres: [
+        "survival",
+        "horror",
+        "action"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2010s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://store.steampowered.com/app/242760/",
+        note: "The Forest: Steam: scavenge food to keep yourself from starving"
+      },
+      {
+        url: "https://seaofthieves.wiki.gg/wiki/Food",
+        note: "Sea of Thieves: food restores and regenerates health; fruit gives an immediate boost, cooked meat adds regeneration; raw meat can make you sick"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.surv.pressure.starbound-dayz",
+    axis: "surv.pressure",
+    options: [
+      {
+        pole: "relaxed",
+        game: "Starbound",
+        year: 2016,
+        how: "Casual mode removes the need to eat entirely, so planets are for exploring, farming and building; only Survival mode asks you to eat."
+      },
+      {
+        pole: "lethal",
+        game: "DayZ",
+        year: 2018,
+        how: "The environment, the infected and other survivors all threaten you, while hunger, body temperature and diagnosable diseases need constant care."
+      }
+    ],
+    tags: {
+      genres: [
+        "survival",
+        "sandbox",
+        "shooter"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2010s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://store.steampowered.com/app/211820/",
+        note: "Starbound: Steam: three game modes, Casual (no need to eat), Survival (eat to survive, drop items on death) and Hardcore (permadeath)"
+      },
+      {
+        url: "https://store.steampowered.com/app/221100/",
+        note: "DayZ: Steam: unpredictable challenges from the environment, the infected and other survivors; diseases, hunger and body temperature; scarce loot"
       }
     ],
     verification: {
@@ -80634,47 +81149,48 @@ var presentation_default = [
     }
   },
   {
-    id: "cmp.art.style.silenthill2-okami",
+    id: "cmp.art.style.hellblade2-okami",
     axis: "art.style",
     options: [
       {
         pole: "realistic",
-        game: "Silent Hill 2",
-        year: 2001,
-        how: "Grounded small-town streets, realistic human faces and lighting, with fog and grain making the plausible feel wrong."
+        game: "Senua's Saga: Hellblade II",
+        year: 2024,
+        how: "Real Icelandic locations rebuilt from satellite data and photogrammetry, with animation that starts as performance-captured movement of real actors."
       },
       {
         pole: "stylized",
         game: "Okami",
         year: 2006,
-        how: "Sumi-e ink wash look with brush outlines and paper texture; the Celestial Brush lets players paint on the screen itself."
+        how: "A Sumi-e ink wash art style: the world is drawn like a Japanese brush painting instead of chasing realism."
       }
     ],
     tags: {
       genres: [
-        "horror",
-        "action"
+        "action",
+        "narrative"
       ],
       platforms: [
+        "pc",
         "console",
-        "pc"
+        "handheld"
       ],
       era: "2000s",
       indie: false
     },
     sources: [
       {
-        url: "https://www.konami.com/games/silenthill/",
-        note: "Silent Hill 2: official page"
+        url: "https://news.xbox.com/en-us/2024/05/21/hellblade-2-launch-blog/",
+        note: "Senua's Saga: Hellblade II: Xbox Wire: real locations in Iceland recreated through satellite data and photogrammetry; animations start as real movement on a performance capture stage"
       },
       {
-        url: "https://store.steampowered.com/app/587620/OKAMI_HD/",
-        note: "Okami: Steam: renowned Sumi-e ink art style; copyright 2006 for original. Celestial Brush not stated on this page"
+        url: "https://store.steampowered.com/app/587620/",
+        note: "Okami: Steam (Okami HD): renowned Sumi-e ink art style"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -81413,48 +81929,49 @@ var presentation_default = [
     }
   },
   {
-    id: "cmp.ui.diegesis.metro2033-borderlands",
+    id: "cmp.ui.diegesis.metro2033-masseffect3",
     axis: "ui.diegesis",
     options: [
       {
         pole: "diegetic",
         game: "Metro 2033",
         year: 2010,
-        how: "A wristwatch shows gas mask timer and a light that signals stealth; the mask visor cracks as it takes damage."
+        how: "Artyom's wristwatch shows how long the gas mask filter has left, so survival information is read off gear in the world instead of a HUD."
       },
       {
         pole: "hud",
-        game: "Borderlands",
-        year: 2009,
-        how: "Shield and health bars, XP bar and floating damage numbers overlaid on the screen."
+        game: "Mass Effect 3",
+        year: 2012,
+        how: "Non-diegetic overlays tell the player which weapon is selected and other combat status, drawn on the screen rather than on Shepard's gear."
       }
     ],
     tags: {
       genres: [
         "shooter",
-        "rpg",
-        "horror"
+        "action",
+        "horror",
+        "rpg"
       ],
       platforms: [
         "pc",
         "console"
       ],
-      era: "2000s",
+      era: "2010s",
       indie: false
     },
     sources: [
       {
-        url: "https://store.steampowered.com/app/43110/",
-        note: "Metro 2033: official page"
+        url: "https://www.gamedeveloper.com/design/user-interface-design-in-video-games",
+        note: "Metro 2033: uses a complete diegetic UI with no HUD elements; the watch shows the gas mask filter's remaining life"
       },
       {
-        url: "https://store.steampowered.com/app/8980/",
-        note: "Borderlands: official page"
+        url: "https://www.gamedeveloper.com/design/user-interface-design-in-video-games",
+        note: "Mass Effect 3: uses many non-diegetic UI elements to inform the player of the character's selected weapon"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -81508,65 +82025,70 @@ var presentation_default = [
     }
   },
   {
-    id: "cmp.ui.diegesis.alienisolation-left4dead",
+    id: "cmp.ui.diegesis.alienisolation-oldschoolrunescape",
     axis: "ui.diegesis",
     options: [
       {
         pole: "diegetic",
         game: "Alien: Isolation",
         year: 2014,
-        how: "The motion tracker is a handheld device the player raises; saving uses in-world emergency phones."
+        how: "The motion tracker is a chunky in-world device Ripley must hold up, so big she cannot ready a weapon with it out, and its loud ping is risky."
       },
       {
         pole: "hud",
-        game: "Left 4 Dead",
-        year: 2008,
-        how: "Team health bars on screen and colored outlines of teammates and items through walls."
+        game: "Old School RuneScape",
+        year: 2013,
+        how: "Data orbs beside the minimap show hitpoints, prayer, run energy and special attack, draining and changing color; an XP tracker can be added."
       }
     ],
     tags: {
       genres: [
         "horror",
-        "shooter"
+        "rpg"
       ],
       platforms: [
         "pc",
-        "console"
+        "console",
+        "mobile"
       ],
-      era: "2000s",
+      era: "2010s",
       indie: false
     },
     sources: [
       {
-        url: "https://store.steampowered.com/app/214490/",
-        note: "Alien: Isolation: official page"
+        url: "https://news.xbox.com/en-us/2014/09/24/games-8-awesome-retro-gadgets-in-alien-isolation/",
+        note: "Alien: Isolation: Xbox Wire: motion tracker reverse-engineered to be chunky, monochrome and so big Ripley can't ready a weapon while it's equipped"
       },
       {
-        url: "https://store.steampowered.com/app/500/",
-        note: "Left 4 Dead: official page"
+        url: "https://www.pcgamer.com/the-audio-of-alien-isolation/",
+        note: "Alien: Isolation: using the motion tracker is risky; everyone can hear that motion tracker"
+      },
+      {
+        url: "https://oldschool.runescape.wiki/w/Minimap",
+        note: "Old School RuneScape: minimap data orbs for Hitpoints, Prayer, Run energy and Special attack that drain and change colour; XP drops box"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
   {
-    id: "cmp.ui.diegesis.firewatch-witcher3",
+    id: "cmp.ui.diegesis.firewatch-guildwars2",
     axis: "ui.diegesis",
     options: [
       {
         pole: "diegetic",
         game: "Firewatch",
         year: 2016,
-        how: "No HUD: Henry raises a paper map and compass in his hands to navigate, and the game keeps running while he looks."
+        how: "Henry physically takes out a paper map and a compass to orient himself; paths and notes are marked on the map itself, not on a minimap."
       },
       {
         pole: "hud",
-        game: "The Witcher 3: Wild Hunt",
-        year: 2015,
-        how: "Minimap with quest markers, health and stamina bars, and buff icons overlay the view."
+        game: "Guild Wars 2",
+        year: 2012,
+        how: "A minimap compass, red health orb with the number in it, skill bar, endurance arc and party health panels sit on screen at all times."
       }
     ],
     tags: {
@@ -81583,17 +82105,21 @@ var presentation_default = [
     },
     sources: [
       {
-        url: "https://store.steampowered.com/app/383870/",
-        note: "Firewatch: official page"
+        url: "https://www.gamedeveloper.com/design/how-firewatch-s-ui-enhances-player-immersion",
+        note: "Firewatch: Henry takes out the map and a compass to orient himself; not a standard mini-map; map in the avatar's hand is diegetic UI"
       },
       {
-        url: "https://store.steampowered.com/app/292030/",
-        note: "The Witcher 3: Wild Hunt: official page"
+        url: "https://www.pcgamer.com/firewatch-review/",
+        note: "Firewatch: a map and compass let you do basic orienteering; your location marker on the map can be disabled"
+      },
+      {
+        url: "https://wiki.guildwars2.com/wiki/User_interface",
+        note: "Guild Wars 2: official wiki: HUD elements such as the skill bar, health orb with current value, endurance bar, compass (minimap) and party display"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -82009,48 +82535,55 @@ var presentation_default = [
     }
   },
   {
-    id: "cmp.audio.music.limbo-doom2016",
+    id: "cmp.audio.music.rezinfinite-limbo",
     axis: "audio.music",
     options: [
+      {
+        pole: "adaptive",
+        game: "Rez Infinite",
+        year: 2016,
+        how: "Shots are quantised to the level's beat, so locking on and firing adds rhythmic sounds to the track, and layers build as you progress."
+      },
       {
         pole: "ambient",
         game: "Limbo",
         year: 2010,
-        how: "Almost no music; ambient drones and sound effects carry the mood."
-      },
-      {
-        pole: "adaptive",
-        game: "Doom (2016)",
-        year: 2016,
-        how: "Mick Gordon metal score that ramps up when combat starts and calms when arenas are cleared."
+        how: "The audio director avoided music that tells players how to feel; distorted, low-identity sounds carry the atmosphere instead."
       }
     ],
     tags: {
       genres: [
+        "shooter",
+        "rhythm",
         "platformer",
-        "puzzle",
-        "shooter"
+        "puzzle"
       ],
       platforms: [
         "pc",
-        "console"
+        "console",
+        "vr",
+        "mobile"
       ],
       era: "2010s",
       indie: true
     },
     sources: [
       {
-        url: "https://store.steampowered.com/app/48000/",
-        note: "Limbo: official page"
+        url: "https://www.pcgamer.com/rez-infinite-review/",
+        note: "Rez Infinite: shots are quantised to the beat of that level's music; more percussion is added as you progress"
       },
       {
-        url: "https://store.steampowered.com/app/379720/",
-        note: "Doom (2016): official page"
+        url: "https://store.steampowered.com/app/636450/",
+        note: "Rez Infinite: colors and sounds sync and blend to the beat of the techno soundtrack; playable in VR"
+      },
+      {
+        url: "https://gamedeveloper.com/audio/-i-limbo-i-sound-design-ambiguity-is-the-key-to-atmosphere",
+        note: "Limbo: audio director avoids music that manipulates players; sounds with strong identity were distorted"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -82236,20 +82769,20 @@ var presentation_default = [
     }
   },
   {
-    id: "cmp.audio.music.alienisolation-darkwood",
+    id: "cmp.audio.music.alienisolation-thelongdark",
     axis: "audio.music",
     options: [
       {
         pole: "adaptive",
         game: "Alien: Isolation",
         year: 2014,
-        how: "Music reacts to the alien's proximity and the player's situation, swelling when threat nears."
+        how: "As the xenomorph approaches the music changes, adding quivering violin tremolos, while the ambient noises subside."
       },
       {
         pole: "ambient",
-        game: "Darkwood",
-        year: 2017,
-        how: "Ambient soundscape of creaks, wind and distant noises instead of a melodic score."
+        game: "The Long Dark",
+        year: 2014,
+        how: "Sparse use of music leaves the soundscape to snow underfoot, wind in the trees and incoming storms."
       }
     ],
     tags: {
@@ -82266,45 +82799,46 @@ var presentation_default = [
     },
     sources: [
       {
-        url: "https://store.steampowered.com/app/214490/",
-        note: "Alien: Isolation: official page"
+        url: "https://www.pcgamer.com/the-audio-of-alien-isolation/",
+        note: "Alien: Isolation: the xenomorph's approach changes the music (more quivering violin tremolos) and makes the ambient noises subside"
       },
       {
-        url: "https://store.steampowered.com/app/274520/",
-        note: "Darkwood: official page"
+        url: "https://www.pcgamer.com/why-i-love-the-beautiful-isolation-of-the-long-dark/",
+        note: "The Long Dark: rich, dynamic soundscape; sparse use of music brings the environmental audio to the fore"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
   {
-    id: "cmp.audio.music.journey-thewitness",
+    id: "cmp.audio.music.proteus-thewitness",
     axis: "audio.music",
     options: [
       {
         pole: "adaptive",
-        game: "Journey",
-        year: 2012,
-        how: "The score follows the player's movement and progress, swelling at key moments."
+        game: "Proteus",
+        year: 2013,
+        how: "The soundtrack is created by your surroundings: walking past creatures, trees and weather changes what plays, following the island's mood."
       },
       {
         pole: "ambient",
         game: "The Witness",
         year: 2016,
-        how: "No music at all; only environmental sounds accompany the puzzles."
+        how: "Almost no music, so it never distracts from the puzzles; most of what you hear is footsteps and layered, field-recorded ambiences."
       }
     ],
     tags: {
       genres: [
-        "narrative",
-        "puzzle"
+        "puzzle",
+        "sandbox"
       ],
       platforms: [
-        "console",
         "pc",
+        "console",
+        "handheld",
         "mobile"
       ],
       era: "2010s",
@@ -82312,17 +82846,17 @@ var presentation_default = [
     },
     sources: [
       {
-        url: "https://store.steampowered.com/app/638230/",
-        note: "Journey: official page"
+        url: "https://store.steampowered.com/app/219680/",
+        note: "Proteus: Steam: the soundtrack to your play is created by your surroundings; dynamic soundtrack follows the mood of the world"
       },
       {
-        url: "https://store.steampowered.com/app/210970/",
-        note: "The Witness: official page"
+        url: "https://gamedeveloper.com/audio/the-minimalist-sound-design-of-i-the-witness-i-",
+        note: "The Witness: Blow opted for almost no music to avoid distracting players; 95% of what you hear is footsteps and ambiences"
       }
     ],
     verification: {
-      status: "unverified",
-      checkedAt: "2026-11-23",
+      status: "verified",
+      checkedAt: "2026-12-13",
       by: "claude-code"
     }
   },
@@ -82798,6 +83332,53 @@ var presentation_default = [
       {
         url: "https://store.steampowered.com/app/617830/SUPERHOT_VR/",
         note: "SUPERHOT VR: time moves only when you move"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
+  },
+  {
+    id: "cmp.art.style.ethancarter-borderlands",
+    axis: "art.style",
+    options: [
+      {
+        pole: "realistic",
+        game: "The Vanishing of Ethan Carter",
+        year: 2014,
+        how: "Red Creek Valley is built with photogrammetry, scanning real places to reach nearly photorealistic environments."
+      },
+      {
+        pole: "stylized",
+        game: "Borderlands",
+        year: 2009,
+        how: "Traditional rendering combined with hand-drawn textures gives the first-person shooter a deliberately drawn, non-realistic look."
+      }
+    ],
+    tags: {
+      genres: [
+        "narrative",
+        "horror",
+        "shooter",
+        "rpg"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2000s",
+      indie: true
+    },
+    sources: [
+      {
+        url: "https://store.steampowered.com/app/258520/",
+        note: "The Vanishing of Ethan Carter: Steam: world created with photogrammetry technology for nearly photorealistic environments"
+      },
+      {
+        url: "https://store.steampowered.com/app/8980/",
+        note: "Borderlands: Steam: radical art style combining traditional rendering techniques with hand-drawn textures"
       }
     ],
     verification: {
@@ -84821,6 +85402,51 @@ var progression_default = [
       checkedAt: "2026-12-13",
       by: "claude-code"
     }
+  },
+  {
+    id: "cmp.prog.respec.diablo3-demonssouls",
+    axis: "prog.respec",
+    options: [
+      {
+        pole: "free",
+        game: "Diablo III",
+        year: 2012,
+        how: "No choice is permanent: between fights any unlocked skill can go into your six slots, so a build changes whenever you like."
+      },
+      {
+        pole: "permanent",
+        game: "Demon's Souls",
+        year: 2009,
+        how: "Stat points spent on level-ups are final with no respec, short of another player draining you with the Soulsucker spell."
+      }
+    ],
+    tags: {
+      genres: [
+        "action",
+        "rpg"
+      ],
+      platforms: [
+        "pc",
+        "console"
+      ],
+      era: "2000s",
+      indie: false
+    },
+    sources: [
+      {
+        url: "https://www.pcgamer.com/diablo-3-review/",
+        note: "Diablo III: you never make any permanent choices; between fights put any of 20-odd skills in six slots"
+      },
+      {
+        url: "https://demonssouls.wiki.fextralife.com/Stats",
+        note: "Demon's Souls: no way to re-spec, level-up decisions are final; Soulsucker from another player is the exception"
+      }
+    ],
+    verification: {
+      status: "verified",
+      checkedAt: "2026-12-13",
+      by: "claude-code"
+    }
   }
 ];
 
@@ -85976,54 +86602,76 @@ var relationships_default = [
     verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
   },
   {
-    id: "cmp.social.time.faefarm-persona4golden",
+    id: "cmp.social.time.faefarm-persona5royal",
     axis: "social.time",
     options: [
       {
         pole: "free",
         game: "Fae Farm",
         year: 2023,
-        how: "Residents of Azoria can be befriended and dated any day alongside farming; no calendar forces a choice of who to see."
+        how: "The story unfolds independently of the in-game calendar, so you befriend, date and marry islanders at your own pace."
       },
       {
         pole: "scarce",
-        game: "Persona 4 Golden",
-        year: 2012,
-        how: "After school and evening slots on a fixed calendar limit how many Social Links you can rank up before the year ends."
+        game: "Persona 5 Royal",
+        year: 2019,
+        how: "A school-year calendar steps through each day, and who is free to hang out shifts by weekday and weather across daytime and evening."
       }
     ],
     tags: { genres: ["simulation", "rpg"], platforms: ["pc", "console", "handheld"], era: "2010s", indie: false },
     sources: [
-      { url: "https://store.steampowered.com/app/2230110/", note: "Fae Farm: friendships, dates and marriage" },
-      { url: "https://store.steampowered.com/app/1113000/", note: "Persona 4 Golden: bonds with friends over the school year" }
+      { url: "https://store.steampowered.com/app/2230110/", note: "Fae Farm: story unfolds independently from the in-game calendar, play at your own pace; dates and marriage" },
+      { url: "https://www.pcgamer.com/persona-5-royal-review/", note: "Persona 5 Royal: a calendar system takes you through each day; who wants to hang out changes by day and weather across daytime and evening" }
     ],
-    verification: { status: "unverified", checkedAt: "2026-12-13", by: "claude-code" },
-    note: "Persona 4 Golden time slots were not confirmed by a reachable source this session."
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
   },
   {
-    id: "cmp.social.time.spirittea-danganronpa",
+    id: "cmp.social.time.spirittea-pentiment",
     axis: "social.time",
     options: [
       {
         pole: "free",
         game: "Spirittea",
         year: 2023,
-        how: "Townspeople keep their own schedules and hobbies, and you can befriend any of them on any day around bathhouse work."
+        how: "Townspeople keep their own schedules, likes and hobbies, and you make friends with them in between running the bathhouse."
       },
       {
         pole: "scarce",
-        game: "Danganronpa: Trigger Happy Havoc",
-        year: 2010,
-        how: "Free Time periods between cases allow only a few hangouts, so you choose which classmates to learn about before trials."
+        game: "Pentiment",
+        year: 2022,
+        how: "Each part of the day ends on a big choice, like dinner with one suspect, so every visit costs a lead you will never get back."
       }
     ],
-    tags: { genres: ["simulation", "narrative"], platforms: ["pc", "console", "handheld"], era: "2010s", indie: true },
+    tags: { genres: ["simulation", "narrative"], platforms: ["pc", "console", "handheld"], era: "2020s", indie: true },
     sources: [
-      { url: "https://store.steampowered.com/app/1931010/", note: "Spirittea: making friends with townspeople who keep their own schedules" },
-      { url: "https://store.steampowered.com/app/413410/", note: "Danganronpa: talk to classmates between cases" }
+      { url: "https://store.steampowered.com/app/1931010/", note: "Spirittea: making friends with the locals, who keep their own schedules, likes, dislikes and hobbies" },
+      { url: "https://www.pcgamer.com/pentiment-review/", note: "Pentiment: each part of the day ends on a significant decision such as dinner with a suspect, sacrificing other leads" }
     ],
-    verification: { status: "unverified", checkedAt: "2026-12-13", by: "claude-code" },
-    note: "Danganronpa Free Time limits were not confirmed by a reachable source this session."
+    verification: { status: "verified", checkedAt: "2026-12-13", by: "claude-code" }
+  },
+  {
+    id: "cmp.social.romance.minekosnightmarket-storyofseasonsfomt",
+    axis: "social.romance",
+    options: [
+      {
+        pole: "none",
+        game: "Mineko's Night Market",
+        year: 2023,
+        how: "Dozens of townsfolk are befriended and bartered with at the weekly market, in a story built around friendship and cats."
+      },
+      {
+        pole: "romance",
+        game: "Story of Seasons: Friends of Mineral Town",
+        year: 2019,
+        how: "Get to know an eligible bachelor or bachelorette with gifts and talk, and you can date them, marry and start a family."
+      }
+    ],
+    tags: { genres: ["simulation"], platforms: ["pc", "console", "handheld"], era: "2010s", indie: true },
+    sources: [
+      { url: "https://store.steampowered.com/app/762940/", note: "Mineko's Night Market: a story about friendship, tradition and cats; befriend and barter with dozens of townsfolk" },
+      { url: "https://store.steampowered.com/app/978780/", note: "Story of Seasons: Friends of Mineral Town: date, get married and start a family with eligible bachelors and bachelorettes" }
+    ],
+    verification: { status: "unverified", checkedAt: "2026-12-13", by: "claude-code" }
   }
 ];
 

@@ -5067,5 +5067,240 @@
       "checkedAt": "2026-12-13",
       "by": "claude-code"
     }
+  },
+  {
+    "id": "cmp.combat.commitment.liesofp-dragonballfighterz",
+    "axis": "combat.commitment",
+    "options": [
+      {
+        "pole": "committed",
+        "game": "Lies of P",
+        "year": 2023,
+        "how": "The weapon handle sets your attack animations, and a swing in its wind-up cannot be canceled into a dodge, so a mistimed attack eats the hit."
+      },
+      {
+        "pole": "cancel",
+        "game": "Dragon Ball FighterZ",
+        "year": 2018,
+        "how": "Z Combos let normal attacks cancel into other normals, and the last hit of a Dragon Rush cancels into Vanish, specials or supers."
+      }
+    ],
+    "tags": {
+      "genres": [
+        "action",
+        "rpg",
+        "fighting"
+      ],
+      "platforms": [
+        "pc",
+        "console",
+        "handheld"
+      ],
+      "era": "2010s",
+      "indie": false
+    },
+    "sources": [
+      {
+        "url": "https://www.pcgamer.com/lies-of-p-review/",
+        "note": "Lies of P: handles determine attack animations; taking a hit during an attack wind-up when you cannot cancel into a dodge"
+      },
+      {
+        "url": "https://www.dustloop.com/w/DBFZ/Mechanics",
+        "note": "Dragon Ball FighterZ: Z Combo normals cancel into other normals; Dragon Rush last hit cancels into Vanish, Specials and Supers"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-12-13",
+      "by": "claude-code"
+    }
+  },
+  {
+    "id": "cmp.combat.numbers.apeout-warframe",
+    "axis": "combat.numbers",
+    "options": [
+      {
+        "pole": "hidden",
+        "game": "Ape Out",
+        "year": 2019,
+        "how": "Guards are grabbed and thrown: slammed into a wall or a same-size enemy they splat, and the biggest enemies splat as hard as the smallest."
+      },
+      {
+        "pole": "visible",
+        "game": "Warframe",
+        "year": 2013,
+        "how": "Hits pop damage numbers on the HUD; crits turn them yellow, then orange and red as Critical Chance passes 100% and 200%."
+      }
+    ],
+    "tags": {
+      "genres": [
+        "action",
+        "shooter"
+      ],
+      "platforms": [
+        "pc",
+        "console",
+        "handheld",
+        "mobile"
+      ],
+      "era": "2010s",
+      "indie": true
+    },
+    "sources": [
+      {
+        "url": "https://www.pcgamer.com/ape-out-review/",
+        "note": "Ape Out: thrown enemies splat into walls or other enemies; the biggest splat as hard as the smallest"
+      },
+      {
+        "url": "https://store.steampowered.com/app/447150/",
+        "note": "Ape Out: store page (release and platform reference)"
+      },
+      {
+        "url": "https://wiki.warframe.com/w/Critical_Hit",
+        "note": "Warframe: critical damage displayed as a yellow, orange or red number on the HUD instead of white"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-12-13",
+      "by": "claude-code"
+    }
+  },
+  {
+    "id": "cmp.combat.numbers.exanima-guildwars",
+    "axis": "combat.numbers",
+    "options": [
+      {
+        "pole": "hidden",
+        "game": "Exanima",
+        "year": 2015,
+        "how": "Damage comes from real momentum, forces and collisions against locational armor, so a blow is judged by how the bodies react."
+      },
+      {
+        "pole": "visible",
+        "game": "Guild Wars",
+        "year": 2005,
+        "how": "Damage shows as numbers in the graphical display, and a critical hit pops larger numbers with a distinct hit sound."
+      }
+    ],
+    "tags": {
+      "genres": [
+        "action",
+        "rpg"
+      ],
+      "platforms": [
+        "pc"
+      ],
+      "era": "2000s",
+      "indie": true
+    },
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/362490/",
+        "note": "Exanima: truly physics based combat, real momentum, forces and collisions; damage model with locational protection"
+      },
+      {
+        "url": "https://wiki.guildwars.com/wiki/Critical_hit",
+        "note": "Guild Wars: a critical hit is indicated by a distinct hit sound and larger numbers in the graphical display"
+      }
+    ],
+    "verification": {
+      "status": "unverified",
+      "checkedAt": "2026-12-13",
+      "by": "claude-code"
+    }
+  },
+  {
+    "id": "cmp.combat.info.shogunshowdown-fireemblemblazingblade",
+    "axis": "combat.info",
+    "options": [
+      {
+        "pole": "perfect",
+        "game": "Shogun Showdown",
+        "year": 2024,
+        "how": "You always know what each enemy will do next, and their set patterns let you read steps beyond that once learned."
+      },
+      {
+        "pole": "hidden",
+        "game": "Fire Emblem: The Blazing Blade",
+        "year": 2003,
+        "how": "Attacks roll against hit rate, but true hit averages two random numbers, so the displayed odds are not the real chance."
+      }
+    ],
+    "tags": {
+      "genres": [
+        "strategy",
+        "rpg"
+      ],
+      "platforms": [
+        "pc",
+        "console",
+        "handheld"
+      ],
+      "era": "2000s",
+      "indie": true
+    },
+    "sources": [
+      {
+        "url": "https://www.pcgamer.com/games/roguelike/shogun-showdown-review/",
+        "note": "Shogun Showdown: you always know what enemies will do for their next action; predictable patterns"
+      },
+      {
+        "url": "https://fireemblemwiki.org/wiki/True_hit",
+        "note": "Fire Emblem: The Blazing Blade: true hit (2RN) differs from the displayed hit rate, from The Binding Blade onward"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-12-13",
+      "by": "claude-code"
+    }
+  },
+  {
+    "id": "cmp.stealth.failure.inside-invisibleinc",
+    "axis": "stealth.failure",
+    "options": [
+      {
+        "pole": "restart",
+        "game": "Inside",
+        "year": 2016,
+        "how": "Masked figures who catch the boy pin him down and kill him, sending you back to a nearby checkpoint to retry the section."
+      },
+      {
+        "pole": "escalate",
+        "game": "Invisible, Inc.",
+        "year": 2015,
+        "how": "A slip raises the alarm level, which switches on cameras and calls heavier armored guards toward your agents."
+      }
+    ],
+    "tags": {
+      "genres": [
+        "platformer",
+        "puzzle",
+        "strategy"
+      ],
+      "platforms": [
+        "pc",
+        "console",
+        "mobile"
+      ],
+      "era": "2010s",
+      "indie": true
+    },
+    "sources": [
+      {
+        "url": "https://www.pcgamer.com/inside-review/",
+        "note": "Inside: a figure pins the boy and chokes him to death; dying sends you back to a generously placed checkpoint"
+      },
+      {
+        "url": "https://www.pcgamer.com/invisible-inc-review/",
+        "note": "Invisible, Inc.: killing a guard raises the alarm level, activating cameras and calling heavier armored guards"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-12-13",
+      "by": "claude-code"
+    }
   }
 ]

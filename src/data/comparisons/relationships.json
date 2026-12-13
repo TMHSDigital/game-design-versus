@@ -537,53 +537,75 @@
     "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
   },
   {
-    "id": "cmp.social.time.faefarm-persona4golden",
+    "id": "cmp.social.time.faefarm-persona5royal",
     "axis": "social.time",
     "options": [
       {
         "pole": "free",
         "game": "Fae Farm",
         "year": 2023,
-        "how": "Residents of Azoria can be befriended and dated any day alongside farming; no calendar forces a choice of who to see."
+        "how": "The story unfolds independently of the in-game calendar, so you befriend, date and marry islanders at your own pace."
       },
       {
         "pole": "scarce",
-        "game": "Persona 4 Golden",
-        "year": 2012,
-        "how": "After school and evening slots on a fixed calendar limit how many Social Links you can rank up before the year ends."
+        "game": "Persona 5 Royal",
+        "year": 2019,
+        "how": "A school-year calendar steps through each day, and who is free to hang out shifts by weekday and weather across daytime and evening."
       }
     ],
     "tags": { "genres": ["simulation", "rpg"], "platforms": ["pc", "console", "handheld"], "era": "2010s", "indie": false },
     "sources": [
-      { "url": "https://store.steampowered.com/app/2230110/", "note": "Fae Farm: friendships, dates and marriage" },
-      { "url": "https://store.steampowered.com/app/1113000/", "note": "Persona 4 Golden: bonds with friends over the school year" }
+      { "url": "https://store.steampowered.com/app/2230110/", "note": "Fae Farm: story unfolds independently from the in-game calendar, play at your own pace; dates and marriage" },
+      { "url": "https://www.pcgamer.com/persona-5-royal-review/", "note": "Persona 5 Royal: a calendar system takes you through each day; who wants to hang out changes by day and weather across daytime and evening" }
     ],
-    "verification": { "status": "unverified", "checkedAt": "2026-12-13", "by": "claude-code" },
-    "note": "Persona 4 Golden time slots were not confirmed by a reachable source this session."
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
   },
   {
-    "id": "cmp.social.time.spirittea-danganronpa",
+    "id": "cmp.social.time.spirittea-pentiment",
     "axis": "social.time",
     "options": [
       {
         "pole": "free",
         "game": "Spirittea",
         "year": 2023,
-        "how": "Townspeople keep their own schedules and hobbies, and you can befriend any of them on any day around bathhouse work."
+        "how": "Townspeople keep their own schedules, likes and hobbies, and you make friends with them in between running the bathhouse."
       },
       {
         "pole": "scarce",
-        "game": "Danganronpa: Trigger Happy Havoc",
-        "year": 2010,
-        "how": "Free Time periods between cases allow only a few hangouts, so you choose which classmates to learn about before trials."
+        "game": "Pentiment",
+        "year": 2022,
+        "how": "Each part of the day ends on a big choice, like dinner with one suspect, so every visit costs a lead you will never get back."
       }
     ],
-    "tags": { "genres": ["simulation", "narrative"], "platforms": ["pc", "console", "handheld"], "era": "2010s", "indie": true },
+    "tags": { "genres": ["simulation", "narrative"], "platforms": ["pc", "console", "handheld"], "era": "2020s", "indie": true },
     "sources": [
-      { "url": "https://store.steampowered.com/app/1931010/", "note": "Spirittea: making friends with townspeople who keep their own schedules" },
-      { "url": "https://store.steampowered.com/app/413410/", "note": "Danganronpa: talk to classmates between cases" }
+      { "url": "https://store.steampowered.com/app/1931010/", "note": "Spirittea: making friends with the locals, who keep their own schedules, likes, dislikes and hobbies" },
+      { "url": "https://www.pcgamer.com/pentiment-review/", "note": "Pentiment: each part of the day ends on a significant decision such as dinner with a suspect, sacrificing other leads" }
     ],
-    "verification": { "status": "unverified", "checkedAt": "2026-12-13", "by": "claude-code" },
-    "note": "Danganronpa Free Time limits were not confirmed by a reachable source this session."
+    "verification": { "status": "verified", "checkedAt": "2026-12-13", "by": "claude-code" }
+  },
+  {
+    "id": "cmp.social.romance.minekosnightmarket-storyofseasonsfomt",
+    "axis": "social.romance",
+    "options": [
+      {
+        "pole": "none",
+        "game": "Mineko's Night Market",
+        "year": 2023,
+        "how": "Dozens of townsfolk are befriended and bartered with at the weekly market, in a story built around friendship and cats."
+      },
+      {
+        "pole": "romance",
+        "game": "Story of Seasons: Friends of Mineral Town",
+        "year": 2019,
+        "how": "Get to know an eligible bachelor or bachelorette with gifts and talk, and you can date them, marry and start a family."
+      }
+    ],
+    "tags": { "genres": ["simulation"], "platforms": ["pc", "console", "handheld"], "era": "2010s", "indie": true },
+    "sources": [
+      { "url": "https://store.steampowered.com/app/762940/", "note": "Mineko's Night Market: a story about friendship, tradition and cats; befriend and barter with dozens of townsfolk" },
+      { "url": "https://store.steampowered.com/app/978780/", "note": "Story of Seasons: Friends of Mineral Town: date, get married and start a family with eligible bachelors and bachelorettes" }
+    ],
+    "verification": { "status": "unverified", "checkedAt": "2026-12-13", "by": "claude-code" }
   }
 ]

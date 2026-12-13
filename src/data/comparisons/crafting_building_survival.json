@@ -2050,5 +2050,285 @@
       "checkedAt": "2026-12-13",
       "by": "claude-code"
     }
+  },
+  {
+    "id": "cmp.craft.discovery.potioncraft-ark",
+    "axis": "craft.discovery",
+    "options": [
+      {
+        "pole": "discovered",
+        "game": "Potion Craft: Alchemist Simulator",
+        "year": 2021,
+        "how": "You invent recipes yourself by experimenting, plotting a route across the Alchemy Map with ingredients to combine effects, then save what works."
+      },
+      {
+        "pole": "known",
+        "game": "ARK: Survival Evolved",
+        "year": 2015,
+        "how": "Every engram is listed with its level and point cost; leveling up earns Engram Points you spend to unlock the recipes you choose."
+      }
+    ],
+    "tags": {
+      "genres": [
+        "simulation",
+        "survival"
+      ],
+      "platforms": [
+        "pc",
+        "console",
+        "mobile"
+      ],
+      "era": "2010s",
+      "indie": true
+    },
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/1210320/",
+        "note": "Potion Craft: Alchemist Simulator: Steam: invent new recipes and experiment; plan your route via the Alchemy Map to combine different effects"
+      },
+      {
+        "url": "https://ark.wiki.gg/wiki/Engrams",
+        "note": "ARK: Survival Evolved: Engram Points earned on level up are spent to unlock engrams; table lists each engram's level and EP cost; level 1 engrams already unlocked"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-12-13",
+      "by": "claude-code"
+    }
+  },
+  {
+    "id": "cmp.craft.discovery.raft-oldschoolrunescape",
+    "axis": "craft.discovery",
+    "options": [
+      {
+        "pole": "discovered",
+        "game": "Raft",
+        "year": 2018,
+        "how": "New things to craft are learned at the research table, so salvaged materials must be researched before their blueprints open up."
+      },
+      {
+        "pole": "known",
+        "game": "Old School RuneScape",
+        "year": 2013,
+        "how": "Each production skill has a published level-up table: Smithing items, from bars to armor at the anvil, unlock at fixed levels known in advance."
+      }
+    ],
+    "tags": {
+      "genres": [
+        "survival",
+        "rpg"
+      ],
+      "platforms": [
+        "pc",
+        "console",
+        "mobile"
+      ],
+      "era": "2010s",
+      "indie": true
+    },
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/648800/",
+        "note": "Raft: Steam: Research! Learn new things to craft in the research table"
+      },
+      {
+        "url": "https://oldschool.runescape.wiki/w/Smithing",
+        "note": "Old School RuneScape: Smithing turns ore into bars at furnaces and items at anvils; all unlockables listed in the Smithing level up table"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-12-13",
+      "by": "claude-code"
+    }
+  },
+  {
+    "id": "cmp.build.integrity.medievalengineers-dragonquestbuilders2",
+    "axis": "build.integrity",
+    "options": [
+      {
+        "pole": "structural",
+        "game": "Medieval Engineers",
+        "year": 2015,
+        "how": "Buildings follow structural integrity: make a castle wall or tower too tall or unsupported and it collapses."
+      },
+      {
+        "pole": "none",
+        "game": "Dragon Quest Builders 2",
+        "year": 2018,
+        "how": "Gravity does not affect builds: smash out a structure's foundations and the rest keeps hovering in the air."
+      }
+    ],
+    "tags": {
+      "genres": [
+        "simulation",
+        "sandbox",
+        "rpg"
+      ],
+      "platforms": [
+        "pc",
+        "console",
+        "handheld"
+      ],
+      "era": "2010s",
+      "indie": true
+    },
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/333950/",
+        "note": "Medieval Engineers: Steam: build with structural integrity; make buildings too tall and they will collapse"
+      },
+      {
+        "url": "https://www.gamesradar.com/dragon-quest-builders-2-tips/",
+        "note": "Dragon Quest Builders 2: GamesRadar: gravity doesn't affect builds; remove the foundations and the building keeps hovering"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-12-13",
+      "by": "claude-code"
+    }
+  },
+  {
+    "id": "cmp.surv.needs.strandeddeep-guildwars2",
+    "axis": "surv.needs",
+    "options": [
+      {
+        "pole": "strict",
+        "game": "Stranded Deep",
+        "year": 2015,
+        "how": "Health, hunger, thirst and sunstroke are tracked, and hunger, thirst and exposure conspire against you until you hunt, fish and find water."
+      },
+      {
+        "pole": "buff",
+        "game": "Guild Wars 2",
+        "year": 2012,
+        "how": "Food grants one timed nourishment buff; when it ends, a Malnourished reminder appears that has no other effect on the character."
+      }
+    ],
+    "tags": {
+      "genres": [
+        "survival",
+        "rpg"
+      ],
+      "platforms": [
+        "pc",
+        "console"
+      ],
+      "era": "2010s",
+      "indie": true
+    },
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/313120/",
+        "note": "Stranded Deep: Steam: hunger, thirst and exposure conspire against you; health, hunger, thirst and sunstroke"
+      },
+      {
+        "url": "https://wiki.guildwars2.com/wiki/Nourishment",
+        "note": "Guild Wars 2: official wiki: food consumables grant a single nourishment effect; Malnourished applies for 5 minutes when it expires"
+      },
+      {
+        "url": "https://wiki.guildwars2.com/wiki/Malnourished",
+        "note": "Guild Wars 2: Malnourished only reminds you a nourishment ended and has no other effects on the character"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-12-13",
+      "by": "claude-code"
+    }
+  },
+  {
+    "id": "cmp.surv.needs.theforest-seaofthieves",
+    "axis": "surv.needs",
+    "options": [
+      {
+        "pole": "strict",
+        "game": "The Forest",
+        "year": 2014,
+        "how": "You must scavenge and hunt food to keep yourself from starving while surviving on the island."
+      },
+      {
+        "pole": "buff",
+        "game": "Sea of Thieves",
+        "year": 2018,
+        "how": "Food is a healing resource: fruit restores health at once and cooked meat or fish adds regeneration; raw meat can make you sick."
+      }
+    ],
+    "tags": {
+      "genres": [
+        "survival",
+        "horror",
+        "action"
+      ],
+      "platforms": [
+        "pc",
+        "console"
+      ],
+      "era": "2010s",
+      "indie": true
+    },
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/242760/",
+        "note": "The Forest: Steam: scavenge food to keep yourself from starving"
+      },
+      {
+        "url": "https://seaofthieves.wiki.gg/wiki/Food",
+        "note": "Sea of Thieves: food restores and regenerates health; fruit gives an immediate boost, cooked meat adds regeneration; raw meat can make you sick"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-12-13",
+      "by": "claude-code"
+    }
+  },
+  {
+    "id": "cmp.surv.pressure.starbound-dayz",
+    "axis": "surv.pressure",
+    "options": [
+      {
+        "pole": "relaxed",
+        "game": "Starbound",
+        "year": 2016,
+        "how": "Casual mode removes the need to eat entirely, so planets are for exploring, farming and building; only Survival mode asks you to eat."
+      },
+      {
+        "pole": "lethal",
+        "game": "DayZ",
+        "year": 2018,
+        "how": "The environment, the infected and other survivors all threaten you, while hunger, body temperature and diagnosable diseases need constant care."
+      }
+    ],
+    "tags": {
+      "genres": [
+        "survival",
+        "sandbox",
+        "shooter"
+      ],
+      "platforms": [
+        "pc",
+        "console"
+      ],
+      "era": "2010s",
+      "indie": true
+    },
+    "sources": [
+      {
+        "url": "https://store.steampowered.com/app/211820/",
+        "note": "Starbound: Steam: three game modes, Casual (no need to eat), Survival (eat to survive, drop items on death) and Hardcore (permadeath)"
+      },
+      {
+        "url": "https://store.steampowered.com/app/221100/",
+        "note": "DayZ: Steam: unpredictable challenges from the environment, the infected and other survivors; diseases, hunger and body temperature; scarce loot"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-12-13",
+      "by": "claude-code"
+    }
   }
 ]

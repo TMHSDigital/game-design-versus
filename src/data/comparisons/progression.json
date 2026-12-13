@@ -2010,5 +2010,50 @@
       "checkedAt": "2026-12-13",
       "by": "claude-code"
     }
+  },
+  {
+    "id": "cmp.prog.respec.diablo3-demonssouls",
+    "axis": "prog.respec",
+    "options": [
+      {
+        "pole": "free",
+        "game": "Diablo III",
+        "year": 2012,
+        "how": "No choice is permanent: between fights any unlocked skill can go into your six slots, so a build changes whenever you like."
+      },
+      {
+        "pole": "permanent",
+        "game": "Demon's Souls",
+        "year": 2009,
+        "how": "Stat points spent on level-ups are final with no respec, short of another player draining you with the Soulsucker spell."
+      }
+    ],
+    "tags": {
+      "genres": [
+        "action",
+        "rpg"
+      ],
+      "platforms": [
+        "pc",
+        "console"
+      ],
+      "era": "2000s",
+      "indie": false
+    },
+    "sources": [
+      {
+        "url": "https://www.pcgamer.com/diablo-3-review/",
+        "note": "Diablo III: you never make any permanent choices; between fights put any of 20-odd skills in six slots"
+      },
+      {
+        "url": "https://demonssouls.wiki.fextralife.com/Stats",
+        "note": "Demon's Souls: no way to re-spec, level-up decisions are final; Soulsucker from another player is the exception"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-12-13",
+      "by": "claude-code"
+    }
   }
 ]

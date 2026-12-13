@@ -185,18 +185,18 @@ handles that axis and nothing else. Every option cites a source.
 Coverage for v0.1.0 (`npm run coverage`):
 
 ```
-Comparisons served: 962 (verified 962, unverified 47); targets >= 600, stretch 1000
-Distinct games: 979; top: Animal Crossing: New Horizons 12, Hearthstone 11, Darkest Dungeon 11, Balatro 10
-Indie share: 65.8% (target >= 30%)
-Eras: pre2000 16.5%, 2000s 21.5%, 2010s 48.5%, 2020s 13.4% (each >= 10%)
+Comparisons served: 983 (verified 983, unverified 40); targets >= 600, stretch 1000
+Distinct games: 996; top: Animal Crossing: New Horizons 12, Hearthstone 11
+Indie share: 65.9% (target >= 30%)
+Eras: pre2000 16.2%, 2000s 21.5%, 2010s 49.1%, 2020s 13.2% (each >= 10%)
 Per genre: every family >= 36 (target 25)
-Thin bipolar axes (< 4): ui.diegesis=3, audio.music=3
+Thin bipolar axes (< 4): none
 Uncovered categorical poles: none
 Overused games (> 12): none
 ```
 
 Only verified comparisons are served; set `GDV_ALLOW_UNVERIFIED=1` to include the rest. Every bipolar axis aims for 6
-verified comparisons; 163 of 183 axes are there or need none, and the 20 still below 6 are the most useful place to
+verified comparisons; 172 of 183 axes are there or need none, and the 11 still at 5 are the most useful place to
 help (`npm run coverage` lists unverified candidates under each thin axis). An axis without a comparison falls back
 to a plain question about its two poles.
 

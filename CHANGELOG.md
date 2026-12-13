@@ -99,5 +99,8 @@
   other, each with the games that prove it, in the tension rule format. They count positions the user decided and
   ones the evidence makes confident (0.7 clarity), and the brief lists them under the pillars as "What reinforces
   what". In simulation 71 of 85 archetypes get at least one.
+- Library (#34): 983 verified comparisons. Every bipolar axis has at least 4 verified (ui.diegesis and audio.music were
+  at 3); 11 axes are at 5, one short of the aim of 6. Unverifiable candidates were swapped for games a fetched
+  source confirms, and two items whose sources only implied an absence went back to unverified.
 - The brief collapses whitespace and line breaks in the title and pitch, so a blank or multi-line title no longer breaks
   the Markdown heading; a blank pitch leaves out the "Original pitch" sentence.
