@@ -78,7 +78,7 @@
         ],
         "phase": 0,
         "prompt": "Which of these are part of your game, even in a small way? Pick all that apply.",
-        "score": 8.604010634488363,
+        "score": 8.86595069542425,
         "moreOptions": [
           {
             "label": "None of these",
@@ -146,20 +146,20 @@
           },
           {
             "key": "c",
-            "pole": "roguelite",
-            "label": "Roguelite",
-            "how": "Runs with persistent unlocks"
+            "pole": "cozy",
+            "label": "Cozy or life sim",
+            "how": "Low-stress daily life loops"
           },
           {
             "key": "d",
-            "pole": "survivors_like",
-            "label": "Survivors-like",
-            "how": "Auto-attacks against hordes"
+            "pole": "visual_novel",
+            "label": "Visual novel",
+            "how": "Text and art driven story"
           }
         ],
         "phase": 0,
         "prompt": "Which established forms is it closest to? Pick all that apply. (page 1 of 2)",
-        "score": 2.6861132528217855,
+        "score": 2.985842720903505,
         "moreOptions": [
           {
             "label": "None of these",
@@ -169,8 +169,8 @@
         "answerMap": {
           "Immersive sim": "a",
           "Walking sim": "b",
-          "Roguelite": "c",
-          "Survivors-like": "d",
+          "Cozy or life sim": "c",
+          "Visual novel": "d",
           "None of these": "neither",
           "Other": "neither"
         },
@@ -188,12 +188,12 @@
               "description": "Exploration-led narrative with little failure"
             },
             {
-              "label": "Roguelite",
-              "description": "Runs with persistent unlocks"
+              "label": "Cozy or life sim",
+              "description": "Low-stress daily life loops"
             },
             {
-              "label": "Survivors-like",
-              "description": "Auto-attacks against hordes"
+              "label": "Visual novel",
+              "description": "Text and art driven story"
             }
           ]
         }
@@ -365,62 +365,68 @@
       "at": "2026-11-23T00:00:00.000Z",
       "question": {
         "questionId": "sim-physics_brawler:q5",
-        "axis": "cam.view",
+        "axis": "ctl.embodiment",
         "module": "camera_controls",
-        "format": "poles",
+        "format": "comparison",
+        "comparisonId": "cmp.ctl.embodiment.animalcrossing-thesims",
         "multi": false,
-        "page": 1,
-        "pages": 3,
         "options": [
           {
             "key": "a",
-            "pole": "third_shoulder",
-            "label": "Over-shoulder third person",
-            "how": "Camera behind and beside the character"
+            "pole": "avatar",
+            "label": "Animal Crossing",
+            "game": "Animal Crossing",
+            "year": 2001,
+            "how": "The player walks one villager around town to talk to neighbors and fish."
           },
           {
             "key": "b",
-            "pole": "side",
-            "label": "Side view",
-            "how": "A 2D side-on plane"
-          },
-          {
-            "key": "c",
-            "pole": "first_person",
-            "label": "First-person",
-            "how": "Seen through the character's eyes"
+            "pole": "command",
+            "label": "The Sims",
+            "game": "The Sims",
+            "year": 2000,
+            "how": "The player queues actions for a household of Sims, who also act on their own needs."
           }
         ],
         "phase": 0,
-        "prompt": "Camera view: which fits your game? (page 1 of 3)",
-        "score": 1.796372712266281,
+        "prompt": "Embodiment: Animal Crossing or The Sims?",
+        "score": 1.8275035392718992,
+        "moreOptions": [
+          {
+            "label": "Blend of both",
+            "description": "Somewhere in between, or a mix of both approaches"
+          }
+        ],
         "answerMap": {
-          "Over-shoulder third person": "a",
-          "Side view": "b",
-          "First-person": "c",
-          "None of these": "neither",
+          "Animal Crossing": "a",
+          "The Sims": "b",
+          "Not sure / don't know these games": "unsure",
+          "Not in my game": "na",
+          "Blend of both": "blend",
           "Other": "neither"
         },
         "askUserQuestion": {
-          "question": "Camera view: which fits your game? (page 1 of 3)",
-          "header": "Camera",
+          "question": "Embodiment: Animal Crossing or The Sims?",
+          "header": "Embodiment",
           "multiSelect": false,
           "options": [
             {
-              "label": "Over-shoulder third person",
-              "description": "Camera behind and beside the character"
+              "label": "Animal Crossing",
+              "description": "The player walks one villager around town to talk to neighbors and fish.",
+              "preview": "**Animal Crossing** (2001)\n\nEmbodiment: Direct avatar\n\nThe player walks one villager around town to talk to neighbors and fish."
             },
             {
-              "label": "Side view",
-              "description": "A 2D side-on plane"
+              "label": "The Sims",
+              "description": "The player queues actions for a household of Sims, who also act on their own needs.",
+              "preview": "**The Sims** (2000)\n\nEmbodiment: Indirect command\n\nThe player queues actions for a household of Sims, who also act on their own needs."
             },
             {
-              "label": "First-person",
-              "description": "Seen through the character's eyes"
+              "label": "Not sure / don't know these games",
+              "description": "Skip these games for now; the topic comes back later in plain words"
             },
             {
-              "label": "None of these",
-              "description": "None of these fit; show other options"
+              "label": "Not in my game",
+              "description": "This axis does not apply to my game"
             }
           ]
         }
@@ -465,7 +471,7 @@
         ],
         "phase": 0,
         "prompt": "Dimensionality: which game handles this most like yours?",
-        "score": 1.9386270454332342,
+        "score": 2.2555126644679953,
         "moreOptions": [
           {
             "label": "None of these",
@@ -521,32 +527,32 @@
         "options": [
           {
             "key": "a",
+            "pole": "ugc.presence",
+            "label": "Creation",
+            "how": "Players build levels, modes or items others can play. Leave it unchecked if: players play what you made."
+          },
+          {
+            "key": "b",
             "pole": "mgmt.presence",
             "label": "Management",
             "how": "You run people, facilities or a settlement. Leave it unchecked if: no people or facilities to run."
           },
           {
-            "key": "b",
-            "pole": "craft.presence",
-            "label": "Crafting",
-            "how": "Players make their own items. Leave it unchecked if: items come from loot or shops."
-          },
-          {
             "key": "c",
-            "pole": "stealth.presence",
-            "label": "Stealth",
-            "how": "Avoiding detection is a main way to play. Leave it unchecked if: being seen has no special meaning."
+            "pole": "social.presence",
+            "label": "Relations",
+            "how": "Friendship, romance or rivalry with characters is a system. Leave it unchecked if: characters do not track how they feel about you."
           },
           {
             "key": "d",
-            "pole": "surv.presence",
-            "label": "Survival",
-            "how": "Staying fed, warm and healthy is play. Leave it unchecked if: no hunger, thirst or exposure."
+            "pole": "collect.presence",
+            "label": "Collecting",
+            "how": "You catch, tame or recruit creatures or characters. Leave it unchecked if: nothing to catch, tame or recruit."
           }
         ],
         "phase": 0,
         "prompt": "Which of these are part of your game, even in a small way? Pick all that apply.",
-        "score": 2.6407037192591414,
+        "score": 4.0111931347699255,
         "moreOptions": [
           {
             "label": "None of these",
@@ -554,10 +560,10 @@
           }
         ],
         "answerMap": {
-          "Management": "a",
-          "Crafting": "b",
-          "Stealth": "c",
-          "Survival": "d",
+          "Creation": "a",
+          "Management": "b",
+          "Relations": "c",
+          "Collecting": "d",
           "None of these": "neither",
           "Other": "neither"
         },
@@ -567,20 +573,20 @@
           "multiSelect": true,
           "options": [
             {
+              "label": "Creation",
+              "description": "Players build levels, modes or items others can play. Leave it unchecked if: players play what you made."
+            },
+            {
               "label": "Management",
               "description": "You run people, facilities or a settlement. Leave it unchecked if: no people or facilities to run."
             },
             {
-              "label": "Crafting",
-              "description": "Players make their own items. Leave it unchecked if: items come from loot or shops."
+              "label": "Relations",
+              "description": "Friendship, romance or rivalry with characters is a system. Leave it unchecked if: characters do not track how they feel about you."
             },
             {
-              "label": "Stealth",
-              "description": "Avoiding detection is a main way to play. Leave it unchecked if: being seen has no special meaning."
-            },
-            {
-              "label": "Survival",
-              "description": "Staying fed, warm and healthy is play. Leave it unchecked if: no hunger, thirst or exposure."
+              "label": "Collecting",
+              "description": "You catch, tame or recruit creatures or characters. Leave it unchecked if: nothing to catch, tame or recruit."
             }
           ]
         }
@@ -593,6 +599,233 @@
       "at": "2026-11-23T00:00:00.000Z",
       "question": {
         "questionId": "sim-physics_brawler:q8",
+        "axis": "systems.checklist",
+        "module": "frame",
+        "format": "poles",
+        "multi": true,
+        "options": [
+          {
+            "key": "a",
+            "pole": "stealth.presence",
+            "label": "Stealth",
+            "how": "Avoiding detection is a main way to play. Leave it unchecked if: being seen has no special meaning."
+          },
+          {
+            "key": "b",
+            "pole": "craft.presence",
+            "label": "Crafting",
+            "how": "Players make their own items. Leave it unchecked if: items come from loot or shops."
+          },
+          {
+            "key": "c",
+            "pole": "combat.presence",
+            "label": "Combat",
+            "how": "Fighting is a central activity. Leave it unchecked if: conflict is resolved without fighting."
+          },
+          {
+            "key": "d",
+            "pole": "surv.presence",
+            "label": "Survival",
+            "how": "Staying fed, warm and healthy is play. Leave it unchecked if: no hunger, thirst or exposure."
+          }
+        ],
+        "phase": 0,
+        "prompt": "Which of these are part of your game, even in a small way? Pick all that apply.",
+        "score": 3.203512036914532,
+        "moreOptions": [
+          {
+            "label": "None of these",
+            "description": "None of these apply (send choice neither with no selected keys)"
+          }
+        ],
+        "answerMap": {
+          "Stealth": "a",
+          "Crafting": "b",
+          "Combat": "c",
+          "Survival": "d",
+          "None of these": "neither",
+          "Other": "neither"
+        },
+        "askUserQuestion": {
+          "question": "Which of these are part of your game, even in a small way? Pick all that apply.",
+          "header": "Systems",
+          "multiSelect": true,
+          "options": [
+            {
+              "label": "Stealth",
+              "description": "Avoiding detection is a main way to play. Leave it unchecked if: being seen has no special meaning."
+            },
+            {
+              "label": "Crafting",
+              "description": "Players make their own items. Leave it unchecked if: items come from loot or shops."
+            },
+            {
+              "label": "Combat",
+              "description": "Fighting is a central activity. Leave it unchecked if: conflict is resolved without fighting."
+            },
+            {
+              "label": "Survival",
+              "description": "Staying fed, warm and healthy is play. Leave it unchecked if: no hunger, thirst or exposure."
+            }
+          ]
+        }
+      },
+      "choice": "neither",
+      "selected": [
+        "c"
+      ]
+    },
+    {
+      "type": "answer",
+      "at": "2026-11-23T00:00:00.000Z",
+      "question": {
+        "questionId": "sim-physics_brawler:q9",
+        "axis": "combat.range",
+        "module": "combat",
+        "format": "comparison",
+        "comparisonId": "cmp.combat.range.bayonetta-vanquish",
+        "multi": false,
+        "options": [
+          {
+            "key": "a",
+            "pole": "melee",
+            "label": "Bayonetta",
+            "game": "Bayonetta",
+            "year": 2009,
+            "how": "Close-range punch and kick combos ending in special attacks carry the damage; the fluid combo system, not gunplay, is the core"
+          },
+          {
+            "key": "b",
+            "pole": "ranged",
+            "label": "Vanquish",
+            "game": "Vanquish",
+            "year": 2010,
+            "how": "Cover shooter where boosting and slow-motion AR mode serve gunplay; a landed melee hit drains the whole suit gauge"
+          }
+        ],
+        "phase": 0,
+        "prompt": "Combat range: Bayonetta or Vanquish?",
+        "score": 1.063343753581193,
+        "moreOptions": [
+          {
+            "label": "Blend of both",
+            "description": "Somewhere in between, or a mix of both approaches"
+          }
+        ],
+        "answerMap": {
+          "Bayonetta": "a",
+          "Vanquish": "b",
+          "Not sure / don't know these games": "unsure",
+          "Not in my game": "na",
+          "Blend of both": "blend",
+          "Other": "neither"
+        },
+        "askUserQuestion": {
+          "question": "Combat range: Bayonetta or Vanquish?",
+          "header": "Range",
+          "multiSelect": false,
+          "options": [
+            {
+              "label": "Bayonetta",
+              "description": "Close-range punch and kick combos ending in special attacks carry the damage; the fluid combo system, not gunplay, is the core",
+              "preview": "**Bayonetta** (2009)\n\nCombat range: Melee-focused\n\nClose-range punch and kick combos ending in special attacks carry the damage; the fluid combo system, not gunplay, is the core"
+            },
+            {
+              "label": "Vanquish",
+              "description": "Cover shooter where boosting and slow-motion AR mode serve gunplay; a landed melee hit drains the whole suit gauge",
+              "preview": "**Vanquish** (2010)\n\nCombat range: Ranged-focused\n\nCover shooter where boosting and slow-motion AR mode serve gunplay; a landed melee hit drains the whole suit gauge"
+            },
+            {
+              "label": "Not sure / don't know these games",
+              "description": "Skip these games for now; the topic comes back later in plain words"
+            },
+            {
+              "label": "Not in my game",
+              "description": "This axis does not apply to my game"
+            }
+          ]
+        }
+      },
+      "choice": "a"
+    },
+    {
+      "type": "answer",
+      "at": "2026-11-23T00:00:00.000Z",
+      "question": {
+        "questionId": "sim-physics_brawler:q10",
+        "axis": "frame.realism",
+        "module": "frame",
+        "format": "comparison",
+        "comparisonId": "cmp.frame.realism.arma3-splatoon",
+        "multi": false,
+        "options": [
+          {
+            "key": "a",
+            "pole": "grounded",
+            "label": "Arma 3",
+            "game": "Arma 3",
+            "year": 2013,
+            "how": "A massive military sandbox sold on authentic, true combat gameplay across infantry and vehicle warfare."
+          },
+          {
+            "key": "b",
+            "pole": "arcade",
+            "label": "Splatoon",
+            "game": "Splatoon",
+            "year": 2015,
+            "how": "Swaps bullets for paint guns and ink bombs in the cartoony city of Inkopolis, so every hit reads at a glance."
+          }
+        ],
+        "phase": 0,
+        "prompt": "Realism: Arma 3 or Splatoon?",
+        "score": 0.6397214493243357,
+        "moreOptions": [
+          {
+            "label": "Blend of both",
+            "description": "Somewhere in between, or a mix of both approaches"
+          }
+        ],
+        "answerMap": {
+          "Arma 3": "a",
+          "Splatoon": "b",
+          "Not sure / don't know these games": "unsure",
+          "Not in my game": "na",
+          "Blend of both": "blend",
+          "Other": "neither"
+        },
+        "askUserQuestion": {
+          "question": "Realism: Arma 3 or Splatoon?",
+          "header": "Realism",
+          "multiSelect": false,
+          "options": [
+            {
+              "label": "Arma 3",
+              "description": "A massive military sandbox sold on authentic, true combat gameplay across infantry and vehicle warfare.",
+              "preview": "**Arma 3** (2013)\n\nRealism: Grounded simulation\n\nA massive military sandbox sold on authentic, true combat gameplay across infantry and vehicle warfare."
+            },
+            {
+              "label": "Splatoon",
+              "description": "Swaps bullets for paint guns and ink bombs in the cartoony city of Inkopolis, so every hit reads at a glance.",
+              "preview": "**Splatoon** (2015)\n\nRealism: Stylized arcade\n\nSwaps bullets for paint guns and ink bombs in the cartoony city of Inkopolis, so every hit reads at a glance."
+            },
+            {
+              "label": "Not sure / don't know these games",
+              "description": "Skip these games for now; the topic comes back later in plain words"
+            },
+            {
+              "label": "Not in my game",
+              "description": "This axis does not apply to my game"
+            }
+          ]
+        }
+      },
+      "choice": "a"
+    },
+    {
+      "type": "answer",
+      "at": "2026-11-23T00:00:00.000Z",
+      "question": {
+        "questionId": "sim-physics_brawler:q11",
         "axis": "frame.monetization",
         "module": "frame",
         "format": "comparison",
@@ -626,7 +859,7 @@
         ],
         "phase": 0,
         "prompt": "Business model: which game handles this most like yours?",
-        "score": 1.6240480964287292,
+        "score": 1.7524977175184773,
         "moreOptions": [
           {
             "label": "None of these",
@@ -674,80 +907,7 @@
       "type": "answer",
       "at": "2026-11-23T00:00:00.000Z",
       "question": {
-        "questionId": "sim-physics_brawler:q9",
-        "axis": "combat.range",
-        "module": "combat",
-        "format": "comparison",
-        "comparisonId": "cmp.combat.range.chivalry2-battlefield1",
-        "multi": false,
-        "options": [
-          {
-            "key": "a",
-            "pole": "melee",
-            "label": "Chivalry 2",
-            "game": "Chivalry 2",
-            "year": 2021,
-            "how": "A first-person slasher: clashing swords and deep melee combat on foot or horseback decide most fights, with archers as a side class"
-          },
-          {
-            "key": "b",
-            "pole": "ranged",
-            "label": "Battlefield 1",
-            "game": "Battlefield 1",
-            "year": 2016,
-            "how": "Kits are built around semi-auto rifles, scoped bolt-actions and support guns plus tanks and planes; melee got more focus but is secondary"
-          }
-        ],
-        "phase": 0,
-        "prompt": "Combat range: Chivalry 2 or Battlefield 1?",
-        "score": 0.6831351819762993,
-        "moreOptions": [
-          {
-            "label": "Blend of both",
-            "description": "Somewhere in between, or a mix of both approaches"
-          }
-        ],
-        "answerMap": {
-          "Chivalry 2": "a",
-          "Battlefield 1": "b",
-          "Not sure / don't know these games": "unsure",
-          "Not in my game": "na",
-          "Blend of both": "blend",
-          "Other": "neither"
-        },
-        "askUserQuestion": {
-          "question": "Combat range: Chivalry 2 or Battlefield 1?",
-          "header": "Range",
-          "multiSelect": false,
-          "options": [
-            {
-              "label": "Chivalry 2",
-              "description": "A first-person slasher: clashing swords and deep melee combat on foot or horseback decide most fights, with archers as a side class",
-              "preview": "**Chivalry 2** (2021)\n\nCombat range: Melee-focused\n\nA first-person slasher: clashing swords and deep melee combat on foot or horseback decide most fights, with archers as a side class"
-            },
-            {
-              "label": "Battlefield 1",
-              "description": "Kits are built around semi-auto rifles, scoped bolt-actions and support guns plus tanks and planes; melee got more focus but is secondary",
-              "preview": "**Battlefield 1** (2016)\n\nCombat range: Ranged-focused\n\nKits are built around semi-auto rifles, scoped bolt-actions and support guns plus tanks and planes; melee got more focus but is secondary"
-            },
-            {
-              "label": "Not sure / don't know these games",
-              "description": "Skip these games for now; the topic comes back later in plain words"
-            },
-            {
-              "label": "Not in my game",
-              "description": "This axis does not apply to my game"
-            }
-          ]
-        }
-      },
-      "choice": "a"
-    },
-    {
-      "type": "answer",
-      "at": "2026-11-23T00:00:00.000Z",
-      "question": {
-        "questionId": "sim-physics_brawler:q10",
+        "questionId": "sim-physics_brawler:q12",
         "axis": "move.vehicles",
         "module": "movement",
         "format": "poles",
@@ -768,7 +928,7 @@
         ],
         "phase": 0,
         "prompt": "Vehicles: No vehicles or Vehicles or mounts matter?",
-        "score": 0.41425883423554843,
+        "score": 0.4052112561543257,
         "answerMap": {
           "No vehicles": "a",
           "Vehicles or mounts matter": "b",
@@ -806,308 +966,7 @@
       "type": "answer",
       "at": "2026-11-23T00:00:00.000Z",
       "question": {
-        "questionId": "sim-physics_brawler:q11",
-        "axis": "ctl.embodiment",
-        "module": "camera_controls",
-        "format": "comparison",
-        "comparisonId": "cmp.ctl.embodiment.animalcrossing-thesims",
-        "multi": false,
-        "options": [
-          {
-            "key": "a",
-            "pole": "avatar",
-            "label": "Animal Crossing",
-            "game": "Animal Crossing",
-            "year": 2001,
-            "how": "The player walks one villager around town to talk to neighbors and fish."
-          },
-          {
-            "key": "b",
-            "pole": "command",
-            "label": "The Sims",
-            "game": "The Sims",
-            "year": 2000,
-            "how": "The player queues actions for a household of Sims, who also act on their own needs."
-          }
-        ],
-        "phase": 0,
-        "prompt": "Embodiment: Animal Crossing or The Sims?",
-        "score": 1.464222860015399,
-        "moreOptions": [
-          {
-            "label": "Blend of both",
-            "description": "Somewhere in between, or a mix of both approaches"
-          }
-        ],
-        "answerMap": {
-          "Animal Crossing": "a",
-          "The Sims": "b",
-          "Not sure / don't know these games": "unsure",
-          "Not in my game": "na",
-          "Blend of both": "blend",
-          "Other": "neither"
-        },
-        "askUserQuestion": {
-          "question": "Embodiment: Animal Crossing or The Sims?",
-          "header": "Embodiment",
-          "multiSelect": false,
-          "options": [
-            {
-              "label": "Animal Crossing",
-              "description": "The player walks one villager around town to talk to neighbors and fish.",
-              "preview": "**Animal Crossing** (2001)\n\nEmbodiment: Direct avatar\n\nThe player walks one villager around town to talk to neighbors and fish."
-            },
-            {
-              "label": "The Sims",
-              "description": "The player queues actions for a household of Sims, who also act on their own needs.",
-              "preview": "**The Sims** (2000)\n\nEmbodiment: Indirect command\n\nThe player queues actions for a household of Sims, who also act on their own needs."
-            },
-            {
-              "label": "Not sure / don't know these games",
-              "description": "Skip these games for now; the topic comes back later in plain words"
-            },
-            {
-              "label": "Not in my game",
-              "description": "This axis does not apply to my game"
-            }
-          ]
-        }
-      },
-      "choice": "a"
-    },
-    {
-      "type": "answer",
-      "at": "2026-11-23T00:00:00.000Z",
-      "question": {
-        "questionId": "sim-physics_brawler:q12",
-        "axis": "frame.realism",
-        "module": "frame",
-        "format": "comparison",
-        "comparisonId": "cmp.frame.realism.arma3-splatoon",
-        "multi": false,
-        "options": [
-          {
-            "key": "a",
-            "pole": "grounded",
-            "label": "Arma 3",
-            "game": "Arma 3",
-            "year": 2013,
-            "how": "A massive military sandbox sold on authentic, true combat gameplay across infantry and vehicle warfare."
-          },
-          {
-            "key": "b",
-            "pole": "arcade",
-            "label": "Splatoon",
-            "game": "Splatoon",
-            "year": 2015,
-            "how": "Swaps bullets for paint guns and ink bombs in the cartoony city of Inkopolis, so every hit reads at a glance."
-          }
-        ],
-        "phase": 0,
-        "prompt": "Realism: Arma 3 or Splatoon?",
-        "score": 0.363628341680879,
-        "moreOptions": [
-          {
-            "label": "Blend of both",
-            "description": "Somewhere in between, or a mix of both approaches"
-          }
-        ],
-        "answerMap": {
-          "Arma 3": "a",
-          "Splatoon": "b",
-          "Not sure / don't know these games": "unsure",
-          "Not in my game": "na",
-          "Blend of both": "blend",
-          "Other": "neither"
-        },
-        "askUserQuestion": {
-          "question": "Realism: Arma 3 or Splatoon?",
-          "header": "Realism",
-          "multiSelect": false,
-          "options": [
-            {
-              "label": "Arma 3",
-              "description": "A massive military sandbox sold on authentic, true combat gameplay across infantry and vehicle warfare.",
-              "preview": "**Arma 3** (2013)\n\nRealism: Grounded simulation\n\nA massive military sandbox sold on authentic, true combat gameplay across infantry and vehicle warfare."
-            },
-            {
-              "label": "Splatoon",
-              "description": "Swaps bullets for paint guns and ink bombs in the cartoony city of Inkopolis, so every hit reads at a glance.",
-              "preview": "**Splatoon** (2015)\n\nRealism: Stylized arcade\n\nSwaps bullets for paint guns and ink bombs in the cartoony city of Inkopolis, so every hit reads at a glance."
-            },
-            {
-              "label": "Not sure / don't know these games",
-              "description": "Skip these games for now; the topic comes back later in plain words"
-            },
-            {
-              "label": "Not in my game",
-              "description": "This axis does not apply to my game"
-            }
-          ]
-        }
-      },
-      "choice": "a"
-    },
-    {
-      "type": "answer",
-      "at": "2026-11-23T00:00:00.000Z",
-      "question": {
         "questionId": "sim-physics_brawler:q13",
-        "axis": "fail.penalty",
-        "module": "failure_difficulty",
-        "format": "comparison",
-        "comparisonId": "cmp.fail.penalty.darksouls-celeste-xcom2",
-        "multi": false,
-        "options": [
-          {
-            "key": "a",
-            "pole": "drop_recover",
-            "label": "Dark Souls",
-            "game": "Dark Souls",
-            "year": 2011,
-            "how": "Death leaves your souls and humanity at a bloodstain; touch it to recover them, but die again first and they are gone for good."
-          },
-          {
-            "key": "b",
-            "pole": "none",
-            "label": "Celeste",
-            "game": "Celeste",
-            "year": 2018,
-            "how": "Death returns Madeline to the start of the screen instantly with infinite lives; the only cost is a few seconds."
-          },
-          {
-            "key": "c",
-            "pole": "permadeath",
-            "label": "XCOM 2",
-            "game": "XCOM 2",
-            "year": 2016,
-            "how": "On Ironman, one save is overwritten through every mission, so a soldier killed in combat is gone for good with no reload."
-          }
-        ],
-        "phase": 1,
-        "prompt": "Failure penalty: which game handles this most like yours?",
-        "score": 1.6075173537036762,
-        "moreOptions": [
-          {
-            "label": "None of these",
-            "description": "None of these fit; show other options"
-          }
-        ],
-        "answerMap": {
-          "Dark Souls": "a",
-          "Celeste": "b",
-          "XCOM 2": "c",
-          "Not sure / don't know these games": "unsure",
-          "None of these": "neither",
-          "Other": "neither"
-        },
-        "askUserQuestion": {
-          "question": "Failure penalty: which game handles this most like yours?",
-          "header": "On failure",
-          "multiSelect": false,
-          "options": [
-            {
-              "label": "Dark Souls",
-              "description": "Death leaves your souls and humanity at a bloodstain; touch it to recover them, but die again first and they are gone for good.",
-              "preview": "**Dark Souls** (2011)\n\nFailure penalty: Drop and recover\n\nDeath leaves your souls and humanity at a bloodstain; touch it to recover them, but die again first and they are gone for good."
-            },
-            {
-              "label": "Celeste",
-              "description": "Death returns Madeline to the start of the screen instantly with infinite lives; the only cost is a few seconds.",
-              "preview": "**Celeste** (2018)\n\nFailure penalty: None (instant retry)\n\nDeath returns Madeline to the start of the screen instantly with infinite lives; the only cost is a few seconds."
-            },
-            {
-              "label": "XCOM 2",
-              "description": "On Ironman, one save is overwritten through every mission, so a soldier killed in combat is gone for good with no reload.",
-              "preview": "**XCOM 2** (2016)\n\nFailure penalty: Permadeath\n\nOn Ironman, one save is overwritten through every mission, so a soldier killed in combat is gone for good with no reload."
-            },
-            {
-              "label": "Not sure / don't know these games",
-              "description": "Skip these games for now; the topic comes back later in plain words"
-            }
-          ]
-        }
-      },
-      "choice": "b"
-    },
-    {
-      "type": "answer",
-      "at": "2026-11-23T00:00:00.000Z",
-      "question": {
-        "questionId": "sim-physics_brawler:q14",
-        "axis": "loop.run",
-        "module": "loop",
-        "format": "comparison",
-        "comparisonId": "cmp.loop.run.borderlands2-riskofrain2",
-        "multi": false,
-        "options": [
-          {
-            "key": "a",
-            "pole": "campaign",
-            "label": "Borderlands 2",
-            "game": "Borderlands 2",
-            "year": 2012,
-            "how": "Levels, skills and gear persist through one story campaign and replays."
-          },
-          {
-            "key": "b",
-            "pole": "runs",
-            "label": "Risk of Rain 2",
-            "game": "Risk of Rain 2",
-            "year": 2019,
-            "how": "Items stack within a run and are lost on death; only unlocks carry over."
-          }
-        ],
-        "phase": 0,
-        "prompt": "Run structure: Borderlands 2 or Risk of Rain 2?",
-        "score": 0.38123356706407263,
-        "moreOptions": [
-          {
-            "label": "Blend of both",
-            "description": "Somewhere in between, or a mix of both approaches"
-          }
-        ],
-        "answerMap": {
-          "Borderlands 2": "a",
-          "Risk of Rain 2": "b",
-          "Not sure / don't know these games": "unsure",
-          "Not in my game": "na",
-          "Blend of both": "blend",
-          "Other": "neither"
-        },
-        "askUserQuestion": {
-          "question": "Run structure: Borderlands 2 or Risk of Rain 2?",
-          "header": "Runs",
-          "multiSelect": false,
-          "options": [
-            {
-              "label": "Borderlands 2",
-              "description": "Levels, skills and gear persist through one story campaign and replays.",
-              "preview": "**Borderlands 2** (2012)\n\nRun structure: Persistent campaign\n\nLevels, skills and gear persist through one story campaign and replays."
-            },
-            {
-              "label": "Risk of Rain 2",
-              "description": "Items stack within a run and are lost on death; only unlocks carry over.",
-              "preview": "**Risk of Rain 2** (2019)\n\nRun structure: Run-based\n\nItems stack within a run and are lost on death; only unlocks carry over."
-            },
-            {
-              "label": "Not sure / don't know these games",
-              "description": "Skip these games for now; the topic comes back later in plain words"
-            },
-            {
-              "label": "Not in my game",
-              "description": "This axis does not apply to my game"
-            }
-          ]
-        }
-      },
-      "choice": "b"
-    },
-    {
-      "type": "answer",
-      "at": "2026-11-23T00:00:00.000Z",
-      "question": {
-        "questionId": "sim-physics_brawler:q15",
         "axis": "loop.time",
         "module": "loop",
         "format": "comparison",
@@ -1133,7 +992,7 @@
         ],
         "phase": 0,
         "prompt": "Time model: Command & Conquer or X-COM: UFO Defense?",
-        "score": 0.25138241682624435,
+        "score": 0.25746696852522144,
         "moreOptions": [
           {
             "label": "Blend of both",
@@ -1180,74 +1039,162 @@
       "type": "answer",
       "at": "2026-11-23T00:00:00.000Z",
       "question": {
-        "questionId": "sim-physics_brawler:q16",
-        "axis": "combat.time_model",
-        "module": "combat",
-        "format": "poles",
+        "questionId": "sim-physics_brawler:q14",
+        "axis": "cam.view",
+        "module": "camera_controls",
+        "format": "comparison",
+        "comparisonId": "cmp.cam.view.re1-re4-alyx",
         "multi": false,
-        "page": 1,
-        "pages": 2,
         "options": [
           {
             "key": "a",
-            "pole": "realtime",
-            "label": "Real-time",
-            "how": "Fights run continuously"
+            "pole": "fixed_cinematic",
+            "label": "Resident Evil",
+            "game": "Resident Evil",
+            "year": 1996,
+            "how": "Pre-rendered rooms seen from fixed cinematic angles; tank controls stay relative to the character, not the camera."
           },
           {
             "key": "b",
-            "pole": "rtwp",
-            "label": "Real-time with pause",
-            "how": "Continuous fights you can pause to issue orders"
+            "pole": "third_shoulder",
+            "label": "Resident Evil 4 (2005)",
+            "game": "Resident Evil 4 (2005)",
+            "year": 2005,
+            "how": "An over-the-shoulder camera follows Leon; aiming zooms in further and he cannot move while aiming."
           },
           {
             "key": "c",
-            "pole": "alternating",
-            "label": "Alternating turns",
-            "how": "Sides take turns in sequence"
+            "pole": "vr",
+            "label": "Half-Life: Alyx",
+            "game": "Half-Life: Alyx",
+            "year": 2020,
+            "how": "VR-native: players reach out with tracked hands and use gravity gloves to pull objects toward them."
           }
         ],
-        "phase": 1,
-        "prompt": "Combat time model: which fits your game? (page 1 of 2)",
-        "score": 1.4974841623240724,
+        "phase": 0,
+        "prompt": "Camera view: which game handles this most like yours?",
+        "score": 1.5138983350814352,
+        "moreOptions": [
+          {
+            "label": "None of these",
+            "description": "None of these fit; show other options"
+          }
+        ],
         "answerMap": {
-          "Real-time": "a",
-          "Real-time with pause": "b",
-          "Alternating turns": "c",
+          "Resident Evil": "a",
+          "Resident Evil 4 (2005)": "b",
+          "Half-Life: Alyx": "c",
+          "Not sure / don't know these games": "unsure",
           "None of these": "neither",
           "Other": "neither"
         },
         "askUserQuestion": {
-          "question": "Combat time model: which fits your game? (page 1 of 2)",
-          "header": "Fight time",
+          "question": "Camera view: which game handles this most like yours?",
+          "header": "Camera",
           "multiSelect": false,
           "options": [
             {
-              "label": "Real-time",
-              "description": "Fights run continuously"
+              "label": "Resident Evil",
+              "description": "Pre-rendered rooms seen from fixed cinematic angles; tank controls stay relative to the character, not the camera.",
+              "preview": "**Resident Evil** (1996)\n\nCamera view: Fixed cinematic\n\nPre-rendered rooms seen from fixed cinematic angles; tank controls stay relative to the character, not the camera."
             },
             {
-              "label": "Real-time with pause",
-              "description": "Continuous fights you can pause to issue orders"
+              "label": "Resident Evil 4 (2005)",
+              "description": "An over-the-shoulder camera follows Leon; aiming zooms in further and he cannot move while aiming.",
+              "preview": "**Resident Evil 4 (2005)** (2005)\n\nCamera view: Over-shoulder third person\n\nAn over-the-shoulder camera follows Leon; aiming zooms in further and he cannot move while aiming."
             },
             {
-              "label": "Alternating turns",
-              "description": "Sides take turns in sequence"
+              "label": "Half-Life: Alyx",
+              "description": "VR-native: players reach out with tracked hands and use gravity gloves to pull objects toward them.",
+              "preview": "**Half-Life: Alyx** (2020)\n\nCamera view: VR\n\nVR-native: players reach out with tracked hands and use gravity gloves to pull objects toward them."
             },
             {
-              "label": "None of these",
-              "description": "None of these fit; show other options"
+              "label": "Not sure / don't know these games",
+              "description": "Skip these games for now; the topic comes back later in plain words"
             }
           ]
         }
       },
-      "choice": "a"
+      "choice": "b"
     },
     {
       "type": "answer",
       "at": "2026-11-23T00:00:00.000Z",
       "question": {
-        "questionId": "sim-physics_brawler:q17",
+        "questionId": "sim-physics_brawler:q15",
+        "axis": "loop.run",
+        "module": "loop",
+        "format": "comparison",
+        "comparisonId": "cmp.loop.run.borderlands2-riskofrain2",
+        "multi": false,
+        "options": [
+          {
+            "key": "a",
+            "pole": "campaign",
+            "label": "Borderlands 2",
+            "game": "Borderlands 2",
+            "year": 2012,
+            "how": "Levels, skills and gear persist through one story campaign and replays."
+          },
+          {
+            "key": "b",
+            "pole": "runs",
+            "label": "Risk of Rain 2",
+            "game": "Risk of Rain 2",
+            "year": 2019,
+            "how": "Items stack within a run and are lost on death; only unlocks carry over."
+          }
+        ],
+        "phase": 0,
+        "prompt": "Run structure: Borderlands 2 or Risk of Rain 2?",
+        "score": 0.37674934903410673,
+        "moreOptions": [
+          {
+            "label": "Blend of both",
+            "description": "Somewhere in between, or a mix of both approaches"
+          }
+        ],
+        "answerMap": {
+          "Borderlands 2": "a",
+          "Risk of Rain 2": "b",
+          "Not sure / don't know these games": "unsure",
+          "Not in my game": "na",
+          "Blend of both": "blend",
+          "Other": "neither"
+        },
+        "askUserQuestion": {
+          "question": "Run structure: Borderlands 2 or Risk of Rain 2?",
+          "header": "Runs",
+          "multiSelect": false,
+          "options": [
+            {
+              "label": "Borderlands 2",
+              "description": "Levels, skills and gear persist through one story campaign and replays.",
+              "preview": "**Borderlands 2** (2012)\n\nRun structure: Persistent campaign\n\nLevels, skills and gear persist through one story campaign and replays."
+            },
+            {
+              "label": "Risk of Rain 2",
+              "description": "Items stack within a run and are lost on death; only unlocks carry over.",
+              "preview": "**Risk of Rain 2** (2019)\n\nRun structure: Run-based\n\nItems stack within a run and are lost on death; only unlocks carry over."
+            },
+            {
+              "label": "Not sure / don't know these games",
+              "description": "Skip these games for now; the topic comes back later in plain words"
+            },
+            {
+              "label": "Not in my game",
+              "description": "This axis does not apply to my game"
+            }
+          ]
+        }
+      },
+      "choice": "b"
+    },
+    {
+      "type": "answer",
+      "at": "2026-11-23T00:00:00.000Z",
+      "question": {
+        "questionId": "sim-physics_brawler:q16",
         "axis": "world.structure",
         "module": "world",
         "format": "comparison",
@@ -1281,7 +1228,7 @@
         ],
         "phase": 1,
         "prompt": "World structure: which game handles this most like yours?",
-        "score": 1.547730754791171,
+        "score": 1.547773572817594,
         "moreOptions": [
           {
             "label": "None of these",
@@ -1329,7 +1276,229 @@
       "type": "answer",
       "at": "2026-11-23T00:00:00.000Z",
       "question": {
+        "questionId": "sim-physics_brawler:q17",
+        "axis": "fail.penalty",
+        "module": "failure_difficulty",
+        "format": "comparison",
+        "comparisonId": "cmp.fail.penalty.darksouls-celeste-xcom2",
+        "multi": false,
+        "options": [
+          {
+            "key": "a",
+            "pole": "drop_recover",
+            "label": "Dark Souls",
+            "game": "Dark Souls",
+            "year": 2011,
+            "how": "Death leaves your souls and humanity at a bloodstain; touch it to recover them, but die again first and they are gone for good."
+          },
+          {
+            "key": "b",
+            "pole": "none",
+            "label": "Celeste",
+            "game": "Celeste",
+            "year": 2018,
+            "how": "Death returns Madeline to the start of the screen instantly with infinite lives; the only cost is a few seconds."
+          },
+          {
+            "key": "c",
+            "pole": "permadeath",
+            "label": "XCOM 2",
+            "game": "XCOM 2",
+            "year": 2016,
+            "how": "On Ironman, one save is overwritten through every mission, so a soldier killed in combat is gone for good with no reload."
+          }
+        ],
+        "phase": 1,
+        "prompt": "Failure penalty: which game handles this most like yours?",
+        "score": 1.607575537072923,
+        "moreOptions": [
+          {
+            "label": "None of these",
+            "description": "None of these fit; show other options"
+          }
+        ],
+        "answerMap": {
+          "Dark Souls": "a",
+          "Celeste": "b",
+          "XCOM 2": "c",
+          "Not sure / don't know these games": "unsure",
+          "None of these": "neither",
+          "Other": "neither"
+        },
+        "askUserQuestion": {
+          "question": "Failure penalty: which game handles this most like yours?",
+          "header": "On failure",
+          "multiSelect": false,
+          "options": [
+            {
+              "label": "Dark Souls",
+              "description": "Death leaves your souls and humanity at a bloodstain; touch it to recover them, but die again first and they are gone for good.",
+              "preview": "**Dark Souls** (2011)\n\nFailure penalty: Drop and recover\n\nDeath leaves your souls and humanity at a bloodstain; touch it to recover them, but die again first and they are gone for good."
+            },
+            {
+              "label": "Celeste",
+              "description": "Death returns Madeline to the start of the screen instantly with infinite lives; the only cost is a few seconds.",
+              "preview": "**Celeste** (2018)\n\nFailure penalty: None (instant retry)\n\nDeath returns Madeline to the start of the screen instantly with infinite lives; the only cost is a few seconds."
+            },
+            {
+              "label": "XCOM 2",
+              "description": "On Ironman, one save is overwritten through every mission, so a soldier killed in combat is gone for good with no reload.",
+              "preview": "**XCOM 2** (2016)\n\nFailure penalty: Permadeath\n\nOn Ironman, one save is overwritten through every mission, so a soldier killed in combat is gone for good with no reload."
+            },
+            {
+              "label": "Not sure / don't know these games",
+              "description": "Skip these games for now; the topic comes back later in plain words"
+            }
+          ]
+        }
+      },
+      "choice": "b"
+    },
+    {
+      "type": "answer",
+      "at": "2026-11-23T00:00:00.000Z",
+      "question": {
         "questionId": "sim-physics_brawler:q18",
+        "axis": "mp.structure",
+        "module": "multiplayer",
+        "format": "comparison",
+        "comparisonId": "cmp.mp.structure.albiononline-clashroyale",
+        "multi": false,
+        "options": [
+          {
+            "key": "a",
+            "pole": "persistent",
+            "label": "Albion Online",
+            "game": "Albion Online",
+            "year": 2017,
+            "how": "One shared world per region; zone colors set PvP risk, and territory, markets and gear persist between sessions."
+          },
+          {
+            "key": "b",
+            "pole": "sessions",
+            "label": "Clash Royale",
+            "game": "Clash Royale",
+            "year": 2016,
+            "how": "Brief 1v1 battles matched by trophy count; each one ends and only trophies and rewards carry forward."
+          }
+        ],
+        "phase": 1,
+        "prompt": "Multiplayer structure: Albion Online or Clash Royale?",
+        "score": 1.252628716468175,
+        "moreOptions": [
+          {
+            "label": "Blend of both",
+            "description": "Somewhere in between, or a mix of both approaches"
+          }
+        ],
+        "answerMap": {
+          "Albion Online": "a",
+          "Clash Royale": "b",
+          "Not sure / don't know these games": "unsure",
+          "Not in my game": "na",
+          "Blend of both": "blend",
+          "Other": "neither"
+        },
+        "askUserQuestion": {
+          "question": "Multiplayer structure: Albion Online or Clash Royale?",
+          "header": "MP world",
+          "multiSelect": false,
+          "options": [
+            {
+              "label": "Albion Online",
+              "description": "One shared world per region; zone colors set PvP risk, and territory, markets and gear persist between sessions.",
+              "preview": "**Albion Online** (2017)\n\nMultiplayer structure: Persistent shared world\n\nOne shared world per region; zone colors set PvP risk, and territory, markets and gear persist between sessions."
+            },
+            {
+              "label": "Clash Royale",
+              "description": "Brief 1v1 battles matched by trophy count; each one ends and only trophies and rewards carry forward.",
+              "preview": "**Clash Royale** (2016)\n\nMultiplayer structure: Session matches\n\nBrief 1v1 battles matched by trophy count; each one ends and only trophies and rewards carry forward."
+            },
+            {
+              "label": "Not sure / don't know these games",
+              "description": "Skip these games for now; the topic comes back later in plain words"
+            },
+            {
+              "label": "Not in my game",
+              "description": "This axis does not apply to my game"
+            }
+          ]
+        }
+      },
+      "choice": "no_pref"
+    },
+    {
+      "type": "answer",
+      "at": "2026-11-23T00:00:00.000Z",
+      "question": {
+        "questionId": "sim-physics_brawler:q19",
+        "axis": "combat.time_model",
+        "module": "combat",
+        "format": "poles",
+        "multi": false,
+        "page": 1,
+        "pages": 2,
+        "options": [
+          {
+            "key": "a",
+            "pole": "realtime",
+            "label": "Real-time",
+            "how": "Fights run continuously"
+          },
+          {
+            "key": "b",
+            "pole": "rtwp",
+            "label": "Real-time with pause",
+            "how": "Continuous fights you can pause to issue orders"
+          },
+          {
+            "key": "c",
+            "pole": "alternating",
+            "label": "Alternating turns",
+            "how": "Sides take turns in sequence"
+          }
+        ],
+        "phase": 1,
+        "prompt": "Combat time model: which fits your game? (page 1 of 2)",
+        "score": 1.4972091440631756,
+        "answerMap": {
+          "Real-time": "a",
+          "Real-time with pause": "b",
+          "Alternating turns": "c",
+          "None of these": "neither",
+          "Other": "neither"
+        },
+        "askUserQuestion": {
+          "question": "Combat time model: which fits your game? (page 1 of 2)",
+          "header": "Fight time",
+          "multiSelect": false,
+          "options": [
+            {
+              "label": "Real-time",
+              "description": "Fights run continuously"
+            },
+            {
+              "label": "Real-time with pause",
+              "description": "Continuous fights you can pause to issue orders"
+            },
+            {
+              "label": "Alternating turns",
+              "description": "Sides take turns in sequence"
+            },
+            {
+              "label": "None of these",
+              "description": "None of these fit; show other options"
+            }
+          ]
+        }
+      },
+      "choice": "a"
+    },
+    {
+      "type": "answer",
+      "at": "2026-11-23T00:00:00.000Z",
+      "question": {
+        "questionId": "sim-physics_brawler:q20",
         "axis": "mp.mode",
         "module": "multiplayer",
         "format": "comparison",
@@ -1363,7 +1532,7 @@
         ],
         "phase": 1,
         "prompt": "Multiplayer mode: Deep Rock Galactic, Dota 2 or League of Legends?",
-        "score": 1.2521347268183143,
+        "score": 1.2524089379727963,
         "moreOptions": [
           {
             "label": "Not in my game",
@@ -1416,106 +1585,33 @@
       "type": "answer",
       "at": "2026-11-23T00:00:00.000Z",
       "question": {
-        "questionId": "sim-physics_brawler:q19",
-        "axis": "mp.structure",
-        "module": "multiplayer",
-        "format": "comparison",
-        "comparisonId": "cmp.mp.structure.albiononline-clashroyale",
-        "multi": false,
-        "options": [
-          {
-            "key": "a",
-            "pole": "persistent",
-            "label": "Albion Online",
-            "game": "Albion Online",
-            "year": 2017,
-            "how": "One shared world per region; zone colors set PvP risk, and territory, markets and gear persist between sessions."
-          },
-          {
-            "key": "b",
-            "pole": "sessions",
-            "label": "Clash Royale",
-            "game": "Clash Royale",
-            "year": 2016,
-            "how": "Brief 1v1 battles matched by trophy count; each one ends and only trophies and rewards carry forward."
-          }
-        ],
-        "phase": 1,
-        "prompt": "Multiplayer structure: Albion Online or Clash Royale?",
-        "score": 1.2521523411713704,
-        "moreOptions": [
-          {
-            "label": "Blend of both",
-            "description": "Somewhere in between, or a mix of both approaches"
-          }
-        ],
-        "answerMap": {
-          "Albion Online": "a",
-          "Clash Royale": "b",
-          "Not sure / don't know these games": "unsure",
-          "Not in my game": "na",
-          "Blend of both": "blend",
-          "Other": "neither"
-        },
-        "askUserQuestion": {
-          "question": "Multiplayer structure: Albion Online or Clash Royale?",
-          "header": "MP world",
-          "multiSelect": false,
-          "options": [
-            {
-              "label": "Albion Online",
-              "description": "One shared world per region; zone colors set PvP risk, and territory, markets and gear persist between sessions.",
-              "preview": "**Albion Online** (2017)\n\nMultiplayer structure: Persistent shared world\n\nOne shared world per region; zone colors set PvP risk, and territory, markets and gear persist between sessions."
-            },
-            {
-              "label": "Clash Royale",
-              "description": "Brief 1v1 battles matched by trophy count; each one ends and only trophies and rewards carry forward.",
-              "preview": "**Clash Royale** (2016)\n\nMultiplayer structure: Session matches\n\nBrief 1v1 battles matched by trophy count; each one ends and only trophies and rewards carry forward."
-            },
-            {
-              "label": "Not sure / don't know these games",
-              "description": "Skip these games for now; the topic comes back later in plain words"
-            },
-            {
-              "label": "Not in my game",
-              "description": "This axis does not apply to my game"
-            }
-          ]
-        }
-      },
-      "choice": "no_pref"
-    },
-    {
-      "type": "answer",
-      "at": "2026-11-23T00:00:00.000Z",
-      "question": {
-        "questionId": "sim-physics_brawler:q20",
-        "axis": "fight.win",
+        "questionId": "sim-physics_brawler:q21",
+        "axis": "fight.input",
         "module": "fighting",
         "format": "comparison",
-        "comparisonId": "cmp.fight.win.brawl-blazbluecentralfiction",
+        "comparisonId": "cmp.fight.input.blazbluecentralfiction-fantasystrike",
         "multi": false,
         "options": [
           {
             "key": "a",
-            "pole": "ringout",
-            "label": "Super Smash Bros. Brawl",
-            "game": "Super Smash Bros. Brawl",
-            "year": 2008,
-            "how": "A stock ends when a fighter is knocked past the blast lines, so a high-percent fighter can lose it to one strong hit."
-          },
-          {
-            "key": "b",
-            "pole": "health",
+            "pole": "motion",
             "label": "BlazBlue: Central Fiction",
             "game": "BlazBlue: Central Fiction",
             "year": 2016,
-            "how": "Rounds end when health empties; values vary by character, and Ragna's Drive steals life to offset his below average health."
+            "how": "Specials and Distortion Drives use motions such as 623C and 632146D, so each character's kit is a list of commands to learn."
+          },
+          {
+            "key": "b",
+            "pole": "simplified",
+            "label": "Fantasy Strike",
+            "game": "Fantasy Strike",
+            "year": 2019,
+            "how": "All moves are a single button press with no motion inputs, designed to play on keyboard or any controller."
           }
         ],
         "phase": 1,
-        "prompt": "Win condition: Super Smash Bros. Brawl or BlazBlue: Central Fiction?",
-        "score": 1.252118261113504,
+        "prompt": "Fighting input: BlazBlue: Central Fiction or Fantasy Strike?",
+        "score": 1.251911657355644,
         "moreOptions": [
           {
             "label": "Blend of both",
@@ -1523,27 +1619,27 @@
           }
         ],
         "answerMap": {
-          "Super Smash Bros. Brawl": "a",
-          "BlazBlue: Central Fiction": "b",
+          "BlazBlue: Central Fiction": "a",
+          "Fantasy Strike": "b",
           "Not sure / don't know these games": "unsure",
           "Not in my game": "na",
           "Blend of both": "blend",
           "Other": "neither"
         },
         "askUserQuestion": {
-          "question": "Win condition: Super Smash Bros. Brawl or BlazBlue: Central Fiction?",
-          "header": "Fight win",
+          "question": "Fighting input: BlazBlue: Central Fiction or Fantasy Strike?",
+          "header": "Fight input",
           "multiSelect": false,
           "options": [
             {
-              "label": "Super Smash Bros. Brawl",
-              "description": "A stock ends when a fighter is knocked past the blast lines, so a high-percent fighter can lose it to one strong hit.",
-              "preview": "**Super Smash Bros. Brawl** (2008)\n\nWin condition: Ring-outs\n\nA stock ends when a fighter is knocked past the blast lines, so a high-percent fighter can lose it to one strong hit."
+              "label": "BlazBlue: Central Fiction",
+              "description": "Specials and Distortion Drives use motions such as 623C and 632146D, so each character's kit is a list of commands to learn.",
+              "preview": "**BlazBlue: Central Fiction** (2016)\n\nFighting input: Motion inputs\n\nSpecials and Distortion Drives use motions such as 623C and 632146D, so each character's kit is a list of commands to learn."
             },
             {
-              "label": "BlazBlue: Central Fiction",
-              "description": "Rounds end when health empties; values vary by character, and Ragna's Drive steals life to offset his below average health.",
-              "preview": "**BlazBlue: Central Fiction** (2016)\n\nWin condition: Health bars\n\nRounds end when health empties; values vary by character, and Ragna's Drive steals life to offset his below average health."
+              "label": "Fantasy Strike",
+              "description": "All moves are a single button press with no motion inputs, designed to play on keyboard or any controller.",
+              "preview": "**Fantasy Strike** (2019)\n\nFighting input: Simplified inputs\n\nAll moves are a single button press with no motion inputs, designed to play on keyboard or any controller."
             },
             {
               "label": "Not sure / don't know these games",
@@ -1562,7 +1658,7 @@
       "type": "answer",
       "at": "2026-11-23T00:00:00.000Z",
       "question": {
-        "questionId": "sim-physics_brawler:q21",
+        "questionId": "sim-physics_brawler:q22",
         "axis": "exp.aesthetics",
         "module": "experience",
         "format": "poles",
@@ -1597,7 +1693,7 @@
         ],
         "phase": 1,
         "prompt": "Which kinds of fun matter most? Pick the strongest. Pick up to 3. (page 1 of 2)",
-        "score": 0.7591740509291305,
+        "score": 0.7593276271316076,
         "moreOptions": [
           {
             "label": "None of these",
@@ -1647,7 +1743,80 @@
       "type": "answer",
       "at": "2026-11-23T00:00:00.000Z",
       "question": {
-        "questionId": "sim-physics_brawler:q22",
+        "questionId": "sim-physics_brawler:q23",
+        "axis": "fight.win",
+        "module": "fighting",
+        "format": "comparison",
+        "comparisonId": "cmp.fight.win.brawl-tekken7",
+        "multi": false,
+        "options": [
+          {
+            "key": "a",
+            "pole": "ringout",
+            "label": "Super Smash Bros. Brawl",
+            "game": "Super Smash Bros. Brawl",
+            "year": 2008,
+            "how": "Stage hazards and some attacks can cause instant KOs, and otherwise a stock is lost by leaving the stage past the blast lines."
+          },
+          {
+            "key": "b",
+            "pole": "health",
+            "label": "Tekken 7",
+            "game": "Tekken 7",
+            "year": 2015,
+            "how": "Rounds go to whoever drains the other health bar; at low health Rage adds 10% damage and unlocks Rage Arts, a late comeback threat."
+          }
+        ],
+        "phase": 1,
+        "prompt": "Win condition: Super Smash Bros. Brawl or Tekken 7?",
+        "score": 1.2518149143113368,
+        "moreOptions": [
+          {
+            "label": "Blend of both",
+            "description": "Somewhere in between, or a mix of both approaches"
+          }
+        ],
+        "answerMap": {
+          "Super Smash Bros. Brawl": "a",
+          "Tekken 7": "b",
+          "Not sure / don't know these games": "unsure",
+          "Not in my game": "na",
+          "Blend of both": "blend",
+          "Other": "neither"
+        },
+        "askUserQuestion": {
+          "question": "Win condition: Super Smash Bros. Brawl or Tekken 7?",
+          "header": "Fight win",
+          "multiSelect": false,
+          "options": [
+            {
+              "label": "Super Smash Bros. Brawl",
+              "description": "Stage hazards and some attacks can cause instant KOs, and otherwise a stock is lost by leaving the stage past the blast lines.",
+              "preview": "**Super Smash Bros. Brawl** (2008)\n\nWin condition: Ring-outs\n\nStage hazards and some attacks can cause instant KOs, and otherwise a stock is lost by leaving the stage past the blast lines."
+            },
+            {
+              "label": "Tekken 7",
+              "description": "Rounds go to whoever drains the other health bar; at low health Rage adds 10% damage and unlocks Rage Arts, a late comeback threat.",
+              "preview": "**Tekken 7** (2015)\n\nWin condition: Health bars\n\nRounds go to whoever drains the other health bar; at low health Rage adds 10% damage and unlocks Rage Arts, a late comeback threat."
+            },
+            {
+              "label": "Not sure / don't know these games",
+              "description": "Skip these games for now; the topic comes back later in plain words"
+            },
+            {
+              "label": "Not in my game",
+              "description": "This axis does not apply to my game"
+            }
+          ]
+        }
+      },
+      "choice": "no_pref"
+    },
+    {
+      "type": "answer",
+      "at": "2026-11-23T00:00:00.000Z",
+      "question": {
+        "questionId": "sim-physics_brawler:q24",
         "axis": "loop.verb",
         "module": "loop",
         "format": "poles",
@@ -1682,7 +1851,7 @@
         ],
         "phase": 1,
         "prompt": "What does the player mostly do, minute to minute? Pick all that apply. (page 1 of 2)",
-        "score": 0.7588419049341251,
+        "score": 0.7588255619740681,
         "moreOptions": [
           {
             "label": "None of these",
@@ -1730,7 +1899,7 @@
       "type": "answer",
       "at": "2026-11-23T00:00:00.000Z",
       "question": {
-        "questionId": "sim-physics_brawler:q23",
+        "questionId": "sim-physics_brawler:q25",
         "axis": "mp.size",
         "module": "multiplayer",
         "format": "comparison",
@@ -1756,7 +1925,7 @@
         ],
         "phase": 1,
         "prompt": "Match size: It Takes Two or PUBG: Battlegrounds?",
-        "score": 1.2517974745948597,
+        "score": 1.2518086670356836,
         "moreOptions": [
           {
             "label": "Blend of both",
@@ -1803,7 +1972,7 @@
       "type": "answer",
       "at": "2026-11-23T00:00:00.000Z",
       "question": {
-        "questionId": "sim-physics_brawler:q24",
+        "questionId": "sim-physics_brawler:q26",
         "axis": "frame.input",
         "module": "frame",
         "format": "comparison",
@@ -1837,7 +2006,7 @@
         ],
         "phase": 2,
         "prompt": "Primary input: which game handles this most like yours?",
-        "score": 1.2639036887589397,
+        "score": 1.2639039860511456,
         "moreOptions": [
           {
             "label": "None of these",
@@ -1885,7 +2054,379 @@
       "type": "answer",
       "at": "2026-11-23T00:00:00.000Z",
       "question": {
-        "questionId": "sim-physics_brawler:q25",
+        "questionId": "sim-physics_brawler:q27",
+        "axis": "fail.save",
+        "module": "failure_difficulty",
+        "format": "poles",
+        "multi": false,
+        "page": 1,
+        "pages": 2,
+        "options": [
+          {
+            "key": "a",
+            "pole": "checkpoints",
+            "label": "Checkpoints",
+            "how": "Automatic checkpoints"
+          },
+          {
+            "key": "b",
+            "pole": "free",
+            "label": "Free save",
+            "how": "Save anywhere, any time"
+          },
+          {
+            "key": "c",
+            "pole": "limited",
+            "label": "Limited saves",
+            "how": "Save points or consumable saves"
+          },
+          {
+            "key": "d",
+            "pole": "ironman",
+            "label": "Ironman",
+            "how": "One autosave you cannot reload"
+          }
+        ],
+        "phase": 2,
+        "prompt": "Saving: which fits your game? (page 1 of 2)",
+        "score": 1.7015695561107627,
+        "moreOptions": [
+          {
+            "label": "None of these",
+            "description": "None of these fit; show other options"
+          }
+        ],
+        "answerMap": {
+          "Checkpoints": "a",
+          "Free save": "b",
+          "Limited saves": "c",
+          "Ironman": "d",
+          "None of these": "neither",
+          "Other": "neither"
+        },
+        "askUserQuestion": {
+          "question": "Saving: which fits your game? (page 1 of 2)",
+          "header": "Saving",
+          "multiSelect": false,
+          "options": [
+            {
+              "label": "Checkpoints",
+              "description": "Automatic checkpoints"
+            },
+            {
+              "label": "Free save",
+              "description": "Save anywhere, any time"
+            },
+            {
+              "label": "Limited saves",
+              "description": "Save points or consumable saves"
+            },
+            {
+              "label": "Ironman",
+              "description": "One autosave you cannot reload"
+            }
+          ]
+        }
+      },
+      "choice": "no_pref"
+    },
+    {
+      "type": "answer",
+      "at": "2026-11-23T00:00:00.000Z",
+      "question": {
+        "questionId": "sim-physics_brawler:q28",
+        "axis": "mp.matching",
+        "module": "multiplayer",
+        "format": "comparison",
+        "comparisonId": "cmp.mp.matching.diablo2-lol",
+        "multi": false,
+        "options": [
+          {
+            "key": "a",
+            "pole": "friends",
+            "label": "Diablo II",
+            "game": "Diablo II",
+            "year": 2000,
+            "how": "On Battle.net you create a named game, optionally with a password, and friends join it by name from the game list."
+          },
+          {
+            "key": "b",
+            "pole": "ranked",
+            "label": "League of Legends",
+            "game": "League of Legends",
+            "year": 2009,
+            "how": "Ranked Solo/Duo uses placements and LP to move you through tiers; duo queuing is limited at the top tiers."
+          }
+        ],
+        "phase": 2,
+        "prompt": "Matching: Diablo II or League of Legends?",
+        "score": 0.8678929867491707,
+        "moreOptions": [
+          {
+            "label": "Blend of both",
+            "description": "Somewhere in between, or a mix of both approaches"
+          }
+        ],
+        "answerMap": {
+          "Diablo II": "a",
+          "League of Legends": "b",
+          "Not sure / don't know these games": "unsure",
+          "Not in my game": "na",
+          "Blend of both": "blend",
+          "Other": "neither"
+        },
+        "askUserQuestion": {
+          "question": "Matching: Diablo II or League of Legends?",
+          "header": "Matching",
+          "multiSelect": false,
+          "options": [
+            {
+              "label": "Diablo II",
+              "description": "On Battle.net you create a named game, optionally with a password, and friends join it by name from the game list.",
+              "preview": "**Diablo II** (2000)\n\nMatching: Friends and lobbies\n\nOn Battle.net you create a named game, optionally with a password, and friends join it by name from the game list."
+            },
+            {
+              "label": "League of Legends",
+              "description": "Ranked Solo/Duo uses placements and LP to move you through tiers; duo queuing is limited at the top tiers.",
+              "preview": "**League of Legends** (2009)\n\nMatching: Ranked matchmaking\n\nRanked Solo/Duo uses placements and LP to move you through tiers; duo queuing is limited at the top tiers."
+            },
+            {
+              "label": "Not sure / don't know these games",
+              "description": "Skip these games for now; the topic comes back later in plain words"
+            },
+            {
+              "label": "Not in my game",
+              "description": "This axis does not apply to my game"
+            }
+          ]
+        }
+      },
+      "choice": "no_pref"
+    },
+    {
+      "type": "answer",
+      "at": "2026-11-23T00:00:00.000Z",
+      "question": {
+        "questionId": "sim-physics_brawler:q29",
+        "axis": "mp.symmetry",
+        "module": "multiplayer",
+        "format": "comparison",
+        "comparisonId": "cmp.mp.symmetry.deadbydaylight-cs2",
+        "multi": false,
+        "options": [
+          {
+            "key": "a",
+            "pole": "asymmetric",
+            "label": "Dead by Daylight",
+            "game": "Dead by Daylight",
+            "year": 2016,
+            "how": "One player is the Killer hunting the others; four Survivors try to escape before being hooked and sacrificed. Each side has its own rules."
+          },
+          {
+            "key": "b",
+            "pole": "symmetric",
+            "label": "Counter-Strike 2",
+            "game": "Counter-Strike 2",
+            "year": 2023,
+            "how": "Two teams of five; after 12 rounds the sides swap, so both teams play attack and defense on the same map."
+          }
+        ],
+        "phase": 2,
+        "prompt": "Role symmetry: Dead by Daylight or Counter-Strike 2?",
+        "score": 0.8678788294949632,
+        "moreOptions": [
+          {
+            "label": "Blend of both",
+            "description": "Somewhere in between, or a mix of both approaches"
+          }
+        ],
+        "answerMap": {
+          "Dead by Daylight": "a",
+          "Counter-Strike 2": "b",
+          "Not sure / don't know these games": "unsure",
+          "Not in my game": "na",
+          "Blend of both": "blend",
+          "Other": "neither"
+        },
+        "askUserQuestion": {
+          "question": "Role symmetry: Dead by Daylight or Counter-Strike 2?",
+          "header": "Symmetry",
+          "multiSelect": false,
+          "options": [
+            {
+              "label": "Dead by Daylight",
+              "description": "One player is the Killer hunting the others; four Survivors try to escape before being hooked and sacrificed. Each side has its own rules.",
+              "preview": "**Dead by Daylight** (2016)\n\nRole symmetry: Asymmetric roles\n\nOne player is the Killer hunting the others; four Survivors try to escape before being hooked and sacrificed. Each side has its own rules."
+            },
+            {
+              "label": "Counter-Strike 2",
+              "description": "Two teams of five; after 12 rounds the sides swap, so both teams play attack and defense on the same map.",
+              "preview": "**Counter-Strike 2** (2023)\n\nRole symmetry: Symmetric\n\nTwo teams of five; after 12 rounds the sides swap, so both teams play attack and defense on the same map."
+            },
+            {
+              "label": "Not sure / don't know these games",
+              "description": "Skip these games for now; the topic comes back later in plain words"
+            },
+            {
+              "label": "Not in my game",
+              "description": "This axis does not apply to my game"
+            }
+          ]
+        }
+      },
+      "choice": "no_pref"
+    },
+    {
+      "type": "answer",
+      "at": "2026-11-23T00:00:00.000Z",
+      "question": {
+        "questionId": "sim-physics_brawler:q30",
+        "axis": "frame.length",
+        "module": "frame",
+        "format": "comparison",
+        "comparisonId": "cmp.frame.length.guitarhero-osu",
+        "multi": false,
+        "options": [
+          {
+            "key": "a",
+            "pole": "finite",
+            "label": "Guitar Hero",
+            "game": "Guitar Hero",
+            "year": 2005,
+            "how": "Career mode is a ladder of song tiers, each capped by an encore; clearing every tier completes the career."
+          },
+          {
+            "key": "b",
+            "pole": "endless",
+            "label": "osu!",
+            "game": "osu!",
+            "year": 2007,
+            "how": "Every beatmap is community-made, so the song library grows constantly, with ranked maps feeding leaderboards."
+          }
+        ],
+        "phase": 2,
+        "prompt": "Product length: Guitar Hero or osu!?",
+        "score": 0.8678747002770858,
+        "moreOptions": [
+          {
+            "label": "Blend of both",
+            "description": "Somewhere in between, or a mix of both approaches"
+          }
+        ],
+        "answerMap": {
+          "Guitar Hero": "a",
+          "osu!": "b",
+          "Not sure / don't know these games": "unsure",
+          "Not in my game": "na",
+          "Blend of both": "blend",
+          "Other": "neither"
+        },
+        "askUserQuestion": {
+          "question": "Product length: Guitar Hero or osu!?",
+          "header": "Length",
+          "multiSelect": false,
+          "options": [
+            {
+              "label": "Guitar Hero",
+              "description": "Career mode is a ladder of song tiers, each capped by an encore; clearing every tier completes the career.",
+              "preview": "**Guitar Hero** (2005)\n\nProduct length: Finite experience\n\nCareer mode is a ladder of song tiers, each capped by an encore; clearing every tier completes the career."
+            },
+            {
+              "label": "osu!",
+              "description": "Every beatmap is community-made, so the song library grows constantly, with ranked maps feeding leaderboards.",
+              "preview": "**osu!** (2007)\n\nProduct length: Endless or live\n\nEvery beatmap is community-made, so the song library grows constantly, with ranked maps feeding leaderboards."
+            },
+            {
+              "label": "Not sure / don't know these games",
+              "description": "Skip these games for now; the topic comes back later in plain words"
+            },
+            {
+              "label": "Not in my game",
+              "description": "This axis does not apply to my game"
+            }
+          ]
+        }
+      },
+      "choice": "no_pref"
+    },
+    {
+      "type": "answer",
+      "at": "2026-11-23T00:00:00.000Z",
+      "question": {
+        "questionId": "sim-physics_brawler:q31",
+        "axis": "combat.resource",
+        "module": "combat",
+        "format": "comparison",
+        "comparisonId": "cmp.combat.resource.darksouls-doometernal",
+        "multi": false,
+        "options": [
+          {
+            "key": "a",
+            "pole": "stamina",
+            "label": "Dark Souls",
+            "game": "Dark Souls",
+            "year": 2011,
+            "how": "One stamina bar gates attacks, blocks and rolls"
+          },
+          {
+            "key": "b",
+            "pole": "aggression",
+            "label": "DOOM Eternal",
+            "game": "DOOM Eternal",
+            "year": 2020,
+            "how": "No stamina: chainsaw for ammo, glory kills for health, flame belch for armor reward aggression"
+          }
+        ],
+        "phase": 2,
+        "prompt": "Combat resource: Dark Souls or DOOM Eternal?",
+        "score": 0.8678738703078845,
+        "moreOptions": [
+          {
+            "label": "Blend of both",
+            "description": "Somewhere in between, or a mix of both approaches"
+          }
+        ],
+        "answerMap": {
+          "Dark Souls": "a",
+          "DOOM Eternal": "b",
+          "Not sure / don't know these games": "unsure",
+          "Not in my game": "na",
+          "Blend of both": "blend",
+          "Other": "neither"
+        },
+        "askUserQuestion": {
+          "question": "Combat resource: Dark Souls or DOOM Eternal?",
+          "header": "Resource",
+          "multiSelect": false,
+          "options": [
+            {
+              "label": "Dark Souls",
+              "description": "One stamina bar gates attacks, blocks and rolls",
+              "preview": "**Dark Souls** (2011)\n\nCombat resource: Stamina-gated restraint\n\nOne stamina bar gates attacks, blocks and rolls"
+            },
+            {
+              "label": "DOOM Eternal",
+              "description": "No stamina: chainsaw for ammo, glory kills for health, flame belch for armor reward aggression",
+              "preview": "**DOOM Eternal** (2020)\n\nCombat resource: Resource-loop aggression\n\nNo stamina: chainsaw for ammo, glory kills for health, flame belch for armor reward aggression"
+            },
+            {
+              "label": "Not sure / don't know these games",
+              "description": "Skip these games for now; the topic comes back later in plain words"
+            },
+            {
+              "label": "Not in my game",
+              "description": "This axis does not apply to my game"
+            }
+          ]
+        }
+      },
+      "choice": "no_pref"
+    },
+    {
+      "type": "answer",
+      "at": "2026-11-23T00:00:00.000Z",
+      "question": {
+        "questionId": "sim-physics_brawler:q32",
         "axis": "combat.defense",
         "module": "combat",
         "format": "comparison",
@@ -1919,7 +2460,7 @@
         ],
         "phase": 2,
         "prompt": "Primary defense: which game handles this most like yours?",
-        "score": 1.2639008914815686,
+        "score": 1.2638989828138532,
         "moreOptions": [
           {
             "label": "None of these",
@@ -1967,379 +2508,7 @@
       "type": "answer",
       "at": "2026-11-23T00:00:00.000Z",
       "question": {
-        "questionId": "sim-physics_brawler:q26",
-        "axis": "fail.save",
-        "module": "failure_difficulty",
-        "format": "poles",
-        "multi": false,
-        "page": 1,
-        "pages": 2,
-        "options": [
-          {
-            "key": "a",
-            "pole": "checkpoints",
-            "label": "Checkpoints",
-            "how": "Automatic checkpoints"
-          },
-          {
-            "key": "b",
-            "pole": "free",
-            "label": "Free save",
-            "how": "Save anywhere, any time"
-          },
-          {
-            "key": "c",
-            "pole": "limited",
-            "label": "Limited saves",
-            "how": "Save points or consumable saves"
-          },
-          {
-            "key": "d",
-            "pole": "ironman",
-            "label": "Ironman",
-            "how": "One autosave you cannot reload"
-          }
-        ],
-        "phase": 2,
-        "prompt": "Saving: which fits your game? (page 1 of 2)",
-        "score": 1.7015696903752673,
-        "moreOptions": [
-          {
-            "label": "None of these",
-            "description": "None of these fit; show other options"
-          }
-        ],
-        "answerMap": {
-          "Checkpoints": "a",
-          "Free save": "b",
-          "Limited saves": "c",
-          "Ironman": "d",
-          "None of these": "neither",
-          "Other": "neither"
-        },
-        "askUserQuestion": {
-          "question": "Saving: which fits your game? (page 1 of 2)",
-          "header": "Saving",
-          "multiSelect": false,
-          "options": [
-            {
-              "label": "Checkpoints",
-              "description": "Automatic checkpoints"
-            },
-            {
-              "label": "Free save",
-              "description": "Save anywhere, any time"
-            },
-            {
-              "label": "Limited saves",
-              "description": "Save points or consumable saves"
-            },
-            {
-              "label": "Ironman",
-              "description": "One autosave you cannot reload"
-            }
-          ]
-        }
-      },
-      "choice": "no_pref"
-    },
-    {
-      "type": "answer",
-      "at": "2026-11-23T00:00:00.000Z",
-      "question": {
-        "questionId": "sim-physics_brawler:q27",
-        "axis": "fight.input",
-        "module": "fighting",
-        "format": "comparison",
-        "comparisonId": "cmp.fight.input.blazbluecentralfiction-fantasystrike",
-        "multi": false,
-        "options": [
-          {
-            "key": "a",
-            "pole": "motion",
-            "label": "BlazBlue: Central Fiction",
-            "game": "BlazBlue: Central Fiction",
-            "year": 2016,
-            "how": "Specials and Distortion Drives use motions such as 623C and 632146D, so each character's kit is a list of commands to learn."
-          },
-          {
-            "key": "b",
-            "pole": "simplified",
-            "label": "Fantasy Strike",
-            "game": "Fantasy Strike",
-            "year": 2019,
-            "how": "All moves are a single button press with no motion inputs, designed to play on keyboard or any controller."
-          }
-        ],
-        "phase": 1,
-        "prompt": "Fighting input: BlazBlue: Central Fiction or Fantasy Strike?",
-        "score": 1.2517871914155467,
-        "moreOptions": [
-          {
-            "label": "Blend of both",
-            "description": "Somewhere in between, or a mix of both approaches"
-          }
-        ],
-        "answerMap": {
-          "BlazBlue: Central Fiction": "a",
-          "Fantasy Strike": "b",
-          "Not sure / don't know these games": "unsure",
-          "Not in my game": "na",
-          "Blend of both": "blend",
-          "Other": "neither"
-        },
-        "askUserQuestion": {
-          "question": "Fighting input: BlazBlue: Central Fiction or Fantasy Strike?",
-          "header": "Fight input",
-          "multiSelect": false,
-          "options": [
-            {
-              "label": "BlazBlue: Central Fiction",
-              "description": "Specials and Distortion Drives use motions such as 623C and 632146D, so each character's kit is a list of commands to learn.",
-              "preview": "**BlazBlue: Central Fiction** (2016)\n\nFighting input: Motion inputs\n\nSpecials and Distortion Drives use motions such as 623C and 632146D, so each character's kit is a list of commands to learn."
-            },
-            {
-              "label": "Fantasy Strike",
-              "description": "All moves are a single button press with no motion inputs, designed to play on keyboard or any controller.",
-              "preview": "**Fantasy Strike** (2019)\n\nFighting input: Simplified inputs\n\nAll moves are a single button press with no motion inputs, designed to play on keyboard or any controller."
-            },
-            {
-              "label": "Not sure / don't know these games",
-              "description": "Skip these games for now; the topic comes back later in plain words"
-            },
-            {
-              "label": "Not in my game",
-              "description": "This axis does not apply to my game"
-            }
-          ]
-        }
-      },
-      "choice": "no_pref"
-    },
-    {
-      "type": "answer",
-      "at": "2026-11-23T00:00:00.000Z",
-      "question": {
-        "questionId": "sim-physics_brawler:q28",
-        "axis": "frame.length",
-        "module": "frame",
-        "format": "comparison",
-        "comparisonId": "cmp.frame.length.amnesiathedarkdescent-deadbydaylight",
-        "multi": false,
-        "options": [
-          {
-            "key": "a",
-            "pole": "finite",
-            "label": "Amnesia: The Dark Descent",
-            "game": "Amnesia: The Dark Descent",
-            "year": 2010,
-            "how": "A roughly eight-hour descent through a castle that ends in one of three endings decided in the final room."
-          },
-          {
-            "key": "b",
-            "pole": "endless",
-            "label": "Dead by Daylight",
-            "game": "Dead by Daylight",
-            "year": 2016,
-            "how": "A live service that keeps adding chapters with new killers and survivors, still on a yearly roadmap at its 10th anniversary."
-          }
-        ],
-        "phase": 2,
-        "prompt": "Product length: Amnesia: The Dark Descent or Dead by Daylight?",
-        "score": 0.8678671064871962,
-        "moreOptions": [
-          {
-            "label": "Blend of both",
-            "description": "Somewhere in between, or a mix of both approaches"
-          }
-        ],
-        "answerMap": {
-          "Amnesia: The Dark Descent": "a",
-          "Dead by Daylight": "b",
-          "Not sure / don't know these games": "unsure",
-          "Not in my game": "na",
-          "Blend of both": "blend",
-          "Other": "neither"
-        },
-        "askUserQuestion": {
-          "question": "Product length: Amnesia: The Dark Descent or Dead by Daylight?",
-          "header": "Length",
-          "multiSelect": false,
-          "options": [
-            {
-              "label": "Amnesia: The Dark Descent",
-              "description": "A roughly eight-hour descent through a castle that ends in one of three endings decided in the final room.",
-              "preview": "**Amnesia: The Dark Descent** (2010)\n\nProduct length: Finite experience\n\nA roughly eight-hour descent through a castle that ends in one of three endings decided in the final room."
-            },
-            {
-              "label": "Dead by Daylight",
-              "description": "A live service that keeps adding chapters with new killers and survivors, still on a yearly roadmap at its 10th anniversary.",
-              "preview": "**Dead by Daylight** (2016)\n\nProduct length: Endless or live\n\nA live service that keeps adding chapters with new killers and survivors, still on a yearly roadmap at its 10th anniversary."
-            },
-            {
-              "label": "Not sure / don't know these games",
-              "description": "Skip these games for now; the topic comes back later in plain words"
-            },
-            {
-              "label": "Not in my game",
-              "description": "This axis does not apply to my game"
-            }
-          ]
-        }
-      },
-      "choice": "no_pref"
-    },
-    {
-      "type": "answer",
-      "at": "2026-11-23T00:00:00.000Z",
-      "question": {
-        "questionId": "sim-physics_brawler:q29",
-        "axis": "mp.symmetry",
-        "module": "multiplayer",
-        "format": "comparison",
-        "comparisonId": "cmp.mp.symmetry.nintendoland-quake3",
-        "multi": false,
-        "options": [
-          {
-            "key": "a",
-            "pole": "asymmetric",
-            "label": "Nintendo Land",
-            "game": "Nintendo Land",
-            "year": 2012,
-            "how": "Luigi's Ghost Mansion: the GamePad player is an invisible ghost; up to four flashlight holders hunt it and revive fainted friends."
-          },
-          {
-            "key": "b",
-            "pole": "symmetric",
-            "label": "Quake III Arena",
-            "game": "Quake III Arena",
-            "year": 1999,
-            "how": "Everyone spawns with the same tools and fights for the same map pickups; only aim and movement separate players."
-          }
-        ],
-        "phase": 2,
-        "prompt": "Role symmetry: Nintendo Land or Quake III Arena?",
-        "score": 0.8678603725740187,
-        "moreOptions": [
-          {
-            "label": "Blend of both",
-            "description": "Somewhere in between, or a mix of both approaches"
-          }
-        ],
-        "answerMap": {
-          "Nintendo Land": "a",
-          "Quake III Arena": "b",
-          "Not sure / don't know these games": "unsure",
-          "Not in my game": "na",
-          "Blend of both": "blend",
-          "Other": "neither"
-        },
-        "askUserQuestion": {
-          "question": "Role symmetry: Nintendo Land or Quake III Arena?",
-          "header": "Symmetry",
-          "multiSelect": false,
-          "options": [
-            {
-              "label": "Nintendo Land",
-              "description": "Luigi's Ghost Mansion: the GamePad player is an invisible ghost; up to four flashlight holders hunt it and revive fainted friends.",
-              "preview": "**Nintendo Land** (2012)\n\nRole symmetry: Asymmetric roles\n\nLuigi's Ghost Mansion: the GamePad player is an invisible ghost; up to four flashlight holders hunt it and revive fainted friends."
-            },
-            {
-              "label": "Quake III Arena",
-              "description": "Everyone spawns with the same tools and fights for the same map pickups; only aim and movement separate players.",
-              "preview": "**Quake III Arena** (1999)\n\nRole symmetry: Symmetric\n\nEveryone spawns with the same tools and fights for the same map pickups; only aim and movement separate players."
-            },
-            {
-              "label": "Not sure / don't know these games",
-              "description": "Skip these games for now; the topic comes back later in plain words"
-            },
-            {
-              "label": "Not in my game",
-              "description": "This axis does not apply to my game"
-            }
-          ]
-        }
-      },
-      "choice": "no_pref"
-    },
-    {
-      "type": "answer",
-      "at": "2026-11-23T00:00:00.000Z",
-      "question": {
-        "questionId": "sim-physics_brawler:q30",
-        "axis": "mp.matching",
-        "module": "multiplayer",
-        "format": "comparison",
-        "comparisonId": "cmp.mp.matching.amongus-clashroyale",
-        "multi": false,
-        "options": [
-          {
-            "key": "a",
-            "pole": "friends",
-            "label": "Among Us",
-            "game": "Among Us",
-            "year": 2018,
-            "how": "The host makes a private lobby for 4 to 15 and shares a code; social deduction works best among people who know each other."
-          },
-          {
-            "key": "b",
-            "pole": "ranked",
-            "label": "Clash Royale",
-            "game": "Clash Royale",
-            "year": 2016,
-            "how": "You are matched against opponents with a similar trophy count; card levels are ignored by matchmaking."
-          }
-        ],
-        "phase": 2,
-        "prompt": "Matching: Among Us or Clash Royale?",
-        "score": 0.8678694226289623,
-        "moreOptions": [
-          {
-            "label": "Blend of both",
-            "description": "Somewhere in between, or a mix of both approaches"
-          }
-        ],
-        "answerMap": {
-          "Among Us": "a",
-          "Clash Royale": "b",
-          "Not sure / don't know these games": "unsure",
-          "Not in my game": "na",
-          "Blend of both": "blend",
-          "Other": "neither"
-        },
-        "askUserQuestion": {
-          "question": "Matching: Among Us or Clash Royale?",
-          "header": "Matching",
-          "multiSelect": false,
-          "options": [
-            {
-              "label": "Among Us",
-              "description": "The host makes a private lobby for 4 to 15 and shares a code; social deduction works best among people who know each other.",
-              "preview": "**Among Us** (2018)\n\nMatching: Friends and lobbies\n\nThe host makes a private lobby for 4 to 15 and shares a code; social deduction works best among people who know each other."
-            },
-            {
-              "label": "Clash Royale",
-              "description": "You are matched against opponents with a similar trophy count; card levels are ignored by matchmaking.",
-              "preview": "**Clash Royale** (2016)\n\nMatching: Ranked matchmaking\n\nYou are matched against opponents with a similar trophy count; card levels are ignored by matchmaking."
-            },
-            {
-              "label": "Not sure / don't know these games",
-              "description": "Skip these games for now; the topic comes back later in plain words"
-            },
-            {
-              "label": "Not in my game",
-              "description": "This axis does not apply to my game"
-            }
-          ]
-        }
-      },
-      "choice": "no_pref"
-    },
-    {
-      "type": "answer",
-      "at": "2026-11-23T00:00:00.000Z",
-      "question": {
-        "questionId": "sim-physics_brawler:q31",
+        "questionId": "sim-physics_brawler:q33",
         "axis": "mp.loss",
         "module": "multiplayer",
         "format": "comparison",
@@ -2365,7 +2534,7 @@
         ],
         "phase": 2,
         "prompt": "Loss on death: Albion Online or Guild Wars?",
-        "score": 0.7178707471031295,
+        "score": 0.8678952720341637,
         "moreOptions": [
           {
             "label": "Blend of both",
@@ -2407,81 +2576,8 @@
         }
       },
       "choice": "no_pref"
-    },
-    {
-      "type": "answer",
-      "at": "2026-11-23T00:00:00.000Z",
-      "question": {
-        "questionId": "sim-physics_brawler:q32",
-        "axis": "combat.resource",
-        "module": "combat",
-        "format": "comparison",
-        "comparisonId": "cmp.combat.resource.darksouls-doometernal",
-        "multi": false,
-        "options": [
-          {
-            "key": "a",
-            "pole": "stamina",
-            "label": "Dark Souls",
-            "game": "Dark Souls",
-            "year": 2011,
-            "how": "One stamina bar gates attacks, blocks and rolls"
-          },
-          {
-            "key": "b",
-            "pole": "aggression",
-            "label": "DOOM Eternal",
-            "game": "DOOM Eternal",
-            "year": 2020,
-            "how": "No stamina: chainsaw for ammo, glory kills for health, flame belch for armor reward aggression"
-          }
-        ],
-        "phase": 2,
-        "prompt": "Combat resource: Dark Souls or DOOM Eternal?",
-        "score": 0.8678569981886818,
-        "moreOptions": [
-          {
-            "label": "Blend of both",
-            "description": "Somewhere in between, or a mix of both approaches"
-          }
-        ],
-        "answerMap": {
-          "Dark Souls": "a",
-          "DOOM Eternal": "b",
-          "Not sure / don't know these games": "unsure",
-          "Not in my game": "na",
-          "Blend of both": "blend",
-          "Other": "neither"
-        },
-        "askUserQuestion": {
-          "question": "Combat resource: Dark Souls or DOOM Eternal?",
-          "header": "Resource",
-          "multiSelect": false,
-          "options": [
-            {
-              "label": "Dark Souls",
-              "description": "One stamina bar gates attacks, blocks and rolls",
-              "preview": "**Dark Souls** (2011)\n\nCombat resource: Stamina-gated restraint\n\nOne stamina bar gates attacks, blocks and rolls"
-            },
-            {
-              "label": "DOOM Eternal",
-              "description": "No stamina: chainsaw for ammo, glory kills for health, flame belch for armor reward aggression",
-              "preview": "**DOOM Eternal** (2020)\n\nCombat resource: Resource-loop aggression\n\nNo stamina: chainsaw for ammo, glory kills for health, flame belch for armor reward aggression"
-            },
-            {
-              "label": "Not sure / don't know these games",
-              "description": "Skip these games for now; the topic comes back later in plain words"
-            },
-            {
-              "label": "Not in my game",
-              "description": "This axis does not apply to my game"
-            }
-          ]
-        }
-      },
-      "choice": "no_pref"
     }
   ],
   "pending": {},
-  "issued": 32
+  "issued": 33
 }

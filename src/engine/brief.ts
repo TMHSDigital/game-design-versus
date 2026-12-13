@@ -12,13 +12,24 @@ export type Brief = {
   frame: Record<string, string>;
   experience: { aesthetics: string[]; motivations: string[]; tone: string; pace: string; challenge: string };
   genre: { families: string[]; forms: string[]; tags: string[]; archetypes: { label: string; p: number }[] };
-  pillars: { title: string; description: string }[];
-  coreLoop: { moment: string; session: string; longTerm: string };
+  /** implication: what the pillar commits the build to, and what it rules out. */
+  pillars: { title: string; description: string; implication?: string }[];
+  /** beats: act, reward and invest steps of the loop, in the order a player meets them. */
+  coreLoop: { moment: string; session: string; longTerm: string; beats: string[] };
   systems: { module: string; label: string; clarity: number; items: BriefSystemItem[] }[];
-  comparables: { headline: string; titles: { game: string; score: number; borrow: string[] }[] };
+  comparables: { headline: string; titles: { game: string; score: number; borrow: string[]; why: string }[] };
   usps: string[];
   nonGoals: string[];
-  scope: { team: string; timeline: string; mvp: string; verticalSlice: string; activeModules: number; warning?: string };
+  scope: {
+    team: string; timeline: string; mvp: string; verticalSlice: string; activeModules: number; warning?: string;
+    /** Effort per active module: S 1 point, M 2, L 3, with the decisions that drive the cost. */
+    effort: { module: string; label: string; size: 'S' | 'M' | 'L'; drivers: string[] }[];
+    /** Effort points the team and timeline can carry, the points the design asks for, and the verdict. */
+    capacity: number; load: number; verdict: 'fits' | 'tight' | 'over';
+  };
+  /** Experiments that settle the most important open questions and unanswered risks before production. */
+  prototypes: { title: string; question: string; build: string; decideBy: string }[];
+  nextSteps: string[];
   risks: { severity: string; message: string; probe?: string; response?: string; stance?: string }[];
   openQuestions: { axis: string; label: string; importance: number; clarity: number; question: string; unsure?: boolean }[];
   decisionLog: { at: string; kind: string; axis?: string; answer: string; note?: string; revised?: boolean }[];
@@ -128,9 +139,17 @@ export function buildBrief(k: Knowledge, state: SessionState): Brief {
   }
   const comps = (affinity.length ? affinity.filter((e) => e.score >= 1500) : [])
     .slice(0, 5)
-    .map((e) => ({ game: e.game, score: Math.round(e.score), borrow: borrowFor.get(gameKey(e.game)) ?? [] }));
+    .map((e) => {
+      const borrow = borrowFor.get(gameKey(e.game)) ?? [];
+      const why = borrow.length ? `you picked its approach on ${borrow.length} ${borrow.length === 1 ? 'question' : 'questions'}` : 'it kept winning your head-to-head picks';
+      return { game: e.game, score: Math.round(e.score), borrow, why };
+    });
   if (comps.length < 2) {
-    for (const ex of arch[0]?.exemplars ?? []) if (comps.length < 5 && !comps.some((c) => c.game === ex)) comps.push({ game: ex, score: 0, borrow: [`its overall ${arch[0]?.label.toLowerCase()} structure`] });
+    for (const ex of arch[0]?.exemplars ?? []) {
+      if (comps.length < 5 && !comps.some((c) => c.game === ex)) {
+        comps.push({ game: ex, score: 0, borrow: [`its overall ${arch[0]?.label.toLowerCase()} structure`], why: `an exemplar of the closest archetype, ${arch[0]?.label.toLowerCase()} (${Math.round((arch[0]?.p ?? 0) * 100)}%)` });
+      }
+    }
   }
   const headline = comps.length >= 2 ? `${comps[0]?.game} meets ${comps[1]?.game}` : (comps[0]?.game ?? arch[0]?.label ?? 'A new game');
 
@@ -147,9 +166,9 @@ export function buildBrief(k: Knowledge, state: SessionState): Brief {
     if (s.axis.kind === 'multi' || s.axis.kind === 'rank') continue;
     pillarModules.add(s.axis.module);
     const ref = referenceText(s);
-    pillars.push({ title: `${s.axis.label}: ${positionText(s)}`, description: ref ? sentenceCase(ref) + '.' : (s.axis.poles.find((p) => p.id === s.selected?.[0])?.summary ?? `Committed position on ${s.axis.label.toLowerCase()}.`) });
+    pillars.push({ title: `${s.axis.label}: ${positionText(s)}`, description: ref ? sentenceCase(ref) + '.' : (s.axis.poles.find((p) => p.id === s.selected?.[0])?.summary ?? `Committed position on ${s.axis.label.toLowerCase()}.`), implication: implicationOf(s) });
   }
-  if (pillars.length < 3) for (const s of byImportance.filter((x) => !pillarModules.has(x.axis.module) && x.axis.kind !== 'gate' && x.axis.tier !== 0 && x.axis.kind !== 'multi' && x.axis.kind !== 'rank')) if (pillars.length < 3) { pillarModules.add(s.axis.module); pillars.push({ title: `${s.axis.label}: ${positionText(s)}`, description: referenceText(s) ?? '' }); }
+  if (pillars.length < 3) for (const s of byImportance.filter((x) => !pillarModules.has(x.axis.module) && x.axis.kind !== 'gate' && x.axis.tier !== 0 && x.axis.kind !== 'multi' && x.axis.kind !== 'rank')) if (pillars.length < 3) { pillarModules.add(s.axis.module); pillars.push({ title: `${s.axis.label}: ${positionText(s)}`, description: referenceText(s) ?? '', implication: implicationOf(s) }); }
 
   // Pitch.
   const verbs = sel('loop.verb').map((v) => VERB3[v] ?? v).slice(0, 2);
@@ -229,8 +248,7 @@ export function buildBrief(k: Knowledge, state: SessionState): Brief {
 
   const team = axisValue(state, 'frame.team');
   const timeline = axisValue(state, 'frame.timeline');
-  const activeModules = sum.modules.filter((m) => m.status === 'active').length;
-  const scope = scopeFor(state, activeModules, team, timeline, pillars.map((p) => p.title));
+  const scope = scopeFor(k, state, sum.modules, team, timeline, pillars.map((p) => p.title));
 
   // An answered probe becomes a recorded decision: show the reply instead of asking the probe again.
   const risks: Brief['risks'] = state.tensions.map((t) => {
@@ -274,6 +292,8 @@ export function buildBrief(k: Knowledge, state: SessionState): Brief {
     scope,
     risks,
     openQuestions,
+    prototypes: prototypesFor(k, state, openQuestions, risks, pillars),
+    nextSteps: nextStepsFor(k, scope, openQuestions, risks),
     decisionLog: state.log.map((l) => ({ at: l.at, kind: l.kind, axis: l.axis, answer: l.answer, note: l.note, ...(l.revised ? { revised: true } : {}) })),
     clarity: { overall: round(sum.overall), questionCount: sum.questionCount, stopRecommended: sum.stop.recommended },
   };
@@ -304,8 +324,96 @@ function coreLoop(state: SessionState, verbs: string[]): Brief['coreLoop'] {
   if (lean('world.persistence') === 'B') longParts.push('the world keeps the changes the player makes');
   if (lean('live.model') === 'B') longParts.push('seasons and live updates add goals');
   if (lean('frame.length') === 'A') longParts.push('the experience builds to a designed ending');
+  if (state.flags.has_collection === true) longParts.push(lean('collect.roster') === 'B' ? 'the roster grows toward a complete collection' : 'a small roster of companions deepens');
+  if (state.flags.has_relationships === true) longParts.push('relationships with the cast deepen');
+  if (state.flags.has_ugc === true) longParts.push('players make and share their own content');
   const longTerm = `Weeks: ${longParts.length ? joinAnd(longParts) : 'mastery and variety keep the player returning'}.`;
-  return { moment, session, longTerm };
+  return { moment, session, longTerm, beats: loopBeats(state, verbs, lean) };
+}
+
+const REWARD: Record<string, string> = {
+  xp: 'experience that levels the character', use: 'skill that improves with use', gear: 'gear and loot', unlocks: 'unlocks of new options',
+  knowledge: 'knowledge the player carries in their head',
+};
+
+/** The act, reward and invest beats, from the verbs and the systems that are in the game. */
+function loopBeats(state: SessionState, verbs: string[], lean: (id: string) => string | undefined): string[] {
+  const f = state.flags;
+  const src = state.axes.get('prog.source');
+  const reward = f.has_progression === true && src && (src.status === 'decided' || src.clarity >= 0.6) ? REWARD[src.selected?.[0] ?? ''] : undefined;
+  const beats = [`Act: the player ${verbs.length ? joinAnd(verbs) : 'plays'}.`];
+  const gains = [reward, f.has_economy === true ? 'currency and resources' : undefined, f.has_collection === true ? 'new creatures or recruits' : undefined].filter(Boolean) as string[];
+  beats.push(`Reward: ${gains.length ? joinAnd(gains) : 'mastery, progress through the content and the satisfaction of the core verb'}.`);
+  const sinks = [
+    f.has_crafting === true ? 'crafting' : undefined, f.has_building === true ? 'building' : undefined, f.has_management === true ? 'running people and facilities' : undefined,
+    f.has_relationships === true ? 'time with characters' : undefined, f.has_progression === true ? (lean('prog.build') === 'B' ? 'a freeform build' : 'upgrades') : undefined,
+  ].filter(Boolean) as string[];
+  beats.push(`Invest: ${sinks.length ? `rewards go into ${joinAnd(sinks)}` : 'the player spends what they learned on the next attempt'}.`);
+  beats.push(lean('loop.run') === 'B' ? 'Return: a new run starts with what carries over.' : 'Return: the stronger position opens the next goal.');
+  return beats;
+}
+
+/** What a pillar commits the build to and what it rules out. */
+function implicationOf(s: AxisState): string | undefined {
+  if (!isBinary(s.axis) || s.lean === 'center' || s.lean === undefined) {
+    const p = s.axis.poles.find((x) => x.id === s.selected?.[0]);
+    return p?.summary ? `Build for: ${p.summary.toLowerCase()}.` : undefined;
+  }
+  const [pa, pb] = s.axis.poles;
+  const chosen = s.lean === 'A' ? pa : pb;
+  const other = s.lean === 'A' ? pb : pa;
+  if (!chosen || !other) return undefined;
+  return `Build for: ${(chosen.summary ?? chosen.label).toLowerCase()}. Rules out: ${(other.summary ?? other.label).toLowerCase()}.`;
+}
+
+/** Up to 5 experiments: the open core questions first, then risks nobody has answered yet. */
+function prototypesFor(k: Knowledge, state: SessionState, open: Brief['openQuestions'], risks: Brief['risks'], pillars: Brief['pillars']): Brief['prototypes'] {
+  const out: Brief['prototypes'] = [];
+  const pillarNames = pillars.slice(0, 2).map((p) => p.title.split(':')[0]?.toLowerCase()).filter((x): x is string => !!x);
+  const against = pillarNames.length ? `whichever makes ${joinAnd(pillarNames)} stronger in play` : 'whichever playtesters return to unprompted';
+  // Frame axes (platform, team, timeline, business model) are business decisions, settled in next steps instead.
+  const design = open.filter((x) => x.importance >= 2 && k.axisById.get(x.axis)?.module !== 'frame');
+  for (const q of design.slice(0, 3)) {
+    const a = k.axisById.get(q.axis);
+    if (!a) continue;
+    if (isBinary(a)) {
+      const [pa, pb] = a.poles;
+      out.push({
+        title: `${a.label}: ${pa?.label} or ${pb?.label}`, question: q.question,
+        build: `Greybox the core loop twice. (A) ${pa?.label}: ${(pa?.summary ?? pa?.label ?? '').toLowerCase()}. (B) ${pb?.label}: ${(pb?.summary ?? pb?.label ?? '').toLowerCase()}. Play each for 15 minutes.`,
+        decideBy: `Keep ${against}; if it is a tie, keep the cheaper one.`,
+      });
+    } else {
+      // The three likeliest answers: the pole distribution for single-choice axes, inclusion for multi-select ones.
+      const st = state.axes.get(a.id);
+      const weight = (id: string) => st?.poleDist?.[id] ?? st?.inclusion?.[id] ?? 0;
+      const top = a.poles.filter((p) => !p.noExemplar).sort((x, y) => weight(y.id) - weight(x.id)).slice(0, 3).map((p) => p.label);
+      out.push({
+        title: a.label, question: q.question,
+        build: top.length ? `Paper or greybox tests of ${joinAnd(top)}, one session each.` : `List three candidate answers and paper-test each in one session.`,
+        decideBy: `Keep ${against}.`,
+      });
+    }
+  }
+  for (const r of risks.filter((x) => x.probe && x.severity === 'risk').slice(0, Math.max(0, 5 - out.length))) {
+    out.push({ title: `Risk spike: ${r.message.split(/[:.;]/)[0]}`, question: r.probe as string, build: 'A one to two week technical or design spike that answers the question with a working build, not a document.', decideBy: 'If the spike fails, change the design before the vertical slice rather than after.' });
+  }
+  return out;
+}
+
+function nextStepsFor(k: Knowledge, scope: Brief['scope'], open: Brief['openQuestions'], risks: Brief['risks']): string[] {
+  const steps: string[] = [];
+  const frame = open.filter((q) => q.importance >= 3 && k.axisById.get(q.axis)?.module === 'frame').map((q) => q.label.toLowerCase());
+  if (frame.length) steps.push(`Decide the frame first: ${joinAnd(frame)}. Scope, platform risks and the MVP depend on it.`);
+  const core = open.filter((q) => q.importance >= 3 && k.axisById.get(q.axis)?.module !== 'frame').length;
+  const unanswered = risks.filter((r) => r.probe && r.severity === 'risk').length;
+  if (core) steps.push(`Settle the ${core} open core ${core === 1 ? 'question' : 'questions'} with the prototype plan before committing to content.`);
+  if (unanswered) steps.push(`Answer or spike the ${unanswered} unanswered ${unanswered === 1 ? 'risk' : 'risks'}.`);
+  if (scope.verdict !== 'fits') steps.push(`Cut scope: the design asks for ${scope.load} effort points and the team and timeline carry about ${scope.capacity}. Start with the largest modules in the effort table.`);
+  steps.push(`MVP: ${scope.mvp}`);
+  steps.push(`Vertical slice: ${scope.verticalSlice}`);
+  steps.push('Turn this brief into a GDD: one page per pillar, then one page per active module using its systems spec.');
+  return steps;
 }
 
 const SCOPE: Record<string, { mvp: string; slice: string; budget: number }> = {
@@ -315,15 +423,58 @@ const SCOPE: Record<string, { mvp: string; slice: string; budget: number }> = {
   long: { mvp: 'Every pillar implemented with content tooling ready for scale.', slice: 'A one-hour slice at shipping quality plus a content pipeline proof.', budget: 10 },
 };
 
-function scopeFor(state: SessionState, activeModules: number, team: string, timeline: string, pillars: string[]): Brief['scope'] {
+/** Decisions that make a module costlier to build than its axis count suggests. */
+const COST_DRIVERS: { module: string; axis: string; lean?: 'A' | 'B'; pole?: string; why: string }[] = [
+  { module: 'multiplayer', axis: 'mp.structure', lean: 'B', why: 'persistent online world' },
+  { module: 'multiplayer', axis: 'mp.size', lean: 'B', why: 'large player counts' },
+  { module: 'multiplayer', axis: 'mp.hosting', lean: 'B', why: 'dedicated servers' },
+  { module: 'narrative', axis: 'narr.branching', lean: 'B', why: 'branching story' },
+  { module: 'narrative', axis: 'narr.dialogue', lean: 'B', why: 'deep dialogue' },
+  { module: 'world', axis: 'world.size', lean: 'B', why: 'vast world' },
+  { module: 'world', axis: 'world.destruction', lean: 'B', why: 'destructible world' },
+  { module: 'combat', axis: 'combat.sim', lean: 'A', why: 'physics-simulated combat' },
+  { module: 'combat', axis: 'combat.ai', lean: 'B', why: 'systemic AI' },
+  { module: 'collection', axis: 'collect.roster', lean: 'B', why: 'hundreds of collectibles' },
+  { module: 'relationships', axis: 'social.model', lean: 'B', why: 'written relationship arcs' },
+  { module: 'creation', axis: 'ugc.sharing', lean: 'B', why: 'public sharing and moderation' },
+  { module: 'creation', axis: 'ugc.tools', lean: 'B', why: 'full creation editor' },
+  { module: 'fighting', axis: 'fight.roster', lean: 'B', why: 'large roster' },
+  { module: 'movement', axis: 'veh.damage', lean: 'B', why: 'soft-body damage' },
+  { module: 'economy', axis: 'econ.openness', lean: 'B', why: 'player-driven market' },
+  { module: 'presentation', axis: 'art.fidelity', lean: 'B', why: 'high-fidelity art' },
+];
+
+function scopeFor(k: Knowledge, state: SessionState, modules: ReturnType<typeof claritySummary>['modules'], team: string, timeline: string, pillars: string[]): Brief['scope'] {
   const decidedPole = (id: string) => (state.axes.get(id)?.status === 'decided' ? state.axes.get(id)?.selected?.[0] : undefined);
   const tl = decidedPole('frame.timeline') ?? 'years';
   const tm = decidedPole('frame.team') ?? 'small';
   const s = SCOPE[tl] ?? (SCOPE.years as (typeof SCOPE)[string]);
   const teamFactor = { solo: 0.6, small: 1, medium: 1.6, large: 2.5 }[tm] ?? 1;
   const budget = Math.round(s.budget * teamFactor);
+  const active = modules.filter((m) => m.status === 'active');
+  const activeModules = active.length;
   const warning = activeModules > budget + 4 ? `Scope: ${activeModules} active modules for a team of ${team.toLowerCase()} on a timeline of ${timeline.toLowerCase()}. Cut to the pillars (${pillars.slice(0, 3).map((p) => p.split(':')[0]).join(', ')}) for the MVP.` : undefined;
-  return { team, timeline, mvp: s.mvp, verticalSlice: s.slice, activeModules, warning };
+
+  // Effort: frame, experience and genre describe the game rather than build it.
+  const leaning = (id: string, lean: 'A' | 'B') => {
+    const a = state.axes.get(id);
+    return !!a && a.applicable !== false && (a.status === 'decided' || a.clarity >= 0.7) && a.lean === lean;
+  };
+  const effort: Brief['scope']['effort'] = [];
+  for (const m of active) {
+    if (['frame', 'experience', 'genre', 'loop', 'meta'].includes(m.module)) continue;
+    const live = [...state.axes.values()].filter((a) => a.axis.module === m.module && a.applicable === true && a.status !== 'na' && a.axis.kind !== 'gate');
+    if (!live.length) continue;
+    const drivers = COST_DRIVERS.filter((d) => d.module === m.module && d.lean && leaning(d.axis, d.lean)).map((d) => d.why);
+    const base = live.length <= 3 ? 1 : live.length <= 7 ? 2 : 3;
+    const pts = Math.min(3, base + (drivers.length ? 1 : 0));
+    effort.push({ module: m.module, label: k.moduleById.get(m.module)?.label ?? m.module, size: pts === 1 ? 'S' : pts === 2 ? 'M' : 'L', drivers });
+  }
+  effort.sort((x, y) => 'LMS'.indexOf(x.size) - 'LMS'.indexOf(y.size) || x.label.localeCompare(y.label));
+  const load = effort.reduce((t, e) => t + (e.size === 'S' ? 1 : e.size === 'M' ? 2 : 3), 0);
+  const capacity = Math.max(2, Math.round(s.budget * teamFactor * 2));
+  const verdict = load <= capacity ? 'fits' : load <= capacity * 1.3 ? 'tight' : 'over';
+  return { team, timeline, mvp: s.mvp, verticalSlice: s.slice, activeModules, warning, effort, capacity, load, verdict };
 }
 
 /** Makes free text safe inside a markdown table cell: escapes pipes and folds line breaks. */
@@ -343,8 +494,8 @@ export function renderBriefMarkdown(b: Brief): string {
   L.push('## 3. Genre', '');
   L.push(`- Families: ${b.genre.families.join(', ') || 'Undecided'}`, `- Forms: ${b.genre.forms.join(', ') || 'None'}`, `- Tags: ${b.genre.tags.join(', ') || 'None'}`);
   L.push(`- Closest archetypes: ${b.genre.archetypes.map((a) => `${a.label} (${Math.round(a.p * 100)}%)`).join(', ')}`, '');
-  L.push('## 4. Design pillars', '', ...b.pillars.map((p, i) => `${i + 1}. **${p.title}**${p.description ? `. ${p.description}` : ''}`), '');
-  L.push('## 5. Core loop', '', `- ${b.coreLoop.moment}`, `- ${b.coreLoop.session}`, `- ${b.coreLoop.longTerm}`, '');
+  L.push('## 4. Design pillars', '', ...b.pillars.map((p, i) => `${i + 1}. **${p.title}**${p.description ? `. ${p.description}` : ''}${p.implication ? ` ${p.implication}` : ''}`), '');
+  L.push('## 5. Core loop', '', `- ${b.coreLoop.moment}`, `- ${b.coreLoop.session}`, `- ${b.coreLoop.longTerm}`, '', '**Loop beats**', '', ...b.coreLoop.beats.map((x, i) => `${i + 1}. ${x}`), '');
   L.push('## 6. Systems spec', '');
   for (const m of b.systems) {
     L.push(`### ${m.label} (clarity ${m.clarity})`, '', '| Axis | Position | Status | Reference |', '| --- | --- | --- | --- |');
@@ -352,11 +503,15 @@ export function renderBriefMarkdown(b: Brief): string {
     L.push('');
   }
   L.push('## 7. Comparable titles', '', `**${b.comparables.headline}**`, '');
-  for (const t of b.comparables.titles) L.push(`- **${t.game}**${t.borrow.length ? `: borrow ${t.borrow.join('; ')}` : ''}`);
+  for (const t of b.comparables.titles) L.push(`- **${t.game}** (${t.why})${t.borrow.length ? `: borrow ${t.borrow.join('; ')}` : ''}`);
   L.push('', '## 8. USPs and non-goals', '', '**USPs**', '', ...b.usps.map((u) => `- ${u}`), '', '**Non-goals**', '', ...(b.nonGoals.length ? b.nonGoals.map((n) => `- ${n}`) : ['- None recorded']), '');
-  L.push('## 9. Scope', '', `- Team: ${b.scope.team}`, `- Timeline: ${b.scope.timeline}`, `- Active modules: ${b.scope.activeModules}`, `- MVP: ${b.scope.mvp}`, `- Vertical slice: ${b.scope.verticalSlice}`, '');
+  const VERDICT = { fits: 'fits the team and timeline', tight: 'is tight for the team and timeline', over: 'is over what the team and timeline can carry' };
+  L.push('## 9. Scope', '', `- Team: ${b.scope.team}`, `- Timeline: ${b.scope.timeline}`, `- Active modules: ${b.scope.activeModules}`, `- Effort: ${b.scope.load} points against a capacity of about ${b.scope.capacity}; the design ${VERDICT[b.scope.verdict]}.`, `- MVP: ${b.scope.mvp}`, `- Vertical slice: ${b.scope.verticalSlice}`, '');
+  if (b.scope.effort.length) L.push('| Module | Size | Cost drivers |', '| --- | --- | --- |', ...b.scope.effort.map((e) => `| ${cell(e.label)} | ${e.size} | ${cell(e.drivers.join(', ') || 'none')} |`), '');
   L.push('## 10. Risks', '', ...(b.risks.length ? b.risks.map((r) => `- **${r.severity}**: ${r.message}${r.response ? ` Response${r.stance ? ` (${r.stance.replace('_', ' ')})` : ''}: ${r.response}` : r.probe ? ` Probe: ${r.probe}` : ''}`) : ['- None detected']), '');
   L.push('## 11. Open questions', '', ...(b.openQuestions.length ? b.openQuestions.map((q) => `- (${q.importance}) ${q.question.startsWith(`${q.label}:`) ? q.question : `${q.label}: ${q.question}`} (clarity ${q.clarity}${q.unsure ? '; you were not sure yet' : ''})`) : ['- None below 0.6 clarity']), '');
-  L.push('## 12. Decision log', '', '| When | Kind | Axis | Answer |', '| --- | --- | --- | --- |', ...b.decisionLog.map((d) => `| ${d.at} | ${d.kind} | ${cell(d.axis ?? '')} | ${cell(`${d.revised ? '(revised later) ' : ''}${d.answer}${d.note ? ` (${d.note})` : ''}`)} |`), '');
+  L.push('## 12. Prototype plan', '', ...(b.prototypes.length ? b.prototypes.flatMap((p, i) => [`${i + 1}. **${p.question}**`, `   - Build: ${p.build}`, `   - Decide by: ${p.decideBy}`]) : ['- Nothing open enough to need a prototype.']), '');
+  L.push('## 13. Next steps', '', ...b.nextSteps.map((x, i) => `${i + 1}. ${x}`), '');
+  L.push('## 14. Decision log', '', '| When | Kind | Axis | Answer |', '| --- | --- | --- | --- |', ...b.decisionLog.map((d) => `| ${d.at} | ${d.kind} | ${cell(d.axis ?? '')} | ${cell(`${d.revised ? '(revised later) ' : ''}${d.answer}${d.note ? ` (${d.note})` : ''}`)} |`), '');
   return L.join('\n').replace(new RegExp('\\u2014', 'g'), ',');
 }

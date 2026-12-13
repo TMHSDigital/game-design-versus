@@ -141,10 +141,20 @@ Your own answers always set the position of a decided axis; the archetype prior 
 
 ## The brief
 
-`versus_brief` returns Markdown or JSON with 12 sections after the pitch: frame, experience targets, genre, design
-pillars, core loop, systems spec, comparable titles, USPs and non-goals, scope, risks, open questions and a decision
-log. It states only what you decided or what the evidence strongly implies, and lists the rest as open questions.
-Read [examples/GDD.sample.md](examples/GDD.sample.md) for a full brief from a 32-question session.
+`versus_brief` returns Markdown or JSON with 14 sections after the pitch: frame, experience targets, genre, design
+pillars, core loop, systems spec, comparable titles, USPs and non-goals, scope, risks, open questions, a prototype
+plan, next steps and a decision log. It states only what you decided or what the evidence strongly implies, and lists
+the rest as open questions.
+
+- Each pillar says what it commits the build to and what it rules out.
+- The core loop adds its beats: act, reward, invest, return.
+- Each comparable title says why it is there: games you picked, or exemplars of the closest archetype.
+- Scope sizes every module you would build (S, M or L, with cost drivers such as a branching story or dedicated
+  servers), totals the effort against what the team and timeline carry, and gives a verdict: fits, tight or over.
+- The prototype plan turns up to three open design questions into greybox experiments with a rule for deciding, and
+  adds a spike for each risk nobody has answered. Frame questions (platform, team, timeline) go to next steps instead,
+  since they are decisions rather than experiments.
+Read [examples/GDD.sample.md](examples/GDD.sample.md) for a full brief from a 33-question session.
 
 ## The library
 

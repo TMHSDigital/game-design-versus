@@ -16,6 +16,7 @@ exports[`brief > matches the snapshot for a fixed scripted session 1`] = `
         ],
         "game": "Half Sword",
         "score": 1506,
+        "why": "you picked its approach on 1 question",
       },
       {
         "borrow": [
@@ -23,6 +24,7 @@ exports[`brief > matches the snapshot for a fixed scripted session 1`] = `
         ],
         "game": "Gang Beasts",
         "score": 0,
+        "why": "an exemplar of the closest archetype, physics brawler (90%)",
       },
       {
         "borrow": [
@@ -30,10 +32,17 @@ exports[`brief > matches the snapshot for a fixed scripted session 1`] = `
         ],
         "game": "Exanima",
         "score": 0,
+        "why": "an exemplar of the closest archetype, physics brawler (90%)",
       },
     ],
   },
   "coreLoop": {
+    "beats": [
+      "Act: the player plays.",
+      "Reward: mastery, progress through the content and the satisfaction of the core verb.",
+      "Invest: the player spends what they learned on the next attempt.",
+      "Return: the stronger position opens the next goal.",
+    ],
     "longTerm": "Weeks: mastery and variety keep the player returning.",
     "moment": "Seconds: the player plays with rising and falling pressure, mixing quick execution with short planning beats; combat is physics-simulated.",
     "session": "Minutes: a session of about an hour is the unit of play.",
@@ -120,6 +129,13 @@ exports[`brief > matches the snapshot for a fixed scripted session 1`] = `
       "Fighting",
     ],
   },
+  "nextSteps": [
+    "Decide the frame first: target platforms, player count, business model and dimensionality. Scope, platform risks and the MVP depend on it.",
+    "Settle the 18 open core questions with the prototype plan before committing to content.",
+    "MVP: All active systems at minimal depth plus one region or mode of content.",
+    "Vertical slice: A 30 to 60 minute slice at shipping quality that shows every pillar.",
+    "Turn this brief into a GDD: one page per pillar, then one page per active module using its systems spec.",
+  ],
   "nonGoals": [
     "No puzzle module",
     "No racing module",
@@ -135,14 +151,36 @@ exports[`brief > matches the snapshot for a fixed scripted session 1`] = `
   "pillars": [
     {
       "description": "Like Half Sword (Physics swings), not Skyrim.",
+      "implication": "Build for: weapons and bodies are physical; momentum and contact decide damage. Rules out: attacks play authored animations; stats decide damage.",
       "title": "Combat simulation: Physics-simulated",
     },
     {
       "description": "Committed position on tone.",
+      "implication": "Build for: dark, heavy or bleak. Rules out: warm, funny or whimsical.",
       "title": "Tone: Grim",
     },
   ],
   "pitch": "The player plays in order to reach their goals, with physics-simulated combat simulation.",
+  "prototypes": [
+    {
+      "build": "Greybox the core loop twice. (A) Motion inputs: quarter-circles and charge inputs. (B) Simplified inputs: one-button specials. Play each for 15 minutes.",
+      "decideBy": "Keep whichever makes combat simulation and tone stronger in play; if it is a tie, keep the cheaper one.",
+      "question": "Fighting input: Motion inputs or Simplified inputs?",
+      "title": "Fighting input: Motion inputs or Simplified inputs",
+    },
+    {
+      "build": "Greybox the core loop twice. (A) Health bars: deplete the opponent's health. (B) Ring-outs: knock the opponent off the stage. Play each for 15 minutes.",
+      "decideBy": "Keep whichever makes combat simulation and tone stronger in play; if it is a tie, keep the cheaper one.",
+      "question": "Win condition: Health bars or Ring-outs?",
+      "title": "Win condition: Health bars or Ring-outs",
+    },
+    {
+      "build": "Paper or greybox tests of Challenge, Sensation and Expression, one session each.",
+      "decideBy": "Keep whichever makes combat simulation and tone stronger in play.",
+      "question": "Which kinds of fun matter most? Pick the strongest.",
+      "title": "MDA aesthetics",
+    },
+  ],
   "risks": [
     {
       "message": "Scope: 19 active modules for a team of 2 to 5 on a timeline of 1 to 2 years. Cut to the pillars (Combat simulation, Tone) for the MVP.",
@@ -151,9 +189,52 @@ exports[`brief > matches the snapshot for a fixed scripted session 1`] = `
   ],
   "scope": {
     "activeModules": 19,
+    "capacity": 14,
+    "effort": [
+      {
+        "drivers": [
+          "physics-simulated combat",
+        ],
+        "label": "Combat",
+        "module": "combat",
+        "size": "L",
+      },
+      {
+        "drivers": [],
+        "label": "Camera and controls",
+        "module": "camera_controls",
+        "size": "M",
+      },
+      {
+        "drivers": [],
+        "label": "Failure and difficulty",
+        "module": "failure_difficulty",
+        "size": "M",
+      },
+      {
+        "drivers": [],
+        "label": "Fighting",
+        "module": "fighting",
+        "size": "M",
+      },
+      {
+        "drivers": [],
+        "label": "Presentation",
+        "module": "presentation",
+        "size": "M",
+      },
+      {
+        "drivers": [],
+        "label": "World",
+        "module": "world",
+        "size": "M",
+      },
+    ],
+    "load": 13,
     "mvp": "All active systems at minimal depth plus one region or mode of content.",
     "team": "2 to 5",
     "timeline": "1 to 2 years",
+    "verdict": "fits",
     "verticalSlice": "A 30 to 60 minute slice at shipping quality that shows every pillar.",
     "warning": "Scope: 19 active modules for a team of 2 to 5 on a timeline of 1 to 2 years. Cut to the pillars (Combat simulation, Tone) for the MVP.",
   },

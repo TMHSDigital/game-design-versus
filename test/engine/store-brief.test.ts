@@ -72,11 +72,49 @@ describe('brief', () => {
     expect(b.usps.length).toBeLessThanOrEqual(3);
     expect(b.comparables.titles.length).toBeGreaterThan(0);
     const md = renderBriefMarkdown(b);
-    for (const h of ['Frame', 'Experience targets', 'Genre', 'Design pillars', 'Core loop', 'Systems spec', 'Comparable titles', 'USPs and non-goals', 'Scope', 'Risks', 'Open questions', 'Decision log']) {
+    for (const h of ['Frame', 'Experience targets', 'Genre', 'Design pillars', 'Core loop', 'Loop beats', 'Systems spec', 'Comparable titles', 'USPs and non-goals', 'Scope', 'Risks', 'Open questions', 'Prototype plan', 'Next steps', 'Decision log']) {
       expect(md).toContain(h);
     }
     expect(md.includes(String.fromCharCode(0x2014))).toBe(false);
     expect(JSON.parse(JSON.stringify(b))).toEqual(b);
+  });
+
+  it('explains pillars, comparables and the loop', () => {
+    const b = buildBrief(k, runPersona(k, PERSONAS[0]!).state);
+    expect(b.pillars.some((p) => /^Build for: .+\. Rules out: .+\.$/.test(p.implication ?? ''))).toBe(true);
+    for (const t of b.comparables.titles) expect(t.why.length).toBeGreaterThan(0);
+    expect(b.coreLoop.beats.map((x) => x.split(':')[0])).toEqual(['Act', 'Reward', 'Invest', 'Return']);
+  });
+
+  it('sizes the scope against the team and timeline', () => {
+    const b = buildBrief(k, runPersona(k, PERSONAS[0]!).state);
+    const points = { S: 1, M: 2, L: 3 } as const;
+    expect(b.scope.load).toBe(b.scope.effort.reduce((t, e) => t + points[e.size], 0));
+    expect(b.scope.capacity).toBeGreaterThan(0);
+    expect(b.scope.verdict).toBe(b.scope.load <= b.scope.capacity ? 'fits' : b.scope.load <= b.scope.capacity * 1.3 ? 'tight' : 'over');
+    // Frame, experience, genre, loop and meta describe the game; they are not modules to build.
+    for (const e of b.scope.effort) expect(['frame', 'experience', 'genre', 'loop', 'meta']).not.toContain(e.module);
+    // A cost driver bumps its module: physics combat is costlier than its axis count alone.
+    const combat = b.scope.effort.find((e) => e.module === 'combat');
+    expect(combat?.drivers).toContain('physics-simulated combat');
+  });
+
+  it('turns open design questions into prototypes and leaves frame decisions to next steps', () => {
+    const events: SessionEvent[] = [
+      { type: 'start', at, sessionId: 'gdv-proto', seed: 3 },
+      { type: 'set', at, axis: 'combat.presence', value: 'core', confidence: 1, source: 'user_statement' },
+    ];
+    const b = buildBrief(k, foldSession(k, events));
+    expect(b.prototypes.length).toBeGreaterThan(0);
+    expect(b.prototypes.length).toBeLessThanOrEqual(5);
+    for (const p of b.prototypes) {
+      const axis = b.openQuestions.find((q) => q.question === p.question)?.axis;
+      if (axis) expect(k.axisById.get(axis)?.module).not.toBe('frame');
+      expect(p.build.length).toBeGreaterThan(0);
+      expect(p.decideBy.length).toBeGreaterThan(0);
+    }
+    expect(b.nextSteps[0]).toMatch(/^Decide the frame first: /);
+    expect(b.nextSteps.some((x) => x.startsWith('MVP: '))).toBe(true);
   });
 
   it('matches the snapshot for a fixed scripted session', () => {

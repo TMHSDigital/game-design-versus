@@ -78,5 +78,10 @@
   and genre axes is covered, most of the 128 unverified candidates were checked (verified, corrected or swapped for a game whose
   mechanic a source confirms), and 2020s games rose to 13.4%. Thin bipolar axes (under 4) fell from 10 to 2; 20 axes
   are still under the new aim of 6.
+- Brief: each pillar states what it commits the build to and what it rules out; the core loop adds act, reward,
+  invest and return beats; each comparable title says why it is listed; scope sizes every module to build (S, M or L
+  with cost drivers) against what the team and timeline carry and gives a verdict (fits, tight or over). New sections:
+  a prototype plan (greybox experiments for up to three open design questions plus a spike per unanswered risk) and
+  next steps. Frame questions go to next steps rather than prototypes. The decision log is now section 14.
 - The brief collapses whitespace and line breaks in the title and pitch, so a blank or multi-line title no longer breaks
   the Markdown heading; a blank pitch leaves out the "Original pitch" sentence.
