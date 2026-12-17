@@ -1,7 +1,6 @@
 # Comparison library authoring brief
 
-This is the shared brief for authoring the game-design-versus comparison library. It is kept in the repo
-so future contributors follow the same rules.
+Use this guide to add a comparison or verify an existing one in `src/data/comparisons/`.
 
 ## What a comparison is
 
@@ -16,20 +15,22 @@ Quality bar (Sid Meier's "interesting decisions"):
 
 ## Schema (src/engine/ontology.ts, ComparisonSchema)
 
+Example from [combat.json](../src/data/comparisons/combat.json)
+
 ```json
 {
   "id": "cmp.combat.sim.halfsword-skyrim",
   "axis": "combat.sim",
   "options": [
-    { "pole": "physics", "game": "Half Sword", "year": 2025, "how": "..." },
-    { "pole": "animated", "game": "The Elder Scrolls V: Skyrim", "year": 2011, "how": "..." }
+    { "pole": "physics", "game": "Half Sword", "year": 2026, "how": "Weapons are physical objects steered by the mouse on active-ragdoll bodies; momentum, edge contact and armor coverage decide damage" },
+    { "pole": "animated", "game": "The Elder Scrolls V: Skyrim", "year": 2011, "how": "Swings play animations, hits register on contact, damage comes from weapon stats, perks and skill" }
   ],
   "tags": { "genres": ["action", "rpg"], "platforms": ["pc", "console"], "era": "2010s", "indie": true },
   "sources": [
-    { "url": "https://store.steampowered.com/app/...", "note": "Half Sword: active ragdoll physics combat" },
-    { "url": "https://en.uesp.net/wiki/Skyrim:Combat", "note": "Skyrim: weapon damage from skill and perks" }
+    { "url": "https://store.steampowered.com/app/2397300/Half_Sword/", "note": "Half Sword: Steam confirms physics-based combat, weapons wielded with the mouse, injuries tied to weapon and armor. Early Access began Jan 30 2026, not 2025." },
+    { "url": "https://en.uesp.net/wiki/Skyrim:Combat", "note": "The Elder Scrolls V: Skyrim: weapon damage scales with skill level and perks such as Armsman" }
   ],
-  "verification": { "status": "verified", "checkedAt": "2026-11-23", "by": "claude-code" }
+  "verification": { "status": "verified", "checkedAt": "2026-11-23", "by": "seed" }
 }
 ```
 
@@ -52,9 +53,11 @@ Rules:
   official site; official wiki or a wiki.gg or fandom wiki (also UESP, Bulbapedia-style community wikis);
   reputable reviews (PC Gamer, IGN, Eurogamer, Game Developer, Rock Paper Shotgun, GameSpot, Polygon); GDC talks.
   Put the game name at the start of each `note`.
-- `verification`: `"verified"` only when you confirmed EVERY option's mechanic via WebSearch or WebFetch in this
-  session. Otherwise `"unverified"` (the server hides unverified items). `checkedAt` "2026-11-23", `by` "claude-code"
-  (use "seed" for items converted from the seed list).
+- Set `verification.status` to `"verified"` only after you confirm every option's mechanic against its source.
+  Otherwise use `"unverified"`. The server hides unverified items by default.
+- Record the date you checked the sources in `checkedAt` (YYYY-MM-DD). The example uses `"seed"` for `by`
+  because it came from the seed list. Check the allowed values in `ComparisonSchema` and ask a maintainer if
+  none fits your contribution.
 - Optional `note` (string) for cautions, e.g. "patented: do not clone literally".
 - Never invent mechanics. If unsure, search. If still unsure, mark unverified or drop it.
 - No em dash characters (U+2014) and no emoji anywhere. Use commas, colons or parentheses instead.
@@ -68,47 +71,22 @@ Rules:
 - At least 25 comparisons per genre family across the library. The minority families are card, rhythm, idle,
   party, sports, racing, fighting, puzzle, horror and platformer: wherever a game from those families truthfully
   illustrates your axis (for example Beat Saber on art.palette or Cookie Clicker on frame.session), use it.
-- Spread: no game may appear in more than 12 comparisons library-wide. Within YOUR file use any single game at most
-  2 times (seed items excepted). Treat these as nearly used up and avoid them outside your assigned seeds: Skyrim,
+- Spread: no game may appear in more than 12 comparisons library-wide. Within a file use any single game at most
+  2 times (seed items excepted). Treat these as nearly used up and avoid them in new comparisons: Skyrim,
   Dark Souls, Elden Ring, Minecraft, Fortnite, Celeste, Breath of the Wild, XCOM 2, Hades, Stardew Valley, RimWorld,
   Valheim, Escape from Tarkov, Destiny 2, Genshin Impact, Overwatch 2, Apex Legends, World of Warcraft, EVE Online,
   Hollow Knight, any Resident Evil, Slay the Spire, Factorio, Half-Life 2, Sekiro, Civilization VI.
   Span AAA, AA, indie, classic and recent games, all platforms including mobile and VR.
 
-## Process
+## Adding a comparison
 
-1. Read src/data/axes.json for your axes (ids, kinds, poles) and src/engine/ontology.ts for the schema.
-2. Work in batches of about 25 comparisons. For each option, verify the mechanic with WebSearch or WebFetch and
-   record the URL. Write the batch to your file(s) immediately (the file is a JSON array; keep previous batches).
-3. After each batch run `npx tsx scripts/validate-data.ts` from the repo root and fix any error in YOUR files.
-   Errors in other files belong to other agents running in parallel: ignore them.
-4. Only edit the files assigned to you. Do not touch code, tests or other data files. Do not commit.
-5. Finish with a short report: comparisons written per axis, how many unverified and why, any axis you could not cover.
-
-## Gap-fill round (verification without WebSearch)
-
-The shared WebSearch budget is often exhausted. Verification still works with WebFetch on sources that allow it:
-
-- Steam store search API to find an app id: `https://store.steampowered.com/api/storesearch/?term=<name>&cc=us&l=english`
-- Steam appdetails API (no age gate, full description): `https://store.steampowered.com/api/appdetails?appids=<id>&l=english`.
-  Cite the human store page `https://store.steampowered.com/app/<id>/` as the source URL.
-- Usually reachable: wiki.gg wikis, fextralife wikis, mariowiki.com, ssbwiki.com, minecraft.wiki, Old School RuneScape
-  wiki, nookipedia, GOG store pages, gamedeveloper.com, official developer and publisher sites, Nintendo and
-  PlayStation official pages.
-- Usually blocked: fandom.com (402), StrategyWiki, UESP, Bulbapedia, IGN, Eurogamer, Polygon, Rock Paper Shotgun.
-- Do not use Wikipedia as a source for new items; it is not on the allowed list.
-
-Rules for this round:
-
-1. First try to VERIFY existing unverified items in your files: fetch a reachable source for each unconfirmed option,
-   replace unreachable source URLs with the confirmed ones, tighten the `how` text to what the source supports, and
-   flip `status` to "verified" only when every option is confirmed. If an option cannot be confirmed, swap the game for
-   one you can confirm, or leave the item unverified.
-2. Then ADD new comparisons until every bipolar axis you own has at least 4 VERIFIED items and every categorical pole
-   is covered by a verified item.
-3. For NEW items prefer pairs where every game is from 2020 or later (the library is short on the 2020s era), and use
-   idle, rhythm and sports games wherever they truthfully fit.
-4. Never edit items in files you do not own. Keep the 2-uses-per-file game limit.
+1. Run `npm run coverage` to find gaps. Look up the axis and its poles in `src/data/axes.json` and check for
+   existing comparisons in `src/data/comparisons/`.
+2. Check each option against the sources listed above. For Steam, cite the game page
+   (`https://store.steampowered.com/app/<id>/`). Do not cite Wikipedia.
+3. Add the comparison to the JSON array for the relevant module. Keep each `how` as specific as the source allows.
+4. Run `npm run validate:data` and `npm run coverage` from the repository root. Check the report for the
+   affected axis and mention any unverified options in your pull request.
 
 ## Quickest way to help: verify a thin-axis candidate
 

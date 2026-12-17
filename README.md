@@ -221,7 +221,7 @@ Sourcing the thin axes is the most useful contribution. Read [docs/library-brief
 | `versus_next { sessionId, count?: 1-4 }` | Up to 4 questions from different modules, each with a ready `askUserQuestion` object and an `answerMap` |
 | `versus_answer { sessionId, answers: [{ questionId, choice, lean?, note?, selected? }] }` | Record answers; returns clarity deltas, unlocked and skipped modules, tensions and follow-up hints |
 | `versus_ask { sessionId, axis \| customAxis, options: [{ game, how }] }` | Register an improvised (unverified) comparison and get a questionId |
-| `versus_set { sessionId, axis, value, confidence, source }` | Record a fact the user volunteered |
+| `versus_set { sessionId, axis, value, confidence, source?: user_statement }` | Record a fact the user volunteered |
 | `versus_revise { sessionId, axis, value?, confidence? }` | Replace everything recorded on one axis, however many rounds ago, without undoing later rounds; with `value` the axis takes that position, without it the axis is open again. Reports unlocked and skipped modules |
 | `versus_reply { sessionId, tensionId, response, stance?: accepted \| mitigated \| will_change }` | Record the reply to a tension probe; the brief shows it under that risk instead of the probe, and the tension is not raised again |
 | `versus_status { sessionId }` | Core decisions settled, clarity per module, settled decisions, tensions, archetypes, comparables |
@@ -229,8 +229,8 @@ Sourcing the thin axes is the most useful contribution. Read [docs/library-brief
 | `versus_import { path? \| snapshot? }` | Continue a session exported from the browser demo ("Download session (.json)") under a new session id; the log is validated and replayed before it is saved |
 | `versus_list { limit?, query? }` | Saved sessions, most recent first (20 by default); `query` filters by title or session id, and `total` counts every match |
 | `versus_delete { sessionId }` | Archive a finished or abandoned session: its file moves to `GDV_HOME/archive/` and leaves `versus_list`; move it back to restore it |
-| `versus_brief { sessionId, format: markdown \| json, outPath?, overwrite? }` | The GDD seed brief; a relative outPath resolves against the server's working directory, and an existing file is only replaced with `overwrite: true` |
-| `versus_catalog { module?, axis?, game?, query? }` | Browse axes and comparisons |
+| `versus_brief { sessionId, format?: markdown \| json, outPath?, overwrite? }` | The GDD seed brief; a relative outPath resolves against the server's working directory, and an existing file is only replaced with `overwrite: true` |
+| `versus_catalog { module?, axis?, game?, query?, limit?: 1-200 }` | Browse axes and comparisons (default limit 50) |
 
 Choices: `a`, `b`, `c`, `d` (options), `blend`, `neither` (Other, with `note`), `no_pref`, `na` (not in my game),
 `unsure` (the user does not know the games; no evidence is recorded, games they do not know are avoided, and the
